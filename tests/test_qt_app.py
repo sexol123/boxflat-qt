@@ -122,6 +122,34 @@ class TestQtAppIntegration(unittest.TestCase):
             finally:
                 app._shutdown()
 
+    def test_hidden_autostart_does_not_expose_sidebar_buttons_as_windows(self):
+        with tempfile.TemporaryDirectory() as cfg:
+            app = MyApp(
+                DATA_PATH,
+                cfg,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                app._settings.write_setting(1, "autostart-hidden")
+                app._settings.write_setting(1, "background")
+                app._autostart = True
+                app._qt_app.processEvents()
+
+                self.assertIsNone(app.on_activate())
+                app._qt_app.processEvents()
+
+                top_levels = set(app._qt_app.topLevelWidgets())
+                for name, panel in app._panels.items():
+                    self.assertNotIn(panel.button, top_levels, f"{name} button became a top-level window")
+                    self.assertFalse(panel.button.isWindow(), f"{name} button has a window flag")
+                    self.assertFalse(panel.button.isVisible(), f"{name} button is visible during hidden startup")
+            finally:
+                app._shutdown()
+
     def test_install_script_prefix_install_and_remove(self):
         with tempfile.TemporaryDirectory() as prefix:
             install_proc = subprocess.run(
@@ -442,6 +470,71 @@ class TestQtAppIntegration(unittest.TestCase):
                 self.assertTrue(app._panels["Presets"]._observer._shutdown.is_set())
             finally:
                 app._shutdown()
+
+    def test_closing_window_exits_when_background_mode_is_disabled(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                DATA_PATH,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                win = app.on_activate()
+                self.assertIsNotNone(win)
+                self.assertTrue(app._held.is_set())
+
+                # Toggle the real "Run in the background" switch off, then close
+                # the window as the title-bar close button does.
+                other = app._panels["Other"]
+                background_row = next(
+                    row
+                    for group in other._groups
+                    for row in group._rows
+                    if getattr(row, "get_title", lambda: "")() == "Run in the background"
+                )
+                background_row._switch.setChecked(False)
+                self._drain(app)
+                self.assertEqual(app._settings.read_setting("background"), 0)
+                self.assertFalse(app._held.is_set())
+
+                win.close()
+                self._drain(app)
+                self.assertTrue(app._quitting)
+                self.assertTrue(app._is_shut_down)
+            finally:
+                app._shutdown()
+
+    def test_closing_window_keeps_running_when_background_mode_is_enabled(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                DATA_PATH,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                app._settings.write_setting(1, "background")
+                app._settings.write_setting(1, "background-notified")
+                win = app.on_activate()
+                self.assertIsNotNone(win)
+                win.close()
+                self._drain(app)
+                self.assertFalse(app._is_shut_down)
+                self.assertFalse(app._quitting)
+            finally:
+                app._shutdown()
+
+    @staticmethod
+    def _drain(app) -> None:
+        for _ in range(10):
+            app._qt_app.processEvents()
 
     def test_preset_save_worker_marshals_list_presets_to_gui_thread(self):
         import time

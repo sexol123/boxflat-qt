@@ -703,3 +703,208 @@ Use the rear wiper stalk input as an ignition/start button.: Использов�
   как кнопку зажигания/старта.
 Use up/down rocker motion for wiper control instead of discrete buttons.: Использовать
   качание вверх/вниз для дворников вместо отдельных кнопок.
+Key Combination Settings: Настройки комбинаций клавиш
+Include Devices: Включить устройства
+Limit = {limit}°: Лимит = {limit}°
+Fully depress throttle once: Нажмите педаль газа до упора один раз
+Fully depress brake once: Нажмите педаль тормоза до упора один раз
+Fully depress clutch once: Нажмите педаль сцепления до упора один раз
+Fully depress the pedal once, then press Calibrate.: Нажмите педаль до упора один
+  раз, затем нажмите «Калибровать».
+If you don't have ES wheel, please update it to the newest firmware: Если у вас не
+  руль ES, обновите прошивку до последней версии
+These colors are not saved to the dash: Эти цвета не сохраняются на дисплее
+More to come...: Скоро будет больше...
+Doesn't overwrite unavailable devices: Не перезаписывает недоступные устройства
+These colors are not saved to the wheel: Эти цвета не сохраняются на руле
+'Default: {name}': 'По умолчанию: {name}'
+Rotary {n} mode: Режим энкодера {n}
+Device disconnected...: Устройство отключено...
+'Device disconnected. Trying wheel id: {id}...': 'Устройство отключено. Проверка ID
+  руля: {id}...'
+Preset settings: Настройки пресета
+Preset name: Название пресета
+Automatic activation: Автоматическая активация
+Apply automatically: Применять автоматически
+Apply when selected process is running: Применять, когда выбранный процесс запущен
+Process name: Имя процесса
+Select running process: Выбрать запущенный процесс
+Default preset: Пресет по умолчанию
+Activate if no other automatic preset applies: Включать, если не выбран другой автопресет
+Delete: Удалить
+Back: Назад
+Process name filter: Фильтр имени процесса
+Process list: Список процессов
+Enter at least three letters: Введите минимум три буквы
+Map game force feedback strength to wheel base output strength at different input levels.: Сопоставляет
+  силу FFB из игры с выходной силой базы на разных уровнях.
+Reset all base settings to their default values.: Сбросить все настройки базы к значениям
+  по умолчанию.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Начните
+  с «Линейная»; другие выбирайте для нелинейного отклика.
+Use this if the wheel base behaves unexpectedly after tuning.: Используйте, если после
+  настройки база ведёт себя нестабильно.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Цвета светодиодов
+  оборотов дисплея от низких к высоким.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Цвета
+  для теста индикаторов дисплея. Не сохраняются на дисплее.
+Default colors for the telemetry flag LEDs on the dash.: Цвета по умолчанию для светодиодов
+  флагов на дисплее.
+Green (low), Red (mid), Magenta (high): Зелёный (низкие), Красный (средние), Пурпурный
+  (высокие)
+Only visible in RPM mode; tune per car and track.: Видно только в режиме RPM; настраивайте
+  под авто и трассу.
+RPM LED activation points as exact RPM values.: Точки включения LED оборотов в точных
+  значениях RPM.
+RPM LED activation points as percentages of max RPM.: Точки включения LED оборотов
+  в процентах от макс. оборотов.
+Reset all dash indicator settings to their default values.: Сбросить все настройки
+  индикаторов дисплея к значениям по умолчанию.
+Run a preview of the dash RPM and flag indicator patterns.: Запустить предпросмотр
+  индикации оборотов и флагов на дисплее.
+Set colors that match your preferred flag meanings.: Выберите цвета в соответствии
+  со значениями флагов.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Используйте
+  контрастные цвета для каждого диапазона оборотов.
+Use the Early/Normal/Late presets as a starting point.: Используйте пресеты Рано/Нормально/Поздно
+  как отправную точку.
+Use this if LED timing or colors become inconsistent.: Используйте при сбое таймингов
+  или цветов светодиодов.
+Use to verify LED placement and colors without launching a game.: Проверка расположения
+  и цветов LED без запуска игры.
+Used only for the Test button preview.: Используется только для предпросмотра кнопкой
+  «Тест».
+No generic devices have been added to the detection fix list yet.: В список исправлений
+  пока не добавлено ни одного обычного устройства.
+No suitable generic joysticks were found to add to the detection fix list.: Подходящих
+  обычных джойстиков не найдено.
+Return to the list of configured generic devices.: Вернуться к списку настроенных
+  обычных устройств.
+Use after reviewing available joysticks to add to the detection fix list.: Вернуться
+  после выбора доступных джойстиков.
+Calibrate the H-pattern shifter gate positions.: Калибровка положений передач H-шифтера.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Выполните последовательность:
+  R, 7-я, R, Нейтраль.'
+Reset the H-pattern auto-blip settings to their default values.: Сбросить настройки
+  авто-перегазовки H-шифтера по умолчанию.
+Use this if throttle blip behavior becomes inconsistent.: Используйте при нестабильной
+  работе перегазовки.
+Calibrate the handbrake input range.: Калибровка рабочего диапазона ручника.
+Handbrake response curve from raw input to game output.: Кривая отклика ручника от
+  физического хода до сигнала в игре.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: «Линейная»
+  для отклика 1:1; другие — для особого характера.
+Pull the handbrake fully once when prompted.: Потяните ручник до упора один раз после
+  запуска калибровки.
+Reset the handbrake settings to their default values.: Сбросить настройки ручника
+  к значениям по умолчанию.
+Use this if the handbrake response feels wrong after tuning.: Используйте, если после
+  настройки ручник работает некорректно.
+Show information about the Boxflat application and version.: Показать сведения о приложении
+  и версии.
+Use to check the installed version and project links.: Для просмотра установленной
+  версии и ссылок проекта.
+Apply workarounds so some games detect MOZA devices correctly.: Применять обходные
+  пути для корректного определения устройств MOZA в играх.
+Automatically load the default preset when Boxflat starts.: Автоматически загружать
+  пресет по умолчанию при запуске.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Отключите
+  с Proton 10+ / Wine 10+; включайте, только если игра не видит руль.
+Enable if you want Boxflat available without manually launching it.: Включите, чтобы
+  приложение запускалось само при входе в систему.
+Enable if you want your default preset applied at startup.: Включите, если хотите
+  применять пресет по умолчанию при запуске.
+Enable only when running on startup with background mode active.: Включайте только
+  вместе с автозапуском и фоновым режимом.
+Enable to keep presets and device handling active.: Включите, чтобы пресеты и обработка
+  устройств оставались активны.
+Enter a number; click Read first to see the current value.: Введите число; сначала
+  нажмите «Читать», чтобы узнать текущее значение.
+Expose brake calibration controls in the Pedals panel.: Показать элементы калибровки
+  тормоза в разделе «Педали».
+Keep Boxflat running in the background after the window is closed.: Оставлять приложение
+  работать в фоне после закрытия окна.
+Only enable if you need to recalibrate brake limits; use with care.: Включайте, только
+  если нужно перекалибровать пределы тормоза.
+Read the current value, write a new value, or open the command database.: Прочитать
+  текущее значение, записать новое или открыть базу команд.
+Serial command name to read or write.: Имя serial-команды для чтения или записи.
+Start Boxflat automatically when you log in.: Автоматически запускать приложение при
+  входе в систему.
+Start Boxflat without showing the main window.: Запускать приложение без показа главного
+  окна.
+Use names from the serial command database.: Используйте имена из базы serial-команд.
+Use only if you know what the command does.: Используйте, только если знаете, что
+  делает команда.
+Value to send with the write command.: Значение, отправляемое командой записи.
+Use this if the pedal response feels wrong after tuning.: Используйте, если после
+  настройки педаль реагирует неправильно.
+Choose which device settings are included when saving or loading this preset.: Выберите
+  устройства, настройки которых сохраняются и загружаются.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Импортируйте
+  .yml файл пресета с диска или откройте папку пресетов.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Импортируйте
+  .yml пресет и нажмите «Загрузить», чтобы применить.
+Include only the devices you want the preset to control.: Отметьте только те устройства,
+  которыми должен управлять пресет.
+Make sure the desired devices are included before saving.: Перед сохранением убедитесь,
+  что нужные устройства отмечены.
+Name for the preset being saved.: Имя сохраняемого пресета.
+Save the current device settings as a preset with the given name.: Сохранить текущие
+  настройки устройств как пресет с указанным именем.
+Use a descriptive name that identifies the car or game.: Используйте понятное название
+  для машины или игры.
+Color of the first sequential shifter LED.: Цвет первого светодиода секвентального
+  шифтера.
+Color of the second sequential shifter LED.: Цвет второго светодиода секвентального
+  шифтера.
+Reset the sequential shifter settings to their default values.: Сбросить настройки
+  секвентального шифтера по умолчанию.
+Use this if shift direction or LED behavior becomes inconsistent.: Используйте при
+  сбое направления переключения или подсветки.
+Reset all multifunction stalk compatibility settings to their default values.: Сбросить
+  все настройки совместимости подрулевых переключателей.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Используйте,
+  если поворотники, фары или дворники работают некорректно.
+Calibrate the analog clutch paddle range.: Калибровка диапазона аналоговых лепестков
+  сцепления.
+Color of the idle LED effect on the wheel.: Цвет подсветки руля в режиме ожидания.
+Colors of the RGB buttons on the wheel.: Цвета RGB-кнопок на руле.
+Colors of the RPM indicator LEDs from low to high engine speed.: Цвета светодиодов
+  оборотов от низких к высоким.
+Colors of the additional TSW/Racing-style button cluster.: Цвета дополнительного блока
+  кнопок TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Цвета
+  для теста телеметрии. Не сохраняются на руле.
+Copy the current telemetry idle effect and interval to the button idle settings.: Скопировать
+  эффект и интервал простоя телеметрии на кнопки.
+Follow the on-screen instructions and fully depress both paddles.: Следуйте инструкциям
+  и полностью нажмите оба лепестка.
+Green (low), Red (mid), Blue (high): Зелёный (низкие), Красный (средние), Синий (высокие)
+Only visible on wheels that have the extra TSW buttons.: Видно только на рулях с дополнительными
+  кнопками TSW.
+Reset all wheel settings to their default values.: Сбросить все настройки руля к значениям
+  по умолчанию.
+Run a preview of the RPM and button LED telemetry patterns.: Запустить предпросмотр
+  индикации оборотов и кнопок.
+Set per-button colors to help identify controls in the dark.: Настройте цвета кнопок
+  для удобного поиска в темноте.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Используйте при
+  сбое работы LED, лепестков или кнопок.
+Use this to keep button and RPM idle animations consistent.: Для синхронной анимации
+  простоя кнопок и оборотов.
+White: Белый
+White or any dim color to avoid distraction.: Белый или приглушённый цвет, чтобы не
+  отвлекать.
+Calibrate the analog clutch paddle range for older wheel firmware.: Калибровка лепестков
+  сцепления для старой прошивки руля.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Цвета
+  светодиодов оборотов старого руля от низких к высоким.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Цвета
+  для теста индикаторов руля. Не сохраняются на руле.
+Reset all old-wheel settings to their default values.: Сбросить все настройки старого
+  руля к значениям по умолчанию.
+Run a preview of the older wheel's RPM LED patterns.: Запустить предпросмотр индикации
+  оборотов старого руля.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Используйте
+  при сбое LED, лепестков или кнопок на старом руле.

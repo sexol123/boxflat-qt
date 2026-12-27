@@ -1187,7 +1187,7 @@ class BoxflatButtonLevelRow(BoxflatLevelRow):
         self._bar_inserted = False
 
     def add_button(self, button_label: str, callback: Callable[..., Any], *args: Any) -> QtCompatButton:
-        button = QtCompatButton(button_label, self._container)
+        button = QtCompatButton(tr(button_label), self._container)
         button.clicked.connect(lambda _checked=False: callback(*args))
         self._container_layout.addWidget(button)
         return button
@@ -1601,12 +1601,12 @@ class BoxflatDialogRow(BoxflatRow):
         self.activated.connect(self.show_dialog)
 
         self._dialog = QDialog(self)
-        self._dialog.setWindowTitle(self._title)
+        self._dialog.setWindowTitle(tr(self._title))
         self._dialog.setMinimumWidth(420)
         layout = QVBoxLayout(self._dialog)
         self._group = BoxflatPreferencesGroup(self._title)
         layout.addWidget(self._group)
-        close_btn = QtCompatButton("Close", self._dialog)
+        close_btn = QtCompatButton(tr("Close"), self._dialog)
         close_btn.clicked.connect(self._dialog.accept)
         btn_row = QHBoxLayout()
         btn_row.addStretch(1)
@@ -1839,7 +1839,7 @@ class BoxflatPreferencesGroup(QWidget, SimpleEventDispatcher):
             alt_layout.setContentsMargins(16, 10, 16, 10)
             alt_layout.setSpacing(10)
 
-            row_title = QLabel("Steering input", alt_row)
+            row_title = QLabel(tr("Steering input"), alt_row)
             left_lbl = QLabel("L", alt_row)
             left_lbl.setObjectName("BoxflatSubtitle")
             center_bar = _CenterZeroBar(alt_row)
@@ -2117,7 +2117,7 @@ class QtButtonRow(BoxflatRow):
 
     def __init__(self, title: str = "") -> None:
         super().__init__("", "")
-        self._button = QtCompatButton(title, self)
+        self._button = QtCompatButton(tr(title), self)
         self._button.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
         self._button.clicked.connect(lambda _checked=False: self.activated.emit(self))
         self._outer_layout.addWidget(self._button)
@@ -2292,7 +2292,7 @@ class QtAboutDialog(QDialog):
             )
         )
 
-        close_btn = QtCompatButton("Close", self)
+        close_btn = QtCompatButton(tr("Close"), self)
         close_btn.clicked.connect(self.accept)
         btn_row = QHBoxLayout()
         btn_row.addStretch(1)
@@ -2326,7 +2326,7 @@ class BoxflatPresetDialog(QDialog, EventDispatcher):
         preset_name = file_name.removesuffix(".yml")
         self._preset_name = preset_name
 
-        self.setWindowTitle("Preset settings")
+        self.setWindowTitle(tr("Preset settings"))
         self.setMinimumSize(480, 460)
 
         root_layout = QVBoxLayout(self)
@@ -2382,12 +2382,12 @@ class BoxflatPresetDialog(QDialog, EventDispatcher):
         main_layout.addStretch(1)
 
         actions = QHBoxLayout()
-        self._delete_row = QtCompatButton("Delete", main_page)
+        self._delete_row = QtCompatButton(tr("Delete"), main_page)
         self._delete_row.set_icon_name("user-trash-symbolic")
         self._delete_row.add_css_class("destructive-action")
         self._delete_row.clicked.connect(self._notify_delete)
 
-        self._save_row = QtCompatButton("Save", main_page)
+        self._save_row = QtCompatButton(tr("Save"), main_page)
         self._save_row.set_icon_name("document-save-symbolic")
         self._save_row.add_css_class("suggested-action")
         self._save_row.clicked.connect(self._notify_save)
@@ -2410,7 +2410,7 @@ class BoxflatPresetDialog(QDialog, EventDispatcher):
         self._process_layout.setSpacing(8)
 
         back_row = QHBoxLayout()
-        back_btn = QtCompatButton("Back", self._process_page)
+        back_btn = QtCompatButton(tr("Back"), self._process_page)
         back_btn.set_icon_name("go-previous-symbolic")
         back_btn.clicked.connect(lambda _checked=False: self._stack.setCurrentIndex(0))
         back_row.addWidget(back_btn)

@@ -85,6 +85,9 @@ class TestQtI18n(unittest.TestCase):
                 self.assertEqual(app._panels["Home"].button.text(), tr("Home"))
                 self.assertEqual(app._panels["About"].button.text(), tr("About"))
                 self.assertIs(win._about_button, app._panels["About"].button)
+                self.assertEqual(tr("Limit = 360°"), "Ліміт = 360°")
+                self.assertEqual(tr("Key Combination Settings"), "Налаштування комбінацій клавіш")
+                self.assertEqual(tr("Include Devices"), "Включити пристрої")
 
                 app._panels["Pedals"].button.click()
                 self.assertIs(app._stack.currentWidget(), app._panels["Pedals"].content)

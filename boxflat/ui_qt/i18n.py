@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -113,16 +114,36 @@ def get_active_language() -> str:
     return _active_language
 
 
+_LIMIT_RE = re.compile(r"^Limit = (\d+)°$")
+_DEFAULT_PRESET_RE = re.compile(r"^Default: (.+)$")
+_ROTARY_MODE_RE = re.compile(r"^Rotary (\d+) mode$")
+_WHEEL_ID_RE = re.compile(r"^Device disconnected\. Trying wheel id: (.+)\.\.\.$")
+
+
 def tr(text: str) -> str:
     """Translate *text* using the active language dictionary, falling back to *text*."""
     if not isinstance(text, str) or not text:
         return text
-    return _translations.get(text, text)
+    if text in _translations:
+        return _translations[text]
+    m = _LIMIT_RE.match(text)
+    if m:
+        return tr_format("Limit = {limit}°", limit=m.group(1))
+    m = _DEFAULT_PRESET_RE.match(text)
+    if m:
+        return tr_format("Default: {name}", name=m.group(1))
+    m = _ROTARY_MODE_RE.match(text)
+    if m:
+        return tr_format("Rotary {n} mode", n=m.group(1))
+    m = _WHEEL_ID_RE.match(text)
+    if m:
+        return tr_format("Device disconnected. Trying wheel id: {id}...", id=m.group(1))
+    return text
 
 
 def tr_format(template: str, **kwargs: Any) -> str:
     """Translate *template* and format placeholders safely."""
-    translated = tr(template)
+    translated = _translations.get(template, template)
     try:
         return translated.format(**kwargs)
     except (KeyError, IndexError, ValueError):

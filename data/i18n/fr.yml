@@ -716,3 +716,213 @@ Use the rear wiper stalk input as an ignition/start button.: Utiliser l'essuie-g
   arrière comme bouton de contact.
 Use up/down rocker motion for wiper control instead of discrete buttons.: Utiliser
   haut/bas pour les essuie-glaces au lieu de boutons.
+Key Combination Settings: Paramètres des combinaisons
+Include Devices: Inclure les périphériques
+Limit = {limit}°: Limite = {limit}°
+Fully depress throttle once: Enfoncez l'accélérateur à fond une fois
+Fully depress brake once: Enfoncez le frein à fond une fois
+Fully depress clutch once: Enfoncez l'embrayage à fond une fois
+Fully depress the pedal once, then press Calibrate.: Enfoncez la pédale à fond une
+  fois, puis cliquez sur Calibrer.
+If you don't have ES wheel, please update it to the newest firmware: Si vous n'avez
+  pas de volant ES, mettez à jour le firmware
+These colors are not saved to the dash: Ces couleurs ne sont pas enregistrées sur
+  le tableau de bord
+More to come...: À suivre...
+Doesn't overwrite unavailable devices: N'écrase pas les périphériques indisponibles
+These colors are not saved to the wheel: Ces couleurs ne sont pas enregistrées dans
+  le volant
+'Default: {name}': 'Par défaut : {name}'
+Rotary {n} mode: Mode encodeur {n}
+Device disconnected...: Périphérique déconnecté...
+'Device disconnected. Trying wheel id: {id}...': 'Périphérique déconnecté. Test ID
+  volant : {id}...'
+Preset settings: Paramètres du préréglage
+Preset name: Nom du préréglage
+Automatic activation: Activation automatique
+Apply automatically: Appliquer automatiquement
+Apply when selected process is running: Appliquer lorsque le processus choisi est
+  actif
+Process name: Nom du processus
+Select running process: Sélectionner un processus actif
+Default preset: Préréglage par défaut
+Activate if no other automatic preset applies: Activer si aucun autre préréglage auto
+  ne s'applique
+Delete: Supprimer
+Back: Retour
+Process name filter: Filtre de nom de processus
+Process list: Liste des processus
+Enter at least three letters: Saisissez au moins trois lettres
+Map game force feedback strength to wheel base output strength at different input levels.: Associe
+  la force FFB du jeu à la puissance de sortie de la base.
+Reset all base settings to their default values.: Réinitialiser tous les paramètres
+  de la base par défaut.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Commencez
+  par Linéaire ; utilisez d'autres courbes pour une réponse spécifique.
+Use this if the wheel base behaves unexpectedly after tuning.: Utilisez ceci si la
+  base réagit de façon inattendue après réglage.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Couleurs des
+  LED RPM du tableau de bord, du bas au haut régime.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Couleurs
+  utilisées pour le test du tableau de bord. Non enregistrées.
+Default colors for the telemetry flag LEDs on the dash.: Couleurs par défaut des LED
+  de drapeaux sur le tableau de bord.
+Green (low), Red (mid), Magenta (high): Vert (bas), Rouge (moyen), Magenta (haut)
+Only visible in RPM mode; tune per car and track.: Visible uniquement en mode RPM
+  ; ajustez par voiture et circuit.
+RPM LED activation points as exact RPM values.: Points d'activation des LED RPM en
+  valeurs exactes.
+RPM LED activation points as percentages of max RPM.: Points d'activation des LED
+  RPM en pourcentage du régime max.
+Reset all dash indicator settings to their default values.: Réinitialiser tous les
+  réglages des voyants du tableau de bord.
+Run a preview of the dash RPM and flag indicator patterns.: Lancer un aperçu des motifs
+  RPM et drapeaux du tableau de bord.
+Set colors that match your preferred flag meanings.: Définissez les couleurs selon
+  la signification des drapeaux.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Utilisez
+  des couleurs distinctes pour chaque plage de régime.
+Use the Early/Normal/Late presets as a starting point.: Utilisez les préréglages Tôt/Normal/Tard
+  comme point de départ.
+Use this if LED timing or colors become inconsistent.: Utilisez ceci si la synchronisation
+  ou les couleurs deviennent incohérentes.
+Use to verify LED placement and colors without launching a game.: Permet de vérifier
+  les LED et couleurs sans lancer de jeu.
+Used only for the Test button preview.: Utilisé uniquement pour l'aperçu du bouton
+  Test.
+No generic devices have been added to the detection fix list yet.: Aucun périphérique
+  générique ajouté à la liste de correctifs.
+No suitable generic joysticks were found to add to the detection fix list.: Aucun
+  joystick générique compatible trouvé.
+Return to the list of configured generic devices.: Revenir à la liste des périphériques
+  génériques configurés.
+Use after reviewing available joysticks to add to the detection fix list.: À utiliser
+  après avoir consulté les joysticks disponibles.
+Calibrate the H-pattern shifter gate positions.: Calibrer les positions des rapports
+  de la boîte en H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Suivez la séquence affichée
+  : R, 7e, R, Point mort.'
+Reset the H-pattern auto-blip settings to their default values.: Réinitialiser les
+  paramètres du coup de gaz de la boîte en H.
+Use this if throttle blip behavior becomes inconsistent.: Utilisez ceci si le coup
+  de gaz devient irrégulier.
+Calibrate the handbrake input range.: Calibrer la plage d'entrée du frein à main.
+Handbrake response curve from raw input to game output.: Courbe de réponse du frein
+  à main vers la sortie en jeu.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linéaire
+  pour une réponse 1:1 ; d'autres pour un ressenti précis.
+Pull the handbrake fully once when prompted.: Tirez le frein à main à fond une fois
+  lorsque demandé.
+Reset the handbrake settings to their default values.: Réinitialiser les réglages
+  du frein à main par défaut.
+Use this if the handbrake response feels wrong after tuning.: Utilisez ceci si la
+  réponse du frein à main semble incorrecte.
+Show information about the Boxflat application and version.: Afficher les informations
+  sur l'application et sa version.
+Use to check the installed version and project links.: Pour vérifier la version installée
+  et les liens du projet.
+Apply workarounds so some games detect MOZA devices correctly.: Appliquer des correctifs
+  pour que les jeux détectent MOZA.
+Automatically load the default preset when Boxflat starts.: Charger automatiquement
+  le préréglage par défaut au démarrage.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Désactivez
+  avec Proton 10+/Wine 10+ ; activez si un jeu ne détecte pas le volant.
+Enable if you want Boxflat available without manually launching it.: Activez pour
+  lancer automatiquement au démarrage.
+Enable if you want your default preset applied at startup.: Activez pour appliquer
+  votre préréglage par défaut au démarrage.
+Enable only when running on startup with background mode active.: À activer uniquement
+  avec le démarrage auto en arrière-plan.
+Enable to keep presets and device handling active.: Activez pour garder les préréglages
+  et périphériques actifs.
+Enter a number; click Read first to see the current value.: Entrez un nombre ; cliquez
+  sur Lire pour voir la valeur actuelle.
+Expose brake calibration controls in the Pedals panel.: Afficher les contrôles de
+  calibration du frein dans Pédales.
+Keep Boxflat running in the background after the window is closed.: Garder l'application
+  active en arrière-plan après fermeture.
+Only enable if you need to recalibrate brake limits; use with care.: Activez uniquement
+  si vous devez recalibrer les limites du frein.
+Read the current value, write a new value, or open the command database.: Lire la
+  valeur actuelle, écrire une nouvelle ou ouvrir la base.
+Serial command name to read or write.: Nom de la commande série à lire ou écrire.
+Start Boxflat automatically when you log in.: Lancer l'application automatiquement
+  à la connexion.
+Start Boxflat without showing the main window.: Démarrer l'application sans afficher
+  la fenêtre principale.
+Use names from the serial command database.: Utilisez les noms de la base de commandes
+  série.
+Use only if you know what the command does.: N'utilisez que si vous savez ce que fait
+  la commande.
+Value to send with the write command.: Valeur à envoyer avec la commande d'écriture.
+Use this if the pedal response feels wrong after tuning.: Utilisez ceci si la réponse
+  des pédales semble incorrecte.
+Choose which device settings are included when saving or loading this preset.: Choisissez
+  les périphériques inclus lors de la sauvegarde/chargement.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importer
+  un fichier .yml ou ouvrir le dossier des préréglages.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importez
+  un fichier .yml puis cliquez sur Charger pour l'appliquer.
+Include only the devices you want the preset to control.: N'incluez que les périphériques
+  que le préréglage doit gérer.
+Make sure the desired devices are included before saving.: Vérifiez que les périphériques
+  souhaités sont cochés avant d'enregistrer.
+Name for the preset being saved.: Nom du préréglage à enregistrer.
+Save the current device settings as a preset with the given name.: Enregistrer les
+  réglages actuels sous ce nom.
+Use a descriptive name that identifies the car or game.: Utilisez un nom clair identifiant
+  la voiture ou le jeu.
+Color of the first sequential shifter LED.: Couleur de la première LED du levier séquentiel.
+Color of the second sequential shifter LED.: Couleur de la deuxième LED du levier
+  séquentiel.
+Reset the sequential shifter settings to their default values.: Réinitialiser les
+  paramètres du levier séquentiel.
+Use this if shift direction or LED behavior becomes inconsistent.: Utilisez ceci si
+  le sens ou les LED deviennent incohérents.
+Reset all multifunction stalk compatibility settings to their default values.: Réinitialiser
+  les réglages de compatibilité des comodos.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Utilisez ceci
+  si clignotants, phares ou essuie-glaces réagissent mal.
+Calibrate the analog clutch paddle range.: Calibrer la plage des palettes d'embrayage
+  analogiques.
+Color of the idle LED effect on the wheel.: Couleur de l'effet LED en veille sur le
+  volant.
+Colors of the RGB buttons on the wheel.: Couleurs des boutons RVB du volant.
+Colors of the RPM indicator LEDs from low to high engine speed.: Couleurs des LED
+  RPM du bas au haut régime.
+Colors of the additional TSW/Racing-style button cluster.: Couleurs du bloc de boutons
+  supplémentaire TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Couleurs
+  pour le test de télémétrie. Non enregistrées sur le volant.
+Copy the current telemetry idle effect and interval to the button idle settings.: Copier
+  l'effet et l'intervalle d'inactivité vers les boutons.
+Follow the on-screen instructions and fully depress both paddles.: Suivez les instructions
+  et enfoncez les deux palettes à fond.
+Green (low), Red (mid), Blue (high): Vert (bas), Rouge (moyen), Bleu (haut)
+Only visible on wheels that have the extra TSW buttons.: Visible uniquement sur les
+  volants avec boutons TSW.
+Reset all wheel settings to their default values.: Réinitialiser tous les réglages
+  du volant par défaut.
+Run a preview of the RPM and button LED telemetry patterns.: Lancer un aperçu des
+  motifs LED RPM et boutons.
+Set per-button colors to help identify controls in the dark.: Définir les couleurs
+  par bouton pour les repérer dans le noir.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Utilisez ceci si
+  LED, palettes ou boutons deviennent incohérents.
+Use this to keep button and RPM idle animations consistent.: Pour garder les animations
+  d'inactivité cohérentes.
+White: Blanc
+White or any dim color to avoid distraction.: Blanc ou couleur douce pour éviter toute
+  distraction.
+Calibrate the analog clutch paddle range for older wheel firmware.: Calibrer les palettes
+  d'embrayage pour ancien firmware.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Couleurs
+  des LED RPM de l'ancien volant du bas au haut régime.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Couleurs
+  pour le test du volant. Non enregistrées.
+Reset all old-wheel settings to their default values.: Réinitialiser tous les réglages
+  de l'ancien volant.
+Run a preview of the older wheel's RPM LED patterns.: Lancer un aperçu des LED RPM
+  de l'ancien volant.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Utilisez
+  ceci si LED, palettes ou boutons déraillent sur l'ancien volant.

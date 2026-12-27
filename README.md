@@ -54,6 +54,16 @@ sudo dnf install python3-pyqt6 python3-pyserial python3-pyyaml python3-evdev pyt
 
 ## Installation
 
+### Quick install
+
+Run this as your regular user. The script installs dependencies through your distribution's package manager, downloads the latest qBoxflat release, installs it, and starts the app:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash
+```
+
+It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
+
 ### Native installation with `install.sh`
 
 Download the source archive `qboxflat-0.2.0.tar.gz` from the GitHub Releases page, or use a git checkout:
@@ -61,9 +71,11 @@ Download the source archive `qboxflat-0.2.0.tar.gz` from the GitHub Releases pag
 ```bash
 tar -xzf qboxflat-0.2.0.tar.gz
 cd qboxflat-0.2.0
-sudo ./install.sh
+./install.sh
 qboxflat
 ```
+
+For native install and uninstall, the script requests `sudo` automatically. Staging with `add-prefix` does not request elevation.
 
 `install.sh` installs qBoxflat only:
 
@@ -80,7 +92,7 @@ The installer never installs or removes upstream Boxflat. Old Boxflat-Qt fork pa
 To uninstall qBoxflat:
 
 ```bash
-sudo ./install.sh remove
+./install.sh remove
 ```
 
 For packaging or staging into a temporary root without touching host udev:

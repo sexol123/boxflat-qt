@@ -81,6 +81,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_qt_app.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
+        "quick-install.sh",
+        CATEGORY_FORK_OWNED,
+        "One-line native installer for supported distributions; downloads the latest release, installs dependencies, and launches qBoxflat.",
+        ("tests/test_project_consistency.py",),
+    ),
+    PolicyEntry(
         "README-QT.md",
         CATEGORY_FORK_OWNED,
         "Fork development, packaging, release and upstream-sync guide.",

@@ -4,6 +4,7 @@
 
 set -euo pipefail
 
+ORIGINAL_ARGS=("$@")
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
@@ -49,6 +50,7 @@ Options:
   flatpak            Use Flatpak /app layout (bin/, share/) with add-prefix
   no-udev            Skip udev rule installation and udevadm reload (packaging)
   remove             Uninstall qBoxflat files installed by this script
+                     Native install/remove requests sudo automatically if needed
   --qt-only          Compatibility alias; installation is always Qt-only
   -h, --help         Show this help message
 HELP
@@ -64,6 +66,17 @@ done
 if [[ $FLATPAK -eq 1 && -z "$PREFIX" ]]; then
     echo "Error: flatpak layout requires add-prefix <DIR>" >&2
     exit 1
+fi
+
+# Native installs and removals write system paths. Re-exec once through sudo
+# when invoked as a regular user; staging/Flatpak prefixes remain unprivileged.
+if [[ $EUID -ne 0 && -z "$PREFIX" ]]; then
+    if ! command -v sudo >/dev/null 2>&1; then
+        echo "Error: native installation requires root privileges, but sudo was not found." >&2
+        exit 1
+    fi
+    echo "Requesting administrator privileges for system installation..."
+    exec sudo -- "$SCRIPT_DIR/install.sh" "${ORIGINAL_ARGS[@]}"
 fi
 
 if [[ $FLATPAK -eq 1 ]]; then

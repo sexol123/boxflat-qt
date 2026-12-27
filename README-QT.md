@@ -103,13 +103,21 @@ Relevant test files:
 
 ## Native installation and staging
 
+For a one-line native setup on apt, dnf, or pacman based systems, run as your regular user:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash
+```
+
+It installs the system dependencies, downloads the latest release, installs qBoxflat, and starts it. The script requests sudo when needed.
+
 Default install (Qt-only):
 
 ```bash
-sudo ./install.sh
+./install.sh
 ```
 
-Installs `qboxflat`, `/usr/share/qboxflat`, the desktop entry, AppStream metadata, icon, udev rule, and docs. Classic GTK `/usr/bin/boxflat` and shared GTK paths are never installed or removed.
+The script requests `sudo` automatically for native install/remove. It installs `qboxflat`, `/usr/share/qboxflat`, the desktop entry, AppStream metadata, icon, udev rule, and docs. Classic GTK `/usr/bin/boxflat` and shared GTK paths are never installed or removed.
 
 Staging without root or host udev side effects:
 

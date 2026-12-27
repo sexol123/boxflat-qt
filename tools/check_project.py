@@ -83,6 +83,7 @@ SHELL_SCRIPTS = [
     ("sh", "boxflat.sh"),
     ("sh", "qboxflat.sh"),
     ("bash", "install.sh"),
+    ("bash", "quick-install.sh"),
 ]
 
 REQUIRED_FILES = [
@@ -90,6 +91,7 @@ REQUIRED_FILES = [
     "boxflat.sh",
     "qboxflat.sh",
     "install.sh",
+    "quick-install.sh",
     "requirements-qt.txt",
     "README-QT.md",
     "docs/qt-only-distribution-plan.md",
@@ -146,6 +148,7 @@ URL_SCAN_FILES = [
     "flatpak/python3-requirements.yaml",
     "README.md",
     "README-QT.md",
+    "quick-install.sh",
     "docs/upstream-sync.md",
     ".github/workflows/ci.yml",
     ".github/workflows/release.yml",

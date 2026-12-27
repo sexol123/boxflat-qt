@@ -109,7 +109,7 @@ For a one-line native setup on apt, dnf, or pacman based systems, run as your re
 curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash
 ```
 
-It installs the system dependencies, downloads the latest release, installs qBoxflat, and starts it. The script requests sudo when needed.
+It installs the system dependencies, downloads the latest source from `main`, installs qBoxflat, and starts it. The script requests sudo when needed.
 
 Default install (Qt-only):
 

@@ -56,7 +56,7 @@ sudo dnf install python3-pyqt6 python3-pyserial python3-pyyaml python3-evdev pyt
 
 ### Quick install
 
-Run this as your regular user. The script installs dependencies through your distribution's package manager, downloads the latest qBoxflat release, installs it, and starts the app:
+Run this as your regular user. The script installs dependencies through your distribution's package manager, downloads the latest qBoxflat source from `main`, installs it, and starts the app:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash

@@ -234,11 +234,11 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertTrue(script.stat().st_mode & 0o111)
         contents = script.read_text(encoding="utf-8")
         for token in (
-            "releases/latest",
+            "archive/refs/heads/main.tar.gz",
             "apt-get install",
             "dnf install",
             "pacman -S",
-            'bash "$install_script"',
+            'run_root bash "$install_script"',
             "qboxflat",
         ):
             self.assertIn(token, contents)

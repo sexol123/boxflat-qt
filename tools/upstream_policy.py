@@ -83,7 +83,7 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
     PolicyEntry(
         "quick-install.sh",
         CATEGORY_FORK_OWNED,
-        "One-line native installer for supported distributions; downloads the latest release, installs dependencies, and launches qBoxflat.",
+        "One-line native installer for supported distributions; downloads the latest main source, installs dependencies, and launches qBoxflat.",
         ("tests/test_project_consistency.py",),
     ),
     PolicyEntry(

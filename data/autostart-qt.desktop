@@ -1,5 +1,5 @@
 [Desktop Entry]
 Type=Application
 Name=Boxflat-Qt
-Icon=boxflat-qt
+Icon=io.github.sexol123.boxflat-qt
 Exec=boxflat-qt --autostart

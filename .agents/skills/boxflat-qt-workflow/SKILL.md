@@ -86,7 +86,7 @@ Track and verify all version locations together:
 
 ### Packaging, metadata, workflows & docs
 
-- `io.github.sexol123.boxflat-qt.desktop` — Qt desktop entry (`Name=Boxflat-Qt`, `Exec=boxflat-qt`, blue icon `boxflat-qt`, `StartupWMClass=io.github.sexol123.boxflat-qt`).
+- `io.github.sexol123.boxflat-qt.desktop` — Qt desktop entry (`Name=Boxflat-Qt`, `Exec=boxflat-qt`, icon name `io.github.sexol123.boxflat-qt`, `StartupWMClass=io.github.sexol123.boxflat-qt`).
 - `io.github.sexol123.boxflat-qt.metainfo.xml` — Qt AppStream metadata (ID, developer, GPL-3.0-only, `screens-qt/` screenshots, release `0.2.0`); validated with `appstreamcli validate --no-net`.
 - `flatpak/io.github.sexol123.boxflat-qt.yml` — Flatpak manifest: `org.kde.Platform`/`org.kde.Sdk` 6.11, `com.riverbankcomputing.PyQt.BaseApp` 6.11, command `boxflat-qt`, build via `install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev`, finish-args for Wayland/X11, `--device=all`, `--persist=.config`, `org.freedesktop.Flatpak`, `org.kde.StatusNotifierWatcher`, `org.freedesktop.Notifications`.
 - `flatpak/python3-requirements.yaml` — pinned Flatpak Python deps: `evdev==1.7.1`, `pyserial==3.5`, `PyYAML==6.0.2`, `psutil==6.1.0` (PyQt6 comes from BaseApp, not PyPI).
@@ -100,7 +100,7 @@ Track and verify all version locations together:
 ### Shared data & assets
 
 - `udev/99-boxflat.rules` — udev permissions for Moza `idVendor=="346e"` `ttyACM*` AND `uinput`.
-- `icons-qt/scalable/apps/boxflat-qt.svg` — blue KDE Boxflat-Qt icon (Qt UI, hicolor install, AppStream).
+- `icons-qt/scalable/apps/boxflat-qt.svg` — blue KDE Boxflat-Qt source icon; installed to hicolor as `io.github.sexol123.boxflat-qt.svg` so Flatpak exports the launcher icon matching the app ID.
 - `icons/scalable/apps/io.github.lawstorant.boxflat.svg` — upstream icon (kept source-only).
 - `data/serial.yml`, `data/descriptions.yml`, `data/presets/Default.yml`, `data/presets/Moza R3 - ETS2.yml` — shared backend and bundled presets.
 - `data/autostart-qt.desktop` — Qt XDG autostart template (`Exec=boxflat-qt --autostart`); `data/autostart.desktop` stays upgrade-compatible source-only.

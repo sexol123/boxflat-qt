@@ -54,7 +54,7 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertEqual(entry.get("Type"), "Application")
         self.assertEqual(entry.get("Name"), APP_NAME)
         self.assertEqual(entry.get("Exec"), "boxflat-qt")
-        self.assertEqual(entry.get("Icon"), "boxflat-qt")
+        self.assertEqual(entry.get("Icon"), QT_APP_ID)
         self.assertEqual(entry.get("StartupWMClass"), QT_APP_ID)
         self.assertIn("Qt", entry.get("Categories", ""))
         self.assertIn("KDE", entry.get("Categories", ""))
@@ -63,7 +63,7 @@ class TestProjectConsistency(unittest.TestCase):
         auto_parser = configparser.ConfigParser(interpolation=None)
         auto_parser.read(qt_autostart, encoding="utf-8")
         self.assertEqual(auto_parser["Desktop Entry"].get("Name"), APP_NAME)
-        self.assertEqual(auto_parser["Desktop Entry"].get("Icon"), "boxflat-qt")
+        self.assertEqual(auto_parser["Desktop Entry"].get("Icon"), QT_APP_ID)
         self.assertEqual(auto_parser["Desktop Entry"].get("Exec"), "boxflat-qt --autostart")
 
     def test_boxflat_qt_wrapper_is_executable_and_passes_ui_qt(self):

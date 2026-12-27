@@ -162,6 +162,9 @@ class TestQtAppIntegration(unittest.TestCase):
             unrelated_bin = base / "usr/bin/other-tool"
             unrelated_bin.parent.mkdir(parents=True)
             unrelated_bin.write_text("#!/bin/sh\n", encoding="utf-8")
+            legacy_icon = base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
+            legacy_icon.parent.mkdir(parents=True)
+            legacy_icon.write_text("<svg/>", encoding="utf-8")
 
             install_proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "no-udev"],
@@ -186,7 +189,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 "usr/share/boxflat-qt/icons-qt/scalable/apps/boxflat-qt.svg",
                 "usr/share/boxflat-qt/udev/99-boxflat.rules",
                 "usr/share/applications/io.github.sexol123.boxflat-qt.desktop",
-                "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg",
+                "usr/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg",
                 "usr/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml",
                 "usr/lib/udev/rules.d/99-boxflat.rules",
                 "usr/share/doc/boxflat-qt/LICENSE",
@@ -216,9 +219,10 @@ class TestQtAppIntegration(unittest.TestCase):
                 "usr/share/applications/io.github.lawstorant.boxflat.desktop",
                 "usr/share/metainfo/io.github.lawstorant.boxflat.metainfo.xml",
                 "usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg",
+                "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg",
             ]
             for rel in forbidden_files:
-                self.assertFalse((base / rel).exists(), f"GTK-only file was installed: {rel}")
+                self.assertFalse((base / rel).exists(), f"Forbidden file was installed: {rel}")
 
             self.assertEqual(list(app_dir.rglob("__pycache__")), [])
             self.assertEqual(list(app_dir.rglob("*.pyc")), [])
@@ -309,6 +313,7 @@ class TestQtAppIntegration(unittest.TestCase):
             self.assertTrue((base / "share/boxflat-qt/entrypoint.py").is_file())
             self.assertTrue((base / "share/boxflat-qt/data/presets/Default.yml").is_file())
             self.assertTrue((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").is_file())
+            self.assertTrue((base / "share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg").is_file())
             self.assertTrue((base / "share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml").is_file())
             self.assertFalse((base / "usr").exists())
             self.assertFalse((base / "lib/udev").exists())
@@ -334,6 +339,9 @@ class TestQtAppIntegration(unittest.TestCase):
             self.assertFalse((base / "bin/boxflat-qt").exists())
             self.assertFalse((base / "share/boxflat-qt").exists())
             self.assertFalse((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
+            self.assertFalse(
+                (base / "share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg").exists()
+            )
 
     def test_qt_startup_never_imports_gtk_cairo_or_trayer(self):
         with tempfile.TemporaryDirectory() as tmpdir:

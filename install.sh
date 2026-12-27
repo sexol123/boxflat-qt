@@ -75,7 +75,8 @@ fi
 APP_DIR="$USR_ROOT/share/boxflat-qt"
 BIN_FILE="$USR_ROOT/bin/boxflat-qt"
 DESKTOP_FILE="$USR_ROOT/share/applications/io.github.sexol123.boxflat-qt.desktop"
-ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
+ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg"
+LEGACY_ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
 METAINFO_FILE="$USR_ROOT/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml"
 UDEV_RULE="$USR_ROOT/lib/udev/rules.d/99-boxflat.rules"
 DOC_DIR="$USR_ROOT/share/doc/boxflat-qt"
@@ -96,7 +97,7 @@ cleanup_legacy_qt_layout() {
 }
 
 if [[ $REMOVE -eq 1 ]]; then
-    rm -f "$BIN_FILE" "$DESKTOP_FILE" "$ICON_FILE" "$METAINFO_FILE"
+    rm -f "$BIN_FILE" "$DESKTOP_FILE" "$ICON_FILE" "$LEGACY_ICON_FILE" "$METAINFO_FILE"
     rm -rf "$APP_DIR" "$DOC_DIR"
     # Also clean up files from the old Qt-only layout when it is safe.
     cleanup_legacy_qt_layout
@@ -110,6 +111,8 @@ fi
 cleanup_legacy_qt_layout
 
 rm -rf "$APP_DIR" "$DOC_DIR"
+# Earlier fork builds installed the icon under the short boxflat-qt name.
+rm -f "$LEGACY_ICON_FILE"
 
 install -d \
     "$USR_ROOT/bin" \

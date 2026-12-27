@@ -13,6 +13,8 @@ from PyQt6.QtCore import QCoreApplication, QEvent, QObject, QThread, Qt
 from PyQt6.QtGui import QColor, QIcon, QPainter, QPalette, QPixmap
 from PyQt6.QtWidgets import QApplication, QStyle
 
+from .branding import QT_APP_ID
+
 
 DEFAULT_UI_BACKEND = "qt"
 
@@ -320,7 +322,7 @@ def app_icon(data_path: str | None = None) -> QIcon:
         if path.is_file():
             return QIcon(str(path))
 
-    for theme_name in ("boxflat-qt", "io.github.lawstorant.boxflat"):
+    for theme_name in (QT_APP_ID, "boxflat-qt", "io.github.lawstorant.boxflat"):
         themed = QIcon.fromTheme(theme_name)
         if not themed.isNull():
             return themed

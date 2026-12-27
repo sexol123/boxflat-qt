@@ -69,7 +69,7 @@ boxflat-qt
 - `/usr/share/boxflat-qt/` — application backend, Qt UI, data, bundled presets, and icons
 - `/usr/share/applications/io.github.sexol123.boxflat-qt.desktop`
 - `/usr/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml`
-- `/usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg`
+- `/usr/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg`
 - `/usr/lib/udev/rules.d/99-boxflat.rules`
 - `/usr/share/doc/boxflat-qt/` — license and documentation
 

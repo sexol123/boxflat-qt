@@ -3,7 +3,10 @@
 
 APP_NAME = "Boxflat-Qt"
 QT_APP_ID = "io.github.sexol123.boxflat-qt"
-QT_PORT_VERSION = "0.1.0"
+UPSTREAM_APP_ID = "io.github.lawstorant.boxflat"
+FORK_VERSION = "0.2.0"
+# Backwards-compatible alias used by older integrations.
+QT_PORT_VERSION = FORK_VERSION
 APP_LICENSE = "GPL-3.0-only"
 
 FORK_AUTHOR = "Serhii Malieiev"
@@ -15,13 +18,18 @@ UPSTREAM_NAME = "Boxflat"
 UPSTREAM_AUTHOR = "Tomasz Pakuła"
 UPSTREAM_COPYRIGHT = "© 2025 Tomasz Pakuła (Using Arch BTW)"
 UPSTREAM_URL = "https://github.com/Lawstorant/boxflat"
-UDEV_GUIDE_URL = f"{UPSTREAM_URL}?tab=readme-ov-file#udev-rule-installation-for-flatpak"
+UDEV_GUIDE_URL = f"{FORK_REPO_URL}?tab=readme-ov-file#flatpak-udev-rule"
 FFB_DRIVER_URL = "https://github.com/JacKeTUs/universal-pidff"
+
+NATIVE_INSTALL_DIR = "/usr/share/boxflat-qt"
+NATIVE_DATA_PATH = f"{NATIVE_INSTALL_DIR}/data"
+FLATPAK_INSTALL_DIR = "/app/share/boxflat-qt"
+FLATPAK_DATA_PATH = f"{FLATPAK_INSTALL_DIR}/data"
 
 
 def format_version_label(upstream_version: str) -> str:
-    """Format combined upstream + Qt port version label."""
-    base = (upstream_version or "").strip()
+    """Format combined fork + upstream core version label."""
+    base = (upstream_version or "").strip().removesuffix("-flatpak")
     if base:
-        return f"{base} · Qt {QT_PORT_VERSION}"
-    return f"Qt {QT_PORT_VERSION}"
+        return f"v{FORK_VERSION} · upstream {base}"
+    return f"v{FORK_VERSION}"

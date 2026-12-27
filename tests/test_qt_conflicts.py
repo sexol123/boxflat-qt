@@ -46,6 +46,11 @@ class TestBoxflatConflicts(unittest.TestCase):
         self.assertFalse(is_conflicting_gtk_cmdline(["/usr/bin/boxflat-qt"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "entrypoint.py", "--local", "--ui=qt"]))
+        # New Qt-only install paths and Flatpak app id must never look like GTK.
+        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/usr/share/boxflat-qt/entrypoint.py", "--ui", "qt"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/app/share/boxflat-qt/entrypoint.py", "--flatpak"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["flatpak", "run", "io.github.sexol123.boxflat-qt"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["/app/bin/boxflat-qt"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["pgrep", "-af", "boxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["bash", "-c", "ls ~/.config/autostart | grep boxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "tools/check_project.py"]))
@@ -103,6 +108,9 @@ class TestBoxflatConflicts(unittest.TestCase):
             (autostart / "boxflat-qt.desktop").write_text(
                 "[Desktop Entry]\nExec=boxflat-qt --autostart\n", encoding="utf-8"
             )
+            (autostart / "io.github.sexol123.boxflat-qt.desktop").write_text(
+                "[Desktop Entry]\nExec=boxflat-qt --autostart\n", encoding="utf-8"
+            )
             (autostart / "unrelated.desktop").write_text(
                 "[Desktop Entry]\nExec=firefox\n", encoding="utf-8"
             )
@@ -116,6 +124,7 @@ class TestBoxflatConflicts(unittest.TestCase):
             removed = cleanup_conflicting_autostart_files(is_qt=True, autostart_dir=autostart)
             self.assertEqual(len(removed), 3)
             self.assertTrue((autostart / "boxflat-qt.desktop").is_file())
+            self.assertTrue((autostart / "io.github.sexol123.boxflat-qt.desktop").is_file())
             self.assertTrue((autostart / "unrelated.desktop").is_file())
             self.assertEqual(find_conflicting_autostart_files(is_qt=True, autostart_dir=autostart), [])
 
@@ -166,7 +175,12 @@ class TestBoxflatConflicts(unittest.TestCase):
         self.assertTrue(is_conflicting_qt_cmdline(["/usr/bin/boxflat-qt"]))
         self.assertTrue(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]))
         self.assertTrue(is_conflicting_qt_cmdline(["python3", "entrypoint.py", "--local", "--ui=qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat-qt/entrypoint.py", "--ui", "qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/app/share/boxflat-qt/entrypoint.py", "--flatpak"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["flatpak", "run", "io.github.sexol123.boxflat-qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["/app/bin/boxflat-qt"]))
         self.assertFalse(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat/entrypoint.py"]))
+        self.assertFalse(is_conflicting_qt_cmdline(["flatpak", "run", "io.github.lawstorant.boxflat"]))
         self.assertFalse(is_conflicting_qt_cmdline(["pgrep", "-af", "boxflat-qt"]))
 
         fake_procs = [

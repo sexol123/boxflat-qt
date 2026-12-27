@@ -20,7 +20,7 @@ from typing import Any, Callable, Iterable
 
 import psutil
 
-from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID
+from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UPSTREAM_APP_ID
 from boxflat.ui_qt.single_instance import LEGACY_SOCKET_APP_IDS, _send_socket_command, default_socket_path
 
 
@@ -56,6 +56,16 @@ def _is_qt_invocation(lower_args: list[str]) -> bool:
     for idx, token in enumerate(lower_args):
         base = os.path.basename(token)
         if base in ("boxflat-qt", "boxflat-qt.sh"):
+            return True
+        # Installed Qt tree: /usr/share/boxflat-qt/entrypoint.py or /app/share/boxflat-qt/...
+        if "boxflat-qt" in Path(token).parts:
+            return True
+        # Flatpak application id
+        if token == "io.github.sexol123.boxflat-qt":
+            return True
+        if token == "--command=boxflat-qt":
+            return True
+        if token == "--command" and idx + 1 < len(lower_args) and lower_args[idx + 1] in ("boxflat-qt", "boxflat-qt.sh"):
             return True
         if token == "--ui=qt":
             return True
@@ -100,8 +110,8 @@ def is_conflicting_gtk_cmdline(cmdline: Iterable[str] | None) -> bool:
                     return True
             break
 
-    # Flatpak launcher: flatpak run io.github.lawstorant.boxflat
-    if exe == "flatpak" and "run" in lower_args and "io.github.lawstorant.boxflat" in lower_args:
+    # Upstream GTK Flatpak launcher; Boxflat-Qt has its own application id
+    if exe == "flatpak" and "run" in lower_args and UPSTREAM_APP_ID in lower_args:
         return True
 
     return False
@@ -133,6 +143,8 @@ def is_conflicting_qt_cmdline(cmdline: Iterable[str] | None) -> bool:
             if os.path.basename(token) == "entrypoint.py":
                 return True
             break
+    if exe == "flatpak" and "run" in lower_args and "io.github.sexol123.boxflat-qt" in lower_args:
+        return True
     return False
 
 

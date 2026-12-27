@@ -5,9 +5,14 @@ import argparse
 import os
 import sys
 
+from boxflat.ui_qt.branding import (
+    FLATPAK_DATA_PATH,
+    NATIVE_DATA_PATH,
+)
+
 
 def main() -> int:
-    parser = argparse.ArgumentParser("boxflat")
+    parser = argparse.ArgumentParser("boxflat-qt")
     parser.add_argument("--local", help="Run boxflat from repository folder", action="store_true", required=False)
     parser.add_argument("--dry-run", help="Don't send any data to the serial devices", action="store_true", required=False)
     parser.add_argument("--data-path", help="Use arbitrary data path", type=str, required=False)
@@ -16,7 +21,7 @@ def main() -> int:
     parser.add_argument("--autostart", help="For the autostart handling", action="store_true", required=False)
     parser.add_argument(
         "--ui",
-        help="Select UI frontend (default: gtk for original boxflat; use qt or boxflat-qt for Qt/KDE)",
+        help="Select UI frontend (default: qt for Boxflat-Qt; gtk is only for upstream development)",
         choices=["gtk", "qt", "auto"],
         default=None,
         required=False,
@@ -29,7 +34,7 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    data_path = "/usr/share/boxflat/data"
+    data_path = NATIVE_DATA_PATH
     config_path = "~/.config/boxflat/"
     os.environ["BOXFLAT_FLATPAK_EDITION"] = "false"
 
@@ -41,20 +46,15 @@ def main() -> int:
         data_path = "data"
 
     if args.flatpak:
-        data_path = "/app/share/boxflat/data"
+        data_path = FLATPAK_DATA_PATH
         os.environ["BOXFLAT_FLATPAK_EDITION"] = "true"
 
-    requested_ui = (args.ui if args.ui is not None else os.environ.get("BOXFLAT_UI", "gtk")).strip().lower()
+    requested_ui = (args.ui if args.ui is not None else os.environ.get("BOXFLAT_UI", "qt")).strip().lower()
     if requested_ui == "gtk":
         ui_backend = "gtk"
     else:
-        try:
-            from boxflat.ui_qt.runtime import resolve_ui_backend
-            ui_backend = resolve_ui_backend(requested_ui)
-        except ImportError:
-            if requested_ui == "qt":
-                raise
-            ui_backend = "gtk"
+        from boxflat.ui_qt.runtime import resolve_ui_backend
+        ui_backend = resolve_ui_backend(requested_ui)
     os.environ["BOXFLAT_UI"] = ui_backend
 
     if ui_backend == "qt":

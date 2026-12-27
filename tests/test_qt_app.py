@@ -1,9 +1,11 @@
 import os
 import signal
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 os.environ["BOXFLAT_UI"] = "qt"
@@ -150,8 +152,17 @@ class TestQtAppIntegration(unittest.TestCase):
             finally:
                 app._shutdown()
 
-    def test_install_script_prefix_install_and_remove(self):
+    def test_install_script_stages_qt_only_namespaced_install_and_remove(self):
         with tempfile.TemporaryDirectory() as prefix:
+            base = Path(prefix)
+            # A separate upstream GTK installation must never be touched by this fork.
+            legacy_gtk = base / "usr/share/boxflat"
+            legacy_gtk.mkdir(parents=True)
+            (legacy_gtk / "keep-gtk.txt").write_text("keep\n", encoding="utf-8")
+            unrelated_bin = base / "usr/bin/other-tool"
+            unrelated_bin.parent.mkdir(parents=True)
+            unrelated_bin.write_text("#!/bin/sh\n", encoding="utf-8")
+
             install_proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "no-udev"],
                 cwd=str(ROOT),
@@ -160,15 +171,52 @@ class TestQtAppIntegration(unittest.TestCase):
             )
             self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
 
-            base = Path(prefix)
-            self.assertTrue((base / "usr/bin/boxflat").is_file())
-            self.assertTrue((base / "usr/bin/boxflat-qt").is_file())
-            self.assertTrue((base / "usr/share/boxflat/entrypoint.py").is_file())
-            self.assertTrue((base / "usr/share/boxflat/boxflat/ui_qt/app.py").is_file())
-            self.assertTrue((base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg").is_file())
-            self.assertTrue((base / "usr/share/applications/io.github.lawstorant.boxflat.desktop").is_file())
-            self.assertTrue((base / "usr/share/applications/io.github.sexol123.boxflat-qt.desktop").is_file())
-            self.assertTrue((base / "usr/lib/udev/rules.d/99-boxflat.rules").is_file())
+            app_dir = base / "usr/share/boxflat-qt"
+            expected_files = [
+                "usr/bin/boxflat-qt",
+                "usr/share/boxflat-qt/entrypoint.py",
+                "usr/share/boxflat-qt/boxflat/ui_qt/app.py",
+                "usr/share/boxflat-qt/boxflat/ui_qt/flatpak_portal.py",
+                "usr/share/boxflat-qt/boxflat/widgets/__init__.py",
+                "usr/share/boxflat-qt/data/version",
+                "usr/share/boxflat-qt/data/serial.yml",
+                "usr/share/boxflat-qt/data/descriptions.yml",
+                "usr/share/boxflat-qt/data/autostart-qt.desktop",
+                "usr/share/boxflat-qt/data/presets/Default.yml",
+                "usr/share/boxflat-qt/icons-qt/scalable/apps/boxflat-qt.svg",
+                "usr/share/boxflat-qt/udev/99-boxflat.rules",
+                "usr/share/applications/io.github.sexol123.boxflat-qt.desktop",
+                "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg",
+                "usr/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml",
+                "usr/lib/udev/rules.d/99-boxflat.rules",
+                "usr/share/doc/boxflat-qt/LICENSE",
+                "usr/share/doc/boxflat-qt/README.md",
+                "usr/share/doc/boxflat-qt/README-QT.md",
+            ]
+            for rel in expected_files:
+                self.assertTrue((base / rel).is_file(), f"Missing installed file: {rel}")
+
+            wrapper = (base / "usr/bin/boxflat-qt").read_text(encoding="utf-8")
+            self.assertIn("/usr/share/boxflat-qt/entrypoint.py", wrapper)
+            self.assertIn("io.github.sexol123.boxflat-qt", wrapper)
+
+            forbidden_files = [
+                "usr/bin/boxflat",
+                "usr/share/boxflat/entrypoint.py",
+                "usr/share/boxflat-qt/boxflat/app.py",
+                "usr/share/boxflat-qt/boxflat/widgets/row.py",
+                "usr/share/boxflat-qt/boxflat/widgets/switch_row.py",
+                "usr/share/boxflat-qt/data/style.css",
+                "usr/share/boxflat-qt/data/autostart.desktop",
+                "usr/share/applications/io.github.lawstorant.boxflat.desktop",
+                "usr/share/metainfo/io.github.lawstorant.boxflat.metainfo.xml",
+                "usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg",
+            ]
+            for rel in forbidden_files:
+                self.assertFalse((base / rel).exists(), f"GTK-only file was installed: {rel}")
+
+            self.assertEqual(list(app_dir.rglob("__pycache__")), [])
+            self.assertEqual(list(app_dir.rglob("*.pyc")), [])
 
             remove_proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "remove"],
@@ -177,73 +225,208 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
-            self.assertFalse((base / "usr/bin/boxflat").exists())
-            self.assertFalse((base / "usr/bin/boxflat-qt").exists())
-            self.assertFalse((base / "usr/share/boxflat").exists())
-            self.assertFalse((base / "usr/share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
-            self.assertFalse((base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg").exists())
-            self.assertFalse((base / "usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg").exists())
+            for rel in expected_files:
+                self.assertFalse((base / rel).exists(), f"File was not removed: {rel}")
+            self.assertFalse(app_dir.exists())
+            self.assertFalse((base / "usr/share/doc/boxflat-qt").exists())
+            self.assertTrue((legacy_gtk / "keep-gtk.txt").is_file())
+            self.assertTrue(unrelated_bin.is_file())
 
-    def test_install_script_qt_only_install_and_remove(self):
+    def test_install_script_migrates_old_qt_only_layout(self):
         with tempfile.TemporaryDirectory() as prefix:
             base = Path(prefix)
+            legacy = base / "usr/share/boxflat"
+            (legacy / "icons-qt/scalable/apps").mkdir(parents=True)
+            (legacy / "entrypoint.py").write_text("# old qt entrypoint\n", encoding="utf-8")
+            (legacy / "icons-qt/scalable/apps/boxflat-qt.svg").write_text("<svg/>", encoding="utf-8")
+            (legacy / "data").mkdir()
+            (legacy / "data/version").write_text("v1.37.2\n", encoding="utf-8")
 
-            # 1. --qt-only installs only Boxflat-Qt + shared backend + udev, skipping GTK launcher/icon/desktop/metainfo
-            install_proc = subprocess.run(
-                ["bash", str(ROOT / "install.sh"), "--qt-only", "add-prefix", prefix, "no-udev"],
-                cwd=str(ROOT),
-                capture_output=True,
-                text=True,
-            )
-            self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
-            self.assertTrue((base / "usr/bin/boxflat-qt").is_file())
-            self.assertTrue((base / "usr/share/boxflat/entrypoint.py").is_file())
-            self.assertTrue((base / "usr/share/boxflat/boxflat/ui_qt/app.py").is_file())
-            self.assertTrue((base / "usr/share/boxflat/icons-qt/scalable/apps/boxflat-qt.svg").is_file())
-            self.assertTrue((base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg").is_file())
-            self.assertTrue((base / "usr/share/applications/io.github.sexol123.boxflat-qt.desktop").is_file())
-            self.assertTrue((base / "usr/lib/udev/rules.d/99-boxflat.rules").is_file())
-
-            self.assertFalse((base / "usr/bin/boxflat").exists())
-            self.assertFalse((base / "usr/share/applications/io.github.lawstorant.boxflat.desktop").exists())
-            self.assertFalse((base / "usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg").exists())
-            self.assertFalse((base / "usr/share/metainfo/io.github.lawstorant.boxflat.metainfo.xml").exists())
-
-            # 2. --qt-only remove cleans everything when GTK boxflat is not installed
-            remove_proc = subprocess.run(
-                ["bash", str(ROOT / "install.sh"), "--qt-only", "add-prefix", prefix, "remove"],
-                cwd=str(ROOT),
-                capture_output=True,
-                text=True,
-            )
-            self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
-            self.assertFalse((base / "usr/bin/boxflat-qt").exists())
-            self.assertFalse((base / "usr/share/boxflat").exists())
-            self.assertFalse((base / "usr/share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
-            self.assertFalse((base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg").exists())
-            self.assertFalse((base / "usr/lib/udev/rules.d/99-boxflat.rules").exists())
-
-            # 3. When both GTK and Qt are installed, --qt-only remove keeps GTK intact
-            full_proc = subprocess.run(
+            proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "no-udev"],
                 cwd=str(ROOT),
                 capture_output=True,
                 text=True,
             )
-            self.assertEqual(full_proc.returncode, 0, full_proc.stderr)
-            qt_only_remove = subprocess.run(
-                ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "remove", "--qt-only"],
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            self.assertFalse(legacy.exists(), "Legacy Qt-only tree should be migrated safely")
+            self.assertTrue((base / "usr/share/boxflat-qt/entrypoint.py").is_file())
+            self.assertTrue((base / "usr/bin/boxflat-qt").is_file())
+
+    def test_install_script_preserves_classic_gtk_and_only_removes_legacy_qt_subfolder(self):
+        with tempfile.TemporaryDirectory() as prefix:
+            base = Path(prefix)
+            (base / "usr/bin").mkdir(parents=True)
+            (base / "usr/bin/boxflat").write_text("#!/bin/sh\n", encoding="utf-8")
+            legacy = base / "usr/share/boxflat"
+            (legacy / "icons-qt/scalable/apps").mkdir(parents=True)
+            (legacy / "entrypoint.py").write_text("# classic gtk entrypoint\n", encoding="utf-8")
+            (legacy / "classic-gtk.txt").write_text("keep\n", encoding="utf-8")
+            (legacy / "icons-qt/scalable/apps/boxflat-qt.svg").write_text("<svg/>", encoding="utf-8")
+
+            install_proc = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "no-udev"],
                 cwd=str(ROOT),
                 capture_output=True,
                 text=True,
             )
-            self.assertEqual(qt_only_remove.returncode, 0, qt_only_remove.stderr)
-            self.assertFalse((base / "usr/bin/boxflat-qt").exists())
-            self.assertFalse((base / "usr/share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
-            self.assertFalse((base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg").exists())
+            self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
+            self.assertTrue((base / "usr/share/boxflat-qt/entrypoint.py").is_file())
             self.assertTrue((base / "usr/bin/boxflat").is_file())
-            self.assertTrue((base / "usr/share/boxflat/entrypoint.py").is_file())
-            self.assertTrue((base / "usr/share/applications/io.github.lawstorant.boxflat.desktop").is_file())
+            self.assertTrue((legacy / "entrypoint.py").is_file())
+            self.assertTrue((legacy / "classic-gtk.txt").is_file())
+            self.assertFalse((legacy / "icons-qt").exists())
+
+            remove_proc = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "remove"],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
+            self.assertFalse((base / "usr/share/boxflat-qt").exists())
+            self.assertTrue((base / "usr/bin/boxflat").is_file())
+            self.assertTrue((legacy / "entrypoint.py").is_file())
+            self.assertTrue((legacy / "classic-gtk.txt").is_file())
+            self.assertTrue((base / "usr/lib/udev/rules.d/99-boxflat.rules").is_file())
+
+    def test_install_script_flatpak_layout_uses_prefix_root(self):
+        with tempfile.TemporaryDirectory() as prefix:
+            base = Path(prefix)
+            install_proc = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "flatpak", "no-udev"],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
+            self.assertTrue((base / "bin/boxflat-qt").is_file())
+            self.assertTrue((base / "share/boxflat-qt/entrypoint.py").is_file())
+            self.assertTrue((base / "share/boxflat-qt/data/presets/Default.yml").is_file())
+            self.assertTrue((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").is_file())
+            self.assertTrue((base / "share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml").is_file())
+            self.assertFalse((base / "usr").exists())
+            self.assertFalse((base / "lib/udev").exists())
+            self.assertFalse((base / "share/boxflat-qt/boxflat/app.py").exists())
+            self.assertEqual(list((base / "share/boxflat-qt").rglob("__pycache__")), [])
+
+            remove_proc = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "flatpak", "remove"],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
+            self.assertFalse((base / "bin/boxflat-qt").exists())
+            self.assertFalse((base / "share/boxflat-qt").exists())
+            self.assertFalse((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
+
+    def test_qt_startup_never_imports_gtk_cairo_or_trayer(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            code = (
+                "import os, sys\n"
+                "for mod in ('gi', 'cairo', 'trayer'):\n"
+                "    sys.modules[mod] = None\n"
+                "os.environ['QT_QPA_PLATFORM'] = 'offscreen'\n"
+                "os.environ.pop('BOXFLAT_UI', None)\n"
+                "from boxflat.ui_qt.app import MyApp\n"
+                "app = MyApp(sys.argv[1], sys.argv[2], True, False, False, demo=False, enable_tray=False)\n"
+                "win = app.on_activate()\n"
+                "assert win is not None\n"
+                "assert 'boxflat.app' not in sys.modules\n"
+                "assert os.environ.get('BOXFLAT_UI') == 'qt'\n"
+                "app._shutdown()\n"
+                "print('QT_NO_GTK_OK')\n"
+            )
+            env = os.environ.copy()
+            env.pop("BOXFLAT_UI", None)
+            env["QT_QPA_PLATFORM"] = "offscreen"
+            env["PYTHONPATH"] = str(ROOT) + (
+                os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else ""
+            )
+            result = subprocess.run(
+                [sys.executable, "-c", code, DATA_PATH, tmpdir],
+                cwd=str(ROOT),
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=90,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("QT_NO_GTK_OK", result.stdout)
+
+    def test_flatpak_autostart_uses_portal_helper(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                DATA_PATH,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            previous = os.environ.get("BOXFLAT_FLATPAK_EDITION")
+            try:
+                os.environ["BOXFLAT_FLATPAK_EDITION"] = "true"
+                calls: list[bool] = []
+                with mock.patch(
+                    "boxflat.ui_qt.flatpak_portal.request_background_autostart",
+                    side_effect=lambda enabled: calls.append(bool(enabled)) or True,
+                ):
+                    other = app._panels["Other"]
+                    other._handle_autostart(1)
+                    other._handle_autostart(0)
+                self.assertEqual(calls, [True, False])
+            finally:
+                if previous is None:
+                    os.environ.pop("BOXFLAT_FLATPAK_EDITION", None)
+                else:
+                    os.environ["BOXFLAT_FLATPAK_EDITION"] = previous
+                app._shutdown()
+
+    def test_flatpak_udev_check_scans_etc_and_usr_lib_on_host(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                DATA_PATH,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                win = app.on_activate()
+                self.assertIsNotNone(win)
+
+                def fake_check_output(command, *_args, **_kwargs):
+                    if command[-1] == "/usr/lib/udev/rules.d":
+                        return b"99-boxflat.rules\n"
+                    if command[-1] == "/usr/lib/udev/rules.d/99-boxflat.rules":
+                        return b"rules from usr lib\n"
+                    raise subprocess.CalledProcessError(1, command)
+
+                with mock.patch(
+                    "boxflat.ui_qt.app.subprocess.check_output",
+                    side_effect=fake_check_output,
+                ):
+                    self.assertTrue(win._check_flatpak())
+                    self.assertIn("rules from usr lib", win._get_installed_rules_content(True))
+            finally:
+                app._shutdown()
+
+    def test_install_script_accepts_legacy_qt_only_flag(self):
+        with tempfile.TemporaryDirectory() as prefix:
+            proc = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "--qt-only", "add-prefix", prefix, "no-udev"],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            self.assertTrue((Path(prefix) / "usr/bin/boxflat-qt").is_file())
+            self.assertFalse((Path(prefix) / "usr/bin/boxflat").exists())
 
     def test_tray_menu_shows_presets_submenu_and_tracks_active_preset(self):
         with tempfile.TemporaryDirectory() as cfg:

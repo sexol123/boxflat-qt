@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.sexol123.boxflat-qt</id>
+
+  <name>Boxflat-Qt</name>
+  <summary>Configure Moza Racing hardware</summary>
+
+  <developer id="io.github.sexol123">
+    <name>Serhii Malieiev</name>
+  </developer>
+
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <recommends>
+    <display_length compare="ge">800</display_length>
+  </recommends>
+
+  <provides>
+    <binary>boxflat-qt</binary>
+  </provides>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#2980b9</color>
+    <color type="primary" scheme_preference="dark">#3daee9</color>
+  </branding>
+
+  <description>
+    <p>
+      Boxflat-Qt is the native Qt6 and KDE Plasma edition of Boxflat, a standalone fork of
+      the original GTK4 application. It reuses the upstream Moza Racing protocol backend
+      and device panels while providing a native KDE UI, tray integration, and a separate
+      application identity.
+    </p>
+    <p>
+      Boxflat-Qt changes Moza Racing hardware settings, saves and loads presets, applies
+      per-game presets, and adds automatic detection fixes for wheels, pedals, shifters,
+      handbrakes, and other sim-racing devices.
+    </p>
+    <p>
+      Settings match Pit House values, making community presets compatible. This project
+      has no official ties to Moza or its software and is developed independently from
+      reverse-engineered protocol knowledge. The original Boxflat author and contributors
+      are credited under the GPL-3.0-only license.
+    </p>
+    <p>Supported devices include:</p>
+    <ul>
+      <li>Wheelbases</li>
+      <li>Wheels</li>
+      <li>Pedals</li>
+      <li>Handbrake</li>
+      <li>Sequential and H-pattern shifters</li>
+      <li>Multi-function stalks</li>
+      <li>E-Stop</li>
+      <li>Universal Hub</li>
+      <li>Digital Dash v2</li>
+      <li>Generic joysticks for detection fixes</li>
+    </ul>
+    <p>
+      On native installations the included installer provides the required udev rules.
+      Flatpak users need to install the udev rule documented in the project README.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.sexol123.boxflat-qt.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Base settings in Qt/KDE</caption>
+      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/5.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Home and device overview</caption>
+      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/1.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pedals settings</caption>
+      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/2.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Preset management</caption>
+      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/3.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Application settings</caption>
+      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/4.png</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://github.com/sexol123/boxflat-qt</url>
+  <url type="vcs-browser">https://github.com/sexol123/boxflat-qt</url>
+  <url type="bugtracker">https://github.com/sexol123/boxflat-qt/issues</url>
+
+  <content_rating type="oars-1.1"/>
+  <update_contact>serhii.maleev@gmail.com</update_contact>
+
+  <releases>
+    <release version="0.2.0" date="2026-12-27">
+      <description>
+        <ul>
+          <li>First standalone Qt-only Boxflat-Qt distribution release</li>
+          <li>Qt/KDE UI is now the default and only installed frontend</li>
+          <li>Native installation moved to /usr/share/boxflat-qt</li>
+          <li>Added dedicated AppStream metadata and Flatpak packaging</li>
+          <li>Preserved existing ~/.config/boxflat settings and presets</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

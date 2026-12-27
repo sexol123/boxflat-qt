@@ -2,12 +2,15 @@
 # Copyright (c) 2025, Tomasz Pakuła Using Arch BTW
 # Copyright (c) 2026, Serhii Malieiev (Boxflat-Qt)
 
-set -e
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
 
 PREFIX=""
 REMOVE=0
 NO_UDEV=0
-QT_ONLY=0
+FLATPAK=0
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -27,21 +30,28 @@ while [[ $# -gt 0 ]]; do
             NO_UDEV=1
             shift
             ;;
+        flatpak|--flatpak)
+            FLATPAK=1
+            shift
+            ;;
         --qt-only)
-            QT_ONLY=1
+            # Kept as a compatibility alias: Boxflat-Qt always installs Qt-only.
             shift
             ;;
         -h|--help)
-            cat <<'EOF'
+            cat <<'HELP'
 Usage: ./install.sh [OPTIONS]
 
+Installs Boxflat-Qt only (native Qt6/KDE edition) into /usr/share/boxflat-qt.
+
 Options:
-  --qt-only          Install (or remove) only Boxflat-Qt (Qt6/KDE launcher, icon, .desktop)
   add-prefix <DIR>   Install into staging prefix <DIR>
-  no-udev            Skip udevadm reload/trigger (useful for packaging)
-  remove             Uninstall Boxflat (combine with --qt-only to remove only Qt files)
+  flatpak            Use Flatpak /app layout (bin/, share/) with add-prefix
+  no-udev            Skip udev rule installation and udevadm reload (packaging)
+  remove             Uninstall Boxflat-Qt files installed by this script
+  --qt-only          Compatibility alias; installation is always Qt-only
   -h, --help         Show this help message
-EOF
+HELP
             exit 0
             ;;
         *)
@@ -51,64 +61,107 @@ EOF
     esac
 done
 
-# uninstall boxflat
-if [[ $REMOVE -eq 1 ]]; then
-    if [[ $QT_ONLY -eq 1 ]]; then
-        rm -f "$PREFIX/usr/share/applications/io.github.sexol123.boxflat-qt.desktop"
-        rm -f "$PREFIX/usr/bin/boxflat-qt"
-        rm -f "$PREFIX/usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
-        rm -rf "$PREFIX/usr/share/boxflat/icons-qt"
-        # If classic GTK boxflat is not installed, remove shared runtime and udev rules too.
-        if [[ ! -f "$PREFIX/usr/bin/boxflat" ]]; then
-            rm -rf "$PREFIX/usr/share/boxflat"
-            rm -f "$PREFIX/usr/lib/udev/rules.d/"*boxflat*.rules
+if [[ $FLATPAK -eq 1 && -z "$PREFIX" ]]; then
+    echo "Error: flatpak layout requires add-prefix <DIR>" >&2
+    exit 1
+fi
+
+if [[ $FLATPAK -eq 1 ]]; then
+    USR_ROOT="$PREFIX"
+else
+    USR_ROOT="$PREFIX/usr"
+fi
+
+APP_DIR="$USR_ROOT/share/boxflat-qt"
+BIN_FILE="$USR_ROOT/bin/boxflat-qt"
+DESKTOP_FILE="$USR_ROOT/share/applications/io.github.sexol123.boxflat-qt.desktop"
+ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
+METAINFO_FILE="$USR_ROOT/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml"
+UDEV_RULE="$USR_ROOT/lib/udev/rules.d/99-boxflat.rules"
+DOC_DIR="$USR_ROOT/share/doc/boxflat-qt"
+
+cleanup_legacy_qt_layout() {
+    # Earlier branch builds installed Qt-only files into /usr/share/boxflat.
+    # Remove that legacy layout only when classic GTK Boxflat is not installed
+    # (recognized by /usr/bin/boxflat); never touch a real GTK installation.
+    if [[ $FLATPAK -eq 0 ]]; then
+        LEGACY_DIR="$PREFIX/usr/share/boxflat"
+        if [[ -d "$LEGACY_DIR/icons-qt" ]]; then
+            rm -rf "$LEGACY_DIR/icons-qt"
         fi
-        exit 0
+        if [[ ! -f "$PREFIX/usr/bin/boxflat" && -f "$LEGACY_DIR/entrypoint.py" ]]; then
+            rm -rf "$LEGACY_DIR"
+        fi
     fi
+}
 
-    rm -f "$PREFIX/usr/share/applications/"*boxflat*.desktop
-    rm -f "$PREFIX/usr/bin/boxflat" "$PREFIX/usr/bin/boxflat-qt"
-    rm -f "$PREFIX/usr/share/metainfo/"*boxflat*
-    rm -rf "$PREFIX/usr/share/boxflat"
-    rm -f "$PREFIX/usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
-    rm -f "$PREFIX/usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg"
-    rm -f "$PREFIX/usr/lib/udev/rules.d/"*boxflat*.rules
+if [[ $REMOVE -eq 1 ]]; then
+    rm -f "$BIN_FILE" "$DESKTOP_FILE" "$ICON_FILE" "$METAINFO_FILE"
+    rm -rf "$APP_DIR" "$DOC_DIR"
+    # Also clean up files from the old Qt-only layout when it is safe.
+    cleanup_legacy_qt_layout
+    # The udev rule is shared with classic Boxflat: keep it while GTK is installed.
+    if [[ $FLATPAK -eq 0 && ! -f "$PREFIX/usr/bin/boxflat" ]]; then
+        rm -f "$UDEV_RULE"
+    fi
     exit 0
 fi
 
-if [[ -n $PREFIX ]]; then
-    mkdir -p "$PREFIX/usr/lib/udev/rules.d"
-    mkdir -p "$PREFIX/usr/bin"
-    mkdir -p "$PREFIX/usr/share/applications"
+cleanup_legacy_qt_layout
+
+rm -rf "$APP_DIR" "$DOC_DIR"
+
+install -d \
+    "$USR_ROOT/bin" \
+    "$USR_ROOT/share/applications" \
+    "$USR_ROOT/share/metainfo" \
+    "$USR_ROOT/share/icons/hicolor/scalable/apps" \
+    "$APP_DIR/data" \
+    "$DOC_DIR"
+
+if [[ $FLATPAK -eq 0 ]]; then
+    install -d "$USR_ROOT/lib/udev/rules.d"
 fi
 
-mkdir -p "$PREFIX/usr/share/boxflat"
-mkdir -p "$PREFIX/usr/share/icons/hicolor/"
+install -m 755 "$SCRIPT_DIR/boxflat-qt.sh" "$BIN_FILE"
+install -m 644 "$SCRIPT_DIR/entrypoint.py" "$APP_DIR/entrypoint.py"
+cp -r "$SCRIPT_DIR/boxflat" "$APP_DIR/boxflat"
+# Do not install the upstream GTK application/widgets; Qt uses boxflat.ui_qt.
+rm -f "$APP_DIR/boxflat/app.py"
+find "$APP_DIR/boxflat/widgets" -maxdepth 1 -type f -name '*.py' ! -name '__init__.py' -delete
+cp -r "$SCRIPT_DIR/icons-qt" "$APP_DIR/icons-qt"
+cp -r "$SCRIPT_DIR/udev" "$APP_DIR/udev"
+cp -r "$SCRIPT_DIR/data/presets" "$APP_DIR/data/presets"
 
-cp -r ./boxflat "$PREFIX/usr/share/boxflat/"
-cp -r ./data "$PREFIX/usr/share/boxflat/"
-cp -r ./icons-qt/* "$PREFIX/usr/share/icons/hicolor/"
-cp -r ./icons-qt "$PREFIX/usr/share/boxflat/"
-cp -r ./udev "$PREFIX/usr/share/boxflat/"
-cp entrypoint.py "$PREFIX/usr/share/boxflat/"
-cp --preserve=mode "boxflat-qt.sh" "$PREFIX/usr/bin/boxflat-qt"
-cp ./io.github.sexol123.boxflat-qt.desktop "$PREFIX/usr/share/applications/"
-cp udev/* "$PREFIX/usr/lib/udev/rules.d/"
+for data_file in \
+    version \
+    serial.yml \
+    descriptions.yml \
+    udev-warning-install.txt \
+    udev-warning-guide.txt \
+    autostart-qt.desktop; do
+    install -m 644 "$SCRIPT_DIR/data/$data_file" "$APP_DIR/data/$data_file"
+done
 
-if [[ $QT_ONLY -eq 0 ]]; then
-    mkdir -p "$PREFIX/usr/share/metainfo"
-    cp -r ./icons/* "$PREFIX/usr/share/icons/hicolor/"
-    cp ./*metainfo.xml "$PREFIX/usr/share/metainfo/"
-    cp --preserve=mode "boxflat.sh" "$PREFIX/usr/bin/boxflat"
-    cp ./io.github.lawstorant.boxflat.desktop "$PREFIX/usr/share/applications/"
+# Never ship build artifacts or the unused GTK-only data files.
+find "$APP_DIR" -type d -name __pycache__ -prune -exec rm -rf {} +
+find "$APP_DIR" -type f \( -name '*.pyc' -o -name '*.pyo' \) -delete
+
+install -m 644 "$SCRIPT_DIR/io.github.sexol123.boxflat-qt.desktop" "$DESKTOP_FILE"
+install -m 644 "$SCRIPT_DIR/icons-qt/scalable/apps/boxflat-qt.svg" "$ICON_FILE"
+install -m 644 "$SCRIPT_DIR/io.github.sexol123.boxflat-qt.metainfo.xml" "$METAINFO_FILE"
+install -m 644 "$SCRIPT_DIR/LICENSE" "$DOC_DIR/LICENSE"
+install -m 644 "$SCRIPT_DIR/README.md" "$DOC_DIR/README.md"
+install -m 644 "$SCRIPT_DIR/README-QT.md" "$DOC_DIR/README-QT.md"
+
+if [[ $FLATPAK -eq 0 ]]; then
+    install -m 644 "$SCRIPT_DIR/udev/99-boxflat.rules" "$UDEV_RULE"
 fi
 
-# refresh udev so the rules take effect immediately
-if [[ $NO_UDEV -eq 1 ]]; then
-    exit 0
-fi
-
-if command -v udevadm >/dev/null 2>&1; then
-    udevadm control --reload || true
-    udevadm trigger --attr-match=subsystem=tty || true
+# Refresh udev only for a real host installation, never for staged builds.
+if [[ -z "$PREFIX" && $FLATPAK -eq 0 && "$NO_UDEV" -eq 0 ]]; then
+    if command -v udevadm >/dev/null 2>&1; then
+        udevadm control --reload || true
+        udevadm trigger --attr-match=subsystem=tty || true
+    fi
 fi

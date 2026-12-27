@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - qt
+      - 'release/**'
+  pull_request:
+    branches:
+      - qt
+      - 'release/**'
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install runtime and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            appstream \
+            python3-pyqt6 \
+            python3-serial \
+            python3-yaml \
+            python3-evdev \
+            python3-psutil
+
+      - name: Validate AppStream metadata
+        run: appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+
+      - name: Run project verification gate
+        run: python3 tools/check_project.py
+
+      - name: Build source archive
+        run: python3 tools/build_source_archive.py --output-dir dist
+
+  flatpak:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Flatpak tooling
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder
+          flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+
+      - name: Build Flatpak bundle
+        run: |
+          flatpak install --user -y flathub \
+            org.kde.Sdk//6.11 \
+            org.kde.Platform//6.11 \
+            com.riverbankcomputing.PyQt.BaseApp//6.11
+          mkdir -p flatpak-build-dir flatpak-repo dist
+          (
+            cd flatpak
+            flatpak-builder --user --force-clean --repo=../flatpak-repo \
+              ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml
+          )
+          flatpak build-bundle flatpak-repo dist/boxflat-qt-flatpak.flatpak io.github.sexol123.boxflat-qt
+
+      - name: Smoke-test Flatpak build headlessly
+        run: |
+          (
+            cd flatpak
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
+              env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/boxflat-qt \
+              python3 -c "import PyQt6, yaml, serial, evdev, psutil; import boxflat.ui_qt.branding as b; assert b.FORK_VERSION == '0.2.0'; print(b.format_version_label('v1.37.2'))"
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
+              /app/bin/boxflat-qt --help >/dev/null
+          )
+
+      - name: Upload Flatpak artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: boxflat-qt-flatpak
+          path: dist/boxflat-qt-flatpak.flatpak

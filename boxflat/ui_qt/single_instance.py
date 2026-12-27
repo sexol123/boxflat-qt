@@ -17,10 +17,10 @@ from pathlib import Path
 from threading import Event, Thread
 from typing import Callable, Iterable
 
-from boxflat.ui_qt.branding import QT_APP_ID
+from boxflat.ui_qt.branding import QT_APP_ID, UPSTREAM_APP_ID
 
 
-LEGACY_SOCKET_APP_IDS = ("io.github.lawstorant.boxflat",)
+LEGACY_SOCKET_APP_IDS = (UPSTREAM_APP_ID,)
 
 
 def default_socket_path(app_id: str = QT_APP_ID) -> Path:

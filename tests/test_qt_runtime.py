@@ -48,21 +48,21 @@ class TestQtRuntime(unittest.TestCase):
         self.assertEqual(resolve_ui_backend("auto", env={"BOXFLAT_UI": "qt"}), "qt")
         self.assertEqual(resolve_ui_backend("auto", env={"BOXFLAT_UI": "gtk"}), "gtk")
 
-        # Auto-detection: KDE prefers Qt when Qt is available
+        # Boxflat-Qt is Qt-first: auto resolves to Qt on every desktop and never probes GTK.
         self.assertEqual(
             resolve_ui_backend("auto", env={"XDG_CURRENT_DESKTOP": "KDE"}, qt_available=True, gtk_available=True),
             "qt",
         )
-        # Non-KDE prefers GTK when both exist, or Qt when GTK is absent
         self.assertEqual(
             resolve_ui_backend("auto", env={"XDG_CURRENT_DESKTOP": "GNOME"}, qt_available=True, gtk_available=True),
-            "gtk",
+            "qt",
         )
         self.assertEqual(
             resolve_ui_backend("auto", env={"XDG_CURRENT_DESKTOP": "GNOME"}, qt_available=True, gtk_available=False),
             "qt",
         )
-        # Original boxflat default ('gtk') stays GTK even on KDE Plasma unless overridden
+        self.assertEqual(resolve_ui_backend("auto", env={}), "qt")
+        # Explicit GTK remains available only for upstream development.
         self.assertEqual(
             resolve_ui_backend("gtk", env={"XDG_CURRENT_DESKTOP": "KDE"}, qt_available=True, gtk_available=True),
             "gtk",
@@ -228,7 +228,32 @@ class TestQtRuntime(unittest.TestCase):
             self.assertTrue(kwargs["single_instance"])
             self.assertEqual(kwargs["application_id"], "io.github.sexol123.boxflat-qt")
 
-        # 2. Default GTK mode checks resolve_gtk_launch_conflict and aborts cleanly (rc=0) if blocked
+        # 2. Default UI is Qt and native data path points to /usr/share/boxflat-qt/data
+        with (
+            mock.patch.dict(os.environ, {}, clear=False),
+            mock.patch.object(sys, "argv", ["entrypoint.py", "--dry-run"]),
+            mock.patch("boxflat.ui_qt.app.MyApp", return_value=fake_qt_instance) as mock_qt_app,
+        ):
+            os.environ.pop("BOXFLAT_UI", None)
+            rc = entrypoint.main()
+            self.assertEqual(rc, 0)
+            args, kwargs = mock_qt_app.call_args
+            self.assertEqual(args[0], "/usr/share/boxflat-qt/data")
+            self.assertEqual(os.environ.get("BOXFLAT_UI"), "qt")
+
+        # 3. Flatpak mode points at /app/share/boxflat-qt/data and enables Flatpak behavior
+        with (
+            mock.patch.object(sys, "argv", ["entrypoint.py", "--flatpak", "--dry-run"]),
+            mock.patch("boxflat.ui_qt.app.MyApp", return_value=fake_qt_instance) as mock_qt_app,
+        ):
+            rc = entrypoint.main()
+            self.assertEqual(rc, 0)
+            args, _kwargs = mock_qt_app.call_args
+            self.assertEqual(args[0], "/app/share/boxflat-qt/data")
+            self.assertEqual(os.environ.get("BOXFLAT_FLATPAK_EDITION"), "true")
+        os.environ["BOXFLAT_FLATPAK_EDITION"] = "false"
+
+        # 4. Explicit GTK mode remains dev-only and still checks its conflict guard
         with (
             mock.patch.object(sys, "argv", ["entrypoint.py", "--local", "--ui", "gtk", "--autostart"]),
             mock.patch("boxflat.ui_qt.conflicts.resolve_gtk_launch_conflict", return_value=False) as mock_guard,

@@ -12,6 +12,10 @@ import subprocess
 from threading import Event, Thread
 from typing import Any
 
+# Must be set before importing boxflat.panels -> boxflat.widgets so that the
+# Qt widget shims are selected even when this module is imported directly.
+os.environ["BOXFLAT_UI"] = "qt"
+
 from PyQt6.QtCore import Qt, QTimer, QUrl
 from PyQt6.QtGui import QAction, QActionGroup, QCloseEvent, QDesktopServices
 from PyQt6.QtWidgets import (
@@ -51,7 +55,7 @@ from boxflat.panels import (
     WheelSettings,
 )
 from boxflat.settings_handler import SettingsHandler
-from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UDEV_GUIDE_URL, format_version_label
+from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UDEV_GUIDE_URL, UPSTREAM_APP_ID, format_version_label
 from boxflat.ui_qt.conflicts import (
     cleanup_conflicting_autostart_files,
     find_conflicting_autostart_files,
@@ -274,20 +278,25 @@ class MainWindow(QMainWindow):
         )
 
     def _check_flatpak(self) -> bool:
-        try:
-            command = [*self._spawn, "ls", "/etc/udev/rules.d"]
-            rules = subprocess.check_output(command).decode()
-            return "99-boxflat.rules" in rules
-        except Exception:
-            return False
+        for rules_dir in ("/etc/udev/rules.d", "/usr/lib/udev/rules.d"):
+            try:
+                command = [*self._spawn, "ls", rules_dir]
+                rules = subprocess.check_output(command, stderr=subprocess.DEVNULL).decode()
+            except Exception:
+                continue
+            if "99-boxflat.rules" in rules:
+                return True
+        return False
 
     def _get_installed_rules_content(self, is_flatpak: bool) -> str | None:
         if is_flatpak:
-            try:
-                command = [*self._spawn, "cat", "/etc/udev/rules.d/99-boxflat.rules"]
-                return subprocess.check_output(command).decode()
-            except Exception:
-                return None
+            for rules_path in ("/etc/udev/rules.d/99-boxflat.rules", "/usr/lib/udev/rules.d/99-boxflat.rules"):
+                try:
+                    command = [*self._spawn, "cat", rules_path]
+                    return subprocess.check_output(command, stderr=subprocess.DEVNULL).decode()
+                except Exception:
+                    continue
+            return None
 
         for path in ("/etc/udev/rules.d/99-boxflat.rules", "/usr/lib/udev/rules.d/99-boxflat.rules"):
             if os.path.isfile(path):
@@ -370,7 +379,7 @@ class MyApp:
             else:
                 guard = SingleInstanceGuard(
                     default_socket_path(application_id),
-                    legacy_socket_paths=[default_socket_path("io.github.lawstorant.boxflat")],
+                    legacy_socket_paths=[default_socket_path(UPSTREAM_APP_ID)],
                 )
             if not guard.acquire(lambda: invoke_main(self.show_window)):
                 self._already_running = True

@@ -206,7 +206,12 @@ class OtherSettings(SettingsPanel):
 
     def _handle_autostart(self, enabled: int) -> None:
         if environ["BOXFLAT_FLATPAK_EDITION"] == "true":
-            self._autostart_flatpak(enabled)
+            if environ.get("BOXFLAT_UI") == "qt":
+                from boxflat.ui_qt.flatpak_portal import request_background_autostart
+
+                request_background_autostart(bool(enabled))
+            else:
+                self._autostart_flatpak(enabled)
             return
 
         self._autostart_native(enabled)
@@ -241,7 +246,7 @@ class OtherSettings(SettingsPanel):
         Xdp.Portal().request_background(
             None,
             "Run Boxflat on startup",
-            ["boxflat", "--autostart"],
+            ["boxflat-qt", "--autostart"],
             Xdp.BackgroundFlags.AUTOSTART if enabled else Xdp.BackgroundFlags.NONE,
             None,
             lambda p, t: p.request_background_finish(t)

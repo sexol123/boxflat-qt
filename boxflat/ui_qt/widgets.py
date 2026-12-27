@@ -2136,11 +2136,11 @@ class QtAboutDialog(QDialog):
 
     def __init__(self) -> None:
         super().__init__()
-        self._app_name = "Boxflat"
+        self._app_name = APP_NAME
         self._version = ""
-        self._developer = ""
+        self._developer = UPSTREAM_AUTHOR
         self._copyright = ""
-        self._license = "GPL-3.0-only"
+        self._license = APP_LICENSE
         self._comments = ""
         self._website = ""
         self._issue_url = ""
@@ -2183,7 +2183,7 @@ class QtAboutDialog(QDialog):
     def _build(self) -> None:
         if self.layout() is not None:
             return
-        self.setWindowTitle(f"About {APP_NAME}")
+        self.setWindowTitle(f"About {self._app_name}")
         self.setMinimumWidth(440)
 
         layout = QVBoxLayout(self)
@@ -2196,7 +2196,7 @@ class QtAboutDialog(QDialog):
         layout.addWidget(icon_label)
 
         version_text = format_version_label(self._version)
-        title = QLabel(f"<b>{APP_NAME}</b>  {version_text}", self)
+        title = QLabel(f"<b>{self._app_name}</b>  {version_text}", self)
         title.setAlignment(Qt.AlignmentFlag.AlignCenter)
         layout.addWidget(title)
 
@@ -2209,7 +2209,7 @@ class QtAboutDialog(QDialog):
         details = [
             f"Qt/KDE port: {FORK_AUTHOR}",
             f"Upstream Boxflat: {self._developer or UPSTREAM_AUTHOR}",
-            f"License: {APP_LICENSE}",
+            f"License: {self._license or APP_LICENSE}",
             f"{FORK_COPYRIGHT}",
             f"{UPSTREAM_COPYRIGHT}",
         ]
@@ -2220,13 +2220,21 @@ class QtAboutDialog(QDialog):
         layout.addWidget(info)
 
         links_group = BoxflatPreferencesGroup("Links")
-        link_items = [
-            (f"{APP_NAME} repository", FORK_REPO_URL, FORK_REPO_URL),
-            ("Report a Qt/KDE issue", "", FORK_ISSUES_URL),
+        website = self._website or FORK_REPO_URL
+        issue_url = self._issue_url or FORK_ISSUES_URL
+        link_items: list[tuple[str, str, str]] = [
+            (f"{self._app_name} repository", website, website),
+            ("Report a Qt/KDE issue", "", issue_url),
             ("Upstream Boxflat", UPSTREAM_URL, UPSTREAM_URL),
             ("FFB Driver (universal-pidff)", "", FFB_DRIVER_URL),
             ("udev rules guide", "", UDEV_GUIDE_URL),
         ]
+        seen_urls = {url for _title, _subtitle, url in link_items}
+        for link_title, link_url in self._links:
+            if link_url in seen_urls:
+                continue
+            seen_urls.add(link_url)
+            link_items.append((link_title, "", link_url))
         for link_title, link_subtitle, link_url in link_items:
             row = BoxflatAdvanceRow(link_title, link_subtitle)
             row.subscribe(lambda *_a, u=link_url: QDesktopServices.openUrl(QUrl(u)))

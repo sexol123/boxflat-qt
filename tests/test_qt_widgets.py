@@ -466,13 +466,24 @@ class TestQtWidgets(unittest.TestCase):
         self.assertIn("Range: 0-100", formatted)
         self.assertIn("Default: 50", formatted)
 
+        from PyQt6.QtWidgets import QLabel
+
+        from boxflat.ui_qt.branding import APP_NAME, FORK_ISSUES_URL, FORK_REPO_URL
+
         about = QtAboutDialog()
-        about.set_application_name("Boxflat")
+        about.set_application_name(APP_NAME)
         about.set_version("v1.37.2")
-        about.set_website("https://github.com/Lawstorant/boxflat")
+        about.set_website(FORK_REPO_URL)
+        about.set_issue_url(FORK_ISSUES_URL)
+        about.add_link("Request a feature", f"{FORK_REPO_URL}/issues/new?template=feature_request.md")
         about.add_link("FFB Driver", "https://github.com/JacKeTUs/universal-pidff")
         about._build()
         self.assertEqual(about.windowTitle(), "About Boxflat-Qt")
+        texts = "\n".join(label.text() for label in about.findChildren(QLabel))
+        self.assertIn("v0.2.0 · upstream v1.37.2", texts)
+        self.assertIn("Qt/KDE port: Serhii Malieiev", texts)
+        self.assertIn("License: GPL-3.0-only", texts)
+        self.assertIn(FORK_REPO_URL, texts)
 
     def test_preset_dialog_save_and_delete(self):
         with tempfile.TemporaryDirectory() as tmpdir:

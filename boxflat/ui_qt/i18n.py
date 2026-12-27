@@ -100,6 +100,12 @@ def load_translations(lang: str, data_path: str | None = None) -> dict[str, str]
     }
 
 
+def translation_available(configured: str | int | None, data_path: str | None = None) -> bool:
+    """Return whether the resolved language has a usable translation file."""
+    resolved = resolve_language(configured)
+    return resolved == "en" or bool(load_translations(resolved, data_path))
+
+
 def set_active_language(configured: str | int | None = "auto", data_path: str | None = None) -> str:
     """Activate translations for *configured* and return the resolved language code."""
     global _active_language, _translations

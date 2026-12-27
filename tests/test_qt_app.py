@@ -188,6 +188,8 @@ class TestQtAppIntegration(unittest.TestCase):
                 "usr/share/qboxflat/data/serial.yml",
                 "usr/share/qboxflat/data/descriptions.yml",
                 "usr/share/qboxflat/data/autostart-qboxflat.desktop",
+                "usr/share/qboxflat/data/i18n/ru.yml",
+                "usr/share/qboxflat/data/i18n/uk.yml",
                 "usr/share/qboxflat/data/presets/Default.yml",
                 "usr/share/qboxflat/icons-qt/scalable/apps/qboxflat.svg",
                 "usr/share/qboxflat/udev/99-boxflat.rules",
@@ -201,6 +203,11 @@ class TestQtAppIntegration(unittest.TestCase):
             ]
             for rel in expected_files:
                 self.assertTrue((base / rel).is_file(), f"Missing installed file: {rel}")
+            from boxflat.ui_qt.i18n import load_translations
+
+            self.assertEqual(
+                load_translations("ru", str(app_dir / "data"))["Home"], "Главная"
+            )
 
             wrapper = (base / "usr/bin/qboxflat").read_text(encoding="utf-8")
             self.assertIn("/usr/share/qboxflat/entrypoint.py", wrapper)
@@ -315,6 +322,14 @@ class TestQtAppIntegration(unittest.TestCase):
             self.assertTrue((base / "bin/qboxflat").is_file())
             self.assertTrue((base / "share/qboxflat/entrypoint.py").is_file())
             self.assertTrue((base / "share/qboxflat/data/presets/Default.yml").is_file())
+            self.assertTrue((base / "share/qboxflat/data/i18n/ru.yml").is_file())
+            self.assertTrue((base / "share/qboxflat/data/i18n/uk.yml").is_file())
+            from boxflat.ui_qt.i18n import load_translations
+
+            self.assertEqual(
+                load_translations("uk", str(base / "share/qboxflat/data"))["Home"],
+                "Головна",
+            )
             self.assertTrue((base / "share/applications/io.github.sexol123.qBoxflat.desktop").is_file())
             self.assertTrue((base / "share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg").is_file())
             self.assertTrue((base / "share/metainfo/io.github.sexol123.qBoxflat.metainfo.xml").is_file())

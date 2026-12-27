@@ -34,6 +34,11 @@ class OtherSettings(SettingsPanel):
         self._version = version
         self._settings = settings
         self._brake_row = None
+        self._language_row = None
+        self._language_restart_banner = None
+        self._language_restart_message = None
+        self._language_restart_button = None
+        self._language_later_button = None
         self._data_path = data_path
 
         super().__init__("Other", button_callback,
@@ -152,10 +157,31 @@ class OtherSettings(SettingsPanel):
             })
 
         if environ.get("BOXFLAT_UI") == "qt":
-            from boxflat.ui_qt.i18n import LANGUAGE_CODES, LANGUAGE_LABELS, normalize_language_code
+            from PyQt6.QtWidgets import (
+                QFrame,
+                QHBoxLayout,
+                QLabel,
+                QPushButton,
+                QSizePolicy,
+            )
+
+            from boxflat.ui_qt.i18n import (
+                LANGUAGE_CODES,
+                LANGUAGE_LABELS,
+                normalize_language_code,
+                tr,
+                translation_available,
+            )
             from boxflat.ui_qt.runtime import TRAY_ICON_LABELS, TRAY_ICON_MODES, normalize_tray_icon_mode
 
-            lang_row = BoxflatComboRow("Language", "Restart qBoxflat to apply language changes")
+            current_language = self._settings.read_setting("language")
+            language_subtitle = (
+                "Restart qBoxflat to apply language changes"
+                if translation_available(current_language, self._data_path)
+                else "! Translation unavailable; English fallback is active."
+            )
+            lang_row = BoxflatComboRow("Language", language_subtitle)
+            self._language_row = lang_row
             lang_row.add_entries(*LANGUAGE_LABELS)
             current_lang = normalize_language_code(self._settings.read_setting("language"))
             lang_row.set_value(LANGUAGE_CODES.index(current_lang))
@@ -166,6 +192,46 @@ class OtherSettings(SettingsPanel):
                     "default": "Automatic (system)",
                     "recommended": "Use Automatic to follow your system locale, or choose a specific language."
                 })
+
+            self._language_restart_banner = QFrame()
+            self._language_restart_banner.setObjectName("BoxflatLanguageRestartBanner")
+            self._language_restart_banner.setMinimumWidth(520)
+            self._language_restart_banner.setFixedHeight(52)
+            self._language_restart_banner.setSizePolicy(
+                QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed
+            )
+            self._language_restart_banner.setStyleSheet(
+                "QFrame#BoxflatLanguageRestartBanner { background: palette(base); "
+                "border-top: 1px solid palette(mid); "
+                "border-right: 1px solid palette(mid); "
+                "border-bottom: 1px solid palette(mid); "
+                "border-left: 4px solid palette(highlight); border-radius: 0px; }"
+            )
+            banner_layout = QHBoxLayout(self._language_restart_banner)
+            banner_layout.setContentsMargins(12, 6, 8, 6)
+            banner_layout.setSpacing(8)
+            banner_text = QLabel(
+                tr("Apply the selected language now?"),
+                self._language_restart_banner,
+            )
+            self._language_restart_message = banner_text
+            banner_layout.addWidget(banner_text, 1)
+            restart_button = QPushButton(tr("Apply now"), self._language_restart_banner)
+            restart_button.setObjectName("BoxflatLanguageRestart")
+            self._language_restart_button = restart_button
+            restart_button.clicked.connect(
+                lambda _checked=False: self._application.restart_for_language()
+            )
+            banner_layout.addWidget(restart_button)
+            later_button = QPushButton(tr("Later"), self._language_restart_banner)
+            later_button.setObjectName("BoxflatLanguageLater")
+            self._language_later_button = later_button
+            later_button.clicked.connect(
+                lambda _checked=False: self._language_restart_banner.hide()
+            )
+            banner_layout.addWidget(later_button)
+            self._language_restart_banner.hide()
+            self._current_group.add(self._language_restart_banner)
 
             tray_row = BoxflatComboRow("Tray icon", "Match system theme or pick a specific icon")
             tray_row.add_entries(*TRAY_ICON_LABELS)
@@ -233,12 +299,30 @@ class OtherSettings(SettingsPanel):
 
 
     def _on_language_changed(self, index: int) -> None:
-        from boxflat.ui_qt.i18n import normalize_language_code, set_active_language
+        from boxflat.ui_qt.i18n import (
+            normalize_language_code,
+            set_active_language,
+            tr,
+            translation_available,
+        )
 
         code = normalize_language_code(index)
         self._settings.write_setting(code, "language")
         set_active_language(code, self._data_path)
-        self.show_toast("Restart qBoxflat to apply language changes", 4)
+        subtitle = (
+            "Restart qBoxflat to apply language changes"
+            if translation_available(code, self._data_path)
+            else "! Translation unavailable; English fallback is active."
+        )
+        if self._language_row is not None:
+            self._language_row.set_subtitle(subtitle)
+        if self._language_restart_banner is not None:
+            self._language_restart_message.setText(
+                tr("Apply the selected language now?")
+            )
+            self._language_restart_button.setText(tr("Apply now"))
+            self._language_later_button.setText(tr("Later"))
+            self._language_restart_banner.show()
 
 
     def _on_tray_icon_changed(self, index: int) -> None:

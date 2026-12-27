@@ -909,3 +909,13 @@ Run a preview of the older wheel's RPM LED patterns.: Vorschau der Drehzahl-LED-
   älterer Lenkräder starten.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Verwenden,
   falls LEDs, Wippen oder Tasten am älteren Lenkrad spinnen.
+
+"Language changed": "Sprache geändert"
+"Restart qBoxflat now to apply the selected language?": "qBoxflat jetzt neu starten, um die gewählte Sprache anzuwenden?"
+"You can keep using qBoxflat and restart later.": "Sie können qBoxflat weiter verwenden und später neu starten."
+"Restart now": "Jetzt neu starten"
+"Later": "Später"
+"Restart failed": "Neustart fehlgeschlagen"
+"qBoxflat could not be restarted. Please start it again manually.": "qBoxflat konnte nicht neu gestartet werden. Bitte starten Sie es manuell erneut."
+"Apply the selected language now?": "Gewählte Sprache jetzt anwenden?"
+"Apply now": "Jetzt anwenden"

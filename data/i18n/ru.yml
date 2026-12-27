@@ -908,3 +908,13 @@ Run a preview of the older wheel's RPM LED patterns.: Запустить пре�
   оборотов старого руля.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Используйте
   при сбое LED, лепестков или кнопок на старом руле.
+
+"Language changed": "Язык изменён"
+"Restart qBoxflat now to apply the selected language?": "Перезапустить qBoxflat сейчас, чтобы применить выбранный язык?"
+"You can keep using qBoxflat and restart later.": "Можно продолжить работу и перезапустить qBoxflat позже."
+"Restart now": "Перезапустить сейчас"
+"Later": "Позже"
+"Restart failed": "Не удалось перезапустить"
+"qBoxflat could not be restarted. Please start it again manually.": "Не удалось перезапустить qBoxflat. Запустите его вручную."
+"Apply the selected language now?": "Применить выбранный язык сейчас?"
+"Apply now": "Применить сейчас"

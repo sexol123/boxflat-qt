@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest import mock
 
 import yaml
+from PyQt6.QtWidgets import QPushButton
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 os.environ["BOXFLAT_UI"] = "qt"
@@ -19,6 +20,7 @@ from boxflat.ui_qt.i18n import (
     load_translations,
     normalize_language_code,
     set_active_language,
+    translation_available,
     tr,
 )
 
@@ -62,6 +64,12 @@ class TestQtI18n(unittest.TestCase):
         with mock.patch.dict(os.environ, {"LC_ALL": "de_DE.UTF-8"}, clear=False):
             self.assertEqual(detect_system_language(), "de")
 
+    def test_translation_availability_detects_missing_or_empty_dictionary(self):
+        self.assertTrue(translation_available("ru", DATA_PATH))
+        self.assertTrue(translation_available("en", DATA_PATH))
+        with mock.patch("boxflat.ui_qt.i18n.load_translations", return_value={}):
+            self.assertFalse(translation_available("ru", DATA_PATH))
+
     def test_translated_app_switches_panels_and_persists_language_setting(self):
         with tempfile.TemporaryDirectory() as cfg:
             from boxflat.settings_handler import SettingsHandler
@@ -104,13 +112,82 @@ class TestQtI18n(unittest.TestCase):
                 ]
                 self.assertEqual(len(lang_rows), 1)
                 lang_row = lang_rows[0]
+                tray_rows = [
+                    r
+                    for g in other._groups
+                    for r in g._rows
+                    if hasattr(r, "get_title") and r.get_title() == tr("Tray icon")
+                ]
+                self.assertEqual(len(tray_rows), 1)
+                tray_row = tray_rows[0]
                 self.assertEqual(lang_row.get_value(), LANGUAGE_CODES.index("uk"))
 
                 lang_row._combo.setCurrentIndex(LANGUAGE_CODES.index("de"))
                 self.assertEqual(app._settings.read_setting("language"), "de")
                 self.assertEqual(get_active_language(), "de")
+                banner = app._panels["Other"]._language_restart_banner
+                self.assertIsNotNone(banner)
+                self.assertFalse(banner.isHidden())
+                self.assertEqual(
+                    app._panels["Other"]._language_restart_message.text(),
+                    tr("Apply the selected language now?"),
+                )
+                self.assertEqual(
+                    app._panels["Other"]._language_restart_button.text(), tr("Apply now")
+                )
+                self.assertIs(banner.parentWidget(), app._panels["Other"]._current_group._card)
+                app._qt_app.processEvents()
+                self.assertEqual(banner.width(), lang_row.width())
+                settings_group = next(
+                    group for group in app._panels["Other"]._groups if banner in group._rows
+                )
+                settings_rows = settings_group._rows
+                self.assertEqual(
+                    settings_rows.index(banner),
+                    settings_rows.index(lang_row) + 1,
+                )
+                self.assertIs(settings_rows[settings_rows.index(banner) + 1], tray_row)
+
+                # The inline banner stays available while switching panels.
+                app._panels["Pedals"].button.click()
+                self.assertIs(app._stack.currentWidget(), app._panels["Pedals"].content)
+                self.assertFalse(banner.isHidden())
+
+                later = next(
+                    button for button in banner.findChildren(QPushButton)
+                    if button.objectName() == "BoxflatLanguageLater"
+                )
+                later.click()
+                self.assertTrue(banner.isHidden())
+
+                with mock.patch.object(app, "restart_for_language") as restart_app:
+                    banner.show()
+                    restart = next(
+                        button for button in banner.findChildren(QPushButton)
+                        if button.objectName() == "BoxflatLanguageRestart"
+                    )
+                    restart.click()
+                    restart_app.assert_called_once_with()
             finally:
                 app._shutdown()
+
+            # The choice is persisted immediately. A later launch applies it
+            # without restoring or showing the old in-memory restart popup.
+            relaunched = MyApp(
+                DATA_PATH,
+                cfg,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=True,
+                enable_tray=False,
+            )
+            try:
+                self.assertEqual(get_active_language(), "de")
+                relaunched.on_activate()
+                self.assertTrue(relaunched._panels["Other"]._language_restart_banner.isHidden())
+            finally:
+                relaunched._shutdown()
 
 
 if __name__ == "__main__":

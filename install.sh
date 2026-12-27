@@ -155,6 +155,7 @@ find "$APP_DIR/boxflat/widgets" -maxdepth 1 -type f -name '*.py' ! -name '__init
 cp -r "$SCRIPT_DIR/icons-qt" "$APP_DIR/icons-qt"
 cp -r "$SCRIPT_DIR/udev" "$APP_DIR/udev"
 cp -r "$SCRIPT_DIR/data/presets" "$APP_DIR/data/presets"
+cp -r "$SCRIPT_DIR/data/i18n" "$APP_DIR/data/i18n"
 
 for data_file in \
     version \

@@ -10,6 +10,7 @@ import multiprocessing as mp
 import os
 import signal
 import subprocess
+import sys
 from threading import Event, Thread
 from typing import Any, Callable
 
@@ -17,7 +18,7 @@ from typing import Any, Callable
 # Qt widget shims are selected even when this module is imported directly.
 os.environ["BOXFLAT_UI"] = "qt"
 
-from PyQt6.QtCore import Qt, QTimer, QUrl
+from PyQt6.QtCore import Qt, QProcess, QTimer, QUrl
 from PyQt6.QtGui import QAction, QActionGroup, QCloseEvent, QDesktopServices
 from PyQt6.QtWidgets import (
     QApplication,
@@ -983,6 +984,12 @@ class MyApp:
                 QSystemTrayIcon.MessageIcon.Information,
                 6000,
             )
+
+    def restart_for_language(self) -> None:
+        """Shut down cleanly, then launch the same command with saved settings."""
+        self._shutdown()
+        QProcess.startDetached(sys.executable, list(sys.argv), os.getcwd())
+        self._qt_app.quit()
 
     def withdraw_notification(self, _tag: str) -> None:
         pass

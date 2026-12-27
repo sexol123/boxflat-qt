@@ -151,6 +151,21 @@ class OtherSettings(SettingsPanel):
                 "recommended": "Enable only when running on startup with background mode active."
             })
 
+        if environ.get("BOXFLAT_UI") == "qt":
+            from boxflat.ui_qt.runtime import TRAY_ICON_LABELS, TRAY_ICON_MODES, normalize_tray_icon_mode
+
+            tray_row = BoxflatComboRow("Tray icon", "Match system theme or pick a specific icon")
+            tray_row.add_entries(*TRAY_ICON_LABELS)
+            current_mode = normalize_tray_icon_mode(self._settings.read_setting("tray-icon-mode"))
+            tray_row.set_value(TRAY_ICON_MODES.index(current_mode))
+            tray_row.subscribe(self._on_tray_icon_changed)
+            self._add_row(tray_row,
+                description={
+                    "description": "Select the system tray icon style.",
+                    "default": "Automatic (follow theme)",
+                    "recommended": "Use Automatic to match light and dark panels, or pick a fixed icon."
+                })
+
 
     def get_brake_valibration_enabled(self) -> int:
         return self._settings.read_setting("brake-calibration-enabled") or 0
@@ -202,6 +217,16 @@ class OtherSettings(SettingsPanel):
         com = self._command.get_text()
         val = eval(self._value.get_text())
         self._cm.set_setting(val, com)
+
+
+    def _on_tray_icon_changed(self, index: int) -> None:
+        from boxflat.ui_qt.runtime import TRAY_ICON_MODES, normalize_tray_icon_mode
+
+        mode = normalize_tray_icon_mode(index)
+        if mode in TRAY_ICON_MODES:
+            self._settings.write_setting(mode, "tray-icon-mode")
+        if hasattr(self._application, "refresh_tray_icon"):
+            self._application.refresh_tray_icon()
 
 
     def _handle_autostart(self, enabled: int) -> None:

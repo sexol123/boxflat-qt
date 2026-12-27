@@ -25,6 +25,7 @@ jobs:
             flatpak \
             flatpak-builder \
             python3-pyqt6 \
+            python3-pyqt6.qtsvg \
             python3-serial \
             python3-yaml \
             python3-evdev \

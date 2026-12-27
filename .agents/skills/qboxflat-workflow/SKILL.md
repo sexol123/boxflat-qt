@@ -123,7 +123,7 @@ Whenever fork branding, repository URLs, or release versions change, audit every
 | `boxflat/panels/others.py` | `https://raw.githubusercontent.com/Lawstorant/boxflat/refs/tags/{data/version}/data/serial.yml` | Custom commands reference uses upstream core version |
 | `boxflat/app.py` | Upstream README udev anchor | GTK-dev-only code, kept source-only |
 | `boxflat/ui_qt/widgets.py` | `QtAboutDialog` links | Uses branding constants and passed extra links |
-| `io.github.sexol123.qBoxflat.metainfo.xml` | `https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/*.png`, fork homepage/vcs/bugtracker | Qt AppStream metadata |
+| `io.github.sexol123.qBoxflat.metainfo.xml` | `https://raw.githubusercontent.com/sexol123/qBoxflat/main/screens-qt/*.png`, fork homepage/vcs/bugtracker | Qt AppStream metadata |
 | `flatpak/*.yaml` | `https://files.pythonhosted.org/...` pinned sdists/wheel | Flatpak dependency sources |
 | `README.md`, `README-QT.md` | Fork/upstream GitHub, upstream Flathub, FFB driver, release docs | Keep all URLs HTTPS |
 

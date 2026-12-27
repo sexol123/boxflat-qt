@@ -78,6 +78,7 @@ from boxflat.ui_qt.runtime import (
     kde_icon,
     pango_to_qt_html,
     status_dot_icon,
+    tray_icon,
 )
 from boxflat.ui_qt.single_instance import SingleInstanceGuard, default_socket_path
 from boxflat.ui_qt.udev import (
@@ -537,8 +538,17 @@ class MyApp:
         self._prev_signal_handlers.clear()
 
     def _apply_kde_palette(self) -> None:
-        configure_icon_theme(self._qt_app.palette())
-        self._qt_app.setStyleSheet(build_kde_stylesheet(self._qt_app.palette()))
+        palette = self._qt_app.palette()
+        configure_icon_theme(palette)
+        self._qt_app.setStyleSheet(build_kde_stylesheet(palette))
+        self.refresh_tray_icon()
+
+    def refresh_tray_icon(self) -> None:
+        """Update the tray icon according to the saved 'tray-icon-mode' setting."""
+        if self._tray is None:
+            return
+        mode = self._settings.read_setting("tray-icon-mode")
+        self._tray.setIcon(tray_icon(self._data_path, self._qt_app.palette(), mode=mode))
 
     def _build_tray_menu(self) -> QMenu:
         menu = QMenu()
@@ -651,7 +661,11 @@ class MyApp:
     def _setup_tray(self) -> None:
         if not QSystemTrayIcon.isSystemTrayAvailable():
             return
-        tray = QSystemTrayIcon(app_icon(self._data_path), self._qt_app)
+        mode = self._settings.read_setting("tray-icon-mode")
+        tray = QSystemTrayIcon(
+            tray_icon(self._data_path, self._qt_app.palette(), mode=mode),
+            self._qt_app,
+        )
         self._tray = tray
         tray.setContextMenu(self._build_tray_menu())
         tray.activated.connect(self._on_tray_activated)

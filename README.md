@@ -35,7 +35,7 @@ qBoxflat requires Python 3.11+ and the Python packages below. On KDE Plasma, ins
 ### Debian / Ubuntu / PikaOS
 
 ```bash
-sudo apt install python3-pyqt6 python3-serial python3-yaml python3-evdev python3-psutil
+sudo apt install python3-pyqt6 python3-pyqt6.qtsvg python3-serial python3-yaml python3-evdev python3-psutil
 ```
 
 ### Arch Linux

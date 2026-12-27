@@ -123,7 +123,7 @@ class TestQtRuntime(unittest.TestCase):
         self.assertIn("outline: none;", dark_css)
 
     def test_icons_and_notification_shim(self):
-        from boxflat.ui_qt.runtime import status_dot_icon
+        from boxflat.ui_qt.runtime import status_dot_icon, tray_icon
 
         for state, expected_rgb in (
             ("connected", (0x2E, 0xCC, 0x71)),
@@ -142,6 +142,19 @@ class TestQtRuntime(unittest.TestCase):
         img = pix.toImage()
         sample = img.pixelColor(16, 16)
         self.assertGreater(sample.blue(), sample.red(), "Qt icon background should be blue-toned")
+
+        # Monochrome tray icons adapt to dark (light icon) and light (dark icon) palettes
+        dark_pal = QPalette()
+        dark_pal.setColor(QPalette.ColorRole.Window, QColor("#232629"))
+        light_pal = QPalette()
+        light_pal.setColor(QPalette.ColorRole.Window, QColor("#eff0f1"))
+        dark_tray_pix = tray_icon(str(ROOT / "data"), dark_pal).pixmap(64, 64)
+        light_tray_pix = tray_icon(str(ROOT / "data"), light_pal).pixmap(64, 64)
+        self.assertFalse(dark_tray_pix.isNull())
+        self.assertFalse(light_tray_pix.isNull())
+        # Explicit overrides ('light', 'dark', 'color', and integer combo indices)
+        for override in ("light", "dark", "color", 0, 1, 2, 3):
+            self.assertFalse(tray_icon(str(ROOT / "data"), dark_pal, mode=override).pixmap(64, 64).isNull())
         self.assertFalse(kde_icon("go-next-symbolic").isNull())
         self.assertFalse(panel_icon("Home").isNull())
 

@@ -215,7 +215,9 @@ Then:
    staged-install tests enforce this):
    - `boxflat/app.py`, `boxflat/widgets/*.py` (except `__init__.py`),
    - upstream GTK desktop entry/metainfo/icon, `boxflat.sh`, `screens/`,
-     `data/style.css`, `data/autostart.desktop`, `__pycache__`, `*.pyc`.
+     `screens-qt/`, `data/style.css`, `data/autostart.desktop`, `__pycache__`, `*.pyc`.
+   - `tools/build_source_archive.py` also excludes upstream GTK `screens/` from the
+     release source archive while keeping it in git for clean merges.
 4. If upstream introduced a new seam or fork-owned path, update
    `tools/upstream_policy.py` and its tests/docs together.
 
@@ -280,6 +282,8 @@ policy entry/tests if the seam or behavior changed.
 - `tools/check_project.py` — mandatory gate; includes upstream policy checks
   (`policy_errors` + tracked/staged changes since baseline must all be classified) and
   dynamic architecture purity discovery for new upstream backend/panel files.
+- `tools/build_source_archive.py` — deterministic source tarball; keeps the sources
+  required by the gate but omits upstream GTK `screens/` from the release archive.
 - `tests/test_upstream_policy.py`, `tests/test_upstream_sync.py` — policy validation,
   baseline errors, classification precedence, report formatting, and git merge/baseline
   behavior in temporary repositories.

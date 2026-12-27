@@ -186,7 +186,7 @@ Release assets are built on a `v*` tag push by `.github/workflows/release.yml`:
 
 The release workflow verifies that the tag matches `v{FORK_VERSION}`, validates AppStream metadata, runs `tools/check_project.py`, builds the Flatpak bundle, runs a headless Flatpak smoke test, generates checksums, and publishes the GitHub Release.
 
-Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums.
+Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 
 ## Upstream synchronization and fork extensions
 
@@ -209,7 +209,7 @@ appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
 
 Key rules:
 
-- The git tree keeps upstream GTK sources for merge cleanliness, but `install.sh` stages only the Qt-only payload (no `boxflat/app.py`, GTK widgets, GTK desktop/metainfo/icon, `data/style.css`, `data/autostart.desktop`, `__pycache__`, or `.pyc`); tests enforce the staged contents and GTK-free Qt startup.
+- The git tree keeps upstream GTK sources for merge cleanliness, but `install.sh` stages only the Qt-only payload (no `boxflat/app.py`, GTK widgets, GTK desktop/metainfo/icon, `screens/`, `screens-qt/`, `boxflat.sh`, `data/style.css`, `data/autostart.desktop`, `__pycache__`, or `.pyc`); tests enforce the staged contents and GTK-free Qt startup. The release source archive also drops upstream GTK `screens/`.
 - `tools/upstream_baseline.json` records the last synced upstream commit/version. Every path that differs from that baseline must be classified in `tools/upstream_policy.py` as `fork-owned`, `integration-seam`, `shared-patch`, or `fork-replaced`, with a reason and regression tests where required; unclassified changes fail `tools/check_project.py`.
 - Prefer fork-owned modules (`boxflat/ui_qt/` or a new pure module such as `boxflat/curve.py`) over edits to upstream files. Inside upstream panels, use minimal `BOXFLAT_UI == "qt"` seams that leave the upstream GTK path intact; put shared correctness fixes (e.g. `CurveGuard`) only in the three declared shared-patch modules and cover them with tests.
 - During merges, upstream-owned conflicts should be resolved with upstream's version (`git checkout --theirs -- <path>`) and Qt behavior added through `boxflat/ui_qt/` or a newly declared seam. Fork-replaced files keep ours and manually port applicable upstream changes.

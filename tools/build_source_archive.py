@@ -15,6 +15,10 @@ if str(ROOT) not in sys.path:
 
 from boxflat.ui_qt.branding import FORK_VERSION  # noqa: E402
 
+# Upstream GTK screenshots stay in git for clean upstream merges, but they are
+# not part of the Qt-only release source archive.
+SOURCE_ARCHIVE_EXCLUDES = ("screens",)
+
 
 def build_source_archive(
     output_dir: Path,
@@ -25,6 +29,7 @@ def build_source_archive(
     archive_name = f"boxflat-qt-{FORK_VERSION}.tar.gz"
     archive_path = output_dir / archive_name
     prefix = f"boxflat-qt-{FORK_VERSION}/"
+    exclude_pathspecs = [f":(exclude,top){path}" for path in SOURCE_ARCHIVE_EXCLUDES]
 
     subprocess.run(
         [
@@ -34,6 +39,9 @@ def build_source_archive(
             f"--prefix={prefix}",
             f"--output={archive_path}",
             ref,
+            "--",
+            ".",
+            *exclude_pathspecs,
         ],
         cwd=repo_root,
         check=True,

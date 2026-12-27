@@ -79,7 +79,7 @@ Track and verify all version locations together:
   - `--qt-only` accepted as compatibility no-op;
   - safe migration removes legacy `/usr/share/boxflat/icons-qt`; removes legacy tree only when `/usr/bin/boxflat` is absent and legacy `entrypoint.py` exists.
 - `boxflat/ui_qt/` — Qt6/KDE implementation: `branding.py`, `conflicts.py`, `connection.py`, `flatpak_portal.py`, `presets_io.py`, `runtime.py`, `single_instance.py`, `widgets.py`, `settings_panel.py`, `app.py`.
-- `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball `boxflat-qt-0.2.0.tar.gz` with prefix `boxflat-qt-0.2.0/` plus `.sha256`.
+- `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball `boxflat-qt-0.2.0.tar.gz` with prefix `boxflat-qt-0.2.0/` plus `.sha256`; excludes upstream GTK `screens/` (kept in git for merges).
 - `tools/check_project.py` — mandatory verification gate (includes upstream policy/baseline diff check).
 - `tools/upstream_baseline.json` / `tools/upstream_policy.py` / `tools/upstream_sync.py` — recorded upstream baseline, file-ownership policy + test requirements, and fetch/report/merge/record-baseline tool.
 - `tools/check_tooltips.py` — upstream AST tooltip verifier (baseline: 1 known missing tooltip in `boxflat/panels/wheel.py`).

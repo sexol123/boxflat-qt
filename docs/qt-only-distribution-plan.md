@@ -41,7 +41,7 @@ Status: implementation plan for branch `release/qt-only-distribution` (based on 
 
 ## 4. Source tarball, installer, and CI
 
-- Build a reproducible `boxflat-qt-0.2.0.tar.gz` containing `install.sh`, the Flatpak manifest, data, and license; publish SHA-256 checksums.
+- Build a reproducible `boxflat-qt-0.2.0.tar.gz` containing `install.sh`, the Flatpak manifest, data, and license (excluding upstream GTK `screens/`, which stay in git for clean merges); publish SHA-256 checksums.
 - Give `install.sh` a clean staging mode without root or host udev reloads.
 - GitHub Actions:
   - run `python3 tools/check_project.py`;

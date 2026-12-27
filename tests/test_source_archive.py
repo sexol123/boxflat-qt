@@ -23,6 +23,10 @@ class TestSourceArchive(unittest.TestCase):
         (flatpak_dir / "io.github.sexol123.boxflat-qt.yml").write_text(
             "id: io.github.sexol123.boxflat-qt\n", encoding="utf-8"
         )
+        (root / "screens" / "flathub").mkdir(parents=True)
+        (root / "screens" / "flathub" / "base.png").write_bytes(b"gtk screenshot")
+        (root / "screens-qt").mkdir()
+        (root / "screens-qt" / "1.png").write_bytes(b"qt screenshot")
         subprocess.run(["git", "init", "-q"], cwd=root, check=True)
         subprocess.run(["git", "add", "."], cwd=root, check=True)
         subprocess.run(
@@ -76,6 +80,11 @@ class TestSourceArchive(unittest.TestCase):
             self.assertIn(f"{prefix}flatpak/io.github.sexol123.boxflat-qt.yml", names)
             self.assertNotIn(f"{prefix}untracked-secret.txt", names)
             self.assertFalse(any(".git/" in name for name in names))
+            self.assertFalse(
+                any(name == f"{prefix}screens" or name.startswith(f"{prefix}screens/") for name in names),
+                names,
+            )
+            self.assertIn(f"{prefix}screens-qt/1.png", names)
 
 
 if __name__ == "__main__":

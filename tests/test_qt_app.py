@@ -206,6 +206,11 @@ class TestQtAppIntegration(unittest.TestCase):
                 "usr/share/boxflat-qt/boxflat/app.py",
                 "usr/share/boxflat-qt/boxflat/widgets/row.py",
                 "usr/share/boxflat-qt/boxflat/widgets/switch_row.py",
+                "usr/share/boxflat-qt/boxflat.sh",
+                "usr/share/boxflat-qt/icons",
+                "usr/share/boxflat-qt/screens",
+                "usr/share/boxflat-qt/screens-qt",
+                "usr/share/boxflat-qt/moza-protocol.md",
                 "usr/share/boxflat-qt/data/style.css",
                 "usr/share/boxflat-qt/data/autostart.desktop",
                 "usr/share/applications/io.github.lawstorant.boxflat.desktop",
@@ -308,6 +313,15 @@ class TestQtAppIntegration(unittest.TestCase):
             self.assertFalse((base / "usr").exists())
             self.assertFalse((base / "lib/udev").exists())
             self.assertFalse((base / "share/boxflat-qt/boxflat/app.py").exists())
+            for forbidden in (
+                "boxflat.sh",
+                "icons",
+                "screens",
+                "screens-qt",
+                "data/style.css",
+                "data/autostart.desktop",
+            ):
+                self.assertFalse((base / "share/boxflat-qt" / forbidden).exists(), forbidden)
             self.assertEqual(list((base / "share/boxflat-qt").rglob("__pycache__")), [])
 
             remove_proc = subprocess.run(

@@ -68,7 +68,7 @@ jobs:
             flatpak-builder --user --force-clean --repo=../flatpak-repo \
               ../flatpak-build-dir io.github.sexol123.qBoxflat.yml
           )
-          flatpak build-bundle flatpak-repo dist/qboxflat-flatpak.flatpak io.github.sexol123.qBoxflat
+          flatpak build-bundle --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo flatpak-repo dist/qboxflat-flatpak.flatpak io.github.sexol123.qBoxflat
 
       - name: Smoke-test Flatpak build headlessly
         run: |

@@ -152,7 +152,20 @@ class OtherSettings(SettingsPanel):
             })
 
         if environ.get("BOXFLAT_UI") == "qt":
+            from boxflat.ui_qt.i18n import LANGUAGE_CODES, LANGUAGE_LABELS, normalize_language_code
             from boxflat.ui_qt.runtime import TRAY_ICON_LABELS, TRAY_ICON_MODES, normalize_tray_icon_mode
+
+            lang_row = BoxflatComboRow("Language", "Restart qBoxflat to apply language changes")
+            lang_row.add_entries(*LANGUAGE_LABELS)
+            current_lang = normalize_language_code(self._settings.read_setting("language"))
+            lang_row.set_value(LANGUAGE_CODES.index(current_lang))
+            lang_row.subscribe(self._on_language_changed)
+            self._add_row(lang_row,
+                description={
+                    "description": "Select the interface language.",
+                    "default": "Automatic (system)",
+                    "recommended": "Use Automatic to follow your system locale, or choose a specific language."
+                })
 
             tray_row = BoxflatComboRow("Tray icon", "Match system theme or pick a specific icon")
             tray_row.add_entries(*TRAY_ICON_LABELS)
@@ -217,6 +230,15 @@ class OtherSettings(SettingsPanel):
         com = self._command.get_text()
         val = eval(self._value.get_text())
         self._cm.set_setting(val, com)
+
+
+    def _on_language_changed(self, index: int) -> None:
+        from boxflat.ui_qt.i18n import normalize_language_code, set_active_language
+
+        code = normalize_language_code(index)
+        self._settings.write_setting(code, "language")
+        set_active_language(code, self._data_path)
+        self.show_toast("Restart qBoxflat to apply language changes", 4)
 
 
     def _on_tray_icon_changed(self, index: int) -> None:

@@ -138,6 +138,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_presets_io.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
+        "data/i18n/",
+        CATEGORY_FORK_OWNED,
+        "Qt6/KDE localization dictionaries (de, fr, es, it, ru, uk).",
+        ("tests/test_qt_i18n.py",),
+    ),
+    PolicyEntry(
         "boxflat/ui_qt/",
         CATEGORY_FORK_OWNED,
         "Qt6/KDE implementation layer; never imports GTK/PyGObject/cairo/trayer.",
@@ -246,7 +252,7 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
     PolicyEntry(
         "boxflat/panels/others.py",
         CATEGORY_INTEGRATION_SEAM,
-        "Qt native/Flatpak autostart handling, Qt tray icon mode selector, and guarded GTK/Xdp imports; upstream autostart logic stays in GTK branch.",
+        "Qt native/Flatpak autostart handling, Qt tray icon and language selectors, and guarded GTK/Xdp imports; upstream autostart logic stays in GTK branch.",
         ("tests/test_qt_app.py",),
     ),
     PolicyEntry(

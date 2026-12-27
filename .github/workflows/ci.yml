@@ -76,7 +76,7 @@ jobs:
             cd flatpak
             flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
               env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/qboxflat \
-              python3 -c "import PyQt6, yaml, serial, evdev, psutil; import boxflat.ui_qt.branding as b; assert b.FORK_VERSION == '0.2.0'; print(b.format_version_label('v1.37.2'))"
+              python3 -c "import PyQt6, yaml, serial, evdev, psutil; import boxflat.ui_qt.branding as b; assert b.format_version_label('') == f'v{b.FORK_VERSION}'; print(b.format_version_label('v1.37.2'))"
             flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
               /app/bin/qboxflat --help >/dev/null
           )

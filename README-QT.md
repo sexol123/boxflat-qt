@@ -1,6 +1,6 @@
 # qBoxflat Development and Packaging Guide
 
-This document describes the architecture, development workflow, packaging, release process, and upstream synchronization rules for the standalone **qBoxflat** fork (`io.github.sexol123.qBoxflat`). Release **0.2.0** is the first Qt-only distribution release.
+This document describes the architecture, development workflow, packaging, release process, and upstream synchronization rules for the standalone **qBoxflat** fork (`io.github.sexol123.qBoxflat`). The first Qt-only distribution release was `0.2.0`.
 
 ## Project layout
 
@@ -109,7 +109,7 @@ For a one-line native setup on apt, dnf, or pacman based systems, run as your re
 curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash
 ```
 
-It installs the system dependencies, downloads the latest release, installs qBoxflat, and starts it. The script requests sudo when needed.
+It installs the system dependencies, downloads the latest source from `main`, installs qBoxflat, and starts it. The script requests sudo when needed.
 
 Default install (Qt-only):
 
@@ -181,26 +181,29 @@ Planned manual verification on a KDE Plasma 6 desktop:
 
 ## Versioning and release process
 
-- Fork release version: `0.2.0` in `boxflat/ui_qt/branding.py` (`FORK_VERSION`).
-- Upstream core version: `v1.37.2` in `data/version` (used by the shared panels and upstream metadata).
-- Qt AppStream top `<release version="0.2.0">` in `io.github.sexol123.qBoxflat.metainfo.xml` must match `FORK_VERSION`; `tools/check_project.py` enforces this.
-- UI version labels show both, e.g. `v0.2.0 · upstream v1.37.2`.
+- `boxflat/ui_qt/branding.py` (`FORK_VERSION`) is the canonical fork release version.
+- Upstream core version: stored in `data/version` (used by the shared panels and upstream metadata), separate from the fork release version.
+- The first Qt AppStream `<release>` entry must match `FORK_VERSION`; `tools/check_project.py` enforces this.
+- UI version labels show both the fork and upstream versions.
 
-When bumping the fork version, update at least:
+Prepare a release version and AppStream entry together with:
 
-1. `boxflat/ui_qt/branding.py` (`FORK_VERSION`);
-2. `io.github.sexol123.qBoxflat.metainfo.xml` (new `<release version=...>` entry);
-3. release notes/README version examples;
-4. `tools/check_project.py` version checks (automatic);
-5. Flatpak smoke-test assertions in CI/release workflows if they assert a literal version.
+```bash
+git fetch --tags
+python3 tools/bump_release.py 0.3.0 \
+  --note "Describe the release change" \
+  --note "Add another release note if needed"
+```
 
-Release assets are built on a `v*` tag push by `.github/workflows/release.yml`:
+This updates `FORK_VERSION` and prepends a dated AppStream release entry. It refuses to reuse a tag present locally, so fetch tags first. README instructions and build artifact names are version-neutral or derived from the canonical version. Keep release notes specific; do not edit the existing historical AppStream entries.
 
-- `qboxflat-0.2.0.tar.gz` and `.sha256` from `tools/build_source_archive.py`;
-- `qboxflat-0.2.0.flatpak`;
+After the version bump is merged to `main`, push a matching `v<VERSION>` tag. `.github/workflows/release.yml` verifies the tag against `FORK_VERSION`, then builds and publishes:
+
+- a versioned source archive and `.sha256` from `tools/build_source_archive.py`;
+- a versioned Flatpak bundle;
 - `SHA256SUMS` covering archive and Flatpak.
 
-The release workflow verifies that the tag matches `v{FORK_VERSION}`, validates AppStream metadata, runs `tools/check_project.py`, builds the Flatpak bundle, runs a headless Flatpak smoke test, generates checksums, and publishes the GitHub Release.
+The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Flatpak bundle, runs a headless Flatpak smoke test, generates checksums, and publishes the GitHub Release. Never move or reuse a release tag; prepare a new version instead.
 
 Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 

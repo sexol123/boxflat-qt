@@ -3,7 +3,7 @@
 1. **Follow the project workflow:** Before modifying architecture, versions, URLs, scripts, packaging, or releasing, consult `.agents/skills/qboxflat-workflow/SKILL.md`.
 2. **Qt-only distribution:**
    - qBoxflat is the standalone Qt6/KDE Plasma frontend. Qt is the default and only shipped UI; GTK source files remain in the repository only for clean upstream merges and are never installed by `install.sh`.
-   - Fork release version is `0.2.0` (`boxflat/ui_qt/branding.py`); upstream core version remains `data/version` (`v1.37.2`).
+   - Fork release version has one canonical source: `FORK_VERSION` in `boxflat/ui_qt/branding.py`. The upstream core version remains separate in `data/version`.
    - Native installation lives under `/usr/share/qboxflat` (Flatpak: `/app/share/qboxflat`). Native config path stays `~/.config/boxflat` to preserve presets.
    - Qt startup must never import `gi`, PyGObject, `cairo`, `trayer`, or GTK.
 3. **Simplest, fastest, most reliable path:**

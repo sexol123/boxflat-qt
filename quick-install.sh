@@ -5,7 +5,7 @@
 set -euo pipefail
 
 REPOSITORY="sexol123/qBoxflat"
-LATEST_RELEASE_URL="https://github.com/${REPOSITORY}/releases/latest"
+SOURCE_ARCHIVE_URL="https://github.com/${REPOSITORY}/archive/refs/heads/main.tar.gz"
 
 usage() {
     cat <<'HELP'
@@ -67,23 +67,15 @@ else
     exit 1
 fi
 
-latest_url="$(curl -fsSL -o /dev/null -w '%{url_effective}' "$LATEST_RELEASE_URL")"
-tag="${latest_url##*/}"
-if [[ -z "$tag" || "$tag" == "latest" ]]; then
-    echo "Error: could not determine the latest qBoxflat release tag." >&2
-    exit 1
-fi
-
-archive_url="https://github.com/${REPOSITORY}/archive/refs/tags/${tag}.tar.gz"
 temp_dir="$(mktemp -d)"
 cleanup() {
     rm -rf "$temp_dir"
 }
 trap cleanup EXIT
 
-archive="$temp_dir/qboxflat-${tag}.tar.gz"
-echo "Downloading qBoxflat ${tag}..."
-curl -fL "$archive_url" -o "$archive"
+archive="$temp_dir/qboxflat-main.tar.gz"
+echo "Downloading the latest qBoxflat main branch..."
+curl -fL "$SOURCE_ARCHIVE_URL" -o "$archive"
 tar -xzf "$archive" -C "$temp_dir"
 install_script="$(find "$temp_dir" -mindepth 2 -maxdepth 3 -type f -name install.sh -print -quit)"
 if [[ -z "$install_script" ]]; then
@@ -91,6 +83,6 @@ if [[ -z "$install_script" ]]; then
     exit 1
 fi
 
-bash "$install_script"
+run_root bash "$install_script"
 echo "Starting qBoxflat..."
 qboxflat

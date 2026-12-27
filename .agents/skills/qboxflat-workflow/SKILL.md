@@ -15,7 +15,7 @@ description: >-
 - **Upstream repository:** `https://github.com/Lawstorant/boxflat.git` (remote: `upstream`)
 - **Upstream baseline:** `v1.37.2` (branch `main`)
 - **Fork name & repository (`origin`):** `qBoxflat` (`https://github.com/sexol123/qBoxflat`, centralized in `boxflat/ui_qt/branding.py`)
-- **Fork release version:** `0.2.0` (first standalone Qt-only distribution release; tag `v0.2.0` only with explicit approval)
+- **Fork release version:** canonical `FORK_VERSION` in `boxflat/ui_qt/branding.py`; tags must be `v{FORK_VERSION}` and require explicit approval
 - **AppStream / desktop / Flatpak ID:** `io.github.sexol123.qBoxflat`
 - **Upstream GTK ID:** `io.github.lawstorant.boxflat` (kept only for conflict detection and source compatibility)
 - **License:** `GPL-3.0-only` (upstream copyright: Tomasz Pakuła; keep license and original copyright headers intact on modified files).
@@ -50,10 +50,10 @@ Track and verify all version locations together:
 |---|------|---------|------------------|
 | 1 | `data/version` | Upstream core version read by UI/panels | `v1.37.2` |
 | 2 | `io.github.lawstorant.boxflat.metainfo.xml` | Upstream AppStream metadata (kept source-only) | `v1.37.2` |
-| 3 | `boxflat/ui_qt/branding.py` | `FORK_VERSION` (and alias `QT_PORT_VERSION`) | `0.2.0` |
-| 4 | `io.github.sexol123.qBoxflat.metainfo.xml` | Qt AppStream top `<release version="...">` | `0.2.0` |
+| 3 | `boxflat/ui_qt/branding.py` | Canonical `FORK_VERSION` (and alias `QT_PORT_VERSION`) | Current fork release |
+| 4 | `io.github.sexol123.qBoxflat.metainfo.xml` | Qt AppStream top release must equal `FORK_VERSION` | Enforced by `tools/check_project.py` |
 | 5 | `flatpak/io.github.sexol123.qBoxflat.yml` | KDE runtime and PyQt BaseApp versions | `6.11` |
-| 6 | `.github/workflows/ci.yml` + `release.yml` | Flatpak runtime/BaseApp install and smoke assertions | `6.11`, version `0.2.0` |
+| 6 | `.github/workflows/ci.yml` + `release.yml` | Flatpak runtime/BaseApp install and dynamic version smoke checks | `6.11` |
 | 7 | `requirements-qt.txt` | Qt/KDE + core Python dependencies | `PyQt6>=6.6.0`, `pyserial>=3.5`, etc. |
 | 8 | `tools/upstream_baseline.json` | Last synced upstream commit/version/date (must match `data/version`) | commit `b9cc6a0`, upstream `v1.37.2` |
 
@@ -82,7 +82,8 @@ Track and verify all version locations together:
   - `single_instance.py`: `default_socket_path()` uses `$XDG_RUNTIME_DIR/app/$FLATPAK_ID` when `FLATPAK_ID` is set.
   - `udev.py`: Flatpak read/write access checks for `/dev/uinput` and connected Moza `/dev/ttyACM*`, with a copyable host udev command overlay and **Copy** button (no `pkexec`).
   - `conflicts.py`: detects classic GTK processes, autostart entries, and the `io.github.lawstorant.boxflat` session D-Bus name; inside Flatpak it warns only and disables host autostart cleanup.
-- `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball `qboxflat-0.2.0.tar.gz` with prefix `qboxflat-0.2.0/` plus `.sha256`; excludes upstream GTK `screens/` (kept in git for merges).
+- `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball named from `FORK_VERSION` with a matching prefix and `.sha256`; excludes upstream GTK `screens/` (kept in git for merges).
+- `tools/bump_release.py` — prepares a monotonically increasing fork version and matching top AppStream release entry from one command; refuses to reuse an existing release tag.
 - `tools/check_project.py` — mandatory verification gate (includes upstream policy/baseline diff check).
 - `tools/upstream_baseline.json` / `tools/upstream_policy.py` / `tools/upstream_sync.py` — recorded upstream baseline, file-ownership policy + test requirements, and fetch/report/merge/record-baseline tool.
 - `tools/check_tooltips.py` — upstream AST tooltip verifier (baseline: 1 known missing tooltip in `boxflat/panels/wheel.py`).
@@ -90,14 +91,14 @@ Track and verify all version locations together:
 ### Packaging, metadata, workflows & docs
 
 - `io.github.sexol123.qBoxflat.desktop` — Qt desktop entry (`Name=qBoxflat`, `Exec=qboxflat`, icon name `io.github.sexol123.qBoxflat`, `StartupWMClass=io.github.sexol123.qBoxflat`).
-- `io.github.sexol123.qBoxflat.metainfo.xml` — Qt AppStream metadata (ID, developer, GPL-3.0-only, `screens-qt/` screenshots, release `0.2.0`); validated with `appstreamcli validate --no-net`.
+- `io.github.sexol123.qBoxflat.metainfo.xml` — Qt AppStream metadata (ID, developer, GPL-3.0-only, `screens-qt/` screenshots, top release matching `FORK_VERSION`); validated with `appstreamcli validate --no-net`.
 - `flatpak/io.github.sexol123.qBoxflat.yml` — Flatpak manifest: `org.kde.Platform`/`org.kde.Sdk` 6.11, `com.riverbankcomputing.PyQt.BaseApp` 6.11, command `qboxflat`, build via `install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev`, finish-args for Wayland/X11, `--device=all`, `--persist=.config`, `org.freedesktop.Flatpak`, `io.github.lawstorant.boxflat`, `org.kde.StatusNotifierWatcher`, `org.freedesktop.Notifications`.
 - `flatpak/python3-requirements.yaml` — pinned Flatpak Python deps: `evdev==1.7.1`, `pyserial==3.5`, `PyYAML==6.0.2`, `psutil==6.1.0` (PyQt6 comes from BaseApp, not PyPI).
 - `.github/workflows/ci.yml` — AppStream validation, `tools/check_project.py`, source archive, Flatpak build, headless Flatpak smoke test.
 - `.github/workflows/release.yml` — on `v*` tag: tag/fork version check, AppStream validation, gate, source archive, Flatpak bundle, smoke test, `SHA256SUMS`, GitHub Release publish. Do not push tags or publish without explicit approval.
 - `README.md` — main standalone qBoxflat user documentation (features, screenshots, native/Flatpak install, Flatpak udev rule, migration, troubleshooting, credits/license).
 - `README-QT.md` — detailed development, testing, installer, Flatpak build, release, and upstream-sync guide.
-- `docs/qt-only-distribution-plan.md` — agreed 0.2.0 distribution plan.
+- `docs/qt-only-distribution-plan.md` — historical plan for the first 0.2.0 distribution.
 - `docs/upstream-sync.md` — normative upstream sync workflow, Qt-only pruning boundary, fork-extension rules, and conflict cheat sheet.
 
 ### Shared data & assets

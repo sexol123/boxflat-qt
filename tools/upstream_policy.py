@@ -83,7 +83,7 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
     PolicyEntry(
         "quick-install.sh",
         CATEGORY_FORK_OWNED,
-        "One-line native installer for supported distributions; downloads the latest release, installs dependencies, and launches qBoxflat.",
+        "One-line native installer for supported distributions; downloads the latest main source, installs dependencies, and launches qBoxflat.",
         ("tests/test_project_consistency.py",),
     ),
     PolicyEntry(
@@ -191,6 +191,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         CATEGORY_FORK_OWNED,
         "Fork reproducible source archive builder.",
         ("tests/test_source_archive.py",),
+    ),
+    PolicyEntry(
+        "tools/bump_release.py",
+        CATEGORY_FORK_OWNED,
+        "Updates the canonical fork version and matching top AppStream release entry together, while refusing reused tags.",
+        ("tests/test_release_version.py",),
     ),
     PolicyEntry(
         "tools/check_project.py",

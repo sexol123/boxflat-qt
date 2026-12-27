@@ -53,23 +53,23 @@ class TestProjectConsistency(unittest.TestCase):
         entry = parser["Desktop Entry"]
         self.assertEqual(entry.get("Type"), "Application")
         self.assertEqual(entry.get("Name"), APP_NAME)
-        self.assertEqual(entry.get("Exec"), "boxflat-qt")
+        self.assertEqual(entry.get("Exec"), "qboxflat")
         self.assertEqual(entry.get("Icon"), QT_APP_ID)
         self.assertEqual(entry.get("StartupWMClass"), QT_APP_ID)
         self.assertIn("Qt", entry.get("Categories", ""))
         self.assertIn("KDE", entry.get("Categories", ""))
 
-        qt_autostart = ROOT / "data" / "autostart-qt.desktop"
+        qt_autostart = ROOT / "data" / "autostart-qboxflat.desktop"
         auto_parser = configparser.ConfigParser(interpolation=None)
         auto_parser.read(qt_autostart, encoding="utf-8")
         self.assertEqual(auto_parser["Desktop Entry"].get("Name"), APP_NAME)
         self.assertEqual(auto_parser["Desktop Entry"].get("Icon"), QT_APP_ID)
-        self.assertEqual(auto_parser["Desktop Entry"].get("Exec"), "boxflat-qt --autostart")
+        self.assertEqual(auto_parser["Desktop Entry"].get("Exec"), "qboxflat --autostart")
 
     def test_boxflat_qt_wrapper_is_executable_and_passes_ui_qt(self):
-        script = ROOT / "boxflat-qt.sh"
+        script = ROOT / "qboxflat.sh"
         self.assertTrue(script.is_file())
-        self.assertTrue(script.stat().st_mode & 0o111, "boxflat-qt.sh must be executable")
+        self.assertTrue(script.stat().st_mode & 0o111, "qboxflat.sh must be executable")
         content = script.read_text(encoding="utf-8")
         self.assertIn("--ui qt", content)
 
@@ -105,7 +105,7 @@ class TestProjectConsistency(unittest.TestCase):
             QT_APP_ID,
         )
 
-        root = ET.parse(ROOT / "io.github.sexol123.boxflat-qt.metainfo.xml").getroot()
+        root = ET.parse(ROOT / "io.github.sexol123.qBoxflat.metainfo.xml").getroot()
         self.assertEqual(root.attrib.get("type"), "desktop-application")
         self.assertEqual(root.findtext("id"), QT_APP_ID)
         self.assertEqual(root.findtext("name"), APP_NAME)
@@ -126,10 +126,10 @@ class TestProjectConsistency(unittest.TestCase):
         from boxflat.ui_qt.branding import QT_APP_ID
 
         manifest = yaml.safe_load(
-            (ROOT / "flatpak" / "io.github.sexol123.boxflat-qt.yml").read_text(encoding="utf-8")
+            (ROOT / "flatpak" / "io.github.sexol123.qBoxflat.yml").read_text(encoding="utf-8")
         )
         self.assertEqual(manifest.get("id"), QT_APP_ID)
-        self.assertEqual(manifest.get("command"), "boxflat-qt")
+        self.assertEqual(manifest.get("command"), "qboxflat")
         self.assertEqual(manifest.get("runtime"), "org.kde.Platform")
         self.assertEqual(manifest.get("sdk"), "org.kde.Sdk")
         self.assertEqual(manifest.get("base"), "com.riverbankcomputing.PyQt.BaseApp")
@@ -150,7 +150,7 @@ class TestProjectConsistency(unittest.TestCase):
 
         modules = manifest.get("modules") or []
         self.assertIn("python3-requirements.yaml", modules)
-        app_module = next(m for m in modules if isinstance(m, dict) and m.get("name") == "boxflat-qt")
+        app_module = next(m for m in modules if isinstance(m, dict) and m.get("name") == "qboxflat")
         commands = app_module.get("build-commands") or []
         self.assertTrue(
             any(
@@ -185,25 +185,25 @@ class TestProjectConsistency(unittest.TestCase):
         ci = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
         release = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
         for workflow in (ci, release):
-            self.assertIn("appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml", workflow)
+            self.assertIn("appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml", workflow)
             self.assertIn("python3 tools/check_project.py", workflow)
             self.assertIn("flatpak-builder", workflow)
             self.assertIn("org.kde.Sdk//6.11", workflow)
             self.assertIn("org.kde.Platform//6.11", workflow)
             self.assertIn("com.riverbankcomputing.PyQt.BaseApp//6.11", workflow)
-        self.assertIn("boxflat-qt-flatpak.flatpak", ci)
+        self.assertIn("qboxflat-flatpak.flatpak", ci)
         self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("tools/build_source_archive.py", release)
         self.assertIn("softprops/action-gh-release@v2", release)
         self.assertIn("SHA256SUMS", release)
-        self.assertIn("boxflat-qt-${GITHUB_REF_NAME#v}.flatpak", release)
+        self.assertIn("qboxflat-${GITHUB_REF_NAME#v}.flatpak", release)
 
     def test_qt_wrapper_handles_native_and_flatpak_paths(self):
-        wrapper = (ROOT / "boxflat-qt.sh").read_text(encoding="utf-8")
+        wrapper = (ROOT / "qboxflat.sh").read_text(encoding="utf-8")
         for token in (
-            "io.github.sexol123.boxflat-qt",
-            "/usr/share/boxflat-qt/entrypoint.py",
-            "/app/share/boxflat-qt/entrypoint.py",
+            "io.github.sexol123.qBoxflat",
+            "/usr/share/qboxflat/entrypoint.py",
+            "/app/share/qboxflat/entrypoint.py",
             "--flatpak",
             "--ui qt",
         ):
@@ -224,7 +224,7 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("Flatpak udev rule", main_readme)
         self.assertIn("~/.config/boxflat", main_readme)
         self.assertIn("install.sh", main_readme)
-        # The user-facing README is Boxflat-Qt-only; upstream details live in README-QT.md.
+        # The user-facing README is qBoxflat-only; upstream details live in README-QT.md.
         self.assertNotIn("gtk", main_readme.lower())
 
     def test_check_project_security_audit_passes(self):
@@ -245,7 +245,7 @@ class TestProjectConsistency(unittest.TestCase):
             "shared-patch",
             "fork-replaced",
             "git checkout --theirs",
-            "appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml",
+            "appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml",
         ):
             self.assertIn(token, docs)
 
@@ -267,7 +267,7 @@ class TestProjectConsistency(unittest.TestCase):
         ):
             self.assertIn(token, agents)
 
-        skill = (ROOT / ".agents/skills/boxflat-qt-workflow/SKILL.md").read_text(encoding="utf-8")
+        skill = (ROOT / ".agents/skills/qboxflat-workflow/SKILL.md").read_text(encoding="utf-8")
         for token in (
             "docs/upstream-sync.md",
             "tools/upstream_sync.py",

@@ -1,6 +1,6 @@
-# Boxflat-Qt Development and Packaging Guide
+# qBoxflat Development and Packaging Guide
 
-This document describes the architecture, development workflow, packaging, release process, and upstream synchronization rules for the standalone **Boxflat-Qt** fork (`io.github.sexol123.boxflat-qt`). Release **0.2.0** is the first Qt-only distribution release.
+This document describes the architecture, development workflow, packaging, release process, and upstream synchronization rules for the standalone **qBoxflat** fork (`io.github.sexol123.qBoxflat`). Release **0.2.0** is the first Qt-only distribution release.
 
 ## Project layout
 
@@ -11,25 +11,26 @@ This document describes the architecture, development workflow, packaging, relea
   - `runtime.py` — main-thread dispatch, KDE/Breeze palette stylesheet and icon theme helpers, Pango-to-Qt HTML conversion.
   - `widgets.py` — Qt implementations of the upstream `Boxflat*Row`/dialog widgets plus minimal `Adw`/`Gtk` shims used by shared panels.
   - `settings_panel.py` — shared panel base for the Qt frontend.
-  - `conflicts.py` — process/autostart conflict detection and cleanup for classic GTK Boxflat.
+  - `conflicts.py` — GTK Boxflat process, `io.github.lawstorant.boxflat` D-Bus name, and autostart conflict detection/cleanup (cleanup disabled in Flatpak).
   - `connection.py` — Qt connection manager wrapper with USB-latched disconnect debouncing.
-  - `single_instance.py` — atomic `flock` + Unix socket single-instance guard.
+  - `single_instance.py` — atomic `flock` + Unix socket single-instance guard (Flatpak uses `$XDG_RUNTIME_DIR/app/$FLATPAK_ID`).
+  - `udev.py` — Flatpak read/write access checks for `/dev/uinput` and connected `/dev/ttyACM*` devices, plus the copyable host udev setup command (no `pkexec`).
   - `presets_io.py` — bundled preset seeding and validated YAML import.
   - `flatpak_portal.py` — XDG Background portal autostart helper for Flatpak via `gdbus`.
-- `boxflat/` — upstream shared Moza backend and 14 panels. GTK-only `boxflat/app.py` and `boxflat/widgets/*.py` remain in the repository for upstream compatibility but are excluded from installed Qt-only copies.
-- `boxflat-qt.sh` — installed launcher (`/usr/bin/boxflat-qt`), switches to `/app/share/boxflat-qt/entrypoint.py --flatpak` inside Flatpak and always passes `--ui qt`.
+- `boxflat/` — upstream shared Moza backend and 14 panels. GTK-only `boxflat/app.py` and `boxflat/widgets/*.py` remain in the repository for upstream compatibility but are excluded from installed Qt-only copies. Fork-owned modifications to shared backend modules (e.g. `boxflat/process_handler.py` Flatpak error handling) must stay declared in `tools/upstream_policy.py`.
+- `qboxflat.sh` — installed launcher (`/usr/bin/qboxflat`), switches to `/app/share/qboxflat/entrypoint.py --flatpak` inside Flatpak and always passes `--ui qt`.
 - `boxflat.sh` — upstream GTK launcher, kept for source compatibility only and never installed by this fork.
 - `install.sh` — native Qt-only installer/uninstaller and Flatpak staging builder:
-  - default native install into `/usr/share/boxflat-qt`;
+  - default native install into `/usr/share/qboxflat`;
   - `add-prefix <DIR>` for staged installs without root;
   - `flatpak` layout mode (`<prefix>/bin`, `<prefix>/share`) used by the Flatpak manifest;
   - `no-udev` skips host udev rule installation/reload;
-  - `remove` uninstalls only Boxflat-Qt paths and cleans legacy Qt-only layout when safe;
+  - `remove` uninstalls only qBoxflat paths and cleans legacy Qt-only layout when safe;
   - `--qt-only` remains a compatibility no-op because installation is always Qt-only.
-- `flatpak/io.github.sexol123.boxflat-qt.yml` — Flatpak manifest targeting `org.kde.Platform` / `org.kde.Sdk` 6.11 and `com.riverbankcomputing.PyQt.BaseApp` 6.11.
+- `flatpak/io.github.sexol123.qBoxflat.yml` — Flatpak manifest targeting `org.kde.Platform` / `org.kde.Sdk` 6.11 and `com.riverbankcomputing.PyQt.BaseApp` 6.11.
 - `flatpak/python3-requirements.yaml` — pinned Flatpak modules for `evdev`, `pyserial`, `PyYAML`, and `psutil`.
-- `io.github.sexol123.boxflat-qt.desktop` and `io.github.sexol123.boxflat-qt.metainfo.xml` — Qt application desktop entry and AppStream metadata.
-- `data/autostart-qt.desktop` — XDG autostart template (`Exec=boxflat-qt --autostart`).
+- `io.github.sexol123.qBoxflat.desktop` and `io.github.sexol123.qBoxflat.metainfo.xml` — Qt application desktop entry and AppStream metadata.
+- `data/autostart-qboxflat.desktop` — XDG autostart template (`Exec=qboxflat --autostart`).
 - `docs/qt-only-distribution-plan.md` — agreed distribution plan for the 0.2.0 release.
 - `docs/upstream-sync.md` — normative upstream sync runbook, Qt-only pruning boundary, and fork-extension/change-ownership policy.
 - `.github/workflows/ci.yml` and `.github/workflows/release.yml` — checks, source archive, Flatpak build/smoke test, and tag-driven release publishing.
@@ -46,8 +47,8 @@ This document describes the architecture, development workflow, packaging, relea
 - Keep all core backend modules (`boxflat/*.py` except `app.py`) free of UI toolkit imports, and keep the pure device panels free of direct GTK/Qt imports so `git merge upstream/main` stays clean. `tools/check_project.py` discovers new upstream backend/panel modules automatically.
 - Every fork edit to an upstream file must be declared in `tools/upstream_policy.py` with a category, reason, and regression tests where required; prefer isolated modules in `boxflat/ui_qt/` and narrow guarded seams. See `docs/upstream-sync.md`.
 - The native config path stays `~/.config/boxflat`. Do not change it: it preserves existing settings and presets from upstream Boxflat and earlier Qt preview builds.
-- Native installed data lives at `/usr/share/boxflat-qt/data`; Flatpak uses `/app/share/boxflat-qt/data`. Both are derived from `boxflat/ui_qt/branding.py`.
-- Qt and AppStream identity is `io.github.sexol123.boxflat-qt`; upstream GTK identity `io.github.lawstorant.boxflat` is kept only for conflict detection and source compatibility.
+- Native installed data lives at `/usr/share/qboxflat/data`; Flatpak uses `/app/share/qboxflat/data`. Both are derived from `boxflat/ui_qt/branding.py`.
+- Qt and AppStream identity is `io.github.sexol123.qBoxflat`; upstream GTK identity `io.github.lawstorant.boxflat` is kept only for conflict detection and source compatibility.
 
 ## Development dependencies
 
@@ -83,14 +84,16 @@ The gate checks required files, version sync between `branding.py` and Qt AppStr
 Also validate AppStream metadata directly:
 
 ```bash
-appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 ```
 
 Relevant test files:
 
 - `tests/test_qt_runtime.py` — backend routing, thread marshaling, icon themes, KDE stylesheet, CLI routing.
-- `tests/test_qt_app.py` — app lifecycle, installer staging/migration/removal, Flatpak layout, Qt-only startup without GTK imports, portal autostart, Flatpak udev checks.
-- `tests/test_qt_conflicts.py` — GTK/Qt process and autostart conflict detection for new paths and app IDs.
+- `tests/test_qt_app.py` — app lifecycle, installer staging/migration/removal, Flatpak layout, Qt-only startup without GTK imports, portal autostart, Flatpak device-access/udev copy-command checks.
+- `tests/test_qt_conflicts.py` — GTK/Qt process, D-Bus name, and autostart conflict detection for new paths and app IDs, including Flatpak warning-only behavior.
+- `tests/test_process_handler.py` — Flatpak `flatpak-spawn` process-listing error handling.
+- `tests/test_single_instance.py` — single-instance socket paths (native and Flatpak runtime directory) and locking.
 - `tests/test_flatpak_portal.py` — XDG Background portal command building and error handling.
 - `tests/test_qt_branding.py` — fork identity, version formatting, paths, URLs.
 - `tests/test_source_archive.py` — deterministic source archive and checksum generation.
@@ -106,7 +109,7 @@ Default install (Qt-only):
 sudo ./install.sh
 ```
 
-Installs `boxflat-qt`, `/usr/share/boxflat-qt`, the desktop entry, AppStream metadata, icon, udev rule, and docs. Classic GTK `/usr/bin/boxflat` and shared GTK paths are never installed or removed.
+Installs `qboxflat`, `/usr/share/qboxflat`, the desktop entry, AppStream metadata, icon, udev rule, and docs. Classic GTK `/usr/bin/boxflat` and shared GTK paths are never installed or removed.
 
 Staging without root or host udev side effects:
 
@@ -116,10 +119,11 @@ Staging without root or host udev side effects:
 
 Legacy migration behavior:
 
+- Earlier qBoxflat forks used the Boxflat-Qt name (`/usr/share/boxflat-qt`, `/usr/bin/boxflat-qt`, `io.github.sexol123.boxflat-qt.desktop` / icon / metainfo, `/usr/share/doc/boxflat-qt`, and `boxflat-qt` autostart files). Install/remove clean those old fork paths safely.
 - Earlier Qt preview builds installed Qt files in `/usr/share/boxflat`.
 - On install, `/usr/share/boxflat/icons-qt` is removed; if `/usr/bin/boxflat` is absent and `/usr/share/boxflat/entrypoint.py` exists, the legacy Qt-only tree is removed.
 - If classic GTK `/usr/bin/boxflat` exists, the shared `/usr/share/boxflat` tree is preserved; only the legacy `icons-qt` subdirectory is cleaned.
-- On remove, Boxflat-Qt paths are deleted; the shared udev rule is kept when `/usr/bin/boxflat` is present.
+- On remove, qBoxflat paths are deleted; the shared udev rule is kept when `/usr/bin/boxflat` is present.
 
 ## Flatpak build
 
@@ -138,9 +142,9 @@ mkdir -p flatpak-build-dir flatpak-repo dist
 (
   cd flatpak
   flatpak-builder --user --force-clean --repo=../flatpak-repo \
-    ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml
+    ../flatpak-build-dir io.github.sexol123.qBoxflat.yml
 )
-flatpak build-bundle flatpak-repo dist/boxflat-qt-flatpak.flatpak io.github.sexol123.boxflat-qt
+flatpak build-bundle flatpak-repo dist/qboxflat-flatpak.flatpak io.github.sexol123.qBoxflat
 ```
 
 The manifest runs `install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev`, installs no host udev rules, and grants only the required sandbox permissions:
@@ -148,40 +152,44 @@ The manifest runs `install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev`, ins
 - Wayland/X11 display and IPC;
 - `--device=all` for Moza `/dev/ttyACM*` and `/dev/uinput`;
 - `--persist=.config` to keep sandboxed settings/presets across updates;
-- `org.freedesktop.Flatpak` for host process listing and host udev checks;
+- `org.freedesktop.Flatpak` for host process listing (automatic per-game presets);
+- `io.github.lawstorant.boxflat` to detect a running classic GTK Boxflat via its session D-Bus name;
 - `org.kde.StatusNotifierWatcher` and `org.freedesktop.Notifications` for tray and notifications.
 
-Flatpak autostart uses the XDG Background portal (`boxflat/ui_qt/flatpak_portal.py` via `gdbus`), not GTK `Xdp` bindings. Flatpak users must install the host udev rule manually; see the main README's **Flatpak udev rule** section.
+Flatpak autostart uses the XDG Background portal (`boxflat/ui_qt/flatpak_portal.py` via `gdbus`), not GTK `Xdp` bindings. Inside Flatpak, conflict detection only warns: host autostart cleanup and process termination are disabled.
+
+Flatpak device access is checked directly at startup: qBoxflat verifies read/write access to `/dev/uinput` and connected Moza `/dev/ttyACM*` devices. If access is missing, it shows the host udev command with a **Copy** button and never uses `pkexec`; see the main README's **Flatpak udev rule** section.
 
 Planned manual verification on a KDE Plasma 6 desktop:
 
-- Wayland taskbar/window icon matches `io.github.sexol123.boxflat-qt.desktop`;
+- Wayland taskbar/window icon matches `io.github.sexol123.qBoxflat.desktop`;
 - tray icon and background mode work;
 - Breeze Light/Dark and accent colour adjustments are respected;
 - real Moza hardware connects and writes settings;
 - preset import works through the portal file chooser;
 - Flatpak autostart toggles through the Background portal;
-- native and Flatpak udev rule detection works.
+- native udev rule detection works, and Flatpak device-access check/copy command appears when permissions are missing;
+- D-Bus conflict warning with classic GTK Boxflat (`io.github.lawstorant.boxflat`) works, with native cleanup and Flatpak warning-only behavior.
 
 ## Versioning and release process
 
 - Fork release version: `0.2.0` in `boxflat/ui_qt/branding.py` (`FORK_VERSION`).
 - Upstream core version: `v1.37.2` in `data/version` (used by the shared panels and upstream metadata).
-- Qt AppStream top `<release version="0.2.0">` in `io.github.sexol123.boxflat-qt.metainfo.xml` must match `FORK_VERSION`; `tools/check_project.py` enforces this.
+- Qt AppStream top `<release version="0.2.0">` in `io.github.sexol123.qBoxflat.metainfo.xml` must match `FORK_VERSION`; `tools/check_project.py` enforces this.
 - UI version labels show both, e.g. `v0.2.0 · upstream v1.37.2`.
 
 When bumping the fork version, update at least:
 
 1. `boxflat/ui_qt/branding.py` (`FORK_VERSION`);
-2. `io.github.sexol123.boxflat-qt.metainfo.xml` (new `<release version=...>` entry);
+2. `io.github.sexol123.qBoxflat.metainfo.xml` (new `<release version=...>` entry);
 3. release notes/README version examples;
 4. `tools/check_project.py` version checks (automatic);
 5. Flatpak smoke-test assertions in CI/release workflows if they assert a literal version.
 
 Release assets are built on a `v*` tag push by `.github/workflows/release.yml`:
 
-- `boxflat-qt-0.2.0.tar.gz` and `.sha256` from `tools/build_source_archive.py`;
-- `boxflat-qt-0.2.0.flatpak`;
+- `qboxflat-0.2.0.tar.gz` and `.sha256` from `tools/build_source_archive.py`;
+- `qboxflat-0.2.0.flatpak`;
 - `SHA256SUMS` covering archive and Flatpak.
 
 The release workflow verifies that the tag matches `v{FORK_VERSION}`, validates AppStream metadata, runs `tools/check_project.py`, builds the Flatpak bundle, runs a headless Flatpak smoke test, generates checksums, and publishes the GitHub Release.
@@ -204,14 +212,14 @@ python3 tools/upstream_sync.py --merge
 # 3. Review/prune Qt-only payload, update policy/docs, then verify
 python3 tools/upstream_sync.py --no-fetch
 python3 tools/check_project.py
-appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 ```
 
 Key rules:
 
 - The git tree keeps upstream GTK sources for merge cleanliness, but `install.sh` stages only the Qt-only payload (no `boxflat/app.py`, GTK widgets, GTK desktop/metainfo/icon, `screens/`, `screens-qt/`, `boxflat.sh`, `data/style.css`, `data/autostart.desktop`, `__pycache__`, or `.pyc`); tests enforce the staged contents and GTK-free Qt startup. The release source archive also drops upstream GTK `screens/`.
 - `tools/upstream_baseline.json` records the last synced upstream commit/version. Every path that differs from that baseline must be classified in `tools/upstream_policy.py` as `fork-owned`, `integration-seam`, `shared-patch`, or `fork-replaced`, with a reason and regression tests where required; unclassified changes fail `tools/check_project.py`.
-- Prefer fork-owned modules (`boxflat/ui_qt/` or a new pure module such as `boxflat/curve.py`) over edits to upstream files. Inside upstream panels, use minimal `BOXFLAT_UI == "qt"` seams that leave the upstream GTK path intact; put shared correctness fixes (e.g. `CurveGuard`) only in the three declared shared-patch modules and cover them with tests.
+- Prefer fork-owned modules (`boxflat/ui_qt/` or a new pure module such as `boxflat/curve.py`) over edits to upstream files. Inside upstream panels, use minimal `BOXFLAT_UI == "qt"` seams that leave the upstream GTK path intact; put shared correctness fixes (e.g. `CurveGuard`, Flatpak process-listing error handling in `boxflat/process_handler.py`) only in the declared shared-patch modules and cover them with tests.
 - During merges, upstream-owned conflicts should be resolved with upstream's version (`git checkout --theirs -- <path>`) and Qt behavior added through `boxflat/ui_qt/` or a newly declared seam. Fork-replaced files keep ours and manually port applicable upstream changes.
 - `data/version` tracks the upstream core release (currently `v1.37.2`), not the fork version; the recorded baseline version must match it.
 - `boxflat/panels/others.py` keeps the custom-command database URL pointing at the matching upstream `Lawstorant/boxflat` tag derived from `data/version`, because it documents the upstream serial command set.

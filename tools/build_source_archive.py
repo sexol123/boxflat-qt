@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic source archive and SHA-256 checksum for Boxflat-Qt."""
+"""Build a deterministic source archive and SHA-256 checksum for qBoxflat."""
 
 from __future__ import annotations
 
@@ -26,9 +26,9 @@ def build_source_archive(
     repo_root: Path = ROOT,
 ) -> tuple[Path, Path]:
     output_dir.mkdir(parents=True, exist_ok=True)
-    archive_name = f"boxflat-qt-{FORK_VERSION}.tar.gz"
+    archive_name = f"qboxflat-{FORK_VERSION}.tar.gz"
     archive_path = output_dir / archive_name
-    prefix = f"boxflat-qt-{FORK_VERSION}/"
+    prefix = f"qboxflat-{FORK_VERSION}/"
     exclude_pathspecs = [f":(exclude,top){path}" for path in SOURCE_ARCHIVE_EXCLUDES]
 
     subprocess.run(

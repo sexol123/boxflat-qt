@@ -20,8 +20,8 @@ class TestSourceArchive(unittest.TestCase):
         (root / "LICENSE").write_text("GPL-3.0-only\n", encoding="utf-8")
         flatpak_dir = root / "flatpak"
         flatpak_dir.mkdir()
-        (flatpak_dir / "io.github.sexol123.boxflat-qt.yml").write_text(
-            "id: io.github.sexol123.boxflat-qt\n", encoding="utf-8"
+        (flatpak_dir / "io.github.sexol123.qBoxflat.yml").write_text(
+            "id: io.github.sexol123.qBoxflat\n", encoding="utf-8"
         )
         (root / "screens" / "flathub").mkdir(parents=True)
         (root / "screens" / "flathub" / "base.png").write_bytes(b"gtk screenshot")
@@ -55,7 +55,7 @@ class TestSourceArchive(unittest.TestCase):
             archive1, checksum1 = build_source_archive(tmp / "out1", repo_root=repo)
             archive2, checksum2 = build_source_archive(tmp / "out2", repo_root=repo)
 
-            expected_name = f"boxflat-qt-{FORK_VERSION}.tar.gz"
+            expected_name = f"qboxflat-{FORK_VERSION}.tar.gz"
             self.assertEqual(archive1.name, expected_name)
             self.assertEqual(checksum1.name, f"{expected_name}.sha256")
 
@@ -69,15 +69,15 @@ class TestSourceArchive(unittest.TestCase):
 
             with tarfile.open(archive1, "r:gz") as tar:
                 names = tar.getnames()
-            prefix = f"boxflat-qt-{FORK_VERSION}/"
-            root_entry = f"boxflat-qt-{FORK_VERSION}"
+            prefix = f"qboxflat-{FORK_VERSION}/"
+            root_entry = f"qboxflat-{FORK_VERSION}"
             self.assertTrue(
                 all(name == root_entry or name.startswith(prefix) for name in names),
                 names,
             )
             self.assertIn(f"{prefix}install.sh", names)
             self.assertIn(f"{prefix}LICENSE", names)
-            self.assertIn(f"{prefix}flatpak/io.github.sexol123.boxflat-qt.yml", names)
+            self.assertIn(f"{prefix}flatpak/io.github.sexol123.qBoxflat.yml", names)
             self.assertNotIn(f"{prefix}untracked-secret.txt", names)
             self.assertFalse(any(".git/" in name for name in names))
             self.assertFalse(

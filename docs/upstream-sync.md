@@ -1,13 +1,13 @@
 # Upstream synchronization and fork-extension policy
 
-Boxflat-Qt regularly merges upstream Boxflat (`https://github.com/Lawstorant/boxflat.git`)
+qBoxflat regularly merges upstream Boxflat (`https://github.com/Lawstorant/boxflat.git`)
 while shipping **only** the Qt6/KDE frontend and its required Python backend. This
 document defines the repeatable sync workflow, what is kept versus pruned, and how
 to add fork-specific code without creating merge conflicts or regressions.
 
 This document is normative: `tools/upstream_policy.py`,
 `tools/upstream_baseline.json`, `tools/upstream_sync.py`, `tools/check_project.py`,
-`AGENTS.md`, `.agents/skills/boxflat-qt-workflow/SKILL.md`, and the tests enforce it.
+`AGENTS.md`, `.agents/skills/qboxflat-workflow/SKILL.md`, and the tests enforce it.
 
 ## 1. Core principles
 
@@ -36,7 +36,7 @@ This document is normative: `tools/upstream_policy.py`,
      change as small and clearly delimited as possible.
 4. **Verify every sync and every shared edit.**
    - Run `python3 tools/upstream_sync.py --no-fetch`, `python3 tools/check_project.py`,
-     and `appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml`.
+     and `appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml`.
    - The unit suite checks Qt-only staging, GTK-free Qt startup, all panels, version
      and metadata consistency, and the upstream-sync tooling itself.
 
@@ -60,7 +60,7 @@ ownership. Every fork-modified path must match one of these categories:
 |----------|---------|---------------|
 | `fork-owned` | New fork files/directories (`boxflat/ui_qt/`, `tests/`, `tools/`, `flatpak/`, `docs/`, `icons-qt/`, `screens-qt/`, packaging/metadata, `boxflat/curve.py`, etc.) | Keep the fork implementation; adopt upstream changes only intentionally. |
 | `integration-seam` | Small guarded fork block inside an upstream file (`entrypoint.py`, `boxflat/widgets/__init__.py`, `boxflat/panels/settings_panel.py`, `home.py`, `others.py`, `presets.py`) | Start from upstream, reapply the Qt seam, run the listed regression tests. |
-| `shared-patch` | Intentional functional change to shared backend/panel code (`boxflat/panels/handbrake.py`, `pedals.py`, `boxflat/preset_handler.py`) | Merge upstream logic with the fork behavior; preserve documented behavior and run tests. |
+| `shared-patch` | Intentional functional change to shared backend/panel code (`boxflat/panels/handbrake.py`, `pedals.py`, `boxflat/preset_handler.py`, `boxflat/process_handler.py`) | Merge upstream logic with the fork behavior; preserve documented behavior and run tests. |
 | `fork-replaced` | Upstream file wholly superseded by fork version (`README.md`, `install.sh`) | Keep fork version (`git checkout --ours` during conflict), manually port relevant upstream fixes/notes. |
 | *(unlisted)* | Upstream-owned file: must not be edited by the fork | Accept upstream (`git checkout --theirs -- <path>`) and implement Qt behavior in `boxflat/ui_qt/` or via a newly declared seam. |
 
@@ -107,7 +107,7 @@ Decision order when implementing a fork feature or fix:
    - Run `python3 tools/upstream_sync.py --no-fetch` and confirm
      `unclassified=0` and `Upstream policy: all fork edits are classified.`
    - Run `python3 tools/check_project.py` and `appstreamcli validate --no-net
-     io.github.sexol123.boxflat-qt.metainfo.xml`.
+     io.github.sexol123.qBoxflat.metainfo.xml`.
    - Update documentation/version inventories if scripts, URLs, versions, or
      packaging behavior changed.
 
@@ -226,7 +226,7 @@ Then:
 ```bash
 python3 tools/upstream_sync.py --no-fetch
 python3 tools/check_project.py
-appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 ```
 
 Expected: report says upstream is synchronized, `unclassified=0`; gate exits 0; AppStream
@@ -239,9 +239,9 @@ Optional manual Qt-only staging smoke check:
 ```bash
 stage="$(mktemp -d)"
 ./install.sh add-prefix "$stage" no-udev
-test ! -e "$stage/usr/share/boxflat-qt/boxflat/app.py"
-test -z "$(find "$stage/usr/share/boxflat-qt/boxflat/widgets" -name '*.py' ! -name '__init__.py')"
-test -z "$(find "$stage/usr/share/boxflat-qt" \( -name '__pycache__' -o -name '*.pyc' \))"
+test ! -e "$stage/usr/share/qboxflat/boxflat/app.py"
+test -z "$(find "$stage/usr/share/qboxflat/boxflat/widgets" -name '*.py' ! -name '__init__.py')"
+test -z "$(find "$stage/usr/share/qboxflat" \( -name '__pycache__' -o -name '*.pyc' \))"
 ```
 
 For release preparation, also complete the real KDE Plasma/Flatpak hardware checks
@@ -252,7 +252,7 @@ import, autostart, udev detection).
 
 - Commit the merge (already done by `--merge` on clean merges) and any follow-up Qt
   wiring/pruning/doc changes separately.
-- Update the version inventory in `.agents/skills/boxflat-qt-workflow/SKILL.md` and
+- Update the version inventory in `.agents/skills/qboxflat-workflow/SKILL.md` and
   `README-QT.md` if `data/version` or `FORK_VERSION` changed.
 - Re-run both mandatory commands before finishing. Do not push tags or publish
   GitHub Releases without explicit approval.

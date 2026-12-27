@@ -41,16 +41,16 @@ class TestBoxflatConflicts(unittest.TestCase):
         self.assertTrue(is_conflicting_gtk_cmdline(["python3", "entrypoint.py", "--local"]))
         self.assertTrue(is_conflicting_gtk_cmdline(["flatpak", "run", "io.github.lawstorant.boxflat"]))
 
-        # True negatives (Boxflat-Qt & unrelated tools)
-        self.assertFalse(is_conflicting_gtk_cmdline(["sh", "/usr/bin/boxflat-qt"]))
-        self.assertFalse(is_conflicting_gtk_cmdline(["/usr/bin/boxflat-qt"]))
+        # True negatives (qBoxflat & unrelated tools)
+        self.assertFalse(is_conflicting_gtk_cmdline(["sh", "/usr/bin/qboxflat"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["/usr/bin/qboxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "entrypoint.py", "--local", "--ui=qt"]))
         # New Qt-only install paths and Flatpak app id must never look like GTK.
-        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/usr/share/boxflat-qt/entrypoint.py", "--ui", "qt"]))
-        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/app/share/boxflat-qt/entrypoint.py", "--flatpak"]))
-        self.assertFalse(is_conflicting_gtk_cmdline(["flatpak", "run", "io.github.sexol123.boxflat-qt"]))
-        self.assertFalse(is_conflicting_gtk_cmdline(["/app/bin/boxflat-qt"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/usr/share/qboxflat/entrypoint.py", "--ui", "qt"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["python3", "/app/share/qboxflat/entrypoint.py", "--flatpak"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["flatpak", "run", "io.github.sexol123.qBoxflat"]))
+        self.assertFalse(is_conflicting_gtk_cmdline(["/app/bin/qboxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["pgrep", "-af", "boxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["bash", "-c", "ls ~/.config/autostart | grep boxflat"]))
         self.assertFalse(is_conflicting_gtk_cmdline(["python3", "tools/check_project.py"]))
@@ -63,7 +63,7 @@ class TestBoxflatConflicts(unittest.TestCase):
             {"pid": 11018, "ppid": 11014, "cmdline": ["python3", "/usr/share/boxflat/entrypoint.py"]},
             {"pid": 11188, "ppid": 11018, "cmdline": ["python3", "/usr/share/boxflat/entrypoint.py"]},
             # Our own shell wrapper, main process, and forked SerialHandler child
-            {"pid": 12980, "ppid": 1000, "cmdline": ["sh", "/usr/bin/boxflat-qt"]},
+            {"pid": 12980, "ppid": 1000, "cmdline": ["sh", "/usr/bin/qboxflat"]},
             {"pid": 12983, "ppid": 12980, "cmdline": ["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]},
             {"pid": 13021, "ppid": 12983, "cmdline": ["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]},
             # Even if a child lacked --ui qt in cmdline, descendant exclusion protects it
@@ -105,11 +105,11 @@ class TestBoxflatConflicts(unittest.TestCase):
             (autostart / "custom-gtk-boxflat.desktop").write_text(
                 "[Desktop Entry]\nExec=/usr/bin/boxflat --autostart\n", encoding="utf-8"
             )
-            (autostart / "boxflat-qt.desktop").write_text(
-                "[Desktop Entry]\nExec=boxflat-qt --autostart\n", encoding="utf-8"
+            (autostart / "qboxflat.desktop").write_text(
+                "[Desktop Entry]\nExec=qboxflat --autostart\n", encoding="utf-8"
             )
-            (autostart / "io.github.sexol123.boxflat-qt.desktop").write_text(
-                "[Desktop Entry]\nExec=boxflat-qt --autostart\n", encoding="utf-8"
+            (autostart / "io.github.sexol123.qBoxflat.desktop").write_text(
+                "[Desktop Entry]\nExec=qboxflat --autostart\n", encoding="utf-8"
             )
             (autostart / "unrelated.desktop").write_text(
                 "[Desktop Entry]\nExec=firefox\n", encoding="utf-8"
@@ -123,8 +123,8 @@ class TestBoxflatConflicts(unittest.TestCase):
 
             removed = cleanup_conflicting_autostart_files(is_qt=True, autostart_dir=autostart)
             self.assertEqual(len(removed), 3)
-            self.assertTrue((autostart / "boxflat-qt.desktop").is_file())
-            self.assertTrue((autostart / "io.github.sexol123.boxflat-qt.desktop").is_file())
+            self.assertTrue((autostart / "qboxflat.desktop").is_file())
+            self.assertTrue((autostart / "io.github.sexol123.qBoxflat.desktop").is_file())
             self.assertTrue((autostart / "unrelated.desktop").is_file())
             self.assertEqual(find_conflicting_autostart_files(is_qt=True, autostart_dir=autostart), [])
 
@@ -171,17 +171,17 @@ class TestBoxflatConflicts(unittest.TestCase):
                 app._shutdown()
 
     def test_qt_cmdline_classifier_and_reverse_gtk_conflict_guard(self) -> None:
-        self.assertTrue(is_conflicting_qt_cmdline(["sh", "/usr/bin/boxflat-qt"]))
-        self.assertTrue(is_conflicting_qt_cmdline(["/usr/bin/boxflat-qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["sh", "/usr/bin/qboxflat"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["/usr/bin/qboxflat"]))
         self.assertTrue(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]))
         self.assertTrue(is_conflicting_qt_cmdline(["python3", "entrypoint.py", "--local", "--ui=qt"]))
-        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat-qt/entrypoint.py", "--ui", "qt"]))
-        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/app/share/boxflat-qt/entrypoint.py", "--flatpak"]))
-        self.assertTrue(is_conflicting_qt_cmdline(["flatpak", "run", "io.github.sexol123.boxflat-qt"]))
-        self.assertTrue(is_conflicting_qt_cmdline(["/app/bin/boxflat-qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/usr/share/qboxflat/entrypoint.py", "--ui", "qt"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["python3", "/app/share/qboxflat/entrypoint.py", "--flatpak"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["flatpak", "run", "io.github.sexol123.qBoxflat"]))
+        self.assertTrue(is_conflicting_qt_cmdline(["/app/bin/qboxflat"]))
         self.assertFalse(is_conflicting_qt_cmdline(["python3", "/usr/share/boxflat/entrypoint.py"]))
         self.assertFalse(is_conflicting_qt_cmdline(["flatpak", "run", "io.github.lawstorant.boxflat"]))
-        self.assertFalse(is_conflicting_qt_cmdline(["pgrep", "-af", "boxflat-qt"]))
+        self.assertFalse(is_conflicting_qt_cmdline(["pgrep", "-af", "qboxflat"]))
 
         fake_procs = [
             {"pid": 21000, "ppid": 1, "cmdline": ["python3", "/usr/share/boxflat/entrypoint.py", "--ui", "qt"]},
@@ -212,7 +212,7 @@ class TestBoxflatConflicts(unittest.TestCase):
                     prompt_fn=lambda _procs: "switch",
                 )
                 self.assertFalse(proceed)
-                self.assertTrue(shown.wait(timeout=2.0), "Running Boxflat-Qt should have received SHOW")
+                self.assertTrue(shown.wait(timeout=2.0), "Running qBoxflat should have received SHOW")
             finally:
                 guard.release()
 
@@ -301,6 +301,97 @@ class TestBoxflatConflicts(unittest.TestCase):
         res = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
         self.assertEqual(res.returncode, 0, res.stderr)
         self.assertIn("NO_PYQT_OK", res.stdout)
+
+    def test_dbus_name_owned_and_gtk_boxflat_dbus_detection(self) -> None:
+        from boxflat.ui_qt.conflicts import is_dbus_name_owned, is_gtk_boxflat_dbus_running
+
+        seen_cmds: list[list[str]] = []
+
+        def fake_gdbus_true(cmd, **_kwargs):
+            seen_cmds.append(cmd)
+            return subprocess.CompletedProcess(cmd, 0, stdout="(true,)\n", stderr="")
+
+        self.assertTrue(
+            is_gtk_boxflat_dbus_running(
+                which=lambda name: "/usr/bin/gdbus" if name == "gdbus" else None,
+                runner=fake_gdbus_true,
+            )
+        )
+        self.assertIn("io.github.lawstorant.boxflat", seen_cmds[0])
+
+        self.assertFalse(
+            is_dbus_name_owned(
+                "io.github.lawstorant.boxflat",
+                which=lambda name: "/usr/bin/gdbus" if name == "gdbus" else None,
+                runner=lambda cmd, **_kw: subprocess.CompletedProcess(cmd, 0, stdout="(false,)\n", stderr=""),
+            )
+        )
+
+        # Fallback when tools fail or are missing
+        self.assertFalse(
+            is_dbus_name_owned(
+                "io.github.lawstorant.boxflat",
+                which=lambda _name: None,
+            )
+        )
+        self.assertFalse(
+            is_dbus_name_owned(
+                "io.github.lawstorant.boxflat",
+                which=lambda name: "/usr/bin/gdbus" if name == "gdbus" else None,
+                runner=lambda _cmd, **_kw: (_ for _ in ()).throw(OSError("dbus unavailable")),
+            )
+        )
+
+    def test_app_check_conflicts_flatpak_warns_only_and_disables_cleanup(self) -> None:
+        from unittest import mock
+        from PyQt6.QtWidgets import QMessageBox
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            autostart_dir = Path(tmpdir) / "autostart"
+            autostart_dir.mkdir()
+            gtk_autostart = autostart_dir / "io.github.lawstorant.boxflat.desktop"
+            gtk_autostart.write_text("[Desktop Entry]\nName=Boxflat\n", encoding="utf-8")
+
+            config_dir = Path(tmpdir) / "config"
+            app = MyApp(
+                DATA_PATH,
+                str(config_dir),
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                fake_box = mock.MagicMock()
+                fake_box.addButton.return_value = object()
+                qmsgbox_cls = mock.MagicMock(return_value=fake_box)
+                qmsgbox_cls.Icon = QMessageBox.Icon
+                qmsgbox_cls.ButtonRole = QMessageBox.ButtonRole
+                with (
+                    mock.patch("boxflat.ui_qt.app.is_flatpak_environment", return_value=True),
+                    mock.patch("boxflat.ui_qt.app.QMessageBox", qmsgbox_cls),
+                    mock.patch("boxflat.ui_qt.app.terminate_conflicting_processes") as terminate_mock,
+                    mock.patch("boxflat.ui_qt.app.cleanup_conflicting_autostart_files") as cleanup_mock,
+                ):
+                    result = app.check_conflicts(
+                        interactive=True,
+                        autostart_dir=str(autostart_dir),
+                        proc_iter=[],
+                        dbus_check=lambda: True,
+                    )
+
+                self.assertTrue(result["flatpak"])
+                self.assertTrue(result["dbus_conflict"])
+                self.assertEqual(result["stopped_pids"], [])
+                self.assertEqual(result["removed_files"], [])
+                self.assertTrue(gtk_autostart.exists())
+                terminate_mock.assert_not_called()
+                cleanup_mock.assert_not_called()
+                fake_box.addButton.assert_called_once_with("Close", QMessageBox.ButtonRole.AcceptRole)
+                fake_box.exec.assert_called_once()
+            finally:
+                app._shutdown()
 
 
 if __name__ == "__main__":

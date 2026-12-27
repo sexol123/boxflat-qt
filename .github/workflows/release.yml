@@ -48,7 +48,7 @@ jobs:
           PY
 
       - name: Validate AppStream metadata
-        run: appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+        run: appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 
       - name: Run project verification gate
         run: python3 tools/check_project.py
@@ -66,32 +66,32 @@ jobs:
           (
             cd flatpak
             flatpak-builder --user --force-clean --repo=../flatpak-repo \
-              ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml
+              ../flatpak-build-dir io.github.sexol123.qBoxflat.yml
           )
-          flatpak build-bundle flatpak-repo "dist/boxflat-qt-${GITHUB_REF_NAME#v}.flatpak" io.github.sexol123.boxflat-qt
+          flatpak build-bundle flatpak-repo "dist/qboxflat-${GITHUB_REF_NAME#v}.flatpak" io.github.sexol123.qBoxflat
 
       - name: Smoke-test Flatpak build headlessly
         run: |
           (
             cd flatpak
-            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
-              env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/boxflat-qt \
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
+              env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/qboxflat \
               python3 -c "import PyQt6, yaml, serial, evdev, psutil; import boxflat.ui_qt.branding as b; assert b.FORK_VERSION == '0.2.0'; print(b.format_version_label('v1.37.2'))"
-            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
-              /app/bin/boxflat-qt --help >/dev/null
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
+              /app/bin/qboxflat --help >/dev/null
           )
 
       - name: Generate checksums
         run: |
           cd dist
-          sha256sum boxflat-qt-*.tar.gz boxflat-qt-*.flatpak > SHA256SUMS
+          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak > SHA256SUMS
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            dist/boxflat-qt-*.tar.gz
-            dist/boxflat-qt-*.tar.gz.sha256
-            dist/boxflat-qt-*.flatpak
+            dist/qboxflat-*.tar.gz
+            dist/qboxflat-*.tar.gz.sha256
+            dist/qboxflat-*.flatpak
             dist/SHA256SUMS
           fail_on_unmatched_files: true

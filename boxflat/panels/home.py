@@ -122,6 +122,7 @@ class HomeSettings(SettingsPanel):
         if os.environ.get("BOXFLAT_UI") == "qt":
             from boxflat.ui_qt.branding import (
                 APP_NAME,
+                QT_APP_ID,
                 FFB_DRIVER_URL,
                 FORK_AUTHOR,
                 FORK_COPYRIGHT,
@@ -135,7 +136,7 @@ class HomeSettings(SettingsPanel):
 
             dialog = Adw.AboutDialog()
             dialog.set_application_name(APP_NAME)
-            dialog.set_application_icon("boxflat-qt")
+            dialog.set_application_icon(QT_APP_ID)
             dialog.set_version(self._version)
             dialog.set_developer_name(UPSTREAM_AUTHOR)
             dialog.set_copyright(

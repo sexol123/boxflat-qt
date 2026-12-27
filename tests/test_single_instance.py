@@ -1,7 +1,9 @@
+import os
 import tempfile
 import threading
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from boxflat.ui_qt.branding import QT_APP_ID
 from boxflat.ui_qt.single_instance import SingleInstanceGuard, default_socket_path
@@ -12,6 +14,23 @@ class TestSingleInstanceGuard(unittest.TestCase):
         sock = default_socket_path()
         self.assertIn(QT_APP_ID, sock.name)
         self.assertTrue(sock.name.endswith(".sock"))
+
+    def test_default_socket_path_uses_flatpak_app_runtime_dir(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            with mock.patch.dict(
+                os.environ,
+                {"XDG_RUNTIME_DIR": tmpdir, "FLATPAK_ID": "io.github.sexol123.qBoxflat"},
+                clear=False,
+            ):
+                sock = default_socket_path()
+                self.assertEqual(
+                    sock,
+                    Path(tmpdir) / "app" / "io.github.sexol123.qBoxflat" / f"{QT_APP_ID}-{os.getuid()}.sock",
+                )
+
+            with mock.patch.dict(os.environ, {"XDG_RUNTIME_DIR": tmpdir, "FLATPAK_ID": ""}, clear=False):
+                sock_native = default_socket_path()
+                self.assertEqual(sock_native, Path(tmpdir) / f"{QT_APP_ID}-{os.getuid()}.sock")
 
     def test_second_instance_notifies_primary_and_fails_to_acquire(self):
         with tempfile.TemporaryDirectory() as tmpdir:

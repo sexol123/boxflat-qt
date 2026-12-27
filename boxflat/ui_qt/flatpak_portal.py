@@ -1,5 +1,5 @@
-# Copyright (c) 2026, Serhii Malieiev (Boxflat-Qt)
-"""Minimal XDG Desktop Portal helpers for Boxflat-Qt inside Flatpak.
+# Copyright (c) 2026, Serhii Malieiev (qBoxflat)
+"""Minimal XDG Desktop Portal helpers for qBoxflat inside Flatpak.
 
 The Qt frontend cannot use the GTK-only ``Xdp`` bindings, so Flatpak autostart
 is requested through the standard ``org.freedesktop.portal.Background``
@@ -20,8 +20,8 @@ def _quote_gvariant_string(value: str) -> str:
 
 def build_background_request_command(
     enabled: bool,
-    command: Sequence[str] = ("boxflat-qt", "--autostart"),
-    reason: str = "Run Boxflat-Qt on startup",
+    command: Sequence[str] = ("qboxflat", "--autostart"),
+    reason: str = "Run qBoxflat on startup",
 ) -> list[str]:
     """Build the ``gdbus`` command requesting XDG portal background autostart."""
     quoted_command = ", ".join(f"'{_quote_gvariant_string(part)}'" for part in command)
@@ -49,8 +49,8 @@ def build_background_request_command(
 
 def request_background_autostart(
     enabled: bool,
-    command: Sequence[str] = ("boxflat-qt", "--autostart"),
-    reason: str = "Run Boxflat-Qt on startup",
+    command: Sequence[str] = ("qboxflat", "--autostart"),
+    reason: str = "Run qBoxflat on startup",
     runner: Callable[..., Any] | None = None,
 ) -> bool:
     """Ask the host portal to enable/disable Flatpak autostart.

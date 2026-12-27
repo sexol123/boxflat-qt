@@ -1,0 +1,103 @@
+# Copyright (c) 2026, Serhii Malieiev (qBoxflat)
+"""Flatpak device-access checks and host udev command helpers."""
+
+from __future__ import annotations
+
+import glob
+import os
+from pathlib import Path
+from typing import Callable, Iterable
+
+MOZA_USB_VENDOR_ID = "346e"
+UINPUT_PATH = "/dev/uinput"
+TTY_DEVICE_GLOB = "/dev/ttyACM*"
+SYSFS_TTY_ROOT = "/sys/class/tty"
+HOST_UDEV_RULES_PATH = "/etc/udev/rules.d/99-boxflat.rules"
+
+DEFAULT_UDEV_RULES_TEXT = (
+    'SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", '
+    'MODE="0666", TAG+="uaccess"\n'
+    'SUBSYSTEM=="misc", KERNEL=="uinput", OPTIONS+="static_node=uinput", TAG+="uaccess"'
+)
+
+
+def _read_tty_vendor_id(tty_name: str, sysfs_root: str | Path = SYSFS_TTY_ROOT) -> str:
+    tty_dir = Path(sysfs_root) / tty_name
+    for candidate in (
+        tty_dir / "device" / ".." / "idVendor",
+        tty_dir / "device" / "idVendor",
+    ):
+        try:
+            return candidate.read_text(encoding="utf-8").strip().lower()
+        except OSError:
+            continue
+    return ""
+
+
+def connected_moza_tty_devices(
+    dev_glob: str = TTY_DEVICE_GLOB,
+    sysfs_root: str | Path = SYSFS_TTY_ROOT,
+    vendor_id: str = MOZA_USB_VENDOR_ID,
+) -> list[str]:
+    """Return connected /dev/ttyACM* paths belonging to Moza devices.
+
+    If sysfs vendor metadata is unavailable, the device is treated as a
+    potential Moza device so missing permissions are still reported.
+    """
+    devices: list[str] = []
+    for device in sorted(glob.glob(dev_glob)):
+        vendor = _read_tty_vendor_id(os.path.basename(device), sysfs_root)
+        if vendor and vendor != vendor_id.lower():
+            continue
+        devices.append(device)
+    return devices
+
+
+def _is_read_write_accessible(path: str) -> bool:
+    return os.path.exists(path) and os.access(path, os.R_OK | os.W_OK)
+
+
+def find_inaccessible_device_paths(
+    *,
+    uinput_path: str = UINPUT_PATH,
+    tty_devices: Iterable[str] | None = None,
+    tty_glob: str = TTY_DEVICE_GLOB,
+    sysfs_root: str | Path = SYSFS_TTY_ROOT,
+    checker: Callable[[str], bool] | None = None,
+) -> list[str]:
+    """Return required device paths missing read/write access.
+
+    Checks /dev/uinput and every connected Moza /dev/ttyACM* device. When no
+    Moza serial device is connected, only /dev/uinput is checked.
+    """
+    if tty_devices is None:
+        tty_devices = connected_moza_tty_devices(dev_glob=tty_glob, sysfs_root=sysfs_root)
+    check = checker or _is_read_write_accessible
+    required = [uinput_path, *tty_devices]
+    return [path for path in required if not check(path)]
+
+
+def build_flatpak_udev_command(rules_text: str = DEFAULT_UDEV_RULES_TEXT) -> str:
+    """Build the copyable host command that installs the udev rule."""
+    rules = (rules_text or DEFAULT_UDEV_RULES_TEXT).strip()
+    return (
+        f"sudo tee {HOST_UDEV_RULES_PATH} >/dev/null <<'EOF'\n"
+        f"{rules}\n"
+        "EOF\n"
+        "sudo udevadm control --reload-rules\n"
+        "sudo udevadm trigger"
+    )
+
+
+def load_bundled_udev_rules(data_path: str | os.PathLike[str]) -> str:
+    """Read the bundled udev rule text next to an installed/custom data path."""
+    candidates = [
+        Path(data_path).resolve().parent / "udev" / "99-boxflat.rules",
+        Path(__file__).resolve().parents[2] / "udev" / "99-boxflat.rules",
+    ]
+    for candidate in candidates:
+        try:
+            return candidate.read_text(encoding="utf-8")
+        except OSError:
+            continue
+    return DEFAULT_UDEV_RULES_TEXT

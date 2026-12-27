@@ -1,10 +1,10 @@
-id: io.github.sexol123.boxflat-qt
+id: io.github.sexol123.qBoxflat
 runtime: org.kde.Platform
 runtime-version: '6.11'
 sdk: org.kde.Sdk
 base: com.riverbankcomputing.PyQt.BaseApp
 base-version: '6.11'
-command: boxflat-qt
+command: qboxflat
 
 finish-args:
   # Native KDE/Wayland display integration
@@ -16,8 +16,10 @@ finish-args:
   - --device=all
   # Persist settings and presets under the app's private config directory
   - --persist=.config
-  # Host process listing for automatic per-game presets and udev checks
+  # Host process listing for automatic per-game presets
   - --talk-name=org.freedesktop.Flatpak
+  # Detect a running classic GTK Boxflat via its session D-Bus name
+  - --talk-name=io.github.lawstorant.boxflat
   # KDE StatusNotifierItem tray icon and desktop notifications
   - --talk-name=org.kde.StatusNotifierWatcher
   - --talk-name=org.freedesktop.Notifications
@@ -32,7 +34,7 @@ build-options:
 modules:
   - python3-requirements.yaml
 
-  - name: boxflat-qt
+  - name: qboxflat
     buildsystem: simple
     build-commands:
       - bash install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev

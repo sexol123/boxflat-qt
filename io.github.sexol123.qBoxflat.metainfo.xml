@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.sexol123.boxflat-qt</id>
+  <id>io.github.sexol123.qBoxflat</id>
 
-  <name>Boxflat-Qt</name>
+  <name>qBoxflat</name>
   <summary>Configure Moza Racing hardware</summary>
 
   <developer id="io.github.sexol123">
@@ -17,7 +17,7 @@
   </recommends>
 
   <provides>
-    <binary>boxflat-qt</binary>
+    <binary>qboxflat</binary>
   </provides>
 
   <supports>
@@ -32,13 +32,13 @@
 
   <description>
     <p>
-      Boxflat-Qt is the native Qt6 and KDE Plasma edition of Boxflat, a standalone fork of
+      qBoxflat is the native Qt6 and KDE Plasma edition of Boxflat, a standalone fork of
       the original GTK4 application. It reuses the upstream Moza Racing protocol backend
       and device panels while providing a native KDE UI, tray integration, and a separate
       application identity.
     </p>
     <p>
-      Boxflat-Qt changes Moza Racing hardware settings, saves and loads presets, applies
+      qBoxflat changes Moza Racing hardware settings, saves and loads presets, applies
       per-game presets, and adds automatic detection fixes for wheels, pedals, shifters,
       handbrakes, and other sim-racing devices.
     </p>
@@ -67,34 +67,34 @@
     </p>
   </description>
 
-  <launchable type="desktop-id">io.github.sexol123.boxflat-qt.desktop</launchable>
+  <launchable type="desktop-id">io.github.sexol123.qBoxflat.desktop</launchable>
 
   <screenshots>
     <screenshot type="default">
       <caption>Base settings in Qt/KDE</caption>
-      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/5.png</image>
+      <image>https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/5.png</image>
     </screenshot>
     <screenshot>
       <caption>Home and device overview</caption>
-      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/1.png</image>
+      <image>https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/1.png</image>
     </screenshot>
     <screenshot>
       <caption>Pedals settings</caption>
-      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/2.png</image>
+      <image>https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/2.png</image>
     </screenshot>
     <screenshot>
       <caption>Preset management</caption>
-      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/3.png</image>
+      <image>https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/3.png</image>
     </screenshot>
     <screenshot>
       <caption>Application settings</caption>
-      <image>https://raw.githubusercontent.com/sexol123/boxflat-qt/qt/screens-qt/4.png</image>
+      <image>https://raw.githubusercontent.com/sexol123/qBoxflat/qt/screens-qt/4.png</image>
     </screenshot>
   </screenshots>
 
-  <url type="homepage">https://github.com/sexol123/boxflat-qt</url>
-  <url type="vcs-browser">https://github.com/sexol123/boxflat-qt</url>
-  <url type="bugtracker">https://github.com/sexol123/boxflat-qt/issues</url>
+  <url type="homepage">https://github.com/sexol123/qBoxflat</url>
+  <url type="vcs-browser">https://github.com/sexol123/qBoxflat</url>
+  <url type="bugtracker">https://github.com/sexol123/qBoxflat/issues</url>
 
   <content_rating type="oars-1.1"/>
   <update_contact>serhii.maleev@gmail.com</update_contact>
@@ -103,9 +103,9 @@
     <release version="0.2.0" date="2026-12-27">
       <description>
         <ul>
-          <li>First standalone Qt-only Boxflat-Qt distribution release</li>
+          <li>First standalone Qt-only qBoxflat distribution release</li>
           <li>Qt/KDE UI is now the default and only installed frontend</li>
-          <li>Native installation moved to /usr/share/boxflat-qt</li>
+          <li>Native installation moved to /usr/share/qboxflat</li>
           <li>Added dedicated AppStream metadata and Flatpak packaging</li>
           <li>Preserved existing ~/.config/boxflat settings and presets</li>
         </ul>

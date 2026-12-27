@@ -1,6 +1,6 @@
 #! /usr/bin/env bash
 # Copyright (c) 2025, Tomasz Pakuła Using Arch BTW
-# Copyright (c) 2026, Serhii Malieiev (Boxflat-Qt)
+# Copyright (c) 2026, Serhii Malieiev (qBoxflat)
 
 set -euo pipefail
 
@@ -35,20 +35,20 @@ while [[ $# -gt 0 ]]; do
             shift
             ;;
         --qt-only)
-            # Kept as a compatibility alias: Boxflat-Qt always installs Qt-only.
+            # Kept as a compatibility alias: qBoxflat always installs Qt-only.
             shift
             ;;
         -h|--help)
             cat <<'HELP'
 Usage: ./install.sh [OPTIONS]
 
-Installs Boxflat-Qt only (native Qt6/KDE edition) into /usr/share/boxflat-qt.
+Installs qBoxflat only (native Qt6/KDE edition) into /usr/share/qboxflat.
 
 Options:
   add-prefix <DIR>   Install into staging prefix <DIR>
   flatpak            Use Flatpak /app layout (bin/, share/) with add-prefix
   no-udev            Skip udev rule installation and udevadm reload (packaging)
-  remove             Uninstall Boxflat-Qt files installed by this script
+  remove             Uninstall qBoxflat files installed by this script
   --qt-only          Compatibility alias; installation is always Qt-only
   -h, --help         Show this help message
 HELP
@@ -72,14 +72,34 @@ else
     USR_ROOT="$PREFIX/usr"
 fi
 
-APP_DIR="$USR_ROOT/share/boxflat-qt"
-BIN_FILE="$USR_ROOT/bin/boxflat-qt"
-DESKTOP_FILE="$USR_ROOT/share/applications/io.github.sexol123.boxflat-qt.desktop"
-ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg"
-LEGACY_ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
-METAINFO_FILE="$USR_ROOT/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml"
+APP_DIR="$USR_ROOT/share/qboxflat"
+BIN_FILE="$USR_ROOT/bin/qboxflat"
+DESKTOP_FILE="$USR_ROOT/share/applications/io.github.sexol123.qBoxflat.desktop"
+ICON_FILE="$USR_ROOT/share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg"
+METAINFO_FILE="$USR_ROOT/share/metainfo/io.github.sexol123.qBoxflat.metainfo.xml"
 UDEV_RULE="$USR_ROOT/lib/udev/rules.d/99-boxflat.rules"
-DOC_DIR="$USR_ROOT/share/doc/boxflat-qt"
+DOC_DIR="$USR_ROOT/share/doc/qboxflat"
+
+# Previous fork naming (Boxflat-Qt) used these paths; clean them safely.
+LEGACY_FORK_APP_DIR="$USR_ROOT/share/boxflat-qt"
+LEGACY_FORK_BIN="$USR_ROOT/bin/boxflat-qt"
+LEGACY_FORK_DESKTOP="$USR_ROOT/share/applications/io.github.sexol123.boxflat-qt.desktop"
+LEGACY_FORK_METAINFO="$USR_ROOT/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml"
+LEGACY_FORK_ICON="$USR_ROOT/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg"
+LEGACY_SHORT_ICON="$USR_ROOT/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
+LEGACY_QBOXFLAT_SHORT_ICON="$USR_ROOT/share/icons/hicolor/scalable/apps/qboxflat.svg"
+LEGACY_FORK_DOC_DIR="$USR_ROOT/share/doc/boxflat-qt"
+
+cleanup_legacy_fork_layout() {
+    rm -rf "$LEGACY_FORK_APP_DIR" "$LEGACY_FORK_DOC_DIR"
+    rm -f \
+        "$LEGACY_FORK_BIN" \
+        "$LEGACY_FORK_DESKTOP" \
+        "$LEGACY_FORK_METAINFO" \
+        "$LEGACY_FORK_ICON" \
+        "$LEGACY_SHORT_ICON" \
+        "$LEGACY_QBOXFLAT_SHORT_ICON"
+}
 
 cleanup_legacy_qt_layout() {
     # Earlier branch builds installed Qt-only files into /usr/share/boxflat.
@@ -97,9 +117,10 @@ cleanup_legacy_qt_layout() {
 }
 
 if [[ $REMOVE -eq 1 ]]; then
-    rm -f "$BIN_FILE" "$DESKTOP_FILE" "$ICON_FILE" "$LEGACY_ICON_FILE" "$METAINFO_FILE"
+    rm -f "$BIN_FILE" "$DESKTOP_FILE" "$ICON_FILE" "$METAINFO_FILE"
     rm -rf "$APP_DIR" "$DOC_DIR"
-    # Also clean up files from the old Qt-only layout when it is safe.
+    cleanup_legacy_fork_layout
+    # Also clean up files from the older Qt-only layout when it is safe.
     cleanup_legacy_qt_layout
     # The udev rule is shared with classic Boxflat: keep it while GTK is installed.
     if [[ $FLATPAK -eq 0 && ! -f "$PREFIX/usr/bin/boxflat" ]]; then
@@ -108,11 +129,10 @@ if [[ $REMOVE -eq 1 ]]; then
     exit 0
 fi
 
+cleanup_legacy_fork_layout
 cleanup_legacy_qt_layout
 
 rm -rf "$APP_DIR" "$DOC_DIR"
-# Earlier fork builds installed the icon under the short boxflat-qt name.
-rm -f "$LEGACY_ICON_FILE"
 
 install -d \
     "$USR_ROOT/bin" \
@@ -126,7 +146,7 @@ if [[ $FLATPAK -eq 0 ]]; then
     install -d "$USR_ROOT/lib/udev/rules.d"
 fi
 
-install -m 755 "$SCRIPT_DIR/boxflat-qt.sh" "$BIN_FILE"
+install -m 755 "$SCRIPT_DIR/qboxflat.sh" "$BIN_FILE"
 install -m 644 "$SCRIPT_DIR/entrypoint.py" "$APP_DIR/entrypoint.py"
 cp -r "$SCRIPT_DIR/boxflat" "$APP_DIR/boxflat"
 # Do not install the upstream GTK application/widgets; Qt uses boxflat.ui_qt.
@@ -142,7 +162,7 @@ for data_file in \
     descriptions.yml \
     udev-warning-install.txt \
     udev-warning-guide.txt \
-    autostart-qt.desktop; do
+    autostart-qboxflat.desktop; do
     install -m 644 "$SCRIPT_DIR/data/$data_file" "$APP_DIR/data/$data_file"
 done
 
@@ -150,9 +170,9 @@ done
 find "$APP_DIR" -type d -name __pycache__ -prune -exec rm -rf {} +
 find "$APP_DIR" -type f \( -name '*.pyc' -o -name '*.pyo' \) -delete
 
-install -m 644 "$SCRIPT_DIR/io.github.sexol123.boxflat-qt.desktop" "$DESKTOP_FILE"
-install -m 644 "$SCRIPT_DIR/icons-qt/scalable/apps/boxflat-qt.svg" "$ICON_FILE"
-install -m 644 "$SCRIPT_DIR/io.github.sexol123.boxflat-qt.metainfo.xml" "$METAINFO_FILE"
+install -m 644 "$SCRIPT_DIR/io.github.sexol123.qBoxflat.desktop" "$DESKTOP_FILE"
+install -m 644 "$SCRIPT_DIR/icons-qt/scalable/apps/qboxflat.svg" "$ICON_FILE"
+install -m 644 "$SCRIPT_DIR/io.github.sexol123.qBoxflat.metainfo.xml" "$METAINFO_FILE"
 install -m 644 "$SCRIPT_DIR/LICENSE" "$DOC_DIR/LICENSE"
 install -m 644 "$SCRIPT_DIR/README.md" "$DOC_DIR/README.md"
 install -m 644 "$SCRIPT_DIR/README-QT.md" "$DOC_DIR/README-QT.md"

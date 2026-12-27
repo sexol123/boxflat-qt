@@ -31,7 +31,7 @@ jobs:
             python3-psutil
 
       - name: Validate AppStream metadata
-        run: appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
+        run: appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 
       - name: Run project verification gate
         run: python3 tools/check_project.py
@@ -63,23 +63,23 @@ jobs:
           (
             cd flatpak
             flatpak-builder --user --force-clean --repo=../flatpak-repo \
-              ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml
+              ../flatpak-build-dir io.github.sexol123.qBoxflat.yml
           )
-          flatpak build-bundle flatpak-repo dist/boxflat-qt-flatpak.flatpak io.github.sexol123.boxflat-qt
+          flatpak build-bundle flatpak-repo dist/qboxflat-flatpak.flatpak io.github.sexol123.qBoxflat
 
       - name: Smoke-test Flatpak build headlessly
         run: |
           (
             cd flatpak
-            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
-              env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/boxflat-qt \
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
+              env QT_QPA_PLATFORM=offscreen PYTHONPATH=/app/share/qboxflat \
               python3 -c "import PyQt6, yaml, serial, evdev, psutil; import boxflat.ui_qt.branding as b; assert b.FORK_VERSION == '0.2.0'; print(b.format_version_label('v1.37.2'))"
-            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.boxflat-qt.yml \
-              /app/bin/boxflat-qt --help >/dev/null
+            flatpak-builder --run ../flatpak-build-dir io.github.sexol123.qBoxflat.yml \
+              /app/bin/qboxflat --help >/dev/null
           )
 
       - name: Upload Flatpak artifact
         uses: actions/upload-artifact@v4
         with:
-          name: boxflat-qt-flatpak
-          path: dist/boxflat-qt-flatpak.flatpak
+          name: qboxflat-flatpak
+          path: dist/qboxflat-flatpak.flatpak

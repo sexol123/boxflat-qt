@@ -33,7 +33,7 @@ class TestQtAppIntegration(unittest.TestCase):
             try:
                 win = app.on_activate()
                 self.assertIsNotNone(win)
-                self.assertEqual(win.windowTitle(), "Boxflat-Qt")
+                self.assertEqual(win.windowTitle(), "qBoxflat")
                 self.assertEqual(len(app._panels), 14)
 
                 # Every panel is active in demo mode and switches cleanly
@@ -162,7 +162,7 @@ class TestQtAppIntegration(unittest.TestCase):
             unrelated_bin = base / "usr/bin/other-tool"
             unrelated_bin.parent.mkdir(parents=True)
             unrelated_bin.write_text("#!/bin/sh\n", encoding="utf-8")
-            legacy_icon = base / "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg"
+            legacy_icon = base / "usr/share/icons/hicolor/scalable/apps/qboxflat.svg"
             legacy_icon.parent.mkdir(parents=True)
             legacy_icon.write_text("<svg/>", encoding="utf-8")
 
@@ -174,52 +174,52 @@ class TestQtAppIntegration(unittest.TestCase):
             )
             self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
 
-            app_dir = base / "usr/share/boxflat-qt"
+            app_dir = base / "usr/share/qboxflat"
             expected_files = [
-                "usr/bin/boxflat-qt",
-                "usr/share/boxflat-qt/entrypoint.py",
-                "usr/share/boxflat-qt/boxflat/ui_qt/app.py",
-                "usr/share/boxflat-qt/boxflat/ui_qt/flatpak_portal.py",
-                "usr/share/boxflat-qt/boxflat/widgets/__init__.py",
-                "usr/share/boxflat-qt/data/version",
-                "usr/share/boxflat-qt/data/serial.yml",
-                "usr/share/boxflat-qt/data/descriptions.yml",
-                "usr/share/boxflat-qt/data/autostart-qt.desktop",
-                "usr/share/boxflat-qt/data/presets/Default.yml",
-                "usr/share/boxflat-qt/icons-qt/scalable/apps/boxflat-qt.svg",
-                "usr/share/boxflat-qt/udev/99-boxflat.rules",
-                "usr/share/applications/io.github.sexol123.boxflat-qt.desktop",
-                "usr/share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg",
-                "usr/share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml",
+                "usr/bin/qboxflat",
+                "usr/share/qboxflat/entrypoint.py",
+                "usr/share/qboxflat/boxflat/ui_qt/app.py",
+                "usr/share/qboxflat/boxflat/ui_qt/flatpak_portal.py",
+                "usr/share/qboxflat/boxflat/widgets/__init__.py",
+                "usr/share/qboxflat/data/version",
+                "usr/share/qboxflat/data/serial.yml",
+                "usr/share/qboxflat/data/descriptions.yml",
+                "usr/share/qboxflat/data/autostart-qboxflat.desktop",
+                "usr/share/qboxflat/data/presets/Default.yml",
+                "usr/share/qboxflat/icons-qt/scalable/apps/qboxflat.svg",
+                "usr/share/qboxflat/udev/99-boxflat.rules",
+                "usr/share/applications/io.github.sexol123.qBoxflat.desktop",
+                "usr/share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg",
+                "usr/share/metainfo/io.github.sexol123.qBoxflat.metainfo.xml",
                 "usr/lib/udev/rules.d/99-boxflat.rules",
-                "usr/share/doc/boxflat-qt/LICENSE",
-                "usr/share/doc/boxflat-qt/README.md",
-                "usr/share/doc/boxflat-qt/README-QT.md",
+                "usr/share/doc/qboxflat/LICENSE",
+                "usr/share/doc/qboxflat/README.md",
+                "usr/share/doc/qboxflat/README-QT.md",
             ]
             for rel in expected_files:
                 self.assertTrue((base / rel).is_file(), f"Missing installed file: {rel}")
 
-            wrapper = (base / "usr/bin/boxflat-qt").read_text(encoding="utf-8")
-            self.assertIn("/usr/share/boxflat-qt/entrypoint.py", wrapper)
-            self.assertIn("io.github.sexol123.boxflat-qt", wrapper)
+            wrapper = (base / "usr/bin/qboxflat").read_text(encoding="utf-8")
+            self.assertIn("/usr/share/qboxflat/entrypoint.py", wrapper)
+            self.assertIn("io.github.sexol123.qBoxflat", wrapper)
 
             forbidden_files = [
                 "usr/bin/boxflat",
                 "usr/share/boxflat/entrypoint.py",
-                "usr/share/boxflat-qt/boxflat/app.py",
-                "usr/share/boxflat-qt/boxflat/widgets/row.py",
-                "usr/share/boxflat-qt/boxflat/widgets/switch_row.py",
-                "usr/share/boxflat-qt/boxflat.sh",
-                "usr/share/boxflat-qt/icons",
-                "usr/share/boxflat-qt/screens",
-                "usr/share/boxflat-qt/screens-qt",
-                "usr/share/boxflat-qt/moza-protocol.md",
-                "usr/share/boxflat-qt/data/style.css",
-                "usr/share/boxflat-qt/data/autostart.desktop",
+                "usr/share/qboxflat/boxflat/app.py",
+                "usr/share/qboxflat/boxflat/widgets/row.py",
+                "usr/share/qboxflat/boxflat/widgets/switch_row.py",
+                "usr/share/qboxflat/boxflat.sh",
+                "usr/share/qboxflat/icons",
+                "usr/share/qboxflat/screens",
+                "usr/share/qboxflat/screens-qt",
+                "usr/share/qboxflat/moza-protocol.md",
+                "usr/share/qboxflat/data/style.css",
+                "usr/share/qboxflat/data/autostart.desktop",
                 "usr/share/applications/io.github.lawstorant.boxflat.desktop",
                 "usr/share/metainfo/io.github.lawstorant.boxflat.metainfo.xml",
                 "usr/share/icons/hicolor/scalable/apps/io.github.lawstorant.boxflat.svg",
-                "usr/share/icons/hicolor/scalable/apps/boxflat-qt.svg",
+                "usr/share/icons/hicolor/scalable/apps/qboxflat.svg",
             ]
             for rel in forbidden_files:
                 self.assertFalse((base / rel).exists(), f"Forbidden file was installed: {rel}")
@@ -237,7 +237,7 @@ class TestQtAppIntegration(unittest.TestCase):
             for rel in expected_files:
                 self.assertFalse((base / rel).exists(), f"File was not removed: {rel}")
             self.assertFalse(app_dir.exists())
-            self.assertFalse((base / "usr/share/doc/boxflat-qt").exists())
+            self.assertFalse((base / "usr/share/doc/qboxflat").exists())
             self.assertTrue((legacy_gtk / "keep-gtk.txt").is_file())
             self.assertTrue(unrelated_bin.is_file())
 
@@ -247,7 +247,7 @@ class TestQtAppIntegration(unittest.TestCase):
             legacy = base / "usr/share/boxflat"
             (legacy / "icons-qt/scalable/apps").mkdir(parents=True)
             (legacy / "entrypoint.py").write_text("# old qt entrypoint\n", encoding="utf-8")
-            (legacy / "icons-qt/scalable/apps/boxflat-qt.svg").write_text("<svg/>", encoding="utf-8")
+            (legacy / "icons-qt/scalable/apps/qboxflat.svg").write_text("<svg/>", encoding="utf-8")
             (legacy / "data").mkdir()
             (legacy / "data/version").write_text("v1.37.2\n", encoding="utf-8")
 
@@ -259,8 +259,8 @@ class TestQtAppIntegration(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, proc.stderr)
             self.assertFalse(legacy.exists(), "Legacy Qt-only tree should be migrated safely")
-            self.assertTrue((base / "usr/share/boxflat-qt/entrypoint.py").is_file())
-            self.assertTrue((base / "usr/bin/boxflat-qt").is_file())
+            self.assertTrue((base / "usr/share/qboxflat/entrypoint.py").is_file())
+            self.assertTrue((base / "usr/bin/qboxflat").is_file())
 
     def test_install_script_preserves_classic_gtk_and_only_removes_legacy_qt_subfolder(self):
         with tempfile.TemporaryDirectory() as prefix:
@@ -271,7 +271,7 @@ class TestQtAppIntegration(unittest.TestCase):
             (legacy / "icons-qt/scalable/apps").mkdir(parents=True)
             (legacy / "entrypoint.py").write_text("# classic gtk entrypoint\n", encoding="utf-8")
             (legacy / "classic-gtk.txt").write_text("keep\n", encoding="utf-8")
-            (legacy / "icons-qt/scalable/apps/boxflat-qt.svg").write_text("<svg/>", encoding="utf-8")
+            (legacy / "icons-qt/scalable/apps/qboxflat.svg").write_text("<svg/>", encoding="utf-8")
 
             install_proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "no-udev"],
@@ -280,7 +280,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
-            self.assertTrue((base / "usr/share/boxflat-qt/entrypoint.py").is_file())
+            self.assertTrue((base / "usr/share/qboxflat/entrypoint.py").is_file())
             self.assertTrue((base / "usr/bin/boxflat").is_file())
             self.assertTrue((legacy / "entrypoint.py").is_file())
             self.assertTrue((legacy / "classic-gtk.txt").is_file())
@@ -293,7 +293,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
-            self.assertFalse((base / "usr/share/boxflat-qt").exists())
+            self.assertFalse((base / "usr/share/qboxflat").exists())
             self.assertTrue((base / "usr/bin/boxflat").is_file())
             self.assertTrue((legacy / "entrypoint.py").is_file())
             self.assertTrue((legacy / "classic-gtk.txt").is_file())
@@ -309,15 +309,15 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(install_proc.returncode, 0, install_proc.stderr)
-            self.assertTrue((base / "bin/boxflat-qt").is_file())
-            self.assertTrue((base / "share/boxflat-qt/entrypoint.py").is_file())
-            self.assertTrue((base / "share/boxflat-qt/data/presets/Default.yml").is_file())
-            self.assertTrue((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").is_file())
-            self.assertTrue((base / "share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg").is_file())
-            self.assertTrue((base / "share/metainfo/io.github.sexol123.boxflat-qt.metainfo.xml").is_file())
+            self.assertTrue((base / "bin/qboxflat").is_file())
+            self.assertTrue((base / "share/qboxflat/entrypoint.py").is_file())
+            self.assertTrue((base / "share/qboxflat/data/presets/Default.yml").is_file())
+            self.assertTrue((base / "share/applications/io.github.sexol123.qBoxflat.desktop").is_file())
+            self.assertTrue((base / "share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg").is_file())
+            self.assertTrue((base / "share/metainfo/io.github.sexol123.qBoxflat.metainfo.xml").is_file())
             self.assertFalse((base / "usr").exists())
             self.assertFalse((base / "lib/udev").exists())
-            self.assertFalse((base / "share/boxflat-qt/boxflat/app.py").exists())
+            self.assertFalse((base / "share/qboxflat/boxflat/app.py").exists())
             for forbidden in (
                 "boxflat.sh",
                 "icons",
@@ -326,8 +326,8 @@ class TestQtAppIntegration(unittest.TestCase):
                 "data/style.css",
                 "data/autostart.desktop",
             ):
-                self.assertFalse((base / "share/boxflat-qt" / forbidden).exists(), forbidden)
-            self.assertEqual(list((base / "share/boxflat-qt").rglob("__pycache__")), [])
+                self.assertFalse((base / "share/qboxflat" / forbidden).exists(), forbidden)
+            self.assertEqual(list((base / "share/qboxflat").rglob("__pycache__")), [])
 
             remove_proc = subprocess.run(
                 ["bash", str(ROOT / "install.sh"), "add-prefix", prefix, "flatpak", "remove"],
@@ -336,11 +336,11 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(remove_proc.returncode, 0, remove_proc.stderr)
-            self.assertFalse((base / "bin/boxflat-qt").exists())
-            self.assertFalse((base / "share/boxflat-qt").exists())
-            self.assertFalse((base / "share/applications/io.github.sexol123.boxflat-qt.desktop").exists())
+            self.assertFalse((base / "bin/qboxflat").exists())
+            self.assertFalse((base / "share/qboxflat").exists())
+            self.assertFalse((base / "share/applications/io.github.sexol123.qBoxflat.desktop").exists())
             self.assertFalse(
-                (base / "share/icons/hicolor/scalable/apps/io.github.sexol123.boxflat-qt.svg").exists()
+                (base / "share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg").exists()
             )
 
     def test_qt_startup_never_imports_gtk_cairo_or_trayer(self):
@@ -447,7 +447,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 text=True,
             )
             self.assertEqual(proc.returncode, 0, proc.stderr)
-            self.assertTrue((Path(prefix) / "usr/bin/boxflat-qt").is_file())
+            self.assertTrue((Path(prefix) / "usr/bin/qboxflat").is_file())
             self.assertFalse((Path(prefix) / "usr/bin/boxflat").exists())
 
     def test_tray_menu_shows_presets_submenu_and_tracks_active_preset(self):
@@ -619,7 +619,7 @@ class TestQtAppIntegration(unittest.TestCase):
             autostart_dir = fake_home / ".config" / "autostart"
             autostart_dir.mkdir(parents=True)
             gtk_entry = autostart_dir / "boxflat.desktop"
-            qt_entry = autostart_dir / "boxflat-qt.desktop"
+            qt_entry = autostart_dir / "qboxflat.desktop"
             gtk_entry.write_text("[Desktop Entry]\nExec=boxflat --autostart\n", encoding="utf-8")
 
             prev_home = os.environ.get("HOME")
@@ -639,7 +639,7 @@ class TestQtAppIntegration(unittest.TestCase):
                     other._autostart_native(True)
                     self.assertTrue(qt_entry.is_file())
                     self.assertFalse(gtk_entry.exists())
-                    self.assertIn("boxflat-qt --autostart", qt_entry.read_text(encoding="utf-8"))
+                    self.assertIn("qboxflat --autostart", qt_entry.read_text(encoding="utf-8"))
 
                     other._autostart_native(False)
                     self.assertFalse(qt_entry.exists())

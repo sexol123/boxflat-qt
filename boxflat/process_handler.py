@@ -56,15 +56,28 @@ def _ps_native() -> list[str]:
 
 
 def _ps_flatpak() -> list[str]:
-    return subprocess.check_output([
-        "flatpak-spawn",
-        "--host",
-        "ps",
-        "-wwu",
-        psutil.Process().username(),
-        "-o",
-        "comm= command=",
-    ]).decode().split()
+    try:
+        output = subprocess.check_output(
+            [
+                "flatpak-spawn",
+                "--host",
+                "ps",
+                "-wwu",
+                psutil.Process().username(),
+                "-o",
+                "comm= command=",
+            ],
+            stderr=subprocess.DEVNULL,
+            timeout=5,
+        )
+    except (OSError, subprocess.SubprocessError, psutil.Error):
+        return []
+
+    if isinstance(output, bytes):
+        output = output.decode("utf-8", errors="replace")
+    if not isinstance(output, str):
+        return []
+    return output.split()
 
 
 class ProcessObserver(EventDispatcher):

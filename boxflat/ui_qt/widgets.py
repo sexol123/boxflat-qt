@@ -2145,7 +2145,7 @@ class QtAboutDialog(QDialog):
         self._website = ""
         self._issue_url = ""
         self._links: list[tuple[str, str]] = []
-        self._icon_name = "boxflat-qt"
+        self._icon_name = APP_NAME.lower()
 
     def set_application_name(self, name: str) -> None:
         self._app_name = name

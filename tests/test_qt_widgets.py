@@ -478,7 +478,7 @@ class TestQtWidgets(unittest.TestCase):
         about.add_link("Request a feature", f"{FORK_REPO_URL}/issues/new?template=feature_request.md")
         about.add_link("FFB Driver", "https://github.com/JacKeTUs/universal-pidff")
         about._build()
-        self.assertEqual(about.windowTitle(), "About Boxflat-Qt")
+        self.assertEqual(about.windowTitle(), "About qBoxflat")
         texts = "\n".join(label.text() for label in about.findChildren(QLabel))
         self.assertIn("v0.2.0 · upstream v1.37.2", texts)
         self.assertIn("Qt/KDE port: Serhii Malieiev", texts)

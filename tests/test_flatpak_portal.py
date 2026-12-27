@@ -17,8 +17,8 @@ class TestFlatpakPortal(unittest.TestCase):
     def test_build_command_structure_for_enable_and_disable(self) -> None:
         enabled_cmd = build_background_request_command(
             True,
-            command=("boxflat-qt", "--autostart"),
-            reason="Run Boxflat-Qt on startup",
+            command=("qboxflat", "--autostart"),
+            reason="Run qBoxflat on startup",
         )
         self.assertEqual(
             enabled_cmd[:10],
@@ -37,9 +37,9 @@ class TestFlatpakPortal(unittest.TestCase):
         )
         options = enabled_cmd[10]
         self.assertEqual(len(enabled_cmd), 11)
-        self.assertIn("'reason': <'Run Boxflat-Qt on startup'>", options)
+        self.assertIn("'reason': <'Run qBoxflat on startup'>", options)
         self.assertIn("'autostart': <true>", options)
-        self.assertIn("'commandline': <['boxflat-qt', '--autostart']>", options)
+        self.assertIn("'commandline': <['qboxflat', '--autostart']>", options)
         self.assertTrue(options.startswith("{") and options.endswith("}"))
 
         disabled_cmd = build_background_request_command(False)
@@ -49,7 +49,7 @@ class TestFlatpakPortal(unittest.TestCase):
     def test_build_command_quotes_apostrophes_and_backslashes(self) -> None:
         cmd = build_background_request_command(
             True,
-            command=("boxflat-qt", "it's\\tricky"),
+            command=("qboxflat", "it's\\tricky"),
             reason="don't ask",
         )
         options = cmd[10]

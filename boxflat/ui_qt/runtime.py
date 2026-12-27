@@ -224,7 +224,7 @@ def resolve_ui_backend(
 ) -> str:
     """Resolve which UI backend ('qt' or 'gtk') should be launched.
 
-    Boxflat-Qt is Qt-first: ``auto`` resolves to Qt without probing for GTK.
+    qBoxflat is Qt-first: ``auto`` resolves to Qt without probing for GTK.
     Explicit ``gtk`` (or ``BOXFLAT_UI=gtk``) remains available only for
     upstream GTK development and is never installed by this fork.
 
@@ -310,19 +310,19 @@ def status_dot_icon(state: bool | str, size: int = 16) -> QIcon:
 
 
 def app_icon(data_path: str | None = None) -> QIcon:
-    """Return the blue Boxflat-Qt icon from icons-qt/, theme, or upstream fallback."""
+    """Return the blue qBoxflat icon from icons-qt/, theme, or upstream fallback."""
     candidates: list[Path] = []
     if data_path:
         base = Path(data_path).resolve()
-        candidates.append(base.parent / "icons-qt" / "scalable" / "apps" / "boxflat-qt.svg")
+        candidates.append(base.parent / "icons-qt" / "scalable" / "apps" / "qboxflat.svg")
     repo_root = Path(__file__).resolve().parents[2]
-    candidates.append(repo_root / "icons-qt" / "scalable" / "apps" / "boxflat-qt.svg")
+    candidates.append(repo_root / "icons-qt" / "scalable" / "apps" / "qboxflat.svg")
 
     for path in candidates:
         if path.is_file():
             return QIcon(str(path))
 
-    for theme_name in (QT_APP_ID, "boxflat-qt", "io.github.lawstorant.boxflat"):
+    for theme_name in (QT_APP_ID, "qboxflat", "boxflat-qt", "io.github.lawstorant.boxflat"):
         themed = QIcon.fromTheme(theme_name)
         if not themed.isNull():
             return themed

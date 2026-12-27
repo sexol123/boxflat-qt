@@ -47,7 +47,7 @@ class TestUpstreamPolicy(unittest.TestCase):
             "boxflat/ui_qt/app.py": policy.CATEGORY_FORK_OWNED,
             "boxflat/curve.py": policy.CATEGORY_FORK_OWNED,
             "docs/upstream-sync.md": policy.CATEGORY_FORK_OWNED,
-            "flatpak/io.github.sexol123.boxflat-qt.yml": policy.CATEGORY_FORK_OWNED,
+            "flatpak/io.github.sexol123.qBoxflat.yml": policy.CATEGORY_FORK_OWNED,
             "tests/test_upstream_policy.py": policy.CATEGORY_FORK_OWNED,
             "tools/upstream_policy.py": policy.CATEGORY_FORK_OWNED,
             "entrypoint.py": policy.CATEGORY_INTEGRATION_SEAM,
@@ -86,7 +86,7 @@ class TestUpstreamPolicy(unittest.TestCase):
             "docs/upstream-sync.md",
             "flatpak/subdir/file.yml",
             "boxflat/ui_qt/nested/helper.py",
-            ".agents/skills/boxflat-qt-workflow/SKILL.md",
+            ".agents/skills/qboxflat-workflow/SKILL.md",
         ):
             self.assertIsNotNone(policy.classify_path(path), path)
 

@@ -1,0 +1,124 @@
+"""Tests for Flatpak udev/device-access checks and host command helpers."""
+
+from __future__ import annotations
+
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from boxflat.ui_qt.udev import (
+    HOST_UDEV_RULES_PATH,
+    build_flatpak_udev_command,
+    connected_moza_tty_devices,
+    find_inaccessible_device_paths,
+    load_bundled_udev_rules,
+)
+
+
+class TestQtUdev(unittest.TestCase):
+    def test_connected_moza_tty_devices_filters_by_sysfs_vendor(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            dev_dir = root / "dev"
+            sysfs_dir = root / "sys"
+            dev_dir.mkdir()
+            (dev_dir / "ttyACM0").write_text("", encoding="utf-8")
+            (dev_dir / "ttyACM1").write_text("", encoding="utf-8")
+            (dev_dir / "ttyACM2").write_text("", encoding="utf-8")
+
+            # ttyACM0 -> Moza (346e)
+            (sysfs_dir / "ttyACM0" / "device").mkdir(parents=True)
+            (sysfs_dir / "ttyACM0" / "device" / "idVendor").write_text("346e\n", encoding="utf-8")
+            # ttyACM1 -> non-Moza (1234)
+            (sysfs_dir / "ttyACM1" / "device").mkdir(parents=True)
+            (sysfs_dir / "ttyACM1" / "device" / "idVendor").write_text("1234\n", encoding="utf-8")
+            # ttyACM2 -> no sysfs metadata (treated as potential Moza device)
+
+            devices = connected_moza_tty_devices(
+                dev_glob=str(dev_dir / "ttyACM*"),
+                sysfs_root=sysfs_dir,
+            )
+            self.assertEqual(
+                devices,
+                [str(dev_dir / "ttyACM0"), str(dev_dir / "ttyACM2")],
+            )
+
+    def test_find_inaccessible_device_paths_checks_uinput_and_connected_ttys(self) -> None:
+        missing = find_inaccessible_device_paths(
+            uinput_path="/dev/uinput",
+            tty_devices=["/dev/ttyACM0", "/dev/ttyACM1"],
+            checker=lambda path: path == "/dev/ttyACM0",
+        )
+        self.assertEqual(missing, ["/dev/uinput", "/dev/ttyACM1"])
+
+        all_ok = find_inaccessible_device_paths(
+            uinput_path="/dev/uinput",
+            tty_devices=["/dev/ttyACM0"],
+            checker=lambda _path: True,
+        )
+        self.assertEqual(all_ok, [])
+
+    def test_build_flatpak_udev_command_targets_host_rules_without_pkexec(self) -> None:
+        cmd = build_flatpak_udev_command('SUBSYSTEM=="misc", KERNEL=="uinput"')
+        self.assertIn(HOST_UDEV_RULES_PATH, cmd)
+        self.assertIn("udevadm control --reload-rules", cmd)
+        self.assertIn("udevadm trigger", cmd)
+        self.assertNotIn("pkexec", cmd)
+
+    def test_load_bundled_udev_rules_reads_repo_rules(self) -> None:
+        repo_data = Path(__file__).resolve().parents[1] / "data"
+        rules = load_bundled_udev_rules(repo_data)
+        self.assertIn("346e", rules)
+        self.assertIn("uinput", rules)
+
+    def test_flatpak_udev_warning_shows_copy_button_and_skips_pkexec(self) -> None:
+        os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+        from PyQt6.QtWidgets import QApplication, QMessageBox
+        from boxflat.ui_qt.app import MyApp
+
+        data_path = str(Path(__file__).resolve().parents[1] / "data")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                data_path,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                win = app.on_activate()
+                copy_btn = object()
+                close_btn = object()
+                fake_box = mock.MagicMock()
+                fake_box.addButton.side_effect = [copy_btn, close_btn]
+                fake_box.clickedButton.return_value = copy_btn
+                qmsgbox_cls = mock.MagicMock(return_value=fake_box)
+                qmsgbox_cls.Icon = QMessageBox.Icon
+                qmsgbox_cls.ButtonRole = QMessageBox.ButtonRole
+
+                with (
+                    mock.patch("boxflat.ui_qt.app.is_flatpak_environment", return_value=True),
+                    mock.patch(
+                        "boxflat.ui_qt.app.find_inaccessible_device_paths",
+                        return_value=["/dev/uinput", "/dev/ttyACM0"],
+                    ),
+                    mock.patch("boxflat.ui_qt.app.QMessageBox", qmsgbox_cls),
+                ):
+                    win.check_udev(data_path)
+
+                fake_box.addButton.assert_any_call("Copy", QMessageBox.ButtonRole.ActionRole)
+                fake_box.addButton.assert_any_call("Close", QMessageBox.ButtonRole.RejectRole)
+                self.assertIn("/dev/uinput", fake_box.setInformativeText.call_args[0][0])
+                self.assertIn("/dev/ttyACM0", fake_box.setInformativeText.call_args[0][0])
+                self.assertNotIn("pkexec", QApplication.clipboard().text())
+                self.assertIn("udevadm control --reload-rules", QApplication.clipboard().text())
+            finally:
+                app._shutdown()
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -48,7 +48,7 @@ class TestQtRuntime(unittest.TestCase):
         self.assertEqual(resolve_ui_backend("auto", env={"BOXFLAT_UI": "qt"}), "qt")
         self.assertEqual(resolve_ui_backend("auto", env={"BOXFLAT_UI": "gtk"}), "gtk")
 
-        # Boxflat-Qt is Qt-first: auto resolves to Qt on every desktop and never probes GTK.
+        # qBoxflat is Qt-first: auto resolves to Qt on every desktop and never probes GTK.
         self.assertEqual(
             resolve_ui_backend("auto", env={"XDG_CURRENT_DESKTOP": "KDE"}, qt_available=True, gtk_available=True),
             "qt",
@@ -136,7 +136,7 @@ class TestQtRuntime(unittest.TestCase):
 
         icon = app_icon(str(ROOT / "data"))
         self.assertFalse(icon.isNull())
-        # Verify the blue Boxflat-Qt icon renders to a non-empty pixmap with blue dominance
+        # Verify the blue qBoxflat icon renders to a non-empty pixmap with blue dominance
         pix = icon.pixmap(64, 64)
         self.assertFalse(pix.isNull())
         img = pix.toImage()
@@ -226,9 +226,9 @@ class TestQtRuntime(unittest.TestCase):
             mock_qt_app.assert_called_once()
             kwargs = mock_qt_app.call_args.kwargs
             self.assertTrue(kwargs["single_instance"])
-            self.assertEqual(kwargs["application_id"], "io.github.sexol123.boxflat-qt")
+            self.assertEqual(kwargs["application_id"], "io.github.sexol123.qBoxflat")
 
-        # 2. Default UI is Qt and native data path points to /usr/share/boxflat-qt/data
+        # 2. Default UI is Qt and native data path points to /usr/share/qboxflat/data
         with (
             mock.patch.dict(os.environ, {}, clear=False),
             mock.patch.object(sys, "argv", ["entrypoint.py", "--dry-run"]),
@@ -238,10 +238,10 @@ class TestQtRuntime(unittest.TestCase):
             rc = entrypoint.main()
             self.assertEqual(rc, 0)
             args, kwargs = mock_qt_app.call_args
-            self.assertEqual(args[0], "/usr/share/boxflat-qt/data")
+            self.assertEqual(args[0], "/usr/share/qboxflat/data")
             self.assertEqual(os.environ.get("BOXFLAT_UI"), "qt")
 
-        # 3. Flatpak mode points at /app/share/boxflat-qt/data and enables Flatpak behavior
+        # 3. Flatpak mode points at /app/share/qboxflat/data and enables Flatpak behavior
         with (
             mock.patch.object(sys, "argv", ["entrypoint.py", "--flatpak", "--dry-run"]),
             mock.patch("boxflat.ui_qt.app.MyApp", return_value=fake_qt_instance) as mock_qt_app,
@@ -249,7 +249,7 @@ class TestQtRuntime(unittest.TestCase):
             rc = entrypoint.main()
             self.assertEqual(rc, 0)
             args, _kwargs = mock_qt_app.call_args
-            self.assertEqual(args[0], "/app/share/boxflat-qt/data")
+            self.assertEqual(args[0], "/app/share/qboxflat/data")
             self.assertEqual(os.environ.get("BOXFLAT_FLATPAK_EDITION"), "true")
         os.environ["BOXFLAT_FLATPAK_EDITION"] = "false"
 

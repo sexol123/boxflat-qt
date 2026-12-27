@@ -12,8 +12,8 @@ from boxflat.ui_qt.branding import (
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser("boxflat-qt")
-    parser.add_argument("--local", help="Run boxflat from repository folder", action="store_true", required=False)
+    parser = argparse.ArgumentParser("qboxflat")
+    parser.add_argument("--local", help="Run qBoxflat from repository folder", action="store_true", required=False)
     parser.add_argument("--dry-run", help="Don't send any data to the serial devices", action="store_true", required=False)
     parser.add_argument("--data-path", help="Use arbitrary data path", type=str, required=False)
     parser.add_argument("--flatpak", help="for flatpak usage", action="store_true", required=False)
@@ -21,7 +21,7 @@ def main() -> int:
     parser.add_argument("--autostart", help="For the autostart handling", action="store_true", required=False)
     parser.add_argument(
         "--ui",
-        help="Select UI frontend (default: qt for Boxflat-Qt; gtk is only for upstream development)",
+        help="Select UI frontend (default: qt for qBoxflat; gtk is only for upstream development)",
         choices=["gtk", "qt", "auto"],
         default=None,
         required=False,

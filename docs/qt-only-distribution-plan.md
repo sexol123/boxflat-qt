@@ -1,4 +1,4 @@
-# Boxflat-Qt 0.2.0 — Qt-only distribution plan
+# qBoxflat 0.2.0 — Qt-only distribution plan
 
 Status: implementation plan for branch `release/qt-only-distribution` (based on `qt` at `59400bc`).
 
@@ -6,15 +6,15 @@ Status: implementation plan for branch `release/qt-only-distribution` (based on 
 
 - The GTK frontend sources stay in the repository for clean upstream merges, but are never installed by this fork.
 - First standalone release version: **`0.2.0`**; future release tag: `v0.2.0`.
-- Native installation prefix moves from `/usr/share/boxflat` to **`/usr/share/boxflat-qt`**.
+- Native installation prefix moves from `/usr/share/boxflat` to **`/usr/share/qboxflat`**.
 - Distribution channels: **GitHub Releases** with a source tarball, the native `install.sh`, and a **Flatpak** bundle/manifest.
 - `.deb` packaging is explicitly out of scope.
 
 ## 1. Qt-only runtime and paths
 
-- Replace hard-coded `/usr/share/boxflat` and `/app/share/boxflat` paths with `/usr/share/boxflat-qt` and `/app/share/boxflat-qt`.
+- Replace hard-coded `/usr/share/boxflat` and `/app/share/boxflat` paths with `/usr/share/qboxflat` and `/app/share/qboxflat`.
 - Make Qt the default and only installed UI. The Qt startup path must not import GTK, PyGObject, or `trayer`.
-- Install only `boxflat-qt`: launcher, desktop entry, blue icon, AppStream metadata, backend, data/presets, udev rule, license/readme.
+- Install only `qboxflat`: launcher, desktop entry, blue icon, AppStream metadata, backend, data/presets, udev rule, license/readme.
 - `install.sh` installs Qt-only by default. GTK artifacts are never part of the native or Flatpak installation.
 - Keep the native config directory at `~/.config/boxflat` so existing presets survive the path migration.
 - Do not remove files belonging to a separate upstream GTK installation during install or uninstall.
@@ -23,16 +23,16 @@ Status: implementation plan for branch `release/qt-only-distribution` (based on 
 
 - Keep the fork version in one place as **`0.2.0`**, separate from the upstream core version (`v1.37.2`).
 - Display both in the UI, e.g. `v0.2.0 · upstream v1.37.2`.
-- Add `io.github.sexol123.boxflat-qt.metainfo.xml` with the fork's ID, name, description, links, Qt screenshots, release notes for `0.2.0`, and a launchable matching `io.github.sexol123.boxflat-qt.desktop`.
+- Add `io.github.sexol123.qBoxflat.metainfo.xml` with the fork's ID, name, description, links, Qt screenshots, release notes for `0.2.0`, and a launchable matching `io.github.sexol123.qBoxflat.desktop`.
 - Validate AppStream metadata and keep IDs consistent across the desktop file, metainfo, Flatpak manifest, and Qt application.
 
 ## 3. Flatpak
 
-- Add `flatpak/io.github.sexol123.boxflat-qt.yml`:
+- Add `flatpak/io.github.sexol123.qBoxflat.yml`:
   - `org.kde.Platform` / `org.kde.Sdk` 6.11;
   - `com.riverbankcomputing.PyQt.BaseApp` 6.11 so PyQt6 matches the KDE runtime Qt and keeps KDE/Breeze integration (BaseApp 6.12 is not published yet; keep manifest and workflows on 6.11 until available);
   - Python dependencies `pyserial`, `PyYAML`, `evdev`, `psutil`;
-  - data path `/app/share/boxflat-qt/data`.
+  - data path `/app/share/qboxflat/data`.
 - Audit and minimally configure sandbox permissions: Moza serial/uinput devices, tray and notifications via D-Bus, host process listing for automatic presets, portals for file selection/autostart.
 - Use the XDG Background portal for Flatpak autostart in the Qt UI instead of the GTK `Xdp` bindings.
 - Document the manual host udev rule required for Flatpak, like upstream Flatpak.
@@ -41,7 +41,7 @@ Status: implementation plan for branch `release/qt-only-distribution` (based on 
 
 ## 4. Source tarball, installer, and CI
 
-- Build a reproducible `boxflat-qt-0.2.0.tar.gz` containing `install.sh`, the Flatpak manifest, data, and license (excluding upstream GTK `screens/`, which stay in git for clean merges); publish SHA-256 checksums.
+- Build a reproducible `qboxflat-0.2.0.tar.gz` containing `install.sh`, the Flatpak manifest, data, and license (excluding upstream GTK `screens/`, which stay in git for clean merges); publish SHA-256 checksums.
 - Give `install.sh` a clean staging mode without root or host udev reloads.
 - GitHub Actions:
   - run `python3 tools/check_project.py`;
@@ -54,11 +54,11 @@ Status: implementation plan for branch `release/qt-only-distribution` (based on 
 
 ## 5. README and documentation
 
-Rewrite `README.md` as the main page of the standalone **Boxflat-Qt** project:
+Rewrite `README.md` as the main page of the standalone **qBoxflat** project:
 
 - description of the Qt6/KDE fork and its relation to upstream;
 - features and screenshots;
-- native installation through `install.sh` into `/usr/share/boxflat-qt`;
+- native installation through `install.sh` into `/usr/share/qboxflat`;
 - Flatpak installation and removal;
 - running from source, dependencies, and testing;
 - Flatpak udev rule;
@@ -71,7 +71,7 @@ Keep `README-QT.md` as a detailed development/packaging guide, or fold it into t
 ## 6. Verification
 
 - Qt startup never imports GTK/PyGObject.
-- `install.sh` stages only Qt files in `/usr/share/boxflat-qt`, without `__pycache__` or GTK artifacts.
+- `install.sh` stages only Qt files in `/usr/share/qboxflat`, without `__pycache__` or GTK artifacts.
 - Version `0.2.0` is synchronized across code, AppStream metadata, and documentation.
 - AppStream metadata validates.
 - The Flatpak manifest is valid and CI builds a bundle with a headless import smoke test.

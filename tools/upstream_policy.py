@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ownership policy for files shared between upstream Boxflat and Boxflat-Qt.
+"""Ownership policy for files shared between upstream Boxflat and qBoxflat.
 
 Every path that differs from the recorded upstream baseline must be classified
 here. Unclassified upstream files are upstream-owned and must not be modified
@@ -97,9 +97,9 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Fork project skills and workflow guidance.",
     ),
     PolicyEntry(
-        "boxflat-qt.sh",
+        "qboxflat.sh",
         CATEGORY_FORK_OWNED,
-        "Qt/Flatpak launcher wrapper; upstream boxflat.sh remains source-only.",
+        "qBoxflat Qt/Flatpak launcher wrapper; upstream boxflat.sh remains source-only.",
         ("tests/test_qt_app.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
@@ -108,21 +108,21 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Fork Qt/KDE dependency list.",
     ),
     PolicyEntry(
-        "io.github.sexol123.boxflat-qt.desktop",
+        "io.github.sexol123.qBoxflat.desktop",
         CATEGORY_FORK_OWNED,
         "Fork desktop entry.",
         ("tests/test_project_consistency.py",),
     ),
     PolicyEntry(
-        "io.github.sexol123.boxflat-qt.metainfo.xml",
+        "io.github.sexol123.qBoxflat.metainfo.xml",
         CATEGORY_FORK_OWNED,
         "Fork AppStream metadata.",
         ("tests/test_project_consistency.py",),
     ),
     PolicyEntry(
-        "data/autostart-qt.desktop",
+        "data/autostart-qboxflat.desktop",
         CATEGORY_FORK_OWNED,
-        "Qt XDG autostart template.",
+        "qBoxflat XDG autostart template.",
         ("tests/test_qt_app.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
@@ -275,6 +275,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         CATEGORY_SHARED_PATCH,
         "Sanitizes response curves when loading/saving presets via boxflat.curve; port upstream preset changes around the wrapper calls.",
         ("tests/test_curve_protection.py", "tests/test_presets_io.py", "tests/test_hardware_simulation.py"),
+    ),
+    PolicyEntry(
+        "boxflat/process_handler.py",
+        CATEGORY_SHARED_PATCH,
+        "Handles flatpak-spawn/ps failures and timeouts in _ps_flatpak() so the per-game preset process list degrades safely to empty.",
+        ("tests/test_process_handler.py",),
     ),
 )
 

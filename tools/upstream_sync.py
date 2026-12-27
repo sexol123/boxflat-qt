@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch, inspect, merge and record upstream Boxflat synchronization.
 
-Boxflat-Qt keeps upstream sources in the repository so `upstream/main` merges
+qBoxflat keeps upstream sources in the repository so `upstream/main` merges
 stay clean, while all *shipped* artifacts are Qt-only. This tool reports which
 upstream changes overlap fork-modified files, flags unclassified fork edits,
 and can merge upstream while recording the new baseline commit/version.
@@ -322,7 +322,7 @@ def conflict_hint(category: str | None) -> str:
 
 def format_report(analysis: SyncAnalysis) -> str:
     lines: list[str] = []
-    lines.append("Boxflat-Qt upstream sync report")
+    lines.append("qBoxflat upstream sync report")
     lines.append(f"Branch: {analysis.branch} (working tree dirty: {'yes' if analysis.dirty else 'no'})")
     lines.append(
         f"Recorded baseline: {analysis.baseline_commit[:12]} "
@@ -429,7 +429,7 @@ def format_report(analysis: SyncAnalysis) -> str:
     step += 1
     lines.append("       python3 tools/check_project.py")
     lines.append(
-        "       appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml"
+        "       appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml"
     )
     lines.append(
         f"  {step}. Review new upstream files/shims/pruning, update docs/versions/policy "
@@ -562,7 +562,7 @@ def merge_upstream(
     out("")
     out("Merge finished. Next steps:")
     out("  1. python3 tools/check_project.py")
-    out("  2. appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml")
+    out("  2. appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml")
     out(
         "  3. Review new upstream files/shims and update docs/policy if needed, "
         "then commit any follow-up fixes."

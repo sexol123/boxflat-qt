@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=qBoxflat
+Icon=io.github.sexol123.qBoxflat
+Exec=qboxflat --autostart

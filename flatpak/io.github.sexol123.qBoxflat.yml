@@ -1,0 +1,50 @@
+id: io.github.sexol123.qBoxflat
+runtime: org.kde.Platform
+runtime-version: '6.11'
+sdk: org.kde.Sdk
+base: com.riverbankcomputing.PyQt.BaseApp
+base-version: '6.11'
+command: qboxflat
+
+finish-args:
+  # Native KDE/Wayland display integration
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --env=QT_QPA_PLATFORMTHEME=kde
+  # Moza serial (/dev/ttyACM*) and virtual uinput detection-fix devices
+  - --device=all
+  # Persist settings and presets under the app's private config directory
+  - --persist=.config
+  # Host process listing for automatic per-game presets
+  - --talk-name=org.freedesktop.Flatpak
+  # Detect a running classic GTK Boxflat via its session D-Bus name
+  - --talk-name=io.github.lawstorant.boxflat
+  # KDE StatusNotifierItem tray icon and desktop notifications
+  - --talk-name=org.kde.StatusNotifierWatcher
+  - --talk-name=org.freedesktop.Notifications
+
+cleanup-commands:
+  - /app/cleanup-BaseApp.sh
+
+build-options:
+  env:
+    - BASEAPP_REMOVE_WEBENGINE=1
+
+modules:
+  - python3-requirements.yaml
+
+  - name: qboxflat
+    buildsystem: simple
+    build-commands:
+      - bash install.sh add-prefix "${FLATPAK_DEST}" flatpak no-udev
+    sources:
+      - type: dir
+        path: ..
+        skip:
+          - .git
+          - .flatpak-builder
+          - flatpak-build-dir
+          - flatpak-repo
+          - dist
+          - __pycache__

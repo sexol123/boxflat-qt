@@ -1,5 +1,5 @@
-# Copyright (c) 2026, Serhii Malieiev (Boxflat-Qt)
-"""Atomic single-instance Unix socket + flock guard for Boxflat-Qt.
+# Copyright (c) 2026, Serhii Malieiev (qBoxflat)
+"""Atomic single-instance Unix socket + flock guard for qBoxflat.
 
 Uses an exclusive non-blocking ``fcntl.flock`` lock alongside the Unix domain
 socket so even simultaneous double-clicks on a ``.desktop`` launcher can never
@@ -17,15 +17,21 @@ from pathlib import Path
 from threading import Event, Thread
 from typing import Callable, Iterable
 
-from boxflat.ui_qt.branding import QT_APP_ID
+from boxflat.ui_qt.branding import LEGACY_QT_APP_ID, QT_APP_ID, UPSTREAM_APP_ID
 
 
-LEGACY_SOCKET_APP_IDS = ("io.github.lawstorant.boxflat",)
+LEGACY_SOCKET_APP_IDS = (LEGACY_QT_APP_ID, UPSTREAM_APP_ID)
 
 
 def default_socket_path(app_id: str = QT_APP_ID) -> Path:
     runtime_dir = os.environ.get("XDG_RUNTIME_DIR")
     base = Path(runtime_dir) if runtime_dir and os.path.isdir(runtime_dir) else Path(tempfile.gettempdir())
+
+    flatpak_id = os.environ.get("FLATPAK_ID", "").strip()
+    if flatpak_id:
+        # Flatpak sandboxes get a dedicated per-app runtime directory.
+        base = base / "app" / flatpak_id.replace("/", "_")
+
     safe_id = app_id.replace("/", "_")
     return base / f"{safe_id}-{os.getuid()}.sock"
 
@@ -49,7 +55,7 @@ def _send_socket_command(path: Path, command: str = "SHOW") -> bool:
 
 
 class SingleInstanceGuard:
-    """Ensures only one Boxflat-Qt instance runs per user session."""
+    """Ensures only one qBoxflat instance runs per user session."""
 
     def __init__(
         self,
@@ -129,7 +135,7 @@ class SingleInstanceGuard:
         Returns True if acquired, or False if an existing instance is running
         (and was notified to raise its window).
         """
-        # If an older Boxflat-Qt instance is listening on a legacy socket, focus it.
+        # If an older fork instance is listening on a legacy socket, focus it.
         for legacy in self._legacy_paths:
             if _send_socket_command(legacy, "SHOW"):
                 return False
@@ -163,7 +169,7 @@ class SingleInstanceGuard:
             self._server = server
             self._stop.clear()
 
-            self._thread = Thread(target=self._serve, daemon=True, name="boxflat-single-instance")
+            self._thread = Thread(target=self._serve, daemon=True, name="qboxflat-single-instance")
             self._thread.start()
             return True
         except Exception:

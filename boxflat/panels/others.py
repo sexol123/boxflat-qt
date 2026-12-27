@@ -206,7 +206,12 @@ class OtherSettings(SettingsPanel):
 
     def _handle_autostart(self, enabled: int) -> None:
         if environ["BOXFLAT_FLATPAK_EDITION"] == "true":
-            self._autostart_flatpak(enabled)
+            if environ.get("BOXFLAT_UI") == "qt":
+                from boxflat.ui_qt.flatpak_portal import request_background_autostart
+
+                request_background_autostart(bool(enabled))
+            else:
+                self._autostart_flatpak(enabled)
             return
 
         self._autostart_native(enabled)
@@ -214,18 +219,23 @@ class OtherSettings(SettingsPanel):
 
     def _autostart_native(self, enabled: bool) -> None:
         is_qt = environ.get("BOXFLAT_UI") == "qt"
-        src_name = "autostart-qt.desktop" if is_qt else "autostart.desktop"
-        dst_name = "boxflat-qt.desktop" if is_qt else "boxflat.desktop"
+        src_name = "autostart-qboxflat.desktop" if is_qt else "autostart.desktop"
+        dst_name = "qboxflat.desktop" if is_qt else "boxflat.desktop"
         autostart_path = expanduser(f"~/.config/autostart/{dst_name}")
         if enabled:
             makedirs(dirname(autostart_path), exist_ok=True)
             copy2(join(self._data_path, src_name), autostart_path)
-            # Prevent both GTK and Qt Boxflat from autostarting simultaneously on /dev/ttyACM0.
+            # Prevent both GTK Boxflat and qBoxflat from autostarting simultaneously on /dev/ttyACM0.
             if is_qt:
                 from boxflat.ui_qt.conflicts import cleanup_conflicting_autostart_files
                 cleanup_conflicting_autostart_files(is_qt=True)
             else:
-                for other_name in ("boxflat-qt.desktop", "io.github.sexol123.boxflat-qt.desktop"):
+                for other_name in (
+                    "qboxflat.desktop",
+                    "io.github.sexol123.qBoxflat.desktop",
+                    "boxflat-qt.desktop",
+                    "io.github.sexol123.boxflat-qt.desktop",
+                ):
                     try:
                         remove(expanduser(f"~/.config/autostart/{other_name}"))
                     except OSError:
@@ -240,8 +250,8 @@ class OtherSettings(SettingsPanel):
     def _autostart_flatpak(self, enabled: bool) -> None:
         Xdp.Portal().request_background(
             None,
-            "Run Boxflat on startup",
-            ["boxflat", "--autostart"],
+            "Run qBoxflat on startup",
+            ["qboxflat", "--autostart"],
             Xdp.BackgroundFlags.AUTOSTART if enabled else Xdp.BackgroundFlags.NONE,
             None,
             lambda p, t: p.request_background_finish(t)

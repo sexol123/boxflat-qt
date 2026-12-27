@@ -119,6 +119,40 @@ class HomeSettings(SettingsPanel):
 
 
     def _show_about_dialog(self, *_):
+        if os.environ.get("BOXFLAT_UI") == "qt":
+            from boxflat.ui_qt.branding import (
+                APP_NAME,
+                QT_APP_ID,
+                FFB_DRIVER_URL,
+                FORK_AUTHOR,
+                FORK_COPYRIGHT,
+                FORK_ISSUES_URL,
+                FORK_REPO_URL,
+                UDEV_GUIDE_URL,
+                UPSTREAM_AUTHOR,
+                UPSTREAM_COPYRIGHT,
+                UPSTREAM_URL,
+            )
+
+            dialog = Adw.AboutDialog()
+            dialog.set_application_name(APP_NAME)
+            dialog.set_application_icon(QT_APP_ID)
+            dialog.set_version(self._version)
+            dialog.set_developer_name(UPSTREAM_AUTHOR)
+            dialog.set_copyright(
+                f"{FORK_COPYRIGHT}\n{UPSTREAM_COPYRIGHT}\nQt/KDE port: {FORK_AUTHOR}"
+            )
+            dialog.set_license_type(Gtk.License.GPL_3_0)
+            dialog.set_issue_url(f"{FORK_ISSUES_URL}?template=bug_report.md&title=[{self._version}]")
+            dialog.set_website(FORK_REPO_URL)
+            dialog.add_link("FFB Driver", FFB_DRIVER_URL)
+            dialog.add_link("Flatpak udev rule", UDEV_GUIDE_URL)
+            dialog.add_link("Request a feature", f"{FORK_REPO_URL}/issues/new?template=feature_request.md")
+            dialog.add_link("Upstream Boxflat", UPSTREAM_URL)
+            dialog.set_comments("Moza Racing software suite — Qt6/KDE edition")
+            dialog.present(self._content)
+            return
+
         dialog = Adw.AboutDialog()
 
         dialog.set_application_name("Boxflat")

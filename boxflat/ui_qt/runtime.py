@@ -13,8 +13,10 @@ from PyQt6.QtCore import QCoreApplication, QEvent, QObject, QThread, Qt
 from PyQt6.QtGui import QColor, QIcon, QPainter, QPalette, QPixmap
 from PyQt6.QtWidgets import QApplication, QStyle
 
+from .branding import QT_APP_ID
 
-DEFAULT_UI_BACKEND = "auto"
+
+DEFAULT_UI_BACKEND = "qt"
 
 # Mapping of GTK symbolic icon names used by Boxflat to native KDE/freedesktop names first.
 ICON_FALLBACKS: dict[str, tuple[str, ...]] = {
@@ -69,6 +71,7 @@ PANEL_ICONS: dict[str, tuple[str, ...]] = {
     "Presets": ("document-save", "folder-favorites"),
     "Generic Devices": ("dialog-input-devices", "input-gaming", "applications-games"),
     "Other": ("preferences-other", "configure"),
+    "About": ("help-about", "dialog-information"),
 }
 
 
@@ -222,45 +225,19 @@ def resolve_ui_backend(
 ) -> str:
     """Resolve which UI backend ('qt' or 'gtk') should be launched.
 
-    Precedence:
-    1. Explicit ``requested`` ('qt' or 'gtk')
-    2. ``BOXFLAT_UI`` environment variable ('qt' or 'gtk')
-    3. Auto-detection: prefer Qt on KDE Plasma (or whenever GTK is unavailable),
-       otherwise fall back to GTK if available, else Qt.
+    qBoxflat is Qt-first: ``auto`` resolves to Qt without probing for GTK.
+    Explicit ``gtk`` (or ``BOXFLAT_UI=gtk``) remains available only for
+    upstream GTK development and is never installed by this fork.
+
+    ``qt_available``/``gtk_available`` are accepted for API compatibility but
+    deliberately ignored so Qt startup never imports PyGObject/GTK.
     """
     mapping = os.environ if env is None else env
     choice = (requested or "auto").strip().lower()
     if choice == "auto":
         env_choice = mapping.get("BOXFLAT_UI", "").strip().lower()
-        if env_choice in ("qt", "gtk"):
-            choice = env_choice
-
-    if choice in ("qt", "gtk"):
-        return choice
-
-    if qt_available is None:
-        try:
-            import PyQt6  # noqa: F401
-            qt_available = True
-        except ImportError:
-            qt_available = False
-
-    if gtk_available is None:
-        try:
-            import gi  # noqa: F401
-            gtk_available = True
-        except ImportError:
-            gtk_available = False
-
-    if is_kde_desktop(mapping) and qt_available:
-        return "qt"
-    if qt_available and not gtk_available:
-        return "qt"
-    if gtk_available:
-        return "gtk"
-    if qt_available:
-        return "qt"
-    return "qt"
+        choice = env_choice if env_choice in ("qt", "gtk") else "qt"
+    return "gtk" if choice == "gtk" else "qt"
 
 
 def kde_icon(name: str, *extra_fallbacks: str) -> QIcon:
@@ -334,19 +311,19 @@ def status_dot_icon(state: bool | str, size: int = 16) -> QIcon:
 
 
 def app_icon(data_path: str | None = None) -> QIcon:
-    """Return the blue Boxflat-Qt icon from icons-qt/, theme, or upstream fallback."""
+    """Return the blue qBoxflat icon from icons-qt/, theme, or upstream fallback."""
     candidates: list[Path] = []
     if data_path:
         base = Path(data_path).resolve()
-        candidates.append(base.parent / "icons-qt" / "scalable" / "apps" / "boxflat-qt.svg")
+        candidates.append(base.parent / "icons-qt" / "scalable" / "apps" / "qboxflat.svg")
     repo_root = Path(__file__).resolve().parents[2]
-    candidates.append(repo_root / "icons-qt" / "scalable" / "apps" / "boxflat-qt.svg")
+    candidates.append(repo_root / "icons-qt" / "scalable" / "apps" / "qboxflat.svg")
 
     for path in candidates:
         if path.is_file():
             return QIcon(str(path))
 
-    for theme_name in ("boxflat-qt", "io.github.lawstorant.boxflat"):
+    for theme_name in (QT_APP_ID, "qboxflat", "boxflat-qt", "io.github.lawstorant.boxflat"):
         themed = QIcon.fromTheme(theme_name)
         if not themed.isNull():
             return themed

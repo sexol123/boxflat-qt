@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Project consistency, static audit, and test verification gate for Boxflat Qt/KDE.
+"""Project consistency, static audit, and test verification gate for qBoxflat.
 
 Checks:
-1. Version sync between ``data/version`` and ``io.github.lawstorant.boxflat.metainfo.xml``.
-2. Shell script syntax checks (``boxflat.sh``, ``install.sh``).
+1. Fork version sync between ``branding.py`` and the Qt AppStream metadata.
+2. Shell script syntax checks (``boxflat.sh``, ``qboxflat.sh``, ``install.sh``).
 3. Python syntax compilation for ``entrypoint.py``, ``boxflat/``, ``tools/``, ``tests/``.
 4. Architectural purity (core backend has zero UI toolkit imports; pure panels have no direct GTK/Qt imports).
-5. YAML validity of ``data/serial.yml`` and ``data/descriptions.yml``.
-6. Hardcoded URL inventory verification.
-7. Full automated test suite under ``tests/`` (with ``QT_QPA_PLATFORM=offscreen``).
+5. Upstream sync policy: baseline metadata, policy entries/tests, and every change since the recorded upstream baseline classified in ``tools/upstream_policy.py``.
+6. YAML validity of data files and the Flatpak manifest/requirements.
+7. Flatpak identity and Qt-only installation metadata consistency.
+8. Hardcoded URL inventory verification.
+9. Full automated test suite under ``tests/`` (with ``QT_QPA_PLATFORM=offscreen``).
 
 Exit codes:
     0 - all checks and tests passed
@@ -30,6 +32,10 @@ import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from tools import upstream_policy, upstream_sync  # noqa: E402
 
 CORE_BACKEND_FILES = [
     "boxflat/bitwise.py",
@@ -49,6 +55,7 @@ CORE_BACKEND_FILES = [
 PURE_PANEL_FILES = [
     "boxflat/panels/base.py",
     "boxflat/panels/dash.py",
+    "boxflat/panels/generic.py",
     "boxflat/panels/handbrake.py",
     "boxflat/panels/h_pattern.py",
     "boxflat/panels/hub.py",
@@ -59,47 +66,71 @@ PURE_PANEL_FILES = [
     "boxflat/panels/wheel_old.py",
 ]
 
+# Panels that are UI-coupled by design (they host Qt/GTK frontend integration
+# seams or dialogs). Every new upstream panel is treated as pure by default
+# until explicitly listed here; this catches accidental direct UI imports.
+UI_COUPLED_PANELS = {
+    "boxflat/panels/__init__.py",
+    "boxflat/panels/home.py",
+    "boxflat/panels/others.py",
+    "boxflat/panels/presets.py",
+    "boxflat/panels/settings_panel.py",
+}
+
 FORBIDDEN_UI_ROOTS = {"gi", "PyQt6", "PySide6", "cairo"}
 
 SHELL_SCRIPTS = [
     ("sh", "boxflat.sh"),
-    ("sh", "boxflat-qt.sh"),
+    ("sh", "qboxflat.sh"),
     ("bash", "install.sh"),
 ]
 
 REQUIRED_FILES = [
     "entrypoint.py",
     "boxflat.sh",
-    "boxflat-qt.sh",
+    "qboxflat.sh",
     "install.sh",
     "requirements-qt.txt",
     "README-QT.md",
+    "docs/qt-only-distribution-plan.md",
+    "docs/upstream-sync.md",
     "data/version",
     "data/serial.yml",
     "data/descriptions.yml",
     "data/presets/Default.yml",
     "data/presets/Moza R3 - ETS2.yml",
     "data/autostart.desktop",
-    "data/autostart-qt.desktop",
+    "data/autostart-qboxflat.desktop",
     "data/udev-warning-install.txt",
     "data/udev-warning-guide.txt",
     "io.github.lawstorant.boxflat.desktop",
-    "io.github.sexol123.boxflat-qt.desktop",
+    "io.github.sexol123.qBoxflat.desktop",
     "io.github.lawstorant.boxflat.metainfo.xml",
+    "io.github.sexol123.qBoxflat.metainfo.xml",
+    "flatpak/io.github.sexol123.qBoxflat.yml",
+    "flatpak/python3-requirements.yaml",
+    "tools/build_source_archive.py",
+    "tools/upstream_baseline.json",
+    "tools/upstream_policy.py",
+    "tools/upstream_sync.py",
+    ".github/workflows/ci.yml",
+    ".github/workflows/release.yml",
     "icons/scalable/apps/io.github.lawstorant.boxflat.svg",
-    "icons-qt/scalable/apps/boxflat-qt.svg",
+    "icons-qt/scalable/apps/qboxflat.svg",
     "udev/99-boxflat.rules",
     "boxflat/ui_qt/__init__.py",
     "boxflat/ui_qt/branding.py",
     "boxflat/ui_qt/conflicts.py",
+    "boxflat/ui_qt/udev.py",
     "boxflat/ui_qt/connection.py",
+    "boxflat/ui_qt/flatpak_portal.py",
     "boxflat/ui_qt/presets_io.py",
     "boxflat/ui_qt/runtime.py",
     "boxflat/ui_qt/single_instance.py",
     "boxflat/ui_qt/widgets.py",
     "boxflat/ui_qt/settings_panel.py",
     "boxflat/ui_qt/app.py",
-    ".agents/skills/boxflat-qt-workflow/SKILL.md",
+    ".agents/skills/qboxflat-workflow/SKILL.md",
     "AGENTS.md",
 ]
 
@@ -110,11 +141,37 @@ URL_SCAN_FILES = [
     "boxflat/panels/home.py",
     "boxflat/panels/others.py",
     "io.github.lawstorant.boxflat.metainfo.xml",
+    "io.github.sexol123.qBoxflat.metainfo.xml",
+    "flatpak/io.github.sexol123.qBoxflat.yml",
+    "flatpak/python3-requirements.yaml",
     "README.md",
     "README-QT.md",
+    "docs/upstream-sync.md",
+    ".github/workflows/ci.yml",
+    ".github/workflows/release.yml",
 ]
 
 URL_PATTERN = re.compile(r"https?://[^\s\"'<>)]+")
+
+
+def discovered_core_backend_files() -> list[str]:
+    """Return all top-level boxflat modules except the upstream GTK app."""
+    discovered = {
+        path.relative_to(ROOT).as_posix()
+        for path in sorted((ROOT / "boxflat").glob("*.py"))
+        if path.name != "app.py"
+    }
+    return sorted(set(CORE_BACKEND_FILES) | discovered)
+
+
+def discovered_pure_panel_files() -> list[str]:
+    """Return all panel modules not explicitly UI-coupled."""
+    discovered = {
+        path.relative_to(ROOT).as_posix()
+        for path in sorted((ROOT / "boxflat" / "panels").glob("*.py"))
+        if path.relative_to(ROOT).as_posix() not in UI_COUPLED_PANELS
+    }
+    return sorted(set(PURE_PANEL_FILES) | discovered)
 
 
 def imported_root_modules(path: Path) -> set[str]:
@@ -137,24 +194,41 @@ def check_required_files() -> list[str]:
     return errors
 
 
+def fork_version() -> str:
+    """Read FORK_VERSION from branding.py without importing PyQt6."""
+    branding_file = ROOT / "boxflat" / "ui_qt" / "branding.py"
+    tree = ast.parse(branding_file.read_text(encoding="utf-8"), filename=str(branding_file))
+    for node in tree.body:
+        if isinstance(node, ast.Assign):
+            for target in node.targets:
+                if isinstance(target, ast.Name) and target.id == "FORK_VERSION":
+                    if isinstance(node.value, ast.Constant) and isinstance(node.value.value, str):
+                        return node.value.value
+    return ""
+
+
 def check_version_sync() -> list[str]:
     errors: list[str] = []
     version_file = ROOT / "data" / "version"
-    metainfo_file = ROOT / "io.github.lawstorant.boxflat.metainfo.xml"
+    metainfo_file = ROOT / "io.github.sexol123.qBoxflat.metainfo.xml"
 
-    version = version_file.read_text(encoding="utf-8").strip()
-    if not re.match(r"^v\d+\.\d+\.\d+(?:[-+][A-Za-z0-9._-]+)?$", version):
-        errors.append(f"Unexpected version format in data/version: {version!r}")
+    upstream_version = version_file.read_text(encoding="utf-8").strip()
+    if not re.match(r"^v\d+\.\d+\.\d+(?:[-+][A-Za-z0-9._-]+)?$", upstream_version):
+        errors.append(f"Unexpected upstream version format in data/version: {upstream_version!r}")
+
+    version = fork_version()
+    if not re.match(r"^\d+\.\d+\.\d+(?:[-+][A-Za-z0-9._-]+)?$", version):
+        errors.append(f"Unexpected fork version format in branding.py: {version!r}")
 
     tree = ET.parse(metainfo_file)
     releases = tree.getroot().findall("./releases/release")
     if not releases:
-        errors.append("No <release> entries found in metainfo.xml")
+        errors.append("No <release> entries found in qBoxflat metainfo.xml")
     else:
         top_release = releases[0].attrib.get("version", "").strip()
         if top_release != version:
             errors.append(
-                f"Version mismatch: data/version={version!r} vs metainfo.xml top release={top_release!r}"
+                f"Version mismatch: branding.py={version!r} vs Qt metainfo top release={top_release!r}"
             )
     return errors
 
@@ -191,13 +265,13 @@ def check_python_syntax() -> list[str]:
 
 def check_architecture_purity() -> list[str]:
     errors: list[str] = []
-    for rel in CORE_BACKEND_FILES:
+    for rel in discovered_core_backend_files():
         path = ROOT / rel
         bad = imported_root_modules(path) & FORBIDDEN_UI_ROOTS
         if bad:
             errors.append(f"Core backend module {rel} imports forbidden UI toolkit(s): {sorted(bad)}")
 
-    for rel in PURE_PANEL_FILES:
+    for rel in discovered_pure_panel_files():
         path = ROOT / rel
         bad = imported_root_modules(path) & FORBIDDEN_UI_ROOTS
         if bad:
@@ -205,9 +279,21 @@ def check_architecture_purity() -> list[str]:
     return errors
 
 
+def check_upstream_policy() -> list[str]:
+    """Verify baseline/policy metadata and classify every change since baseline."""
+    errors = list(upstream_policy.policy_errors(ROOT))
+    errors.extend(upstream_sync.check_baseline_diff(ROOT))
+    return errors
+
+
 def check_yaml_data() -> list[str]:
     errors: list[str] = []
-    yaml_targets = ["data/serial.yml", "data/descriptions.yml"]
+    yaml_targets = [
+        "data/serial.yml",
+        "data/descriptions.yml",
+        "flatpak/io.github.sexol123.qBoxflat.yml",
+        "flatpak/python3-requirements.yaml",
+    ]
     presets_dir = ROOT / "data" / "presets"
     if presets_dir.is_dir():
         yaml_targets.extend(
@@ -221,6 +307,67 @@ def check_yaml_data() -> list[str]:
                 errors.append(f"YAML file {rel} did not parse to a non-empty mapping")
         except Exception as exc:
             errors.append(f"Invalid YAML in {rel}: {exc}")
+    return errors
+
+
+def check_flatpak_metadata() -> list[str]:
+    """Verify Qt-only Flatpak identity, runtime, permissions, and dependencies."""
+    errors: list[str] = []
+    manifest_path = ROOT / "flatpak" / "io.github.sexol123.qBoxflat.yml"
+    requirements_path = ROOT / "flatpak" / "python3-requirements.yaml"
+    metainfo_path = ROOT / "io.github.sexol123.qBoxflat.metainfo.xml"
+
+    try:
+        manifest = yaml.safe_load(manifest_path.read_text(encoding="utf-8"))
+        requirements = yaml.safe_load(requirements_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        return [f"Could not load Flatpak metadata: {exc}"]
+
+    if not isinstance(manifest, dict):
+        return ["Flatpak manifest must be a mapping"]
+    if manifest.get("id") != "io.github.sexol123.qBoxflat":
+        errors.append(f"Unexpected Flatpak id: {manifest.get('id')!r}")
+    if manifest.get("command") != "qboxflat":
+        errors.append(f"Unexpected Flatpak command: {manifest.get('command')!r}")
+    if manifest.get("runtime") != "org.kde.Platform":
+        errors.append(f"Flatpak runtime must be org.kde.Platform, got {manifest.get('runtime')!r}")
+    if manifest.get("base") != "com.riverbankcomputing.PyQt.BaseApp":
+        errors.append("Flatpak must use com.riverbankcomputing.PyQt.BaseApp")
+
+    finish_args = set(manifest.get("finish-args") or [])
+    for required_arg in (
+        "--socket=wayland",
+        "--socket=fallback-x11",
+        "--device=all",
+        "--talk-name=org.freedesktop.Flatpak",
+        "--talk-name=io.github.lawstorant.boxflat",
+        "--talk-name=org.kde.StatusNotifierWatcher",
+    ):
+        if required_arg not in finish_args:
+            errors.append(f"Flatpak finish-args missing {required_arg}")
+
+    modules = manifest.get("modules") or []
+    if "python3-requirements.yaml" not in modules:
+        errors.append("Flatpak manifest must include python3-requirements.yaml")
+    app_module = next(
+        (m for m in modules if isinstance(m, dict) and m.get("name") == "qboxflat"),
+        None,
+    )
+    if app_module is None:
+        errors.append("Flatpak manifest is missing the qboxflat module")
+
+    req_modules = requirements.get("modules", []) if isinstance(requirements, dict) else []
+    req_names = {m.get("name") for m in req_modules if isinstance(m, dict)}
+    for expected in ("python3-evdev", "python3-pyserial", "python3-PyYAML", "python3-psutil"):
+        if expected not in req_names:
+            errors.append(f"Flatpak requirements missing {expected}")
+
+    tree = ET.parse(metainfo_path)
+    root = tree.getroot()
+    if root.findtext("id") != manifest.get("id"):
+        errors.append("Qt AppStream id does not match Flatpak app id")
+    if root.findtext("launchable") != "io.github.sexol123.qBoxflat.desktop":
+        errors.append("Qt AppStream launchable does not match Qt desktop entry")
     return errors
 
 
@@ -317,8 +464,10 @@ def main() -> int:
         ("Shell scripts syntax", check_shell_scripts),
         ("Python syntax", check_python_syntax),
         ("Architecture purity", check_architecture_purity),
+        ("Upstream sync policy", check_upstream_policy),
         ("Qt security AST audit", check_qt_security),
         ("YAML data files", check_yaml_data),
+        ("Flatpak metadata", check_flatpak_metadata),
         ("Bundled presets vs serial.yml", check_bundled_presets_against_serial),
     ]
 

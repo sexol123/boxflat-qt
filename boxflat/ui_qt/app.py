@@ -5,12 +5,17 @@
 from __future__ import annotations
 
 import atexit
+import html
 import multiprocessing as mp
 import os
 import signal
 import subprocess
 from threading import Event, Thread
-from typing import Any
+from typing import Any, Callable
+
+# Must be set before importing boxflat.panels -> boxflat.widgets so that the
+# Qt widget shims are selected even when this module is imported directly.
+os.environ["BOXFLAT_UI"] = "qt"
 
 from PyQt6.QtCore import Qt, QTimer, QUrl
 from PyQt6.QtGui import QAction, QActionGroup, QCloseEvent, QDesktopServices
@@ -51,11 +56,14 @@ from boxflat.panels import (
     WheelSettings,
 )
 from boxflat.settings_handler import SettingsHandler
-from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UDEV_GUIDE_URL, format_version_label
+from boxflat.ui_qt.about_panel import AboutSettings
+from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UDEV_GUIDE_URL, UPSTREAM_APP_ID, format_version_label
 from boxflat.ui_qt.conflicts import (
     cleanup_conflicting_autostart_files,
     find_conflicting_autostart_files,
     find_conflicting_gtk_processes,
+    is_flatpak_environment,
+    is_gtk_boxflat_dbus_running,
     terminate_conflicting_processes,
 )
 from boxflat.ui_qt.connection import QtConnectionManager
@@ -72,6 +80,11 @@ from boxflat.ui_qt.runtime import (
     status_dot_icon,
 )
 from boxflat.ui_qt.single_instance import SingleInstanceGuard, default_socket_path
+from boxflat.ui_qt.udev import (
+    build_flatpak_udev_command,
+    find_inaccessible_device_paths,
+    load_bundled_udev_rules,
+)
 
 
 DEVICE_PANEL_NAMES = (
@@ -181,21 +194,25 @@ class MainWindow(QMainWindow):
 
         self._nav_group = QButtonGroup(self)
         self._nav_group.setExclusive(True)
+        bottom_buttons: list[Any] = []
         for btn in sidebar_buttons:
             self._nav_group.addButton(btn)
-            nav_layout.addWidget(btn)
+            if btn.text() == "About":
+                bottom_buttons.append(btn)
+            else:
+                nav_layout.addWidget(btn)
         nav_layout.addStretch(1)
 
         nav_scroll.setWidget(nav_host)
         sidebar_layout.addWidget(nav_scroll, 1)
 
         self._about_button: QPushButton | None = None
-        if on_about_callback is not None:
-            sep = QFrame(sidebar)
-            sep.setObjectName("BoxflatRowDivider")
-            sep.setFrameShape(QFrame.Shape.HLine)
-            sidebar_layout.addWidget(sep)
-
+        if bottom_buttons:
+            for btn in bottom_buttons:
+                btn.setParent(sidebar)
+                sidebar_layout.addWidget(btn)
+                self._about_button = btn
+        elif on_about_callback is not None:
             about_btn = QPushButton("About", sidebar)
             about_btn.setObjectName("BoxflatSidebarButton")
             about_btn.setIcon(kde_icon("help-about", "dialog-information"))
@@ -215,10 +232,14 @@ class MainWindow(QMainWindow):
 
     def check_udev(self, data_path: str) -> None:
         self._data_path = data_path
-        is_flatpak = os.environ.get("BOXFLAT_FLATPAK_EDITION") == "true"
+        is_flatpak = is_flatpak_environment()
+        if is_flatpak:
+            self._check_flatpak_device_access()
+            return
+
         rules_version = self._settings.read_setting("rules-version") or 0
 
-        udev_exists = self._check_flatpak() if is_flatpak else self._check_native()
+        udev_exists = self._check_native()
 
         if udev_exists and rules_version < 2:
             content = self._get_installed_rules_content(is_flatpak)
@@ -268,26 +289,69 @@ class MainWindow(QMainWindow):
                 QDesktopServices.openUrl(QUrl(UDEV_GUIDE_URL))
                 self._settings.write_setting(2, "rules-version")
 
+    def _flatpak_udev_command(self) -> str:
+        rules_text = load_bundled_udev_rules(self._data_path or "")
+        return build_flatpak_udev_command(rules_text)
+
+    def _build_flatpak_access_message(self, missing_paths: list[str], command: str) -> str:
+        items = "".join(
+            f"<li><code>{html.escape(path)}</code></li>" for path in missing_paths
+        )
+        return (
+            "<p>qBoxflat cannot read and write these Moza device nodes:</p>"
+            f"<ul>{items}</ul>"
+            "<p>Install the udev rule on the host by running this command in a terminal, "
+            "then reconnect the device and restart qBoxflat:</p>"
+            f"<pre><code>{html.escape(command)}</code></pre>"
+        )
+
+    def _show_flatpak_access_warning(self, missing_paths: list[str], command: str) -> None:
+        box = QMessageBox(self)
+        box.setIcon(QMessageBox.Icon.Warning)
+        box.setWindowTitle("Device access required")
+        box.setText("<b>Device access required for Moza hardware</b>")
+        box.setInformativeText(self._build_flatpak_access_message(missing_paths, command))
+        box.setTextFormat(Qt.TextFormat.RichText)
+
+        copy_btn = box.addButton("Copy", QMessageBox.ButtonRole.ActionRole)
+        box.addButton("Close", QMessageBox.ButtonRole.RejectRole)
+        box.exec()
+        if box.clickedButton() is copy_btn:
+            QApplication.clipboard().setText(command)
+
+    def _check_flatpak_device_access(self) -> None:
+        missing = find_inaccessible_device_paths()
+        if not missing:
+            self._settings.write_setting(2, "rules-version")
+            return
+        command = self._flatpak_udev_command()
+        self._show_flatpak_access_warning(missing, command)
+
     def _check_native(self) -> bool:
         return os.path.isfile("/etc/udev/rules.d/99-boxflat.rules") or os.path.isfile(
             "/usr/lib/udev/rules.d/99-boxflat.rules"
         )
 
     def _check_flatpak(self) -> bool:
-        try:
-            command = [*self._spawn, "ls", "/etc/udev/rules.d"]
-            rules = subprocess.check_output(command).decode()
-            return "99-boxflat.rules" in rules
-        except Exception:
-            return False
+        for rules_dir in ("/etc/udev/rules.d", "/usr/lib/udev/rules.d"):
+            try:
+                command = [*self._spawn, "ls", rules_dir]
+                rules = subprocess.check_output(command, stderr=subprocess.DEVNULL).decode()
+            except Exception:
+                continue
+            if "99-boxflat.rules" in rules:
+                return True
+        return False
 
     def _get_installed_rules_content(self, is_flatpak: bool) -> str | None:
         if is_flatpak:
-            try:
-                command = [*self._spawn, "cat", "/etc/udev/rules.d/99-boxflat.rules"]
-                return subprocess.check_output(command).decode()
-            except Exception:
-                return None
+            for rules_path in ("/etc/udev/rules.d/99-boxflat.rules", "/usr/lib/udev/rules.d/99-boxflat.rules"):
+                try:
+                    command = [*self._spawn, "cat", rules_path]
+                    return subprocess.check_output(command, stderr=subprocess.DEVNULL).decode()
+                except Exception:
+                    continue
+            return None
 
         for path in ("/etc/udev/rules.d/99-boxflat.rules", "/usr/lib/udev/rules.d/99-boxflat.rules"):
             if os.path.isfile(path):
@@ -370,7 +434,7 @@ class MyApp:
             else:
                 guard = SingleInstanceGuard(
                     default_socket_path(application_id),
-                    legacy_socket_paths=[default_socket_path("io.github.lawstorant.boxflat")],
+                    legacy_socket_paths=[default_socket_path(UPSTREAM_APP_ID)],
                 )
             if not guard.acquire(lambda: invoke_main(self.show_window)):
                 self._already_running = True
@@ -378,7 +442,7 @@ class MyApp:
             self._instance_guard = guard
 
         self._qt_app = ensure_qapplication()
-        self._qt_app.setApplicationName("boxflat-qt")
+        self._qt_app.setApplicationName("qboxflat")
         self._qt_app.setApplicationDisplayName(APP_NAME)
         self._qt_app.setDesktopFileName(application_id)
         self._qt_app.setWindowIcon(app_icon(data_path))
@@ -691,7 +755,6 @@ class MyApp:
             version=self._version,
             data_path=self._data_path,
             on_close_callback=self._on_window_close,
-            on_about_callback=self._panels["Home"]._show_about_dialog,
         )
         self._window = win
 
@@ -722,38 +785,53 @@ class MyApp:
         interactive: bool = True,
         autostart_dir: str | None = None,
         proc_iter: Any = None,
+        dbus_check: Callable[[], bool] | None = None,
     ) -> dict[str, Any]:
-        """Detect running classic GTK Boxflat processes or conflicting autostart entries."""
+        """Detect running classic GTK Boxflat processes, D-Bus name or autostart entries."""
         procs = find_conflicting_gtk_processes(proc_iter=proc_iter)
+        dbus_conflict = bool((dbus_check or is_gtk_boxflat_dbus_running)())
+        is_flatpak = is_flatpak_environment()
         autostart_conflicts = find_conflicting_autostart_files(is_qt=True, autostart_dir=autostart_dir)
 
-        qt_autostart_active = bool(self._settings.read_setting("autostart")) or os.path.isfile(
-            os.path.join(
-                autostart_dir or os.path.expanduser("~/.config/autostart"),
-                "boxflat-qt.desktop",
-            )
+        autostart_base = autostart_dir or os.path.expanduser("~/.config/autostart")
+        qt_autostart_names = (
+            "qboxflat.desktop",
+            "io.github.sexol123.qBoxflat.desktop",
+            "boxflat-qt.desktop",
+            "io.github.sexol123.boxflat-qt.desktop",
+        )
+        qt_autostart_active = bool(self._settings.read_setting("autostart")) or any(
+            os.path.isfile(os.path.join(autostart_base, name))
+            for name in qt_autostart_names
         )
         # Only flag autostart files if GTK Boxflat is currently running OR Qt autostart is also enabled.
-        relevant_autostart = autostart_conflicts if (procs or qt_autostart_active) else []
+        relevant_autostart = autostart_conflicts if (
+            procs or dbus_conflict or qt_autostart_active
+        ) else []
 
         result: dict[str, Any] = {
             "processes": procs,
             "autostart_files": relevant_autostart,
+            "dbus_conflict": dbus_conflict,
+            "flatpak": is_flatpak,
             "stopped_pids": [],
             "removed_files": [],
         }
-        if not procs and not relevant_autostart:
+        if not procs and not relevant_autostart and not dbus_conflict:
             return result
 
         if not interactive:
-            if procs:
+            if procs or dbus_conflict:
                 pids_str = ", ".join(str(p.pid) for p in procs)
+                detail = f"Classic GTK Boxflat (PID {pids_str})" if pids_str else (
+                    "Classic GTK Boxflat (D-Bus name io.github.lawstorant.boxflat)"
+                )
                 self.send_notification(
                     "conflict",
                     Notification(
                         "Conflicting Boxflat instance detected",
-                        f"Classic GTK Boxflat (PID {pids_str}) is running alongside {APP_NAME} "
-                        "and may cause Moza disconnects. Open Boxflat-Qt to stop it.",
+                        f"{detail} is running alongside {APP_NAME} "
+                        "and may cause Moza disconnects. Open qBoxflat to stop it.",
                     ),
                 )
             return result
@@ -763,6 +841,11 @@ class MyApp:
             "to compete for the same Moza USB serial port (<code>/dev/ttyACM*</code>), "
             "resulting in random <b>Device disconnected</b> flickers.</p>"
         ]
+        if dbus_conflict:
+            details.append(
+                "<p><b>GTK Boxflat D-Bus name is taken:</b> "
+                "<code>io.github.lawstorant.boxflat</code></p>"
+            )
         if procs:
             proc_lines = "".join(
                 f"<li>PID <code>{p.pid}</code>: <code>{p.command_display}</code></li>"
@@ -779,12 +862,13 @@ class MyApp:
                 f"<ul>{file_lines}</ul>"
             )
 
-        if procs and relevant_autostart:
-            action_label = "Stop GTK Boxflat and Clean Autostart"
-        elif procs:
-            action_label = "Stop GTK Boxflat"
-        else:
-            action_label = "Remove Conflicting Autostart"
+        if is_flatpak:
+            # Inside Flatpak we can only warn: host autostart/process cleanup is disabled.
+            details.append(
+                "<p>Inside Flatpak, qBoxflat only warns and does not remove host autostart "
+                "entries or terminate host processes. Close GTK Boxflat manually or disable its "
+                "autostart on the host.</p>"
+            )
 
         box = QMessageBox(self._window)
         box.setIcon(QMessageBox.Icon.Warning)
@@ -792,6 +876,20 @@ class MyApp:
         box.setText("<b>Conflicting Boxflat installation detected</b>")
         box.setInformativeText("".join(details))
         box.setTextFormat(Qt.TextFormat.RichText)
+
+        if is_flatpak:
+            box.addButton("Close", QMessageBox.ButtonRole.AcceptRole)
+            box.exec()
+            return result
+
+        if procs and relevant_autostart:
+            action_label = "Stop GTK Boxflat and Clean Autostart"
+        elif procs:
+            action_label = "Stop GTK Boxflat"
+        elif relevant_autostart:
+            action_label = "Remove Conflicting Autostart"
+        else:
+            action_label = "Close"
 
         resolve_btn = box.addButton(action_label, QMessageBox.ButtonRole.AcceptRole)
         box.addButton("Ignore", QMessageBox.ButtonRole.RejectRole)
@@ -804,9 +902,10 @@ class MyApp:
             if relevant_autostart:
                 removed = cleanup_conflicting_autostart_files(is_qt=True, autostart_dir=autostart_dir)
                 result["removed_files"] = removed
-            home = self._panels.get("Home")
-            if home is not None:
-                home.show_toast("Conflicting GTK Boxflat cleaned up", 3)
+            if procs or relevant_autostart:
+                home = self._panels.get("Home")
+                if home is not None:
+                    home.show_toast("Conflicting GTK Boxflat cleaned up", 3)
 
         return result
 
@@ -941,6 +1040,11 @@ class MyApp:
             self._data_path,
             self._description_handler,
         )
+        self._panels["About"] = AboutSettings(
+            self.switch_panel,
+            self._version,
+            self._data_path,
+        )
 
         self._panels["Other"].subscribe(
             "brake-calibration-enabled", self._panels["Pedals"].set_brake_calibration_active
@@ -961,6 +1065,7 @@ class MyApp:
             self._panels["Other"].active(1)
             self._panels["Presets"].active(1)
             self._panels["Generic Devices"].active(1)
+            self._panels["About"].active(1)
 
         if self._dry_run:
             print("Dry run")

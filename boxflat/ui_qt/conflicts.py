@@ -2,7 +2,7 @@
 # Based on Boxflat by Tomasz Pakuła (GPL-3.0-only)
 """Detection and safe cleanup for conflicting GTK Boxflat processes and autostart entries.
 
-Running classic GTK Boxflat alongside Boxflat-Qt causes both applications to
+Running classic GTK Boxflat alongside qBoxflat causes both applications to
 open ``/dev/ttyACM*`` simultaneously (``exclusive=False``), stealing each other's
 serial replies and triggering intermittent "Device disconnected" flickers.
 """
@@ -20,7 +20,7 @@ from typing import Any, Callable, Iterable
 
 import psutil
 
-from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID
+from boxflat.ui_qt.branding import APP_NAME, LEGACY_QT_APP_ID, QT_APP_ID, UPSTREAM_APP_ID
 from boxflat.ui_qt.single_instance import LEGACY_SOCKET_APP_IDS, _send_socket_command, default_socket_path
 
 
@@ -30,12 +30,107 @@ GTK_AUTOSTART_FILENAMES = (
 )
 
 QT_AUTOSTART_FILENAMES = (
+    "qboxflat.desktop",
+    "io.github.sexol123.qBoxflat.desktop",
+    # Previous fork naming, still recognized so upgrades stay conflict-free.
     "boxflat-qt.desktop",
     "io.github.sexol123.boxflat-qt.desktop",
 )
 
+_QT_NAMES_LOWER = {"qboxflat", "qboxflat.sh", "boxflat-qt", "boxflat-qt.sh"}
+_QT_PATH_PARTS_LOWER = {"qboxflat", "boxflat-qt"}
+_QT_APP_IDS_LOWER = {QT_APP_ID.lower(), LEGACY_QT_APP_ID.lower()}
+_QT_FLATPAK_IDS_LOWER = {QT_APP_ID.lower(), LEGACY_QT_APP_ID.lower()}
 _SHELL_EXECUTABLES = {"sh", "bash", "dash", "zsh", "fish"}
 _BOXFLAT_FLAGS = {"--local", "--autostart", "--flatpak", "--dry-run", "--custom", "--ui", "--data-path"}
+
+
+def is_flatpak_environment(env: dict[str, str] | None = None) -> bool:
+    """Return True when running inside a Flatpak sandbox."""
+    values = os.environ if env is None else env
+    return values.get("BOXFLAT_FLATPAK_EDITION") == "true" or bool(values.get("FLATPAK_ID", "").strip())
+
+
+def is_dbus_name_owned(
+    name: str = UPSTREAM_APP_ID,
+    *,
+    which: Callable[[str], str | None] | None = None,
+    runner: Callable[..., Any] | None = None,
+) -> bool:
+    """Return True when *name* currently has an owner on the session D-Bus.
+
+    The Qt layer must stay importable without PyQt6, so this uses external
+    command-line D-Bus tools (``gdbus`` first, then ``busctl`` / ``dbus-send``)
+    and treats any missing tool or failure as "not owned".
+    """
+    which_fn = which or shutil.which
+    run_fn = runner or subprocess.run
+
+    commands: list[list[str]] = []
+    if which_fn("gdbus"):
+        commands.append([
+            "gdbus",
+            "call",
+            "--session",
+            "--dest",
+            "org.freedesktop.DBus",
+            "--object-path",
+            "/org/freedesktop/DBus",
+            "--method",
+            "org.freedesktop.DBus.NameHasOwner",
+            name,
+        ])
+    if which_fn("busctl"):
+        commands.append([
+            "busctl",
+            "--user",
+            "call",
+            "org.freedesktop.DBus",
+            "/org/freedesktop/DBus",
+            "org.freedesktop.DBus",
+            "NameHasOwner",
+            "s",
+            name,
+        ])
+    if which_fn("dbus-send"):
+        commands.append([
+            "dbus-send",
+            "--session",
+            "--print-reply",
+            "--dest=org.freedesktop.DBus",
+            "/org/freedesktop/DBus",
+            "org.freedesktop.DBus.NameHasOwner",
+            f"string:{name}",
+        ])
+
+    for command in commands:
+        try:
+            proc = run_fn(
+                command,
+                capture_output=True,
+                text=True,
+                timeout=5,
+                check=False,
+            )
+        except (OSError, subprocess.SubprocessError):
+            continue
+        if getattr(proc, "returncode", 1) != 0:
+            continue
+        output = getattr(proc, "stdout", "") or ""
+        if isinstance(output, bytes):
+            output = output.decode("utf-8", errors="replace")
+        return "true" in output.lower()
+    return False
+
+
+def is_gtk_boxflat_dbus_running(
+    name: str = UPSTREAM_APP_ID,
+    *,
+    which: Callable[[str], str | None] | None = None,
+    runner: Callable[..., Any] | None = None,
+) -> bool:
+    """Return True when classic GTK Boxflat owns its session D-Bus name."""
+    return is_dbus_name_owned(name, which=which, runner=runner)
 
 
 @dataclass(frozen=True)
@@ -52,10 +147,21 @@ class ConflictingProcess:
 
 
 def _is_qt_invocation(lower_args: list[str]) -> bool:
-    """Return True if *lower_args* clearly launches Boxflat-Qt rather than GTK Boxflat."""
+    """Return True if *lower_args* clearly launches qBoxflat rather than GTK Boxflat."""
     for idx, token in enumerate(lower_args):
         base = os.path.basename(token)
-        if base in ("boxflat-qt", "boxflat-qt.sh"):
+        if base in _QT_NAMES_LOWER:
+            return True
+        # Installed Qt tree: /usr/share/qboxflat/entrypoint.py, /app/share/qboxflat/...,
+        # or legacy /usr/share/boxflat-qt/...
+        if any(part in _QT_PATH_PARTS_LOWER for part in Path(token).parts):
+            return True
+        # Flatpak application ids (current and legacy fork naming)
+        if token in _QT_APP_IDS_LOWER:
+            return True
+        if token in {f"--command={name}" for name in _QT_NAMES_LOWER}:
+            return True
+        if token == "--command" and idx + 1 < len(lower_args) and lower_args[idx + 1] in _QT_NAMES_LOWER:
             return True
         if token == "--ui=qt":
             return True
@@ -100,15 +206,15 @@ def is_conflicting_gtk_cmdline(cmdline: Iterable[str] | None) -> bool:
                     return True
             break
 
-    # Flatpak launcher: flatpak run io.github.lawstorant.boxflat
-    if exe == "flatpak" and "run" in lower_args and "io.github.lawstorant.boxflat" in lower_args:
+    # Upstream GTK Flatpak launcher; qBoxflat has its own application id
+    if exe == "flatpak" and "run" in lower_args and UPSTREAM_APP_ID in lower_args:
         return True
 
     return False
 
 
 def is_conflicting_qt_cmdline(cmdline: Iterable[str] | None) -> bool:
-    """Return True when *cmdline* represents a running Boxflat-Qt process."""
+    """Return True when *cmdline* represents a running qBoxflat process."""
     if not cmdline:
         return False
     args = [str(part) for part in cmdline if part]
@@ -120,11 +226,11 @@ def is_conflicting_qt_cmdline(cmdline: Iterable[str] | None) -> bool:
         return False
 
     exe = os.path.basename(lower_args[0])
-    if exe in ("boxflat-qt", "boxflat-qt.sh"):
+    if exe in _QT_NAMES_LOWER:
         return True
     if exe in _SHELL_EXECUTABLES and len(lower_args) >= 2:
         script_arg = lower_args[1]
-        if not script_arg.startswith("-") and os.path.basename(script_arg) in ("boxflat-qt", "boxflat-qt.sh"):
+        if not script_arg.startswith("-") and os.path.basename(script_arg) in _QT_NAMES_LOWER:
             return True
     if exe.startswith("python"):
         for token in lower_args[1:]:
@@ -133,6 +239,8 @@ def is_conflicting_qt_cmdline(cmdline: Iterable[str] | None) -> bool:
             if os.path.basename(token) == "entrypoint.py":
                 return True
             break
+    if exe == "flatpak" and "run" in lower_args and any(app_id in lower_args for app_id in _QT_FLATPAK_IDS_LOWER):
+        return True
     return False
 
 
@@ -212,7 +320,7 @@ def find_conflicting_qt_processes(
     parent_pid: int | None = None,
     proc_iter: Iterable[Any] | None = None,
 ) -> list[ConflictingProcess]:
-    """Return running Boxflat-Qt processes excluding our own process tree."""
+    """Return running qBoxflat processes excluding our own process tree."""
     return _find_matching_processes(
         is_conflicting_qt_cmdline,
         current_pid=current_pid,
@@ -222,7 +330,7 @@ def find_conflicting_qt_processes(
 
 
 def notify_running_qt_instance(socket_path: str | os.PathLike[str] | None = None) -> bool:
-    """Send SHOW to a running Boxflat-Qt instance's Unix socket (pure stdlib, no PyQt6)."""
+    """Send SHOW to a running qBoxflat instance's Unix socket (pure stdlib, no PyQt6)."""
     candidates = [Path(socket_path)] if socket_path is not None else [
         default_socket_path(QT_APP_ID),
         *(default_socket_path(app_id) for app_id in LEGACY_SOCKET_APP_IDS),
@@ -234,7 +342,7 @@ def notify_running_qt_instance(socket_path: str | os.PathLike[str] | None = None
 
 
 def _prompt_gtk_conflict_choice(procs: list[ConflictingProcess]) -> str:
-    """Prompt the user via native kdialog/zenity when GTK Boxflat launches over Boxflat-Qt.
+    """Prompt the user via native kdialog/zenity when GTK Boxflat launches over qBoxflat.
 
     Returns one of: ``'switch'``, ``'stop_and_run'``, or ``'cancel'``.
     """
@@ -242,7 +350,7 @@ def _prompt_gtk_conflict_choice(procs: list[ConflictingProcess]) -> str:
     message = (
         f"{APP_NAME} is already running"
         + (f" (PID {pids})" if pids else "")
-        + ".\n\nRunning classic GTK Boxflat and Boxflat-Qt at the same time "
+        + ".\n\nRunning classic GTK Boxflat and qBoxflat at the same time "
         "causes Moza USB serial conflicts and random disconnects.\n\n"
         "What would you like to do?"
     )
@@ -319,7 +427,7 @@ def _find_qt_process_from_socket_lock(
     current_pid: int | None = None,
     parent_pid: int | None = None,
 ) -> list[ConflictingProcess]:
-    """Fallback: identify a running Boxflat-Qt instance via its Unix socket + active flock PID.
+    """Fallback: identify a running qBoxflat instance via its Unix socket + active flock PID.
 
     Catches instances launched with ``BOXFLAT_UI=qt`` or ``--ui auto`` whose
     cmdline does not explicitly contain ``--ui qt``, while ignoring stale lock
@@ -353,7 +461,7 @@ def _find_qt_process_from_socket_lock(
                 ConflictingProcess(
                     pid=pid,
                     ppid=proc.ppid(),
-                    cmdline=tuple(proc.cmdline() or ("boxflat-qt",)),
+                    cmdline=tuple(proc.cmdline() or ("qboxflat",)),
                 )
             )
         except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):
@@ -369,7 +477,7 @@ def resolve_gtk_launch_conflict(
     prompt_fn: Callable[[list[ConflictingProcess]], str] | None = None,
     terminator_fn: Callable[[Iterable[int]], tuple[list[int], list[int]]] | None = None,
 ) -> bool:
-    """Guard classic GTK Boxflat startup when Boxflat-Qt is already running.
+    """Guard classic GTK Boxflat startup when qBoxflat is already running.
 
     Returns ``True`` if GTK Boxflat should continue starting, or ``False`` if
     GTK startup should exit cleanly without touching ``/dev/ttyACM*``.

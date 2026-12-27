@@ -3,7 +3,7 @@ name: qboxflat-workflow
 description: >-
   Development, architecture, version/URL/script inventory, testing, Flatpak and
   release packaging, upstream sync, and verification workflow for the standalone
-  qBoxflat fork (/home/serhii/Boxflat-qt). Use before making changes, adding
+  qBoxflat fork (/home/serhii/qBoxflat). Use before making changes, adding
   Qt UI modules, updating versions/URLs/scripts, syncing upstream, or preparing
   commits/releases.
 ---

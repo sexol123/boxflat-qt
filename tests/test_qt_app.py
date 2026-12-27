@@ -19,7 +19,7 @@ DATA_PATH = str(ROOT / "data")
 
 
 class TestQtAppIntegration(unittest.TestCase):
-    def test_demo_mode_loads_and_switches_all_14_panels(self):
+    def test_demo_mode_loads_and_switches_all_15_panels(self):
         with tempfile.TemporaryDirectory() as cfg:
             app = MyApp(
                 DATA_PATH,
@@ -34,7 +34,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 win = app.on_activate()
                 self.assertIsNotNone(win)
                 self.assertEqual(win.windowTitle(), "qBoxflat")
-                self.assertEqual(len(app._panels), 14)
+                self.assertEqual(len(app._panels), 15)
 
                 # Every panel is active in demo mode and switches cleanly
                 for name, panel in app._panels.items():
@@ -47,7 +47,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 self.assertIsNotNone(base_panel._tab_bar)
                 self.assertGreaterEqual(base_panel._tab_bar.count(), 2)
 
-                # About lives in the left sidebar menu (not as a card on Home) and opens cleanly
+                # About lives at the bottom of the sidebar separately as a regular tab
                 home_row_titles = [
                     r.get_title()
                     for g in app._panels["Home"]._groups
@@ -55,9 +55,12 @@ class TestQtAppIntegration(unittest.TestCase):
                     if hasattr(r, "get_title")
                 ]
                 self.assertNotIn("About", home_row_titles)
-                self.assertIsNotNone(win._about_button)
-                self.assertEqual(win._about_button.text(), "About")
-                win._about_button.click()
+                about_panel = app._panels["About"]
+                self.assertIs(win._about_button, about_panel.button)
+                self.assertEqual(about_panel.button.text(), "About")
+                self.assertIn(about_panel.button, win._nav_group.buttons())
+                about_panel.button.click()
+                self.assertIs(app._stack.currentWidget(), about_panel.content)
 
                 # Bundled R3 ETS2 preset is seeded and listed with Load/Settings + Import controls
                 presets_panel = app._panels["Presets"]
@@ -100,7 +103,7 @@ class TestQtAppIntegration(unittest.TestCase):
                 enable_tray=False,
             )
             try:
-                always_active = {"Home", "Presets", "Generic Devices", "Other"}
+                always_active = {"Home", "Presets", "Generic Devices", "Other", "About"}
                 for name, panel in app._panels.items():
                     if name in always_active:
                         self.assertTrue(panel._active, f"{name} should be active by default")

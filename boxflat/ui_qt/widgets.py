@@ -2131,6 +2131,84 @@ class QtButtonRow(BoxflatRow):
             self._button.set_sensitive(sensitive)
 
 
+def build_about_hero(
+    parent: QWidget,
+    *,
+    app_name: str = APP_NAME,
+    version: str = "",
+    developer: str = UPSTREAM_AUTHOR,
+    license_text: str = APP_LICENSE,
+    comments: str = "",
+    data_path: str | None = None,
+) -> QWidget:
+    """Create the centered About header widget (icon, version, and attribution)."""
+    hero = QWidget(parent)
+    layout = QVBoxLayout(hero)
+    layout.setContentsMargins(0, 8, 0, 8)
+    layout.setSpacing(10)
+
+    icon_label = QLabel(hero)
+    icon_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    icon_label.setPixmap(app_icon(data_path).pixmap(64, 64))
+    layout.addWidget(icon_label)
+
+    version_text = format_version_label(version)
+    title = QLabel(f"<b>{app_name}</b>  {version_text}", hero)
+    title.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    layout.addWidget(title)
+
+    if comments:
+        comments_lbl = QLabel(comments, hero)
+        comments_lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        comments_lbl.setWordWrap(True)
+        layout.addWidget(comments_lbl)
+
+    details = [
+        f"Qt/KDE port: {FORK_AUTHOR}",
+        f"Upstream Boxflat: {developer or UPSTREAM_AUTHOR}",
+        f"License: {license_text or APP_LICENSE}",
+        f"{FORK_COPYRIGHT}",
+        f"{UPSTREAM_COPYRIGHT}",
+    ]
+    info = QLabel("\n".join(details), hero)
+    info.setObjectName("BoxflatSubtitle")
+    info.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    info.setWordWrap(True)
+    layout.addWidget(info)
+    return hero
+
+
+def build_about_links_group(
+    *,
+    app_name: str = APP_NAME,
+    website: str = "",
+    issue_url: str = "",
+    extra_links: list[tuple[str, str]] | None = None,
+) -> BoxflatPreferencesGroup:
+    """Create the Links preference group shared by About panel and dialog."""
+    links_group = BoxflatPreferencesGroup("Links")
+    resolved_website = website or FORK_REPO_URL
+    resolved_issue_url = issue_url or FORK_ISSUES_URL
+    link_items: list[tuple[str, str, str]] = [
+        (f"{app_name} repository", resolved_website, resolved_website),
+        ("Report a Qt/KDE issue", "", resolved_issue_url),
+        ("Upstream Boxflat", UPSTREAM_URL, UPSTREAM_URL),
+        ("FFB Driver (universal-pidff)", "", FFB_DRIVER_URL),
+        ("udev rules guide", "", UDEV_GUIDE_URL),
+    ]
+    seen_urls = {url for _title, _subtitle, url in link_items}
+    for link_title, link_url in extra_links or ():
+        if link_url in seen_urls:
+            continue
+        seen_urls.add(link_url)
+        link_items.append((link_title, "", link_url))
+    for link_title, link_subtitle, link_url in link_items:
+        row = BoxflatAdvanceRow(link_title, link_subtitle)
+        row.subscribe(lambda *_a, u=link_url: QDesktopServices.openUrl(QUrl(u)))
+        links_group.add(row)
+    return links_group
+
+
 class QtAboutDialog(QDialog):
     """Native KDE/Qt About dialog compatible with Adw.AboutDialog API used in home.py."""
 
@@ -2190,56 +2268,24 @@ class QtAboutDialog(QDialog):
         layout.setContentsMargins(20, 20, 20, 16)
         layout.setSpacing(10)
 
-        icon_label = QLabel(self)
-        icon_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        icon_label.setPixmap(app_icon().pixmap(64, 64))
-        layout.addWidget(icon_label)
-
-        version_text = format_version_label(self._version)
-        title = QLabel(f"<b>{self._app_name}</b>  {version_text}", self)
-        title.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        layout.addWidget(title)
-
-        if self._comments:
-            comments = QLabel(self._comments, self)
-            comments.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            comments.setWordWrap(True)
-            layout.addWidget(comments)
-
-        details = [
-            f"Qt/KDE port: {FORK_AUTHOR}",
-            f"Upstream Boxflat: {self._developer or UPSTREAM_AUTHOR}",
-            f"License: {self._license or APP_LICENSE}",
-            f"{FORK_COPYRIGHT}",
-            f"{UPSTREAM_COPYRIGHT}",
-        ]
-        info = QLabel("\n".join(details), self)
-        info.setObjectName("BoxflatSubtitle")
-        info.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        info.setWordWrap(True)
-        layout.addWidget(info)
-
-        links_group = BoxflatPreferencesGroup("Links")
-        website = self._website or FORK_REPO_URL
-        issue_url = self._issue_url or FORK_ISSUES_URL
-        link_items: list[tuple[str, str, str]] = [
-            (f"{self._app_name} repository", website, website),
-            ("Report a Qt/KDE issue", "", issue_url),
-            ("Upstream Boxflat", UPSTREAM_URL, UPSTREAM_URL),
-            ("FFB Driver (universal-pidff)", "", FFB_DRIVER_URL),
-            ("udev rules guide", "", UDEV_GUIDE_URL),
-        ]
-        seen_urls = {url for _title, _subtitle, url in link_items}
-        for link_title, link_url in self._links:
-            if link_url in seen_urls:
-                continue
-            seen_urls.add(link_url)
-            link_items.append((link_title, "", link_url))
-        for link_title, link_subtitle, link_url in link_items:
-            row = BoxflatAdvanceRow(link_title, link_subtitle)
-            row.subscribe(lambda *_a, u=link_url: QDesktopServices.openUrl(QUrl(u)))
-            links_group.add(row)
-        layout.addWidget(links_group)
+        layout.addWidget(
+            build_about_hero(
+                self,
+                app_name=self._app_name,
+                version=self._version,
+                developer=self._developer,
+                license_text=self._license,
+                comments=self._comments,
+            )
+        )
+        layout.addWidget(
+            build_about_links_group(
+                app_name=self._app_name,
+                website=self._website,
+                issue_url=self._issue_url,
+                extra_links=self._links,
+            )
+        )
 
         close_btn = QtCompatButton("Close", self)
         close_btn.clicked.connect(self.accept)

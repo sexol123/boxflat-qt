@@ -71,6 +71,7 @@ PANEL_ICONS: dict[str, tuple[str, ...]] = {
     "Presets": ("document-save", "folder-favorites"),
     "Generic Devices": ("dialog-input-devices", "input-gaming", "applications-games"),
     "Other": ("preferences-other", "configure"),
+    "About": ("help-about", "dialog-information"),
 }
 
 

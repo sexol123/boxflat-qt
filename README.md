@@ -4,7 +4,7 @@
 
 Current release: **v0.2.0** (upstream core: **v1.37.2**).
 
-<img alt="qBoxflat Base settings panel" src="screens-qt/5.png">
+<img alt="qBoxflat Base settings panel" src="screens-qt/2.png">
 
 ## Features
 
@@ -20,11 +20,13 @@ Current release: **v0.2.0** (upstream core: **v1.37.2**).
 
 <img alt="qBoxflat Home panel" src="screens-qt/1.png">
 
-<img alt="qBoxflat Pedals panel" src="screens-qt/2.png">
+<img alt="qBoxflat Dash settings panel" src="screens-qt/3.png">
 
-<img alt="qBoxflat Presets panel" src="screens-qt/3.png">
+<img alt="qBoxflat Wheel settings panel" src="screens-qt/4.png">
 
-<img alt="qBoxflat Other settings panel" src="screens-qt/4.png">
+<img alt="qBoxflat Pedals panel" src="screens-qt/5.png">
+
+<img alt="qBoxflat About panel" src="screens-qt/6.png">
 
 ## Dependencies
 

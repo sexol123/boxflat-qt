@@ -56,6 +56,7 @@ from boxflat.panels import (
     WheelSettings,
 )
 from boxflat.settings_handler import SettingsHandler
+from boxflat.ui_qt.about_panel import AboutSettings
 from boxflat.ui_qt.branding import APP_NAME, QT_APP_ID, UDEV_GUIDE_URL, UPSTREAM_APP_ID, format_version_label
 from boxflat.ui_qt.conflicts import (
     cleanup_conflicting_autostart_files,
@@ -193,21 +194,25 @@ class MainWindow(QMainWindow):
 
         self._nav_group = QButtonGroup(self)
         self._nav_group.setExclusive(True)
+        bottom_buttons: list[Any] = []
         for btn in sidebar_buttons:
             self._nav_group.addButton(btn)
-            nav_layout.addWidget(btn)
+            if btn.text() == "About":
+                bottom_buttons.append(btn)
+            else:
+                nav_layout.addWidget(btn)
         nav_layout.addStretch(1)
 
         nav_scroll.setWidget(nav_host)
         sidebar_layout.addWidget(nav_scroll, 1)
 
         self._about_button: QPushButton | None = None
-        if on_about_callback is not None:
-            sep = QFrame(sidebar)
-            sep.setObjectName("BoxflatRowDivider")
-            sep.setFrameShape(QFrame.Shape.HLine)
-            sidebar_layout.addWidget(sep)
-
+        if bottom_buttons:
+            for btn in bottom_buttons:
+                btn.setParent(sidebar)
+                sidebar_layout.addWidget(btn)
+                self._about_button = btn
+        elif on_about_callback is not None:
             about_btn = QPushButton("About", sidebar)
             about_btn.setObjectName("BoxflatSidebarButton")
             about_btn.setIcon(kde_icon("help-about", "dialog-information"))
@@ -750,7 +755,6 @@ class MyApp:
             version=self._version,
             data_path=self._data_path,
             on_close_callback=self._on_window_close,
-            on_about_callback=self._panels["Home"]._show_about_dialog,
         )
         self._window = win
 
@@ -1036,6 +1040,11 @@ class MyApp:
             self._data_path,
             self._description_handler,
         )
+        self._panels["About"] = AboutSettings(
+            self.switch_panel,
+            self._version,
+            self._data_path,
+        )
 
         self._panels["Other"].subscribe(
             "brake-calibration-enabled", self._panels["Pedals"].set_brake_calibration_active
@@ -1056,6 +1065,7 @@ class MyApp:
             self._panels["Other"].active(1)
             self._panels["Presets"].active(1)
             self._panels["Generic Devices"].active(1)
+            self._panels["About"].active(1)
 
         if self._dry_run:
             print("Dry run")

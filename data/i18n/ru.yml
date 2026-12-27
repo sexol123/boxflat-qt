@@ -234,3 +234,472 @@ Telemetry: Телеметрия
 Telemetry Mode: Режим телеметрии
 Startup music: Музыка при запуске
 Volume: Громкость
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Только датчик угла
+
+  100% = Только тензодатчик'
+Accessories: Аксессуары
+Blink interval (ms): Интервал мигания (мс)
+Blinking Interval: Интервал мигания
+Calibrate Paddles: Калибровка лепестков
+Clutch Paddles: Лепестки сцепления
+Clutch Split Point: Точка срабатывания сцепления
+Current Gear: Текущая передача
+Cycling instead of discrete buttons: Переключение по кругу вместо отдельных кнопок
+D-Pad: Крестовина
+Dash indicator test: Тест индикаторов дисплея
+Default = 100%: По умолчанию = 100%
+Default = 50%: По умолчанию = 50%
+Devices with detection fix: Устройства с исправлением
+Does nothing if your base doesn't have it: Не действует, если база не поддерживает
+Dual Clutch Paddles Mode: Режим двойного сцепления
+Easy rev match: Простая перегазовка
+FFB Curve: Кривая FFB
+FFB Equalizer: Эквалайзер FFB
+Flag Default Colors: Цвета флагов по умолчанию
+Flags: Флаги
+Flags Indicator: Индикатор флагов
+Follow instructions here: Следуйте инструкциям
+For games that only have on/off headlights: Для игр только с вкл/выкл фар
+Game FFB to Output FFB ratio: Соотношение игрового FFB к выходному
+General mode: Общий режим
+Hold button as long as signal is active: Удерживать кнопку, пока активен сигнал
+Idle: Ожидание
+Idle effect: Эффект в простое
+Indicator settings: Настройки индикаторов
+Is it my turn now?: Моя очередь?
+Knob (+/-): Регулятор (+/-)
+Left Stick Mode: Режим левого стика
+Match: Подогнать
+Match with telemetry: Синхронизация с телеметрией
+Miliseconds: Миллисекунды
+Mode: Режим
+Mostly causes issues: Часто вызывает проблемы
+No promising devices: Нет подходящих устройств
+Offsets first curve point to the left: Сдвигает первую точку кривой влево
+One and done: Один раз и готово
+Paddle Shifter Synchronization: Синхронизация подрулевых лепестков
+Percent: Проценты
+Perfectly balanced, as all things should be: Идеальный баланс, как и должно быть
+Port 1: Порт 1
+Port 2: Порт 2
+Port 3: Порт 3
+Press button again when canceling: Нажать кнопку повторно при отмене
+Pretty immersive: Весьма реалистично
+Preview: Предпросмотр
+Quick wipe emulation: Эмуляция быстрого взмаха
+RPM Blinking: Мигание оборотов
+RPM Indicator Display Mode: Режим индикатора оборотов
+RPM Indicator Mode: Режим индикации RPM
+RPM Indicator Timing: Тайминг индикатора RPM
+RPM Mode: Режим RPM
+Rear wiper as ignition: Задний дворник как зажигание
+Repaired non-monotonic handbrake response curve: Немонотонная кривая ручника исправлена
+Rotary Encoder Mode: Режим энкодера
+S1 Color: Цвет S1
+S2 Color: Цвет S2
+Saving: Сохранение
+Select music: Выбрать мелодию
+Shift into R > 7th > R > Neutral: 'Переключите: R > 7 > R > Нейтраль'
+Skip positional: Пропустить позиционный
+Startup music enabled: Музыка при запуске включена
+Stick D-Pad Mode: Режим стика как крестовины
+Stronger around center: Сильнее около центра
+Telemetry test: Тест телеметрии
+Throttle blip: Перегазовка
+Timeout minutes: Тайм-аут (минуты)
+Unsupported in firmware: Не поддерживается прошивкой
+Up/Down instead of discrete buttons: Вверх/Вниз вместо отдельных кнопок
+Use the same buttons as paddle shifters. Works with USB now!: Те же кнопки, что и
+  у лепестков. Работает по USB!
+Very loud over 20: Очень громко выше 20
+We are so in sync!: Полная синхронизация!
+Wheel indicator test: Тест индикаторов руля
+Wipers alternative: Альтернативные дворники
+'"Improves" FFB by interpolating between values.': «Улучшает» FFB с помощью интерполяции
+  между значениями.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = только угол; 100 % = только тензодатчик. Поставьте 100 %, если установлен load
+  cell.
+0 – 30 min: 0 – 30 мин
+10 for a centered curve.: 10 для центрированной кривой.
+10 for daytime; lower in a dark room.: 10 днём; уменьшите в тёмной комнате.
+10 min: 10 мин
+10 min, or 0 to keep idle lighting always off.: 10 мин, или 0 чтобы отключить подсветку
+  в простое.
+100 % for a linear brake curve.: 100 % для линейной кривой тормоза.
+100 % for a linear clutch curve.: 100 % для линейной кривой сцепления.
+100 % for a linear curve.: 100 % для линейной кривой.
+100 % for a linear throttle curve.: 100 % для линейной кривой газа.
+100 % for daytime; lower at night.: 100 % днём; уменьшите ночью.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % для большинства; снижайте, если слишком сильно. Попробуйте 95 %, если FFB не работает.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, если игра использует
+  возвратную пружину; иначе ниже.
+100–300 ms is typical; shorter for fast gearboxes.: Обычно 100–300 мс; меньше для
+  быстрых коробок.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 для рулей KS/GS;
+  выберите метку для вашего руля.
+120 kph is a safe starting point.: 120 км/ч — надёжная отправная точка.
+15 for daytime; lower at night.: 15 днём; уменьшите ночью.
+20 % for a linear brake curve.: 20 % для линейной кривой тормоза.
+20 % for a linear clutch curve.: 20 % для линейной кривой сцепления.
+20 % for a linear curve.: 20 % для линейной кривой.
+20 % for a linear throttle curve.: 20 % для линейной кривой газа.
+20 or lower; the base speaker can be very loud above 20.: 20 или ниже; выше 20 динамик
+  базы может быть очень громким.
+250 is a balanced starting point.: 250 — сбалансированное начальное значение.
+250 ms for a clear but not distracting blink.: 250 мс для чёткого, но не отвлекающего
+  мигания.
+2500 ms for a gentle effect.: 2500 мс для плавного эффекта.
+2500 ms for a gentle pulse.: 2500 мс для мягкой пульсации.
+40 % for a linear brake curve.: 40 % для линейной кривой тормоза.
+40 % for a linear clutch curve.: 40 % для линейной кривой сцепления.
+40 % for a linear curve.: 40 % для линейной кривой.
+40 % for a linear throttle curve.: 40 % для линейной кривой газа.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 — баланс; ниже
+  для плавности, выше для большей детализации.
+50 % is a balanced starting point.: 50 % — сбалансированное начальное значение.
+50 %; adjust to taste.: 50 %; настройте по вкусу.
+50 %; increase for more tire scrub feel.: 50 %; увеличьте для лучшего ощущения сноса
+  шин.
+50 %; reduce if effects feel exaggerated.: 50 %; уменьшите, если эффекты кажутся чрезмерными.
+6 provides a clear but not harsh limit.: 6 даёт чёткий, но не резкий упор.
+60 % for a linear brake curve.: 60 % для линейной кривой тормоза.
+60 % for a linear clutch curve.: 60 % для линейной кривой сцепления.
+60 % for a linear curve.: 60 % для линейной кривой.
+60 % for a linear throttle curve.: 60 % для линейной кривой газа.
+80 % for a linear brake curve.: 80 % для линейной кривой тормоза.
+80 % for a linear clutch curve.: 80 % для линейной кривой сцепления.
+80 % for a linear curve.: 80 % для линейной кривой.
+80 % for a linear throttle curve.: 80 % для линейной кривой газа.
+Activation threshold when the handbrake is in Button mode.: Порог срабатывания ручника
+  в режиме кнопки.
+Adjust the strength of each force feedback frequency band.: Настройка силы каждой
+  частотной полосы обратной связи (FFB).
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Используйте
+  ползунок чувствительности дороги как пресет, затем подстройте полосы.
+Adjust to match your car's clutch engagement point.: Подстройте под точку схватывания
+  сцепления вашего авто.
+All off: Все выкл.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Автоматическая
+  перегазовка при понижении передачи на H-шифтере.
+Axis for analog control; Button if your game only supports digital handbrake input.: Ось
+  для аналогового управления; Кнопка, если игра поддерживает только цифровой ввод.
+Bite point for the split clutch paddles.: Точка схватывания для раздельных лепестков
+  сцепления.
+Blend between angle sensor and load cell for brake input.: Смешивание сигналов датчика
+  угла и тензодатчика для тормоза.
+Blink interval for the RPM indicator in milliseconds.: Интервал мигания индикатора
+  оборотов в миллисекундах.
+Blink interval for the button idle LED effect.: Интервал мигания подсветки кнопок
+  в простое.
+Blink interval for the idle LED effect.: Интервал мигания LED-эффекта в простое.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Интервал мигания
+  индикатора RPM на старом руле (мс).
+Blink interval for the telemetry idle LED effect.: Интервал мигания LED-эффекта телеметрии
+  в простое.
+Calibrate automatically using the Calibration button.: Выполните автоматическую калибровку
+  кнопкой «Калибровать».
+Choose by ear; preview with the Play button.: Выберите на слух; прослушайте кнопкой
+  «Воспроизвести».
+Choose how the RPM LEDs are controlled.: Выберите способ управления светодиодами оборотов.
+Choose how the clutch paddles behave.: Выберите режим работы лепестков сцепления.
+Choose how the dash RPM LEDs are controlled.: Выберите способ управления LED оборотов
+  дисплея.
+Choose how the dash flag LEDs are controlled.: Выберите способ управления LED флагов
+  дисплея.
+Choose how the older wheel's RPM LEDs are controlled.: Выберите способ управления
+  LED оборотов старого руля.
+Choose whether the handbrake is read as an analog axis or a digital button.: 'Выберите
+  режим ручника: аналоговая ось или цифровая кнопка.'
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Консервативная
+  (50 °C) — тише; Радикальная (60 °C) — стабильная мощность.
+Constant: Постоянно
+Buttons for most sims; Knob if the game supports encoder input.: Кнопки для большинства
+  симуляторов; Регулятор, если игра поддерживает энкодеры.
+Cycle through headlight modes instead of using discrete buttons.: Перебирать режимы
+  фар по кругу вместо отдельных кнопок.
+Cycle through wiper modes instead of using discrete buttons.: Перебирать режимы дворников
+  по кругу вместо отдельных кнопок.
+D-Pad for menu navigation; Buttons for extra inputs.: Крестовина для навигации в меню;
+  Кнопки для доп. действий.
+Damping applied at high wheel speeds.: Демпфирование на высокой скорости вращения
+  руля.
+Damping effect generated by the wheel base.: Эффект демпфирования, создаваемый базой.
+Disable if you do not use the MOZA mobile app.: Отключите, если не используете мобильное
+  приложение MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Отключите в Linux;
+  включайте, только если FH5 не видит базу.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Отключите в Linux;
+  включайте, только если FH5 не видит педали.
+Emulate a single quick wipe when a wiper mode is activated.: Эмулировать одиночный
+  быстрый взмах при включении режима дворников.
+Enable Bluetooth on the wheel base for the mobile app.: Включить Bluetooth на базе
+  для мобильного приложения.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Включить режим совместимости
+  Forza Horizon 5 для педалей.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Включить режим совместимости
+  Forza Horizon 5 для базы.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Включить
+  вывод обратной связи (FFB). (Вкл означает активный FFB.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Включить
+  защиту от отпускания, чтобы гасить биения при отпускании руля.
+Enable the base status LED.: Включить светодиодный индикатор состояния базы.
+Fan and thermal control strategy.: Стратегия управления охлаждением и температурой.
+Friction effect generated by the wheel base.: Эффект трения, создаваемый рулевой базой.
+Gain for game-generated damper effects.: Усиление игровых эффектов демпфирования.
+Gain for game-generated friction effects.: Усиление игровых эффектов трения.
+Gain for game-generated inertia effects.: Усиление игровых эффектов инерции.
+Gain for game-generated spring effects.: Усиление игровых эффектов пружины.
+Global road texture and detail sensitivity.: Общая чувствительность к текстуре покрытия
+  и деталям дороги.
+Keep game FFB active when the soft limit is engaged.: Сохранять игровой FFB при достижении
+  мягкого упора.
+Maximum rotational speed of the wheel.: Максимальная скорость вращения руля.
+Maximum torque output delivered by the wheel base.: Максимальный крутящий момент,
+  выдаваемый базой.
+NEVER use it. It actually breaks FFB in a lot of games: НИКОГДА не используйте. Ломает
+  FFB во многих играх
+Overall strength of game force feedback.: Общая сила обратной связи из игры.
+Put the wheel base into standby mode.: Перевести рулевую базу в режим ожидания.
+Reverse the direction of force feedback.: Инвертировать направление обратной связи
+  (FFB).
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Установить
+  центр руля: выровняйте руль и нажмите «Центр».'
+Total rotation angle from lock to lock.: Полный угол поворота руля от упора до упора.
+Speed at which high-speed damping begins to apply.: Скорость, с которой начинает действовать
+  демпфирование.
+Spring effect pulling the wheel to center.: Эффект пружины, возвращающий руль в центр.
+Stiffness of the soft limit at the rotation boundary.: Жёсткость мягкого упора на
+  границе угла поворота.
+Strength of the soft limit effect.: Сила эффекта мягкого упора.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Сначала попробуйте Режим
+  1; перейдите на Режим 2 при осцилляциях.
+Use sparingly; too much damping makes the wheel feel muddy.: Используйте умеренно;
+  избыток демпфирования делает руль «ватным».
+Leave at 0 % unless high-speed rotation feels unstable.: Оставьте 0 %, если нет нестабильности
+  на высокой скорости.
+Leave at 100 % unless you need to limit wheel spin.: Оставьте 100 %, если не нужно
+  ограничивать скорость вращения руля.
+Start at 100 %.: Начните со 100 %.
+Start at 100 %; cut rumble by lowering this band.: Начните со 100 %; снижайте для
+  уменьшения гула.
+Start at 100 %; raise slightly for more high-frequency detail.: Начните со 100 %;
+  приподнимите для большей детализации высоких частот.
+Start at 80 % and adjust per game.: Начните с 80 % и подстройте под каждую игру.
+Keep on unless debugging or using an E-Stop.: Оставьте включённым, кроме случаев отладки
+  или использования E-Stop.
+Keep off during normal use.: Держите выключенным при обычном использовании.
+Off; enable only if a specific game inverts FFB.: Выкл; включайте, только если игра
+  инвертирует FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Выкл для обычной
+  работы; включайте, если сигнал педали инвертирован.
+Off for normal operation; enable only if the input is inverted.: Выкл для обычной
+  работы; включайте, если сигнал инвертирован.
+Off for normal operation; enable only if upshift/downshift are swapped.: Выкл для
+  обычной работы; включайте, если вверх/вниз перепутаны.
+Reverse the brake pedal direction.: Инвертировать направление педали тормоза.
+Reverse the clutch pedal direction.: Инвертировать направление педали сцепления.
+Reverse the throttle pedal direction.: Инвертировать направление педали газа.
+Reverse the handbrake input direction.: Инвертировать направление ручника.
+Reverse the shift direction of the sequential shifter.: Инвертировать направление
+  секвентального шифтера.
+'On': Вкл
+Play a startup sound when the base powers on.: Проигрывать мелодию при включении базы.
+Play the selected startup music track now.: Проиграть выбранную мелодию сейчас.
+Select the startup music track.: Выберите мелодию запуска.
+Startup music volume.: Громкость музыки при запуске.
+Use to preview the selected track and volume.: Для проверки выбранной мелодии и громкости.
+Off if you prefer a silent startup.: Выкл, если предпочитаете тихий запуск.
+FFB equalizer band at 10 Hz.: Полоса эквалайзера FFB на 10 Гц.
+FFB equalizer band at 15 Hz.: Полоса эквалайзера FFB на 15 Гц.
+FFB equalizer band at 25 Hz.: Полоса эквалайзера FFB на 25 Гц.
+FFB equalizer band at 40 Hz.: Полоса эквалайзера FFB на 40 Гц.
+FFB equalizer band at 60 Hz.: Полоса эквалайзера FFB на 60 Гц.
+FFB equalizer band at 100 Hz.: Полоса эквалайзера FFB на 100 Гц.
+FFB curve output at 20 % game FFB input.: Выход кривой FFB при 20 % входа.
+FFB curve output at 40 % game FFB input.: Выход кривой FFB при 40 % входа.
+FFB curve output at 60 % game FFB input.: Выход кривой FFB при 60 % входа.
+FFB curve output at 80 % game FFB input.: Выход кривой FFB при 80 % входа.
+FFB curve output at 100 % game FFB input.: Выход кривой FFB при 100 % входа.
+Brake curve output at 20 % raw input.: Выход кривой тормоза при 20 % входа.
+Brake curve output at 40 % raw input.: Выход кривой тормоза при 40 % входа.
+Brake curve output at 60 % raw input.: Выход кривой тормоза при 60 % входа.
+Brake curve output at 80 % raw input.: Выход кривой тормоза при 80 % входа.
+Brake curve output at 100 % raw input.: Выход кривой тормоза при 100 % входа.
+Throttle curve output at 20 % raw input.: Выход кривой газа при 20 % входа.
+Throttle curve output at 40 % raw input.: Выход кривой газа при 40 % входа.
+Throttle curve output at 60 % raw input.: Выход кривой газа при 60 % входа.
+Throttle curve output at 80 % raw input.: Выход кривой газа при 80 % входа.
+Throttle curve output at 100 % raw input.: Выход кривой газа при 100 % входа.
+Clutch curve output at 20 % raw input.: Выход кривой сцепления при 20 % входа.
+Clutch curve output at 40 % raw input.: Выход кривой сцепления при 40 % входа.
+Clutch curve output at 60 % raw input.: Выход кривой сцепления при 60 % входа.
+Clutch curve output at 80 % raw input.: Выход кривой сцепления при 80 % входа.
+Clutch curve output at 100 % raw input.: Выход кривой сцепления при 100 % входа.
+Handbrake curve output at 20 % raw input.: Выход кривой ручника при 20 % входа.
+Handbrake curve output at 40 % raw input.: Выход кривой ручника при 40 % входа.
+Handbrake curve output at 60 % raw input.: Выход кривой ручника при 60 % входа.
+Handbrake curve output at 80 % raw input.: Выход кривой ручника при 80 % входа.
+Handbrake curve output at 100 % raw input.: Выход кривой ручника при 100 % входа.
+Throttle pedal minimum raw value.: Минимальное значение педали газа (сырое).
+Throttle pedal maximum raw value.: Максимальное значение педали газа (сырое).
+Brake pedal minimum raw value.: Минимальное значение педали тормоза (сырое).
+Brake pedal maximum raw value.: Максимальное значение педали тормоза (сырое).
+Clutch pedal minimum raw value.: Минимальное значение педали сцепления (сырое).
+Clutch pedal maximum raw value.: Максимальное значение педали сцепления (сырое).
+RPM at which the first (lowest) LED turns on.: Обороты, при которых загорается первый
+  (нижний) светодиод.
+RPM at which the second LED turns on.: Обороты, при которых загорается второй светодиод.
+RPM at which the third LED turns on.: Обороты, при которых загорается третий светодиод.
+RPM at which the fourth LED turns on.: Обороты, при которых загорается четвёртый светодиод.
+RPM at which the fifth LED turns on.: Обороты, при которых загорается пятый светодиод.
+RPM at which the sixth LED turns on.: Обороты, при которых загорается шестой светодиод.
+RPM at which the seventh LED turns on.: Обороты, при которых загорается седьмой светодиод.
+RPM at which the eighth LED turns on.: Обороты, при которых загорается восьмой светодиод.
+RPM at which the ninth LED turns on.: Обороты, при которых загорается девятый светодиод.
+RPM at which the tenth (highest) LED turns on.: Обороты, при которых загорается десятый
+  (верхний) светодиод.
+Brightness of the RGB buttons.: Яркость RGB-кнопок.
+Brightness of the RPM LEDs.: Яркость светодиодов оборотов.
+Brightness of the dash RPM LEDs.: Яркость LED оборотов дисплея.
+Brightness of the dash flag LEDs.: Яркость LED флагов дисплея.
+Brightness of the older wheel's RPM LEDs.: Яркость LED оборотов старого руля.
+Brightness of the sequential shifter LEDs.: Яркость LED секвентального шифтера.
+Enable for cars without auto-blip if you heel-and-toe manually.: Включайте для авто
+  без авто-перегазовки.
+Enable for games that have only a simple headlight on/off control.: Для игр с простым
+  вкл/выкл фар.
+Enable for games that only support a single headlight toggle.: Для игр с одной кнопкой
+  переключения фар.
+Enable for games that only support a single wiper toggle.: Для игр с одной кнопкой
+  дворников.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Включите,
+  если задний дворник назначен на зажигание.
+Enable for powerful bases if the wheel oscillates when released.: Включайте на мощных
+  базах при осцилляциях отпущенного руля.
+Enable if the preset targets a car driven with a sequential shifter.: Включите, если
+  пресет для авто с секвентальным шифтером.
+Enable if the preset targets a car driven with an H-pattern shifter.: Включите, если
+  пресет для авто с H-шифтером.
+Enable if the preset targets a car driven with multifunction stalks.: Включите, если
+  пресет для авто с подрулевыми переключателями.
+Enable if the preset targets a car that uses the handbrake.: Включите, если пресет
+  для авто с ручником.
+Enable if you want the sequential module and paddles to share bindings.: Включите,
+  чтобы шифтер и лепестки использовали общие кнопки.
+Enable if you want to retain road feel at the limit.: Включите, чтобы сохранять чувство
+  дороги у упора.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Включите,
+  если требуется короткий взмах перед сменой режима.
+Enable if your game expects a held input for turn signals.: Включите, если в игре
+  поворотники работают по удержанию.
+Enable if your game expects a toggle input for turn signals.: Включите, если в игре
+  поворотники работают переключением.
+Enable only the combinations you use frequently to avoid accidental triggers.: Включайте
+  только частые комбинации во избежание случайных нажатий.
+Enable or disable wheel button combinations for quick settings changes.: Включить
+  или отключить комбинации кнопок на руле.
+Flags for game telemetry; On for a static display; Off to disable.: Flags для телеметрии;
+  Вкл для статики; Выкл для отключения.
+Games usually provide their own centering spring; set this low.: Игры обычно сами
+  центрируют руль; ставьте низкое значение.
+General simulated rotational inertia added to all wheel movement.: Общая симулируемая
+  инерция вращения руля.
+Handbrake range end (maximum value).: Конец диапазона ручника (максимум).
+Handbrake range start (minimum value).: Начало диапазона ручника (минимум).
+Hold the turn signal button for as long as the signal should stay active.: Удерживать
+  кнопку поворотника, пока сигнал активен.
+How long the throttle blip lasts.: Длительность импульса перегазовки.
+Include H-pattern shifter settings in this preset.: Включить настройки H-шифтера в
+  пресет.
+Include base (wheelbase) settings in this preset.: Включить настройки базы в пресет.
+Include dash LED colors in this preset.: Включить цвета LED дисплея в пресет.
+Include dash indicator settings in this preset.: Включить настройки индикаторов дисплея
+  в пресет.
+Include handbrake settings in this preset.: Включить настройки ручника в пресет.
+Include multifunction stalk settings in this preset.: Включить настройки подрулевых
+  переключателей в пресет.
+Include pedal settings in this preset.: Включить настройки педалей в пресет.
+Include sequential shifter settings in this preset.: Включить настройки секвентального
+  шифтера в пресет.
+Include wheel LED colors in this preset.: Включить цвета LED руля в пресет.
+Include wheel settings in this preset.: Включить настройки руля в пресет.
+Inertia applied by hands-off protection when you release the wheel.: Инерция, применяемая
+  защитой при отпускании руля.
+LED animation played on the RGB buttons when telemetry shows idle.: Анимация RGB-кнопок
+  в режиме ожидания.
+LED animation played on the RPM LEDs when telemetry shows idle.: Анимация LED оборотов
+  в режиме ожидания.
+LED animation played when the wheel is idle.: Анимация подсветки при простое руля.
+Low values add realism; high values can mask details.: Низкие значения добавляют реализма;
+  высокие скрадывают детали.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Использовать
+  на секвентальном шифтере те же кнопки, что у лепестков.
+Make turn signals toggle on/off with each press instead of being held.: Переключать
+  поворотники нажатием вместо удержания.
+Middle for most users; Soft for quieter operation.: Средне для большинства; Мягко
+  — тише.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Минуты
+  бездействия до подсветки простоя. 0 отключает.
+Off by default; enable only if you want per-preset wheel colors.: Выкл по умолчанию;
+  включите для сохранения цветов руля.
+Off to disable idle lighting; Breathing for a subtle effect.: Выкл для отключения;
+  Дыхание для плавного эффекта.
+Off to disable; Color cycle for a rainbow effect.: Выкл для отключения; Смена цветов
+  для радуги.
+Off to disable; Color cycle to match the RPM LEDs.: Выкл для отключения; Смена цветов
+  под LED оборотов.
+Offset the first curve point to the left or right.: Сдвинуть первую точку кривой влево
+  или вправо.
+On for a complete car-specific setup.: Вкл для полной настройки под конкретное авто.
+On if the preset should restore dash LED behavior.: Вкл, если пресет восстанавливает
+  поведение LED дисплея.
+On if the preset should restore dash color settings.: Вкл, если пресет восстанавливает
+  цвета дисплея.
+On if your base has the LED.: Вкл, если на вашей базе есть индикатор.
+Percent is easier to transfer between cars; RPM is more precise.: Проценты проще переносить
+  между авто; RPM точнее.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM — по телеметрии;
+  Выкл — отключить; Вкл — статично.
+Select the RPM LED display layout on older wheels.: Выберите режим отображения LED
+  оборотов на старом руле.
+Select the RPM LED display layout.: Выберите режим отображения LED оборотов.
+Select the hands-off protection algorithm.: Выберите алгоритм защиты от отпускания
+  руля.
+Set according to your car's power band.: Настройте под рабочий диапазон оборотов вашего
+  авто.
+Set the left analog stick to behave as buttons or as a D-pad.: Назначить левый стик
+  как кнопки или крестовину.
+Set the rotary encoder to behave as buttons or as a knob.: Назначить энкодер как кнопки
+  или регулятор.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Сначала
+  настройте в игре; 540–900 ° обычно для дорожных авто.
+Skip positional headlight states and use only on/off.: Пропустить промежуточные положения
+  фар (только вкл/выкл).
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Раздельно
+  для точки схватывания; Совмещённо для одного сцепления.
+Start around 50 % and adjust until downshifts are smooth.: Начните с ~50 % и подстройте
+  до плавных переключений вниз.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Телеметрия
+  — от игры; Статичный — фиксированный цвет; Выкл.
+Throttle output level used for the auto blip.: Уровень газа при автоматической перегазовке.
+Try both modes to see which matches your dash hardware.: Попробуйте оба режима под
+  ваш дисплей.
+Try both modes to see which matches your wheel hardware.: Попробуйте оба режима под
+  ваш руль.
+Try this alternative if the standard wiper compatibility does not work.: Попробуйте
+  этот вариант, если стандартный режим дворников не работает.
+Use only when the in-game wheel does not match your physical wheel.: Используйте,
+  только если руль в игре не совпадает с физическим.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Использовать
+  % макс. оборотов или точные значения (старый руль).
+Use percentage of max RPM or exact RPM values for timing points.: Использовать % от
+  макс. оборотов или точные значения RPM.
+Use the rear wiper stalk input as an ignition/start button.: Использовать задний дворник
+  как кнопку зажигания/старта.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Использовать
+  качание вверх/вниз для дворников вместо отдельных кнопок.

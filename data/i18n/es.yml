@@ -235,3 +235,475 @@ Telemetry: Telemetría
 Telemetry Mode: Modo telemetría
 Startup music: Música de inicio
 Volume: Volumen
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Solo sensor de ángulo
+
+  100% = Solo célula de carga'
+Accessories: Accesorios
+Blink interval (ms): Intervalo de parpadeo (ms)
+Blinking Interval: Intervalo de parpadeo
+Calibrate Paddles: Calibrar levas
+Clutch Paddles: Levas de embrague
+Clutch Split Point: Punto de separación de embrague
+Current Gear: Marcha actual
+Cycling instead of discrete buttons: Ciclo en lugar de botones discretos
+D-Pad: Cruceta
+Dash indicator test: Prueba de indicadores de pantalla
+Default = 100%: Predeterminado = 100%
+Default = 50%: Predeterminado = 50%
+Devices with detection fix: Dispositivos con corrección
+Does nothing if your base doesn't have it: No hace nada si tu base no lo tiene
+Dual Clutch Paddles Mode: Modo doble embrague
+Easy rev match: Punta-tacón fácil
+FFB Curve: Curva FFB
+FFB Equalizer: Ecualizador FFB
+Flag Default Colors: Colores de bandera predeterminados
+Flags: Banderas
+Flags Indicator: Indicador de banderas
+Follow instructions here: Sigue las instrucciones aquí
+For games that only have on/off headlights: Para juegos con luces de encender/apagar
+Game FFB to Output FFB ratio: Relación FFB del juego a salida
+General mode: Modo general
+Hold button as long as signal is active: Mantener botón mientras la señal esté activa
+Idle: Inactivo
+Idle effect: Efecto en reposo
+Indicator settings: Ajustes de indicadores
+Is it my turn now?: ¿Es mi turno ahora?
+Knob (+/-): Perilla (+/-)
+Left Stick Mode: Modo stick izquierdo
+Match: Igualar
+Match with telemetry: Sincronizar con telemetría
+Miliseconds: Milisegundos
+Mode: Modo
+Mostly causes issues: Suele causar problemas
+No promising devices: No hay dispositivos compatibles
+Offsets first curve point to the left: Desplaza el primer punto a la izquierda
+One and done: Una vez y listo
+Paddle Shifter Synchronization: Sincronización de levas
+Percent: Porcentaje
+Perfectly balanced, as all things should be: Perfectamente equilibrado, como todo
+  debe ser
+Port 1: Puerto 1
+Port 2: Puerto 2
+Port 3: Puerto 3
+Press button again when canceling: Pulsa el botón de nuevo al cancelar
+Pretty immersive: Bastante inmersivo
+Preview: Vista previa
+Quick wipe emulation: Emulación de barrido rápido
+RPM Blinking: Parpadeo RPM
+RPM Indicator Display Mode: Modo de pantalla RPM
+RPM Indicator Mode: Modo indicador RPM
+RPM Indicator Timing: Sincronización indicador RPM
+RPM Mode: Modo RPM
+Rear wiper as ignition: Limpiaparabrisas trasero como encendido
+Repaired non-monotonic handbrake response curve: Curva de freno de mano reparada
+Rotary Encoder Mode: Modo codificador rotatorio
+S1 Color: Color S1
+S2 Color: Color S2
+Saving: Guardando
+Select music: Seleccionar música
+Shift into R > 7th > R > Neutral: 'Cambiar: R > 7ª > R > Neutro'
+Skip positional: Omitir posicional
+Startup music enabled: Música de inicio activada
+Stick D-Pad Mode: Modo cruceta del stick
+Stronger around center: Más fuerte en el centro
+Telemetry test: Prueba de telemetría
+Throttle blip: Golpe de gas
+Timeout minutes: Tiempo de espera (minutos)
+Unsupported in firmware: No soportado en el firmware
+Up/Down instead of discrete buttons: Arriba/Abajo en lugar de botones
+Use the same buttons as paddle shifters. Works with USB now!: Usa los mismos botones
+  que las levas. ¡Funciona por USB!
+Very loud over 20: Muy fuerte por encima de 20
+We are so in sync!: ¡Totalmente sincronizados!
+Wheel indicator test: Prueba de indicadores del volante
+Wipers alternative: Limpiaparabrisas alternativo
+'"Improves" FFB by interpolating between values.': '"Mejora" el FFB interpolando entre
+  valores.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = solo ángulo; 100 % = solo célula de carga. Pon 100 % si tienes kit load cell.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 para una curva centrada.
+10 for daytime; lower in a dark room.: 10 de día; reduce en una habitación oscura.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, o 0 para mantener la iluminación
+  inactiva apagada.
+100 % for a linear brake curve.: 100 % para una curva de freno lineal.
+100 % for a linear clutch curve.: 100 % para una curva de embrague lineal.
+100 % for a linear curve.: 100 % para una curva lineal.
+100 % for a linear throttle curve.: 100 % para una curva de acelerador lineal.
+100 % for daytime; lower at night.: 100 % de día; reduce de noche.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % para la mayoría; baja solo si es muy fuerte. Prueba 95 % si el FFB falla.
+100 % if the game uses a centering spring; lower otherwise.: 100 % si el juego usa
+  muelle de centrado; si no, baja.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms es típico; menor para
+  cajas rápidas.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 para volantes
+  KS/GS; usa la marca sugerida para tu volante.
+120 kph is a safe starting point.: 120 kph es un punto de partida seguro.
+15 for daytime; lower at night.: 15 de día; reduce de noche.
+20 % for a linear brake curve.: 20 % para una curva de freno lineal.
+20 % for a linear clutch curve.: 20 % para una curva de embrague lineal.
+20 % for a linear curve.: 20 % para una curva lineal.
+20 % for a linear throttle curve.: 20 % para una curva de acelerador lineal.
+20 or lower; the base speaker can be very loud above 20.: 20 o menos; el altavoz puede
+  sonar muy fuerte por encima de 20.
+250 is a balanced starting point.: 250 es un punto de partida equilibrado.
+250 ms for a clear but not distracting blink.: 250 ms para un parpadeo claro sin distraer.
+2500 ms for a gentle effect.: 2500 ms para un efecto suave.
+2500 ms for a gentle pulse.: 2500 ms para un pulso suave.
+40 % for a linear brake curve.: 40 % para una curva de freno lineal.
+40 % for a linear clutch curve.: 40 % para una curva de embrague lineal.
+40 % for a linear curve.: 40 % para una curva lineal.
+40 % for a linear throttle curve.: 40 % para una curva de acelerador lineal.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 es equilibrado;
+  menor para suavidad, mayor para más detalle.
+50 % is a balanced starting point.: 50 % es un punto de partida equilibrado.
+50 %; adjust to taste.: 50 %; ajusta al gusto.
+50 %; increase for more tire scrub feel.: 50 %; aumenta para notar más el agarre del
+  neumático.
+50 %; reduce if effects feel exaggerated.: 50 %; reduce si los efectos se sienten
+  exagerados.
+6 provides a clear but not harsh limit.: 6 ofrece un límite claro pero no brusco.
+60 % for a linear brake curve.: 60 % para una curva de freno lineal.
+60 % for a linear clutch curve.: 60 % para una curva de embrague lineal.
+60 % for a linear curve.: 60 % para una curva lineal.
+60 % for a linear throttle curve.: 60 % para una curva de acelerador lineal.
+80 % for a linear brake curve.: 80 % para una curva de freno lineal.
+80 % for a linear clutch curve.: 80 % para una curva de embrague lineal.
+80 % for a linear curve.: 80 % para una curva lineal.
+80 % for a linear throttle curve.: 80 % para una curva de acelerador lineal.
+Activation threshold when the handbrake is in Button mode.: Umbral de activación cuando
+  el freno de mano está en modo Botón.
+Adjust the strength of each force feedback frequency band.: Ajusta la intensidad de
+  cada banda de frecuencia del Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Usa
+  el deslizador de Sensibilidad de la carretera como base y ajusta cada banda.
+Adjust to match your car's clutch engagement point.: Ajusta según el punto de embrague
+  de tu coche.
+All off: Todo apagado
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Dar un golpe
+  de gas automático al reducir con cambio en H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Eje
+  para control analógico; Botón si el juego solo admite entrada digital.
+Bite point for the split clutch paddles.: Punto de mordida para las levas de embrague
+  divididas.
+Blend between angle sensor and load cell for brake input.: Mezcla entre sensor de
+  ángulo y célula de carga para el freno.
+Blink interval for the RPM indicator in milliseconds.: Intervalo de parpadeo del indicador
+  RPM en milisegundos.
+Blink interval for the button idle LED effect.: Intervalo de parpadeo de los botones
+  en reposo.
+Blink interval for the idle LED effect.: Intervalo de parpadeo del efecto LED en reposo.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Intervalo de
+  parpadeo RPM del volante antiguo en ms.
+Blink interval for the telemetry idle LED effect.: Intervalo de parpadeo de telemetría
+  en reposo.
+Calibrate automatically using the Calibration button.: Calibra automáticamente con
+  el botón Calibrar.
+Choose by ear; preview with the Play button.: Elige de oído; prueba con el botón Reproducir.
+Choose how the RPM LEDs are controlled.: Elige cómo se controlan los LED de RPM.
+Choose how the clutch paddles behave.: Elige cómo se comportan las levas de embrague.
+Choose how the dash RPM LEDs are controlled.: Elige cómo se controlan los LED RPM
+  de la pantalla.
+Choose how the dash flag LEDs are controlled.: Elige cómo se controlan los LED de
+  banderas de la pantalla.
+Choose how the older wheel's RPM LEDs are controlled.: Elige cómo se controlan los
+  LED RPM del volante antiguo.
+Choose whether the handbrake is read as an analog axis or a digital button.: Elige
+  si el freno de mano funciona como eje analógico o botón digital.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservador
+  (50 °C) para silencio; Radical (60 °C) para rendimiento sostenido.
+Constant: Constante
+Buttons for most sims; Knob if the game supports encoder input.: Botones para la mayoría
+  de simuladores; Perilla si el juego admite encoders.
+Cycle through headlight modes instead of using discrete buttons.: Alternar modos de
+  luces en lugar de usar botones discretos.
+Cycle through wiper modes instead of using discrete buttons.: Alternar modos de limpiaparabrisas
+  en lugar de botones discretos.
+D-Pad for menu navigation; Buttons for extra inputs.: Cruceta para menús; Botones
+  para entradas adicionales.
+Damping applied at high wheel speeds.: Amortiguación aplicada a altas velocidades
+  de giro.
+Damping effect generated by the wheel base.: Efecto de amortiguación generado por
+  la base.
+Disable if you do not use the MOZA mobile app.: Desactívalo si no usas la app móvil
+  de MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Desactívalo en Linux;
+  activa solo si FH5 no detecta la base.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Desactívalo en Linux;
+  activa solo si FH5 no detecta los pedales.
+Emulate a single quick wipe when a wiper mode is activated.: Emular un barrido rápido
+  al activar un modo de limpiaparabrisas.
+Enable Bluetooth on the wheel base for the mobile app.: Activar Bluetooth en la base
+  para la app móvil.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Activar modo de compatibilidad
+  de Forza Horizon 5 en los pedales.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Activar modo de compatibilidad
+  de Forza Horizon 5 en la base.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Activar
+  salida de Force Feedback. (Activado significa FFB activo.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Activar
+  protección sin manos para reducir sacudidas al soltar el volante.
+Enable the base status LED.: Activar el LED de estado de la base.
+Fan and thermal control strategy.: Estrategia de control térmico y del ventilador.
+Friction effect generated by the wheel base.: Efecto de fricción generado por la base.
+Gain for game-generated damper effects.: Ganancia para efectos de amortiguación del
+  juego.
+Gain for game-generated friction effects.: Ganancia para efectos de fricción del juego.
+Gain for game-generated inertia effects.: Ganancia para efectos de inercia del juego.
+Gain for game-generated spring effects.: Ganancia para efectos de muelle del juego.
+Global road texture and detail sensitivity.: Sensibilidad global a los detalles y
+  textura de la carretera.
+Keep game FFB active when the soft limit is engaged.: Mantener activo el FFB del juego
+  al alcanzar el límite suave.
+Maximum rotational speed of the wheel.: Velocidad de rotación máxima del volante.
+Maximum torque output delivered by the wheel base.: Par máximo entregado por la base
+  del volante.
+NEVER use it. It actually breaks FFB in a lot of games: NO lo uses nunca. Rompe el
+  FFB en muchos juegos
+Overall strength of game force feedback.: Intensidad general del Force Feedback del
+  juego.
+Put the wheel base into standby mode.: Poner la base en modo de espera.
+Reverse the direction of force feedback.: Invertir el sentido del Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Fijar
+  centro: gira el volante al centro y pulsa Centrar.'
+Total rotation angle from lock to lock.: Ángulo de giro total de tope a tope.
+Speed at which high-speed damping begins to apply.: Velocidad a partir de la cual
+  actúa la amortiguación de alta velocidad.
+Spring effect pulling the wheel to center.: Efecto de muelle que devuelve el volante
+  al centro.
+Stiffness of the soft limit at the rotation boundary.: Rigidez del límite suave en
+  el tope de giro.
+Strength of the soft limit effect.: Fuerza del efecto de límite suave.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Prueba primero el Modo
+  1; cambia al Modo 2 si siguen las oscilaciones.
+Use sparingly; too much damping makes the wheel feel muddy.: Úsalo con moderación;
+  demasiada amortiguación vuelve pesado el volante.
+Leave at 0 % unless high-speed rotation feels unstable.: Déjalo en 0 % salvo que los
+  giros rápidos sean inestables.
+Leave at 100 % unless you need to limit wheel spin.: Déjalo en 100 % salvo que necesites
+  limitar el giro.
+Start at 100 %.: Empieza en 100 %.
+Start at 100 %; cut rumble by lowering this band.: Empieza en 100 %; baja esta banda
+  para reducir el zumbido.
+Start at 100 %; raise slightly for more high-frequency detail.: Empieza en 100 %;
+  sube un poco para más detalle agudo.
+Start at 80 % and adjust per game.: Empieza en 80 % y ajusta según el juego.
+Keep on unless debugging or using an E-Stop.: Déjalo activo salvo depuración o parada
+  de emergencia.
+Keep off during normal use.: Mantén desactivado en uso normal.
+Off; enable only if a specific game inverts FFB.: Apagado; activa solo si un juego
+  invierte el FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Apagado normalmente;
+  activa solo si el pedal está invertido.
+Off for normal operation; enable only if the input is inverted.: Apagado normalmente;
+  activa solo si la entrada está invertida.
+Off for normal operation; enable only if upshift/downshift are swapped.: Apagado normalmente;
+  activa si subir/bajar marcha están invertidos.
+Reverse the brake pedal direction.: Invertir sentido del pedal de freno.
+Reverse the clutch pedal direction.: Invertir sentido del pedal de embrague.
+Reverse the throttle pedal direction.: Invertir sentido del acelerador.
+Reverse the handbrake input direction.: Invertir sentido del freno de mano.
+Reverse the shift direction of the sequential shifter.: Invertir sentido del cambio
+  secuencial.
+'On': Encendido
+Play a startup sound when the base powers on.: Reproducir sonido al encender la base.
+Play the selected startup music track now.: Reproducir ahora la pista de inicio.
+Select the startup music track.: Seleccionar pista de música de inicio.
+Startup music volume.: Volumen de la música de inicio.
+Use to preview the selected track and volume.: Úsalo para probar la pista y el volumen.
+Off if you prefer a silent startup.: Apagado si prefieres un inicio silencioso.
+FFB equalizer band at 10 Hz.: Banda de ecualizador FFB a 10 Hz.
+FFB equalizer band at 15 Hz.: Banda de ecualizador FFB a 15 Hz.
+FFB equalizer band at 25 Hz.: Banda de ecualizador FFB a 25 Hz.
+FFB equalizer band at 40 Hz.: Banda de ecualizador FFB a 40 Hz.
+FFB equalizer band at 60 Hz.: Banda de ecualizador FFB a 60 Hz.
+FFB equalizer band at 100 Hz.: Banda de ecualizador FFB a 100 Hz.
+FFB curve output at 20 % game FFB input.: Salida curva FFB al 20 % de entrada.
+FFB curve output at 40 % game FFB input.: Salida curva FFB al 40 % de entrada.
+FFB curve output at 60 % game FFB input.: Salida curva FFB al 60 % de entrada.
+FFB curve output at 80 % game FFB input.: Salida curva FFB al 80 % de entrada.
+FFB curve output at 100 % game FFB input.: Salida curva FFB al 100 % de entrada.
+Brake curve output at 20 % raw input.: Salida curva freno al 20 % de entrada.
+Brake curve output at 40 % raw input.: Salida curva freno al 40 % de entrada.
+Brake curve output at 60 % raw input.: Salida curva freno al 60 % de entrada.
+Brake curve output at 80 % raw input.: Salida curva freno al 80 % de entrada.
+Brake curve output at 100 % raw input.: Salida curva freno al 100 % de entrada.
+Throttle curve output at 20 % raw input.: Salida curva gas al 20 % de entrada.
+Throttle curve output at 40 % raw input.: Salida curva gas al 40 % de entrada.
+Throttle curve output at 60 % raw input.: Salida curva gas al 60 % de entrada.
+Throttle curve output at 80 % raw input.: Salida curva gas al 80 % de entrada.
+Throttle curve output at 100 % raw input.: Salida curva gas al 100 % de entrada.
+Clutch curve output at 20 % raw input.: Salida curva embrague al 20 % de entrada.
+Clutch curve output at 40 % raw input.: Salida curva embrague al 40 % de entrada.
+Clutch curve output at 60 % raw input.: Salida curva embrague al 60 % de entrada.
+Clutch curve output at 80 % raw input.: Salida curva embrague al 80 % de entrada.
+Clutch curve output at 100 % raw input.: Salida curva embrague al 100 % de entrada.
+Handbrake curve output at 20 % raw input.: Salida curva freno de mano al 20 % de entrada.
+Handbrake curve output at 40 % raw input.: Salida curva freno de mano al 40 % de entrada.
+Handbrake curve output at 60 % raw input.: Salida curva freno de mano al 60 % de entrada.
+Handbrake curve output at 80 % raw input.: Salida curva freno de mano al 80 % de entrada.
+Handbrake curve output at 100 % raw input.: Salida curva freno de mano al 100 % de
+  entrada.
+Throttle pedal minimum raw value.: Valor mínimo bruto del pedal de acelerador.
+Throttle pedal maximum raw value.: Valor máximo bruto del pedal de acelerador.
+Brake pedal minimum raw value.: Valor mínimo bruto del pedal de freno.
+Brake pedal maximum raw value.: Valor máximo bruto del pedal de freno.
+Clutch pedal minimum raw value.: Valor mínimo bruto del pedal de embrague.
+Clutch pedal maximum raw value.: Valor máximo bruto del pedal de embrague.
+RPM at which the first (lowest) LED turns on.: RPM a las que se enciende el primer
+  (más bajo) LED.
+RPM at which the second LED turns on.: RPM a las que se enciende el segundo LED.
+RPM at which the third LED turns on.: RPM a las que se enciende el tercer LED.
+RPM at which the fourth LED turns on.: RPM a las que se enciende el cuarto LED.
+RPM at which the fifth LED turns on.: RPM a las que se enciende el quinto LED.
+RPM at which the sixth LED turns on.: RPM a las que se enciende el sexto LED.
+RPM at which the seventh LED turns on.: RPM a las que se enciende el séptimo LED.
+RPM at which the eighth LED turns on.: RPM a las que se enciende el octavo LED.
+RPM at which the ninth LED turns on.: RPM a las que se enciende el noveno LED.
+RPM at which the tenth (highest) LED turns on.: RPM a las que se enciende el décimo
+  (más alto) LED.
+Brightness of the RGB buttons.: Brillo de los botones RGB.
+Brightness of the RPM LEDs.: Brillo de los LED RPM.
+Brightness of the dash RPM LEDs.: Brillo de los LED RPM de la pantalla.
+Brightness of the dash flag LEDs.: Brillo de los LED de bandera de pantalla.
+Brightness of the older wheel's RPM LEDs.: Brillo de los LED RPM del volante antiguo.
+Brightness of the sequential shifter LEDs.: Brillo de los LED del cambio secuencial.
+Enable for cars without auto-blip if you heel-and-toe manually.: Activar para coches
+  sin punta-tacón automático.
+Enable for games that have only a simple headlight on/off control.: Activar para juegos
+  con control simple de luces.
+Enable for games that only support a single headlight toggle.: Activar para juegos
+  con un solo interruptor de luces.
+Enable for games that only support a single wiper toggle.: Activar para juegos con
+  un solo interruptor de limpias.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Activar
+  si el limpia trasero se usa como encendido.
+Enable for powerful bases if the wheel oscillates when released.: Activar en bases
+  potentes si el volante oscila al soltarlo.
+Enable if the preset targets a car driven with a sequential shifter.: Activar si el
+  coche usa cambio secuencial.
+Enable if the preset targets a car driven with an H-pattern shifter.: Activar si el
+  coche usa cambio en H.
+Enable if the preset targets a car driven with multifunction stalks.: Activar si el
+  coche usa palancas multifunción.
+Enable if the preset targets a car that uses the handbrake.: Activar si el coche usa
+  freno de mano.
+Enable if you want the sequential module and paddles to share bindings.: Activar para
+  compartir botones con las levas.
+Enable if you want to retain road feel at the limit.: Activar para mantener el tacto
+  de la carretera al límite.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Activar
+  si el coche requiere un barrido breve previo.
+Enable if your game expects a held input for turn signals.: Activar si el juego espera
+  pulsación mantenida en intermitentes.
+Enable if your game expects a toggle input for turn signals.: Activar si el juego
+  espera alternancia para los intermitentes.
+Enable only the combinations you use frequently to avoid accidental triggers.: Activa
+  solo las combinaciones frecuentes.
+Enable or disable wheel button combinations for quick settings changes.: Activar o
+  desactivar combinaciones de botones del volante.
+Flags for game telemetry; On for a static display; Off to disable.: Flags para telemetría;
+  Encendido fijo; Apagado para desactivar.
+Games usually provide their own centering spring; set this low.: Los juegos suelen
+  tener su propio muelle; déjalo bajo.
+General simulated rotational inertia added to all wheel movement.: Inercia rotacional
+  simulada añadida al giro.
+Handbrake range end (maximum value).: Fin de rango del freno de mano (máximo).
+Handbrake range start (minimum value).: Inicio de rango del freno de mano (mínimo).
+Hold the turn signal button for as long as the signal should stay active.: Mantén
+  el botón mientras deba estar activo el intermitente.
+How long the throttle blip lasts.: Duración del golpe de gas.
+Include H-pattern shifter settings in this preset.: Incluir ajustes del cambio en
+  H en este preajuste.
+Include base (wheelbase) settings in this preset.: Incluir ajustes de la base en este
+  preajuste.
+Include dash LED colors in this preset.: Incluir colores LED de pantalla en este preajuste.
+Include dash indicator settings in this preset.: Incluir ajustes de indicadores de
+  pantalla.
+Include handbrake settings in this preset.: Incluir ajustes del freno de mano.
+Include multifunction stalk settings in this preset.: Incluir ajustes de palancas
+  multifunción.
+Include pedal settings in this preset.: Incluir ajustes de los pedales.
+Include sequential shifter settings in this preset.: Incluir ajustes del cambio secuencial.
+Include wheel LED colors in this preset.: Incluir colores LED del volante.
+Include wheel settings in this preset.: Incluir ajustes del volante.
+Inertia applied by hands-off protection when you release the wheel.: Inercia aplicada
+  por la protección sin manos.
+LED animation played on the RGB buttons when telemetry shows idle.: Animación LED
+  de los botones RGB en reposo.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animación de los
+  LED RPM en reposo.
+LED animation played when the wheel is idle.: Animación LED con el volante en reposo.
+Low values add realism; high values can mask details.: Valores bajos añaden realismo;
+  altos ocultan detalles.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Usar
+  los mismos botones que las levas del volante.
+Make turn signals toggle on/off with each press instead of being held.: Alternar intermitentes
+  con cada pulsación.
+Middle for most users; Soft for quieter operation.: Medio para la mayoría; Suave para
+  mayor silencio.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minutos
+  de inactividad antes del efecto. 0 desactiva.
+Off by default; enable only if you want per-preset wheel colors.: Desactivado por
+  defecto; activa para colores por preajuste.
+Off to disable idle lighting; Breathing for a subtle effect.: Apagado para desactivar;
+  Respiración para efecto suave.
+Off to disable; Color cycle for a rainbow effect.: Apagado para desactivar; Ciclo
+  de color para arcoíris.
+Off to disable; Color cycle to match the RPM LEDs.: Apagado para desactivar; Ciclo
+  según LED RPM.
+Offset the first curve point to the left or right.: Desplazar el primer punto de la
+  curva.
+On for a complete car-specific setup.: Encendido para ajuste completo por coche.
+On if the preset should restore dash LED behavior.: Encendido para restaurar el comportamiento
+  LED de pantalla.
+On if the preset should restore dash color settings.: Encendido para restaurar colores
+  de pantalla.
+On if your base has the LED.: Encendido si tu base tiene el LED.
+Percent is easier to transfer between cars; RPM is more precise.: Porcentaje es más
+  versátil; RPM es más preciso.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM para juego;
+  Apagado para desactivar; Encendido fijo.
+Select the RPM LED display layout on older wheels.: Elegir el diseño de LED RPM en
+  volantes antiguos.
+Select the RPM LED display layout.: Elegir el diseño de los LED RPM.
+Select the hands-off protection algorithm.: Elegir el algoritmo de protección sin
+  manos.
+Set according to your car's power band.: Ajustar según el rango de potencia del coche.
+Set the left analog stick to behave as buttons or as a D-pad.: Usar el stick izquierdo
+  como botones o cruceta.
+Set the rotary encoder to behave as buttons or as a knob.: Usar el codificador como
+  botones o perilla.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Ajusta
+  primero en el juego; 540–900 ° es típico en coches de calle.
+Skip positional headlight states and use only on/off.: Omitir estados de posición
+  y usar solo encender/apagar.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Dividido
+  para punto de mordida; Combinado para embrague único.
+Start around 50 % and adjust until downshifts are smooth.: Empieza cerca del 50 %
+  hasta que las reducciones sean suaves.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetría
+  para RPM del juego; Estático para color fijo; Apagado.
+Throttle output level used for the auto blip.: Nivel de gas usado para el punta-tacón
+  automático.
+Try both modes to see which matches your dash hardware.: Prueba ambos modos según
+  tu hardware de pantalla.
+Try both modes to see which matches your wheel hardware.: Prueba ambos modos según
+  tu volante.
+Try this alternative if the standard wiper compatibility does not work.: Prueba esta
+  alternativa si el modo estándar falla.
+Use only when the in-game wheel does not match your physical wheel.: Úsalo solo si
+  el volante del juego no coincide con el real.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Usar
+  porcentaje o RPM exactas en volantes antiguos.
+Use percentage of max RPM or exact RPM values for timing points.: Usar porcentaje
+  de RPM máx. o valores exactos.
+Use the rear wiper stalk input as an ignition/start button.: Usar el limpiaparabrisas
+  trasero como botón de encendido.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Usar movimiento
+  arriba/abajo para limpiaparabrisas.

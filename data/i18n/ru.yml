@@ -1,0 +1,236 @@
+Home: Главная
+Base: База
+Dash: Дисплей
+Wheel: Руль
+Wheel Old: Руль (старый)
+Pedals: Педали
+H-Pattern Shifter: H-шифтер
+Sequential Shifter: Секвентальный шифтер
+Handbrake: Ручник
+Multifunction Stalks: Подрулевые переключатели
+Universal Hub: Универсальный хаб
+Presets: Пресеты
+Generic Devices: Обычные устройства
+Other: Прочее
+About: О программе
+Effects: Эффекты
+EQ: Эквалайзер
+Curve: Кривая
+Misc: Разное
+Colors: Цвета
+General: Общие
+RPM: Обороты
+Buttons: Кнопки
+Throttle: Газ
+Brake: Тормоз
+Clutch: Сцепление
+Info: Инфо
+Settings: Настройки
+Center: Центр
+Calibration: Калибровка
+Calibrate: Калибровать
+Reset: Сбросить
+Save: Сохранить
+Load: Загрузить
+Import: Импорт
+Open Folder: Открыть папку
+Remove: Удалить
+Go back: Назад
+Test: Тест
+Play: Воспроизвести
+Read: Читать
+Write: Записать
+Database: База команд
+Close: Закрыть
+Connected: Подключено
+Connecting...: Подключение...
+Disconnected: Отключено
+Enabled: Включено
+Disabled: Отключено
+Device disconnected: Устройство отключено
+Show Window: Показать окно
+Hide Window: Скрыть окно
+Quit: Выход
+Preset loaded: Пресет загружен
+'Active preset: {preset}': 'Активный пресет: {preset}'
+Running in the background: Работа в фоновом режиме
+You can disable this behavior in Other settings: Это можно отключить в разделе «Прочее»
+Moza Racing software suite — Qt6/KDE edition: Пакет ПО Moza Racing — редакция Qt6/KDE
+'Qt/KDE port: {author}': 'Порт Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Оригинальный Boxflat: {author}'
+'License: {license}': 'Лицензия: {license}'
+Links: Ссылки
+'{app} repository': Репозиторий {app}
+Report a Qt/KDE issue: Сообщить об ошибке Qt/KDE
+Upstream Boxflat: Оригинальный Boxflat
+FFB Driver (universal-pidff): Драйвер FFB (universal-pidff)
+udev rules guide: Руководство по правилам udev
+Request a feature: Предложить функцию
+Range: Диапазон
+Default: По умолчанию
+Recommended: Рекомендуется
+Wheelbase: Рулевая база
+Steering position: Положение руля
+Adjust center point: Настроить центр
+E-Stop status: Статус E-Stop
+Throttle input: Ход газа
+Brake input: Ход тормоза
+Clutch input: Ход сцепления
+Input: Вход
+Core settings: Основные настройки
+Basic settings: Базовые настройки
+Protection: Защита
+High Speed Damping: Демпфирование на высокой скорости
+Steering input: Сигнал руля
+Wheel Rotation Angle: Угол поворота руля
+Round and round: Крутись и крутись
+Standby mode: Режим ожидания
+Force Feedback: Обратная связь (FFB)
+E-Stop override: Переопределение E-Stop
+Base torque output: Крутящий момент базы
+Game FFB strength: Сила FFB из игры
+Maximum Wheel Speed: Макс. скорость руля
+Hands-Off Protection: Защита от отпускания руля
+Protection Mode: Режим защиты
+Mode 1: Режим 1
+Mode 2: Режим 2
+Steering Wheel Inertia: Инерция руля
+Damping Level: Уровень демпфирования
+Trigger Speed: Скорость срабатывания
+Wheelbase Effects: Эффекты базы
+Natural Inertia: Естественная инерция
+Wheel Friction: Трение руля
+Wheel Damper: Демпфер руля
+Wheel Spring: Пружина руля
+Game Effects: Игровые эффекты
+Game Spring: Игровая пружина
+Game Damper: Игровой демпфер
+Game Friction: Игровое трение
+Game Inertia: Игровая инерция
+Soft limit: Мягкий упор
+Soft Limit Stiffness: Жёсткость мягкого упора
+Soft Limit Strength: Сила мягкого упора
+Soft Limit Retain Game FFB: Сохранять игровой FFB у упора
+Temperature Control Strategy: Стратегия контроля температуры
+Conservative: Консервативная
+Radical: Радикальная
+Conservative = 50°C, Radical = 60°C: Консервативная = 50°C, Радикальная = 60°C
+Force Feedback Reversal: Инверсия Force Feedback
+FFB interpolation: Интерполяция FFB
+Road Sensitivity: Чувствительность дороги
+Base Status Indicator: Индикатор состояния базы
+Temperatures: Температуры
+Motor Temperature: Температура мотора
+MOSFET Temperature: Температура MOSFET
+MCU Temperature: Температура MCU
+Compatibility modes: Режимы совместимости
+Restore default settings: Сбросить настройки по умолчанию
+Other settings: Прочие настройки
+Application settings: Настройки приложения
+Background settings: Фоновый режим
+Base Bluetooth: Bluetooth базы
+For the mobile app: Для мобильного приложения
+Base FH5 compatibility mode: Режим совместимости FH5 для базы
+Pedals FH5 compatibility mode: Режим совместимости FH5 для педалей
+Please, disable this on Linux: Отключите это в Linux
+Load default preset on application startup: Загружать пресет по умолчанию при запуске
+Enable Brake Calibration: Включить калибровку тормоза
+Do it at your own risk: На свой страх и риск
+Enable Moza detection fixes: Включить исправления обнаружения Moza
+Not needed with Proton 10+: Не требуется с Proton 10+
+Run in the background: Работать в фоне
+Run on startup: Запускать при входе в систему
+Start hidden: Запускать скрытым
+Language: Язык
+Restart qBoxflat to apply language changes: Перезапустите qBoxflat для смены языка
+Automatic (system): Автоматически (система)
+Select the interface language.: Выберите язык интерфейса.
+Use Automatic to follow your system locale, or choose a specific language.: Автоматически
+  следует языку системы или выберите язык вручную.
+Tray icon: Иконка в трее
+Match system theme or pick a specific icon: По теме системы или выбрать вручную
+Automatic (follow theme): Автоматически (по теме)
+Monochrome light: Монохромная светлая
+Monochrome dark: Монохромная тёмная
+Full color (app icon): Цветная (иконка приложения)
+Select the system tray icon style.: Выберите стиль иконки в трее.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Автоматически
+  подстраивается под светлую и тёмную панель.
+Custom command: Пользовательская команда
+Command name: Имя команды
+Value: Значение
+Execute command: Выполнить команду
+Linear: Линейная
+S Curve: S-кривая
+Exponential: Экспоненциальная
+Parabolic: Параболическая
+Inverted S: Обратная S
+Range Start: Начало диапазона
+Range End: Конец диапазона
+Reverse Direction: Инвертировать направление
+Sensor ratio: Соотношение датчиков
+Handbrake settings: Настройки ручника
+Handbrake Mode: Режим ручника
+Handbrake Range: Диапазон ручника
+Handbrake Curve: Кривая ручника
+Handbrake Calibration: Калибровка ручника
+Axis: Ось
+Button: Кнопка
+Button threshold: Порог кнопки
+Pull handbrake fully once: Потяните ручник до упора один раз
+Save preset: Сохранить пресет
+Preset Name: Название пресета
+Preset files: Файлы пресетов
+Preset list: Список пресетов
+No presets saved yet: Пока нет сохранённых пресетов
+Import a .yml preset from disk or open the presets folder: Импортируйте .yml пресет
+  или откройте папку
+Save your current settings above or import a .yml preset: Сохраните текущие настройки
+  выше или импортируйте .yml
+Indicator modes: Режимы индикаторов
+RPM settings: Настройки оборотов
+Timings: Тайминги
+Dash Colors: Цвета дисплея
+RPM Colors: Цвета оборотов
+Wheel Colors: Цвета руля
+Brightness: Яркость
+RPM Brightness: Яркость RPM
+Buttons Brightness: Яркость кнопок
+Flag Brightness: Яркость флагов
+'Off': Выкл
+'On ': 'Вкл '
+Early: Рано
+Normal: Нормально
+Late: Поздно
+Soft: Мягко
+Middle: Средне
+Hard: Жёстко
+Left: Влево
+Right: Вправо
+None: Нет
+Static: Статичный
+Breathing: Дыхание
+Combined: Совмещённый
+Split: Раздельный
+Shift Settings: Настройки переключения
+Reverse Shift Direction: Инвертировать направление
+Auto Downshift Throttle Blip: Авто-перегазовка
+Auto Blip Output: Уровень перегазовки
+Auto Blip Duration: Длительность перегазовки
+Device Calibration: Калибровка устройства
+Connected joysticks: Подключённые джойстики
+No configured devices: Нет настроенных устройств
+Fix Detection: Исправить обнаружение
+Ignore Axes: Игнорировать оси
+Ignore Buttons: Игнорировать кнопки
+Headlights: Фары
+Wipers: Дворники
+Lights: Свет
+Turn Signals toggle: Поворотники (переключение)
+Turn Signals hold: Поворотники (удержание)
+Base Port: Порт базы
+Pedals Port: Порт педалей
+Telemetry: Телеметрия
+Telemetry Mode: Режим телеметрии
+Startup music: Музыка при запуске
+Volume: Громкость

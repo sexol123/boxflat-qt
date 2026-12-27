@@ -1,0 +1,237 @@
+Home: Головна
+Base: База
+Dash: Дисплей
+Wheel: Кермо
+Wheel Old: Кермо (старе)
+Pedals: Педалі
+H-Pattern Shifter: H-шифтер
+Sequential Shifter: Секвентальний шифтер
+Handbrake: Ручне гальмо
+Multifunction Stalks: Підкермові перемикачі
+Universal Hub: Універсальний хаб
+Presets: Пресети
+Generic Devices: Звичайні пристрої
+Other: Інше
+About: Про програму
+Effects: Ефекти
+EQ: Еквалайзер
+Curve: Крива
+Misc: Різне
+Colors: Кольори
+General: Загальні
+RPM: Оберти
+Buttons: Кнопки
+Throttle: Газ
+Brake: Гальмо
+Clutch: Зчеплення
+Info: Інфо
+Settings: Налаштування
+Center: Центр
+Calibration: Калібрування
+Calibrate: Калібрувати
+Reset: Скинути
+Save: Зберегти
+Load: Завантажити
+Import: Імпорт
+Open Folder: Відкрити теку
+Remove: Видалити
+Go back: Назад
+Test: Тест
+Play: Відтворити
+Read: Читати
+Write: Записати
+Database: База команд
+Close: Закрити
+Connected: Підключено
+Connecting...: Підключення...
+Disconnected: Відключено
+Enabled: Увімкнено
+Disabled: Вимкнено
+Device disconnected: Пристрій відключено
+Show Window: Показати вікно
+Hide Window: Сховати вікно
+Quit: Вихід
+Preset loaded: Пресет завантажено
+'Active preset: {preset}': 'Активний пресет: {preset}'
+Running in the background: Робота у фоновому режимі
+You can disable this behavior in Other settings: Це можна вимкнути в розділі «Інше»
+Moza Racing software suite — Qt6/KDE edition: Набір ПЗ Moza Racing — редакція Qt6/KDE
+'Qt/KDE port: {author}': 'Порт Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Оригінальний Boxflat: {author}'
+'License: {license}': 'Ліцензія: {license}'
+Links: Посилання
+'{app} repository': Репозиторій {app}
+Report a Qt/KDE issue: Повідомити про помилку Qt/KDE
+Upstream Boxflat: Оригінальний Boxflat
+FFB Driver (universal-pidff): Драйвер FFB (universal-pidff)
+udev rules guide: Посібник із правил udev
+Request a feature: Запропонувати функцію
+Range: Діапазон
+Default: За замовчуванням
+Recommended: Рекомендовано
+Wheelbase: Кермова база
+Steering position: Положення керма
+Adjust center point: Налаштувати центр
+E-Stop status: Статус E-Stop
+Throttle input: Хід газу
+Brake input: Хід гальма
+Clutch input: Хід зчеплення
+Input: Вхід
+Core settings: Основні налаштування
+Basic settings: Базові налаштування
+Protection: Захист
+High Speed Damping: Демпфування на високій швидкості
+Steering input: Сигнал керма
+Wheel Rotation Angle: Кут повороту керма
+Round and round: Крутись і крутись
+Standby mode: Режим очікування
+Force Feedback: Зворотний зв'язок (FFB)
+E-Stop override: Перевизначення E-Stop
+Base torque output: Крутний момент бази
+Game FFB strength: Сила FFB із гри
+Maximum Wheel Speed: Макс. швидкість керма
+Hands-Off Protection: Захист від відпускання керма
+Protection Mode: Режим захисту
+Mode 1: Режим 1
+Mode 2: Режим 2
+Steering Wheel Inertia: Інерція керма
+Damping Level: Рівень демпфування
+Trigger Speed: Швидкість спрацювання
+Wheelbase Effects: Ефекти бази
+Natural Inertia: Природна інерція
+Wheel Friction: Тертя керма
+Wheel Damper: Демпфер керма
+Wheel Spring: Пружина керма
+Game Effects: Ігрові ефекти
+Game Spring: Ігрова пружина
+Game Damper: Ігровий демпфер
+Game Friction: Ігрове тертя
+Game Inertia: Ігрова інерція
+Soft limit: М'який упор
+Soft Limit Stiffness: Жорсткість м'якого упору
+Soft Limit Strength: Сила м'якого упору
+Soft Limit Retain Game FFB: Зберігати ігровий FFB біля упору
+Temperature Control Strategy: Стратегія контролю температури
+Conservative: Консервативна
+Radical: Радикальна
+Conservative = 50°C, Radical = 60°C: Консервативна = 50°C, Радикальна = 60°C
+Force Feedback Reversal: Інверсія Force Feedback
+FFB interpolation: Інтерполяція FFB
+Road Sensitivity: Чутливість дороги
+Base Status Indicator: Індикатор стану бази
+Temperatures: Температури
+Motor Temperature: Температура мотора
+MOSFET Temperature: Температура MOSFET
+MCU Temperature: Температура MCU
+Compatibility modes: Режими сумісності
+Restore default settings: Скинути налаштування за замовчуванням
+Other settings: Інші налаштування
+Application settings: Налаштування застосунку
+Background settings: Фоновий режим
+Base Bluetooth: Bluetooth бази
+For the mobile app: Для мобільного застосунку
+Base FH5 compatibility mode: Режим сумісності FH5 для бази
+Pedals FH5 compatibility mode: Режим сумісності FH5 для педалей
+Please, disable this on Linux: Вимкніть це в Linux
+Load default preset on application startup: Завантажувати пресет за замовчуванням
+  під час запуску
+Enable Brake Calibration: Увімкнути калібрування гальма
+Do it at your own risk: На власний ризик
+Enable Moza detection fixes: Увімкнути виправлення виявлення Moza
+Not needed with Proton 10+: Не потрібно з Proton 10+
+Run in the background: Працювати у фоні
+Run on startup: Запускати під час входу в систему
+Start hidden: Запускати прихованим
+Language: Мова
+Restart qBoxflat to apply language changes: Перезапустіть qBoxflat для зміни мови
+Automatic (system): Автоматично (система)
+Select the interface language.: Виберіть мову інтерфейсу.
+Use Automatic to follow your system locale, or choose a specific language.: Автоматично
+  наслідує системну мову або виберіть мову вручну.
+Tray icon: Іконка в треї
+Match system theme or pick a specific icon: За темою системи або вибрати вручну
+Automatic (follow theme): Автоматично (за темою)
+Monochrome light: Монохромна світла
+Monochrome dark: Монохромна темна
+Full color (app icon): Кольорова (іконка застосунку)
+Select the system tray icon style.: Виберіть стиль іконки в треї.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Автоматично підлаштовується
+  під світлу й темну панель.
+Custom command: Користувацька команда
+Command name: Назва команди
+Value: Значення
+Execute command: Виконати команду
+Linear: Лінійна
+S Curve: S-крива
+Exponential: Експоненційна
+Parabolic: Параболічна
+Inverted S: Зворотна S
+Range Start: Початок діапазону
+Range End: Кінець діапазону
+Reverse Direction: Інвертувати напрямок
+Sensor ratio: Співвідношення датчиків
+Handbrake settings: Налаштування ручного гальма
+Handbrake Mode: Режим ручного гальма
+Handbrake Range: Діапазон ручного гальма
+Handbrake Curve: Крива ручного гальма
+Handbrake Calibration: Калібрування ручного гальма
+Axis: Вісь
+Button: Кнопка
+Button threshold: Поріг кнопки
+Pull handbrake fully once: Потягніть ручник до упору один раз
+Save preset: Зберегти пресет
+Preset Name: Назва пресета
+Preset files: Файли пресетів
+Preset list: Список пресетів
+No presets saved yet: Ще немає збережених пресетів
+Import a .yml preset from disk or open the presets folder: Імпортуйте .yml пресет
+  або відкрийте теку
+Save your current settings above or import a .yml preset: Збережіть поточні налаштування
+  вище або імпортуйте .yml
+Indicator modes: Режими індикаторів
+RPM settings: Налаштування обертів
+Timings: Таймінги
+Dash Colors: Кольори дисплея
+RPM Colors: Кольори обертів
+Wheel Colors: Кольори керма
+Brightness: Яскравість
+RPM Brightness: Яскравість RPM
+Buttons Brightness: Яскравість кнопок
+Flag Brightness: Яскравість прапорів
+'Off': Вимк
+'On ': 'Увімк '
+Early: Рано
+Normal: Нормально
+Late: Пізно
+Soft: М'яко
+Middle: Середньо
+Hard: Жорстко
+Left: Ліворуч
+Right: Праворуч
+None: Немає
+Static: Статичний
+Breathing: Дихання
+Combined: Поєднаний
+Split: Роздільний
+Shift Settings: Налаштування перемикання
+Reverse Shift Direction: Інвертувати напрямок
+Auto Downshift Throttle Blip: Авто-перегазовка
+Auto Blip Output: Рівень перегазовки
+Auto Blip Duration: Тривалість перегазовки
+Device Calibration: Калібрування пристрою
+Connected joysticks: Підключені джойстики
+No configured devices: Немає налаштованих пристроїв
+Fix Detection: Виправити виявлення
+Ignore Axes: Ігнорувати осі
+Ignore Buttons: Ігнорувати кнопки
+Headlights: Фари
+Wipers: Двірники
+Lights: Світло
+Turn Signals toggle: Поворотники (перемикання)
+Turn Signals hold: Поворотники (утримання)
+Base Port: Порт бази
+Pedals Port: Порт педалей
+Telemetry: Телеметрія
+Telemetry Mode: Режим телеметрії
+Startup music: Музика при запуску
+Volume: Гучність

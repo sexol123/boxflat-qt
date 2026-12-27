@@ -1,0 +1,240 @@
+Home: Accueil
+Base: Base
+Dash: Tableau de bord
+Wheel: Volant
+Wheel Old: Volant (Ancien)
+Pedals: Pédales
+H-Pattern Shifter: Boîte en H
+Sequential Shifter: Boîte séquentielle
+Handbrake: Frein à main
+Multifunction Stalks: Comodos multifonctions
+Universal Hub: Hub universel
+Presets: Préréglages
+Generic Devices: Périphériques génériques
+Other: Autres
+About: À propos
+Effects: Effets
+EQ: Égaliseur
+Curve: Courbe
+Misc: Divers
+Colors: Couleurs
+General: Général
+RPM: Régime
+Buttons: Boutons
+Throttle: Accélérateur
+Brake: Frein
+Clutch: Embrayage
+Info: Infos
+Settings: Paramètres
+Center: Centrer
+Calibration: Calibration
+Calibrate: Calibrer
+Reset: Réinitialiser
+Save: Enregistrer
+Load: Charger
+Import: Importer
+Open Folder: Ouvrir le dossier
+Remove: Supprimer
+Go back: Retour
+Test: Test
+Play: Lire
+Read: Lire
+Write: Écrire
+Database: Base de données
+Close: Fermer
+Connected: Connecté
+Connecting...: Connexion...
+Disconnected: Déconnecté
+Enabled: Activé
+Disabled: Désactivé
+Device disconnected: Périphérique déconnecté
+Show Window: Afficher la fenêtre
+Hide Window: Masquer la fenêtre
+Quit: Quitter
+Preset loaded: Préréglage chargé
+'Active preset: {preset}': 'Préréglage actif : {preset}'
+Running in the background: Exécution en arrière-plan
+You can disable this behavior in Other settings: Vous pouvez désactiver ceci dans
+  Autres
+Moza Racing software suite — Qt6/KDE edition: Suite logicielle Moza Racing — édition
+  Qt6/KDE
+'Qt/KDE port: {author}': 'Portage Qt/KDE : {author}'
+'Upstream Boxflat: {author}': 'Boxflat en amont : {author}'
+'License: {license}': 'Licence : {license}'
+Links: Liens
+'{app} repository': Dépôt {app}
+Report a Qt/KDE issue: Signaler un bug Qt/KDE
+Upstream Boxflat: Boxflat en amont
+FFB Driver (universal-pidff): Pilote FFB (universal-pidff)
+udev rules guide: Guide des règles udev
+Request a feature: Demander une fonctionnalité
+Range: Plage
+Default: Par défaut
+Recommended: Recommandé
+Wheelbase: Base volant
+Steering position: Position du volant
+Adjust center point: Régler le point central
+E-Stop status: État de l'arrêt d'urgence
+Throttle input: Entrée accélérateur
+Brake input: Entrée frein
+Clutch input: Entrée embrayage
+Input: Entrée
+Core settings: Paramètres principaux
+Basic settings: Paramètres de base
+Protection: Protection
+High Speed Damping: Amortissement haute vitesse
+Steering input: Entrée volant
+Wheel Rotation Angle: Angle de rotation du volant
+Round and round: Tourne en rond
+Standby mode: Mode veille
+Force Feedback: Retour de force
+E-Stop override: Contournement arrêt d'urgence
+Base torque output: Couple de sortie de la base
+Game FFB strength: Force FFB du jeu
+Maximum Wheel Speed: Vitesse maximale du volant
+Hands-Off Protection: Protection mains libres
+Protection Mode: Mode de protection
+Mode 1: Mode 1
+Mode 2: Mode 2
+Steering Wheel Inertia: Inertie du volant
+Damping Level: Niveau d'amortissement
+Trigger Speed: Vitesse de déclenchement
+Wheelbase Effects: Effets de la base
+Natural Inertia: Inertie naturelle
+Wheel Friction: Friction du volant
+Wheel Damper: Amortisseur du volant
+Wheel Spring: Ressort du volant
+Game Effects: Effets du jeu
+Game Spring: Ressort du jeu
+Game Damper: Amortisseur du jeu
+Game Friction: Friction du jeu
+Game Inertia: Inertie du jeu
+Soft limit: Butée souple
+Soft Limit Stiffness: Rigidité butée souple
+Soft Limit Strength: Force butée souple
+Soft Limit Retain Game FFB: Conserver FFB du jeu en butée
+Temperature Control Strategy: Stratégie de contrôle thermique
+Conservative: Conservateur
+Radical: Radical
+Conservative = 50°C, Radical = 60°C: Conservateur = 50°C, Radical = 60°C
+Force Feedback Reversal: Inversion du retour de force
+FFB interpolation: Interpolation FFB
+Road Sensitivity: Sensibilité de la route
+Base Status Indicator: Voyant d'état de la base
+Temperatures: Températures
+Motor Temperature: Température du moteur
+MOSFET Temperature: Température MOSFET
+MCU Temperature: Température MCU
+Compatibility modes: Modes de compatibilité
+Restore default settings: Rétablir les paramètres par défaut
+Other settings: Autres paramètres
+Application settings: Paramètres de l'application
+Background settings: Paramètres en arrière-plan
+Base Bluetooth: Bluetooth de la base
+For the mobile app: Pour l'application mobile
+Base FH5 compatibility mode: Mode compatibilité FH5 (base)
+Pedals FH5 compatibility mode: Mode compatibilité FH5 (pédales)
+Please, disable this on Linux: Veuillez désactiver ceci sous Linux
+Load default preset on application startup: Charger le préréglage par défaut au démarrage
+Enable Brake Calibration: Activer la calibration du frein
+Do it at your own risk: À vos risques et périls
+Enable Moza detection fixes: Activer les correctifs de détection Moza
+Not needed with Proton 10+: Inutile avec Proton 10+
+Run in the background: Exécuter en arrière-plan
+Run on startup: Lancer au démarrage
+Start hidden: Démarrer masqué
+Language: Langue
+Restart qBoxflat to apply language changes: Redémarrez qBoxflat pour appliquer la
+  langue
+Automatic (system): Automatique (système)
+Select the interface language.: Choisissez la langue de l'interface.
+Use Automatic to follow your system locale, or choose a specific language.: Automatique
+  suit la langue du système, ou choisissez une langue précise.
+Tray icon: Icône de zone de notification
+Match system theme or pick a specific icon: Adapter au thème ou choisir une icône
+  fixe
+Automatic (follow theme): Automatique (suivre le thème)
+Monochrome light: Monochrome clair
+Monochrome dark: Monochrome sombre
+Full color (app icon): Couleur (icône de l'app)
+Select the system tray icon style.: Choisissez le style de l'icône système.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automatique s'adapte
+  aux panneaux clairs et sombres.
+Custom command: Commande personnalisée
+Command name: Nom de la commande
+Value: Valeur
+Execute command: Exécuter la commande
+Linear: Linéaire
+S Curve: Courbe en S
+Exponential: Exponentielle
+Parabolic: Parabolique
+Inverted S: S inversé
+Range Start: Début de plage
+Range End: Fin de plage
+Reverse Direction: Inverser la direction
+Sensor ratio: Ratio de capteur
+Handbrake settings: Paramètres du frein à main
+Handbrake Mode: Mode frein à main
+Handbrake Range: Plage du frein à main
+Handbrake Curve: Courbe du frein à main
+Handbrake Calibration: Calibration du frein à main
+Axis: Axe
+Button: Bouton
+Button threshold: Seuil du bouton
+Pull handbrake fully once: Tirez le frein à main à fond une fois
+Save preset: Enregistrer le préréglage
+Preset Name: Nom du préréglage
+Preset files: Fichiers de préréglages
+Preset list: Liste des préréglages
+No presets saved yet: Aucun préréglage enregistré
+Import a .yml preset from disk or open the presets folder: Importer un préréglage
+  .yml ou ouvrir le dossier
+Save your current settings above or import a .yml preset: Enregistrez vos réglages
+  ci-dessus ou importez un .yml
+Indicator modes: Modes d'indicateurs
+RPM settings: Paramètres RPM
+Timings: Synchronisation
+Dash Colors: Couleurs du tableau de bord
+RPM Colors: Couleurs RPM
+Wheel Colors: Couleurs du volant
+Brightness: Luminosité
+RPM Brightness: Luminosité RPM
+Buttons Brightness: Luminosité des boutons
+Flag Brightness: Luminosité des drapeaux
+'Off': Désactivé
+'On ': 'Activé '
+Early: Tôt
+Normal: Normal
+Late: Tard
+Soft: Doux
+Middle: Moyen
+Hard: Dur
+Left: Gauche
+Right: Droite
+None: Aucun
+Static: Statique
+Breathing: Respiration
+Combined: Combiné
+Split: Séparé
+Shift Settings: Paramètres de passage
+Reverse Shift Direction: Inverser le sens de passage
+Auto Downshift Throttle Blip: Coup de gaz au rétrogradage
+Auto Blip Output: Niveau du coup de gaz
+Auto Blip Duration: Durée du coup de gaz
+Device Calibration: Calibration du périphérique
+Connected joysticks: Joysticks connectés
+No configured devices: Aucun périphérique configuré
+Fix Detection: Corriger la détection
+Ignore Axes: Ignorer les axes
+Ignore Buttons: Ignorer les boutons
+Headlights: Phares
+Wipers: Essuie-glaces
+Lights: Éclairage
+Turn Signals toggle: Clignotants (bascule)
+Turn Signals hold: Clignotants (maintien)
+Base Port: Port de la base
+Pedals Port: Port des pédales
+Telemetry: Télémétrie
+Telemetry Mode: Mode télémétrie
+Startup music: Musique de démarrage
+Volume: Volume

@@ -12,9 +12,9 @@ Current release: **v0.2.0** (upstream core: **v1.37.2**).
 - **Native tray and Wayland integration:** Uses `QSystemTrayIcon` (KDE StatusNotifierItem) and the `io.github.sexol123.boxflat-qt` desktop identity for proper Wayland taskbar icons, notifications, and a right-click preset switcher.
 - **Full Moza hardware support:** All 14 upstream panels are included — Home, Base, Dash, Wheel, Wheel Old, Pedals, H-Pattern Shifter, Sequential Shifter, Handbrake, Multifunction Stalks, Universal Hub, Presets, Generic Devices, and Other settings.
 - **Presets:** Bundled `Default` and `Moza R3 - ETS2` presets, automatic per-game preset switching, and preset import from `.yml`/`.yaml` files.
-- **Qt-only installation:** The installer and Flatpak bundle ship only the Qt/KDE frontend. GTK4 source files remain in the repository for clean upstream merges but are not installed or required.
+- **Qt-only installation:** The installer and Flatpak bundle ship only the Qt/KDE frontend, with no upstream UI toolkit dependencies installed or required.
 - **Existing settings are preserved:** The native configuration path remains `~/.config/boxflat`, so existing settings and user presets carry over without migration.
-- **Conflict-safe coexistence:** If classic GTK Boxflat is running or configured to autostart alongside Boxflat-Qt, the app detects the conflict and offers one-click cleanup so both frontends never fight over `/dev/ttyACM*`.
+- **Conflict-safe coexistence:** If upstream Boxflat is running or configured to autostart alongside Boxflat-Qt, the app detects the conflict and offers one-click cleanup so both applications never fight over `/dev/ttyACM*`.
 
 ## Screenshots
 
@@ -73,7 +73,7 @@ boxflat-qt
 - `/usr/lib/udev/rules.d/99-boxflat.rules`
 - `/usr/share/doc/boxflat-qt/` — license and documentation
 
-The installer never installs or removes classic GTK Boxflat. If an older Qt-only preview layout is found under `/usr/share/boxflat` without a classic `/usr/bin/boxflat` installation, it is migrated safely to `/usr/share/boxflat-qt`; classic GTK installations are left untouched.
+The installer never installs or removes upstream Boxflat. If an older Qt-only preview layout is found under `/usr/share/boxflat` without an upstream `/usr/bin/boxflat` installation, it is migrated safely to `/usr/share/boxflat-qt`; upstream installations are left untouched.
 
 To uninstall Boxflat-Qt:
 
@@ -133,7 +133,7 @@ python3 entrypoint.py --local --ui qt
 python3 entrypoint.py --local --ui qt --dry-run --demo
 ```
 
-The default UI is Qt. The `gtk` value for `--ui` (`--ui gtk`) remains available only for upstream GTK development and requires the upstream GTK4/libadwaita dependencies; it is not installed by `install.sh` or the Flatpak bundle.
+The Qt/KDE frontend is the default and only installed UI; no additional UI runtime is required.
 
 ### Configuration and migration
 
@@ -163,7 +163,7 @@ Tests use `QT_QPA_PLATFORM=offscreen` and require no Moza hardware or display se
 - **`Error getting authority` when installing udev rules:** make sure the D-Bus system service is running, or install `udev/99-boxflat.rules` manually as shown above.
 - **Wheelbase not detected:** check `ls /dev/ttyACM*`; if nothing appears, verify the kernel's CDC ACM serial driver is available and that the udev rule is installed.
 - **No force feedback:** if torque is set to 100%, try 95%, then power-cycle the wheelbase. On older kernels check the [universal-pidff](https://github.com/JacKeTUs/universal-pidff) driver; it is not needed on Linux 6.15+ or backports to 6.14.3 / 6.13.12 / 6.12.24.
-- **Conflicting instance warning:** close classic GTK Boxflat (`boxflat`) or remove its `~/.config/autostart/*.desktop` entry; Boxflat-Qt can clean this up from its conflict dialog.
+- **Conflicting instance warning:** close upstream Boxflat (`boxflat`) or remove its `~/.config/autostart/*.desktop` entry; Boxflat-Qt can clean this up from its conflict dialog.
 - **Flatpak cannot open a device or game process list:** confirm the host udev rule and permissions are installed, then restart the Flatpak app.
 
 ## Credits and license

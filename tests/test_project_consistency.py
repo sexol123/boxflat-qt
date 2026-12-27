@@ -224,6 +224,8 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("Flatpak udev rule", main_readme)
         self.assertIn("~/.config/boxflat", main_readme)
         self.assertIn("install.sh", main_readme)
+        # The user-facing README is Boxflat-Qt-only; upstream details live in README-QT.md.
+        self.assertNotIn("gtk", main_readme.lower())
 
     def test_check_project_security_audit_passes(self):
         self.assertEqual(check_project.check_qt_security(), [])

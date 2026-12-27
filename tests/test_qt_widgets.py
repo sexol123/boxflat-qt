@@ -480,7 +480,9 @@ class TestQtWidgets(unittest.TestCase):
         about._build()
         self.assertEqual(about.windowTitle(), "About qBoxflat")
         texts = "\n".join(label.text() for label in about.findChildren(QLabel))
-        self.assertIn("v0.2.0 · upstream v1.37.2", texts)
+        from boxflat.ui_qt.branding import format_version_label
+
+        self.assertIn(format_version_label("v1.37.2"), texts)
         self.assertIn("Qt/KDE port: Serhii Malieiev", texts)
         self.assertIn("License: GPL-3.0-only", texts)
         self.assertIn(FORK_REPO_URL, texts)

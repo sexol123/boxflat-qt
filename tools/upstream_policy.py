@@ -193,6 +193,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_source_archive.py",),
     ),
     PolicyEntry(
+        "tools/bump_release.py",
+        CATEGORY_FORK_OWNED,
+        "Updates the canonical fork version and matching top AppStream release entry together, while refusing reused tags.",
+        ("tests/test_release_version.py",),
+    ),
+    PolicyEntry(
         "tools/check_project.py",
         CATEGORY_FORK_OWNED,
         "Fork mandatory verification gate.",

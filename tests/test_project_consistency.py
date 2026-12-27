@@ -211,13 +211,12 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn('exec python3 "$ENTRYPOINT"', wrapper)
 
     def test_readmes_document_standalone_qt_distribution(self):
-        from boxflat.ui_qt.branding import APP_NAME, FORK_VERSION, NATIVE_INSTALL_DIR, QT_APP_ID
+        from boxflat.ui_qt.branding import APP_NAME, NATIVE_INSTALL_DIR, QT_APP_ID
 
         main_readme = (ROOT / "README.md").read_text(encoding="utf-8")
         qt_readme = (ROOT / "README-QT.md").read_text(encoding="utf-8")
         for readme in (main_readme, qt_readme):
             self.assertIn(APP_NAME, readme)
-            self.assertIn(FORK_VERSION, readme)
             self.assertIn(NATIVE_INSTALL_DIR, readme)
             self.assertIn(QT_APP_ID, readme)
             self.assertIn("Flatpak", readme)
@@ -225,8 +224,20 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("~/.config/boxflat", main_readme)
         self.assertIn("install.sh", main_readme)
         self.assertIn("quick-install.sh", main_readme)
+        self.assertIn("GitHub Releases", main_readme)
+        self.assertIn("tools/bump_release.py", qt_readme)
         # The user-facing README is qBoxflat-only; upstream details live in README-QT.md.
         self.assertNotIn("gtk", main_readme.lower())
+
+    def test_release_workflows_derive_version_from_canonical_branding(self):
+        ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+        release = (ROOT / ".github/workflows/release.yml").read_text(encoding="utf-8")
+        for workflow in (ci, release):
+            self.assertNotRegex(workflow, r"FORK_VERSION\s*==\s*['\"]\d+\.\d+\.\d+")
+            self.assertIn("format_version_label('')", workflow)
+        self.assertIn('expected = f"v{FORK_VERSION}"', release)
+        self.assertIn('git merge-base --is-ancestor "$GITHUB_SHA" origin/main', release)
+        self.assertIn('qboxflat-${GITHUB_REF_NAME#v}.flatpak', release)
 
     def test_quick_installer_is_executable_and_matches_documented_flow(self):
         script = ROOT / "quick-install.sh"

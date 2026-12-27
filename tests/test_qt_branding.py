@@ -12,22 +12,23 @@ class TestQtBranding(unittest.TestCase):
         self.assertEqual(branding.APP_NAME, "qBoxflat")
         self.assertEqual(branding.QT_APP_ID, "io.github.sexol123.qBoxflat")
         self.assertEqual(branding.UPSTREAM_APP_ID, "io.github.lawstorant.boxflat")
-        self.assertEqual(branding.FORK_VERSION, "0.2.0")
+        self.assertRegex(branding.FORK_VERSION, r"^\d+\.\d+\.\d+$")
         self.assertEqual(branding.QT_PORT_VERSION, branding.FORK_VERSION)
         self.assertEqual(branding.APP_LICENSE, "GPL-3.0-only")
 
     def test_format_version_label_combines_fork_and_upstream_versions(self) -> None:
-        self.assertEqual(branding.format_version_label("v1.37.2"), "v0.2.0 · upstream v1.37.2")
+        expected = f"v{branding.FORK_VERSION} · upstream v1.37.2"
+        self.assertEqual(branding.format_version_label("v1.37.2"), expected)
         self.assertEqual(
             branding.format_version_label("v1.37.2-flatpak"),
-            "v0.2.0 · upstream v1.37.2",
+            expected,
         )
         self.assertEqual(
             branding.format_version_label("  v1.37.2  "),
-            "v0.2.0 · upstream v1.37.2",
+            expected,
         )
-        self.assertEqual(branding.format_version_label(""), "v0.2.0")
-        self.assertEqual(branding.format_version_label("   "), "v0.2.0")
+        self.assertEqual(branding.format_version_label(""), f"v{branding.FORK_VERSION}")
+        self.assertEqual(branding.format_version_label("   "), f"v{branding.FORK_VERSION}")
 
     def test_install_paths_use_namespaced_qt_directories(self) -> None:
         self.assertEqual(branding.NATIVE_INSTALL_DIR, "/usr/share/qboxflat")

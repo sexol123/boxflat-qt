@@ -2,7 +2,7 @@
 
 **qBoxflat** is the standalone **Qt6 / KDE Plasma** edition of [Boxflat](https://github.com/Lawstorant/boxflat), a configuration application for Moza Racing sim-racing hardware. It is a GPL-3.0-only fork that reuses the upstream Moza Racing protocol backend and all 14 device panels while shipping a native KDE Plasma 6 user interface.
 
-Current release: **v0.2.0** (upstream core: **v1.37.2**).
+See [GitHub Releases](https://github.com/sexol123/qBoxflat/releases) for the current qBoxflat version and downloads. The upstream core version is tracked separately in `data/version`.
 
 <img alt="qBoxflat Base settings panel" src="screens-qt/2.png">
 
@@ -66,11 +66,9 @@ It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacma
 
 ### Native installation with `install.sh`
 
-Download the source archive `qboxflat-0.2.0.tar.gz` from the GitHub Releases page, or use a git checkout:
+Download the source archive from GitHub Releases and extract it, or use a git checkout. From the extracted directory, run:
 
 ```bash
-tar -xzf qboxflat-0.2.0.tar.gz
-cd qboxflat-0.2.0
 ./install.sh
 qboxflat
 ```
@@ -103,10 +101,9 @@ For packaging or staging into a temporary root without touching host udev:
 
 ### Flatpak
 
-Release assets include a prebuilt Flatpak bundle:
+Release assets include a prebuilt Flatpak bundle. Install the downloaded `.flatpak` file through Discover or with `flatpak install --user /path/to/downloaded.bundle`, then run:
 
 ```bash
-flatpak install --user ./qboxflat-0.2.0.flatpak
 flatpak run io.github.sexol123.qBoxflat
 ```
 

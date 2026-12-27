@@ -903,3 +903,13 @@ Run a preview of the older wheel's RPM LED patterns.: Avvia anteprima dei LED RP
   del volante precedente.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Usa
   questo se LED, palette o pulsanti falliscono sul volante precedente.
+
+"Language changed": "Lingua cambiata"
+"Restart qBoxflat now to apply the selected language?": "Riavviare qBoxflat ora per applicare la lingua selezionata?"
+"You can keep using qBoxflat and restart later.": "Puoi continuare a usare qBoxflat e riavviarlo più tardi."
+"Restart now": "Riavvia ora"
+"Later": "Più tardi"
+"Restart failed": "Riavvio non riuscito"
+"qBoxflat could not be restarted. Please start it again manually.": "Impossibile riavviare qBoxflat. Avvialo di nuovo manualmente."
+"Apply the selected language now?": "Applicare ora la lingua selezionata?"
+"Apply now": "Applica ora"

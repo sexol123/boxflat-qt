@@ -911,3 +911,13 @@ Run a preview of the older wheel's RPM LED patterns.: Запустити поп�
   індикації обертів старого керма.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Використовуйте
   в разі збою LED, пелюсток або кнопок на старому кермі.
+
+"Language changed": "Мову змінено"
+"Restart qBoxflat now to apply the selected language?": "Перезапустити qBoxflat зараз, щоб застосувати вибрану мову?"
+"You can keep using qBoxflat and restart later.": "Можна продовжити роботу й перезапустити qBoxflat пізніше."
+"Restart now": "Перезапустити зараз"
+"Later": "Пізніше"
+"Restart failed": "Не вдалося перезапустити"
+"qBoxflat could not be restarted. Please start it again manually.": "Не вдалося перезапустити qBoxflat. Запустіть його вручну."
+"Apply the selected language now?": "Застосувати вибрану мову зараз?"
+"Apply now": "Застосувати зараз"

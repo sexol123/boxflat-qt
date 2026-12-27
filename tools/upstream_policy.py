@@ -246,7 +246,7 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
     PolicyEntry(
         "boxflat/panels/others.py",
         CATEGORY_INTEGRATION_SEAM,
-        "Qt native/Flatpak autostart handling and guarded GTK/Xdp imports; upstream autostart logic stays in GTK branch.",
+        "Qt native/Flatpak autostart handling, Qt tray icon mode selector, and guarded GTK/Xdp imports; upstream autostart logic stays in GTK branch.",
         ("tests/test_qt_app.py",),
     ),
     PolicyEntry(

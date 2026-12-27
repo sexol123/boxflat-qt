@@ -340,6 +340,62 @@ def app_icon(data_path: str | None = None) -> QIcon:
     return kde_icon("input-gaming")
 
 
+TRAY_ICON_MODES: tuple[str, ...] = ("auto", "light", "dark", "color")
+TRAY_ICON_LABELS: tuple[str, ...] = (
+    "Automatic (follow theme)",
+    "Monochrome light",
+    "Monochrome dark",
+    "Full color (app icon)",
+)
+
+
+def normalize_tray_icon_mode(mode: str | int | None) -> str:
+    """Normalize a stored setting value or combo index into a tray icon mode key."""
+    if isinstance(mode, int) and not isinstance(mode, bool):
+        if 0 <= mode < len(TRAY_ICON_MODES):
+            return TRAY_ICON_MODES[mode]
+        return "auto"
+    if isinstance(mode, str):
+        key = mode.strip().lower()
+        if key in TRAY_ICON_MODES:
+            return key
+    return "auto"
+
+
+def tray_icon(
+    data_path: str | None = None,
+    palette: QPalette | None = None,
+    mode: str | int | None = "auto",
+) -> QIcon:
+    """Return the tray icon matching *mode* ('auto', 'light', 'dark', or 'color')."""
+    resolved = normalize_tray_icon_mode(mode)
+    if resolved == "color":
+        return app_icon(data_path)
+
+    if resolved == "light":
+        filename = "qboxflat-tray-light.svg"
+    elif resolved == "dark":
+        filename = "qboxflat-tray-dark.svg"
+    else:
+        if palette is None:
+            app = QApplication.instance()
+            palette = app.palette() if isinstance(app, QApplication) else QPalette()
+        is_dark = palette.color(QPalette.ColorRole.Window).lightness() < 128
+        filename = "qboxflat-tray-light.svg" if is_dark else "qboxflat-tray-dark.svg"
+
+    candidates: list[Path] = []
+    if data_path:
+        base = Path(data_path).resolve()
+        candidates.append(base.parent / "icons-qt" / "scalable" / "apps" / filename)
+    repo_root = Path(__file__).resolve().parents[2]
+    candidates.append(repo_root / "icons-qt" / "scalable" / "apps" / filename)
+
+    for path in candidates:
+        if path.is_file():
+            return QIcon(str(path))
+    return app_icon(data_path)
+
+
 _PANGO_BGCOLOR_SPAN = re.compile(
     r"""<span\b[^>]*\bbgcolor\s*=\s*["'][^"']*["'][^>]*>(.*?)</span>""",
     re.IGNORECASE | re.DOTALL,

@@ -786,6 +786,41 @@ class TestQtAppIntegration(unittest.TestCase):
             finally:
                 app._shutdown()
 
+    def test_other_panel_tray_icon_mode_persists_and_refreshes_tray(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                DATA_PATH,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                other = app._panels["Other"]
+                tray_rows = [
+                    r
+                    for g in other._groups
+                    for r in g._rows
+                    if hasattr(r, "get_title") and r.get_title() == "Tray icon"
+                ]
+                self.assertEqual(len(tray_rows), 1)
+                tray_row = tray_rows[0]
+                self.assertEqual(tray_row.get_value(), 0)
+
+                fake_tray = mock.MagicMock()
+                app._tray = fake_tray
+                tray_row._combo.setCurrentIndex(2)  # Monochrome dark
+                self.assertEqual(app._settings.read_setting("tray-icon-mode"), "dark")
+                fake_tray.setIcon.assert_called_once()
+
+                tray_row._combo.setCurrentIndex(3)  # Full color (app icon)
+                self.assertEqual(app._settings.read_setting("tray-icon-mode"), "color")
+                self.assertEqual(fake_tray.setIcon.call_count, 2)
+            finally:
+                app._shutdown()
+
 
 if __name__ == "__main__":
     unittest.main()

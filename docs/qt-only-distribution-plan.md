@@ -76,3 +76,12 @@ Keep `README-QT.md` as a detailed development/packaging guide, or fold it into t
 - AppStream metadata validates.
 - The Flatpak manifest is valid and CI builds a bundle with a headless import smoke test.
 - Mandatory gate: `python3 tools/check_project.py` exits with code 0.
+
+## 7. Ongoing upstream sync and fork-extension policy
+
+The repeatable flow for always updating upstream while keeping only the Qt payload, and the rules for fork-specific edits without merge conflicts, are defined in `docs/upstream-sync.md` and enforced by:
+
+- `tools/upstream_baseline.json` — recorded upstream commit/version/date of the last sync;
+- `tools/upstream_policy.py` — path ownership categories (`fork-owned`, `integration-seam`, `shared-patch`, `fork-replaced`) with reasons and required regression tests;
+- `tools/upstream_sync.py` — fetch/report/merge/record-baseline tool flagging overlaps, new upstream files, and unclassified fork edits;
+- `tools/check_project.py` and `tests/test_upstream_policy.py` / `tests/test_upstream_sync.py` — gate and regression coverage for the sync workflow, baseline consistency, and Qt-only pruning boundaries.

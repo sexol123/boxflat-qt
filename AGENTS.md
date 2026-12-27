@@ -9,13 +9,17 @@
 3. **Simplest, fastest, most reliable path:**
    - Reuse 100% of Boxflat's pure-Python core backend (`boxflat/*.py` except `app.py`) and the 14 existing panels (`boxflat/panels/*.py`) via the Qt6/KDE UI layer (`boxflat/ui_qt/`).
    - Prefer native KDE Plasma 6 integration via system Qt6 Widgets (`QPalette`, Breeze `QStyle`, `QIcon.fromTheme`, `QSystemTrayIcon`, `setDesktopFileName`), and use XDG portals for Flatpak file dialogs/autostart.
-4. **Keep upstream merges clean:**
-   - Do not add GTK/Qt imports to core backend modules or to the 10 pure device panels.
+4. **Keep upstream merges clean and follow the upstream-sync workflow (`docs/upstream-sync.md`):**
+   - Do not add GTK/Qt imports to core backend modules or to the pure device panels; new backend/panel modules are discovered automatically by `tools/check_project.py`.
    - Keep `upstream` pointing to `https://github.com/Lawstorant/boxflat.git` and avoid unnecessary churn in untouched upstream files.
+   - Every path that differs from the recorded upstream baseline (`tools/upstream_baseline.json`) MUST be classified in `tools/upstream_policy.py` as `fork-owned`, `integration-seam`, `shared-patch`, or `fork-replaced`, with a reason and regression tests where required. Prefer isolated `boxflat/ui_qt/` modules; use narrow guarded seams in upstream panels only when unavoidable.
+   - Sync upstream only through the documented workflow: `python3 tools/upstream_sync.py` (report), `--merge` (clean merge records the new baseline), resolve conflicts per policy category, then update policy/docs/tests. Never commit a merge with a stale baseline or unclassified change.
+   - Keep the installed/packaged payload Qt-only: GTK sources stay in git for merges, but `install.sh` must never install them, and Qt startup must never import them.
 5. **Tests are mandatory for our code:**
    - Every new module/helper/widget/installer/Flatpak behavior we write MUST come with automated tests under `tests/` that run headlessly (`QT_QPA_PLATFORM=offscreen`) without Moza hardware.
    - Keep Flatpak manifest, CI/release workflows, and `io.github.sexol123.boxflat-qt.metainfo.xml` consistent (`org.kde.Platform`/`BaseApp` 6.11).
 6. **Mandatory verification gate:**
+   - Run `python3 tools/upstream_sync.py --no-fetch` and confirm the sync report is clean (`unclassified=0`, no policy violations).
    - Run `python3 tools/check_project.py` and confirm exit code `0` before finishing any task or preparing a commit.
    - Validate AppStream metadata with `appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml`.
    - Do not create release tags or publish GitHub Releases without explicit confirmation.

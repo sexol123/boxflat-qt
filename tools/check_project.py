@@ -6,10 +6,11 @@ Checks:
 2. Shell script syntax checks (``boxflat.sh``, ``boxflat-qt.sh``, ``install.sh``).
 3. Python syntax compilation for ``entrypoint.py``, ``boxflat/``, ``tools/``, ``tests/``.
 4. Architectural purity (core backend has zero UI toolkit imports; pure panels have no direct GTK/Qt imports).
-5. YAML validity of data files and the Flatpak manifest/requirements.
-6. Flatpak identity and Qt-only installation metadata consistency.
-7. Hardcoded URL inventory verification.
-8. Full automated test suite under ``tests/`` (with ``QT_QPA_PLATFORM=offscreen``).
+5. Upstream sync policy: baseline metadata, policy entries/tests, and every change since the recorded upstream baseline classified in ``tools/upstream_policy.py``.
+6. YAML validity of data files and the Flatpak manifest/requirements.
+7. Flatpak identity and Qt-only installation metadata consistency.
+8. Hardcoded URL inventory verification.
+9. Full automated test suite under ``tests/`` (with ``QT_QPA_PLATFORM=offscreen``).
 
 Exit codes:
     0 - all checks and tests passed
@@ -31,6 +32,10 @@ import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from tools import upstream_policy, upstream_sync  # noqa: E402
 
 CORE_BACKEND_FILES = [
     "boxflat/bitwise.py",
@@ -50,6 +55,7 @@ CORE_BACKEND_FILES = [
 PURE_PANEL_FILES = [
     "boxflat/panels/base.py",
     "boxflat/panels/dash.py",
+    "boxflat/panels/generic.py",
     "boxflat/panels/handbrake.py",
     "boxflat/panels/h_pattern.py",
     "boxflat/panels/hub.py",
@@ -59,6 +65,17 @@ PURE_PANEL_FILES = [
     "boxflat/panels/wheel.py",
     "boxflat/panels/wheel_old.py",
 ]
+
+# Panels that are UI-coupled by design (they host Qt/GTK frontend integration
+# seams or dialogs). Every new upstream panel is treated as pure by default
+# until explicitly listed here; this catches accidental direct UI imports.
+UI_COUPLED_PANELS = {
+    "boxflat/panels/__init__.py",
+    "boxflat/panels/home.py",
+    "boxflat/panels/others.py",
+    "boxflat/panels/presets.py",
+    "boxflat/panels/settings_panel.py",
+}
 
 FORBIDDEN_UI_ROOTS = {"gi", "PyQt6", "PySide6", "cairo"}
 
@@ -76,6 +93,7 @@ REQUIRED_FILES = [
     "requirements-qt.txt",
     "README-QT.md",
     "docs/qt-only-distribution-plan.md",
+    "docs/upstream-sync.md",
     "data/version",
     "data/serial.yml",
     "data/descriptions.yml",
@@ -92,6 +110,9 @@ REQUIRED_FILES = [
     "flatpak/io.github.sexol123.boxflat-qt.yml",
     "flatpak/python3-requirements.yaml",
     "tools/build_source_archive.py",
+    "tools/upstream_baseline.json",
+    "tools/upstream_policy.py",
+    "tools/upstream_sync.py",
     ".github/workflows/ci.yml",
     ".github/workflows/release.yml",
     "icons/scalable/apps/io.github.lawstorant.boxflat.svg",
@@ -124,11 +145,32 @@ URL_SCAN_FILES = [
     "flatpak/python3-requirements.yaml",
     "README.md",
     "README-QT.md",
+    "docs/upstream-sync.md",
     ".github/workflows/ci.yml",
     ".github/workflows/release.yml",
 ]
 
 URL_PATTERN = re.compile(r"https?://[^\s\"'<>)]+")
+
+
+def discovered_core_backend_files() -> list[str]:
+    """Return all top-level boxflat modules except the upstream GTK app."""
+    discovered = {
+        path.relative_to(ROOT).as_posix()
+        for path in sorted((ROOT / "boxflat").glob("*.py"))
+        if path.name != "app.py"
+    }
+    return sorted(set(CORE_BACKEND_FILES) | discovered)
+
+
+def discovered_pure_panel_files() -> list[str]:
+    """Return all panel modules not explicitly UI-coupled."""
+    discovered = {
+        path.relative_to(ROOT).as_posix()
+        for path in sorted((ROOT / "boxflat" / "panels").glob("*.py"))
+        if path.relative_to(ROOT).as_posix() not in UI_COUPLED_PANELS
+    }
+    return sorted(set(PURE_PANEL_FILES) | discovered)
 
 
 def imported_root_modules(path: Path) -> set[str]:
@@ -222,17 +264,24 @@ def check_python_syntax() -> list[str]:
 
 def check_architecture_purity() -> list[str]:
     errors: list[str] = []
-    for rel in CORE_BACKEND_FILES:
+    for rel in discovered_core_backend_files():
         path = ROOT / rel
         bad = imported_root_modules(path) & FORBIDDEN_UI_ROOTS
         if bad:
             errors.append(f"Core backend module {rel} imports forbidden UI toolkit(s): {sorted(bad)}")
 
-    for rel in PURE_PANEL_FILES:
+    for rel in discovered_pure_panel_files():
         path = ROOT / rel
         bad = imported_root_modules(path) & FORBIDDEN_UI_ROOTS
         if bad:
             errors.append(f"Pure panel {rel} imports direct UI toolkit(s): {sorted(bad)}")
+    return errors
+
+
+def check_upstream_policy() -> list[str]:
+    """Verify baseline/policy metadata and classify every change since baseline."""
+    errors = list(upstream_policy.policy_errors(ROOT))
+    errors.extend(upstream_sync.check_baseline_diff(ROOT))
     return errors
 
 
@@ -413,6 +462,7 @@ def main() -> int:
         ("Shell scripts syntax", check_shell_scripts),
         ("Python syntax", check_python_syntax),
         ("Architecture purity", check_architecture_purity),
+        ("Upstream sync policy", check_upstream_policy),
         ("Qt security AST audit", check_qt_security),
         ("YAML data files", check_yaml_data),
         ("Flatpak metadata", check_flatpak_metadata),

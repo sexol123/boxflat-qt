@@ -228,6 +228,61 @@ class TestProjectConsistency(unittest.TestCase):
     def test_check_project_security_audit_passes(self):
         self.assertEqual(check_project.check_qt_security(), [])
 
+    def test_upstream_policy_gate_passes(self):
+        self.assertEqual(check_project.check_upstream_policy(), [])
+
+    def test_upstream_sync_workflow_is_documented_consistently(self):
+        docs = (ROOT / "docs" / "upstream-sync.md").read_text(encoding="utf-8")
+        for token in (
+            "tools/upstream_baseline.json",
+            "tools/upstream_policy.py",
+            "tools/upstream_sync.py --merge",
+            "tools/upstream_sync.py --record-baseline --no-fetch",
+            "fork-owned",
+            "integration-seam",
+            "shared-patch",
+            "fork-replaced",
+            "git checkout --theirs",
+            "appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml",
+        ):
+            self.assertIn(token, docs)
+
+        readme_qt = (ROOT / "README-QT.md").read_text(encoding="utf-8")
+        for token in (
+            "docs/upstream-sync.md",
+            "tools/upstream_sync.py --merge",
+            "tools/upstream_policy.py",
+            "tools/upstream_baseline.json",
+        ):
+            self.assertIn(token, readme_qt)
+
+        agents = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+        for token in (
+            "docs/upstream-sync.md",
+            "tools/upstream_policy.py",
+            "tools/upstream_baseline.json",
+            "tools/upstream_sync.py",
+        ):
+            self.assertIn(token, agents)
+
+        skill = (ROOT / ".agents/skills/boxflat-qt-workflow/SKILL.md").read_text(encoding="utf-8")
+        for token in (
+            "docs/upstream-sync.md",
+            "tools/upstream_sync.py",
+            "tools/upstream_policy.py",
+            "tools/upstream_baseline.json",
+            "integration-seam",
+            "shared-patch",
+            "fork-replaced",
+        ):
+            self.assertIn(token, skill)
+
+    def test_ci_and_release_workflows_check_out_full_history(self):
+        ci = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
+        release = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
+        self.assertGreaterEqual(ci.count("fetch-depth: 0"), 2)
+        self.assertIn("fetch-depth: 0", release)
+
     def test_tracked_urls_use_https(self):
         url_count, errors = check_project.audit_urls()
         self.assertGreater(url_count, 0)

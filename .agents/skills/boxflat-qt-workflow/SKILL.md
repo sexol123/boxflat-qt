@@ -19,10 +19,14 @@ description: >-
 - **AppStream / desktop / Flatpak ID:** `io.github.sexol123.boxflat-qt`
 - **Upstream GTK ID:** `io.github.lawstorant.boxflat` (kept only for conflict detection and source compatibility)
 - **License:** `GPL-3.0-only` (upstream copyright: Tomasz Pakuła; keep license and original copyright headers intact on modified files).
-- **Upstream-friendly merge policy (CRITICAL):**
+- **Upstream-friendly merge policy & sync workflow (CRITICAL — full runbook in `docs/upstream-sync.md`):**
   - Keep **core backend modules** (`boxflat/*.py` except `app.py`) untouched unless strictly necessary.
-  - Keep the **10 pure device panels** (`base.py`, `dash.py`, `handbrake.py`, `h_pattern.py`, `hub.py`, `pedals.py`, `sequential.py`, `stalks.py`, `wheel.py`, `wheel_old.py`) free of direct GTK/Qt imports so `git merge upstream/main` stays nearly conflict-free.
-  - Put all new Qt/KDE code in isolated modules (`boxflat/ui_qt/`). GTK code (`boxflat/app.py`, `boxflat/widgets/*.py`) stays in the repository for upstream compatibility but is not installed by this fork.
+  - Keep the **pure device panels** (`base.py`, `dash.py`, `generic.py`, `handbrake.py`, `h_pattern.py`, `hub.py`, `pedals.py`, `sequential.py`, `stalks.py`, `wheel.py`, `wheel_old.py`) free of direct GTK/Qt imports so `git merge upstream/main` stays nearly conflict-free; `tools/check_project.py` discovers new backend/panel modules automatically.
+  - Put all new Qt/KDE code in isolated modules (`boxflat/ui_qt/`) or new fork-owned pure modules (`boxflat/curve.py`). GTK code (`boxflat/app.py`, `boxflat/widgets/*.py`, upstream launchers/metadata, `data/style.css`, `data/autostart.desktop`) stays in the repository for upstream compatibility but is pruned from the installed/packaged Qt-only payload.
+  - **Recorded baseline & ownership policy:** `tools/upstream_baseline.json` records the last synced upstream commit/version/date; `tools/upstream_policy.py` classifies every path differing from that baseline as `fork-owned`, `integration-seam`, `shared-patch`, or `fork-replaced`, with reason and regression tests (required for seam/shared-patch/replaced). Every other upstream file is upstream-owned and must not be edited; unclassified changes fail `tools/check_project.py`.
+  - **Sync commands:** `python3 tools/upstream_sync.py` (fetch + overlap/new-file/policy report), `python3 tools/upstream_sync.py --merge` (merges and records baseline on clean merge), on conflicts resolve per category, `git add`, `python3 tools/upstream_sync.py --record-baseline --no-fetch`, then commit merge. Never leave a merge commit with a stale baseline.
+  - **Conflict policy:** upstream-owned -> accept upstream (`git checkout --theirs`) and implement Qt behavior in `boxflat/ui_qt/` or a new declared seam; `fork-owned` -> keep fork; `integration-seam` -> reapply minimal `BOXFLAT_UI == "qt"` seam and run listed tests; `shared-patch` -> merge both preserving documented behavior and run tests; `fork-replaced` -> keep ours and port relevant upstream changes manually.
+  - **Fork extension pattern:** new feature in `boxflat/ui_qt/` -> widget shim in `boxflat/ui_qt/widgets.py` -> minimal guarded seam in upstream panel only if unavoidable -> shared patch only if both UIs need backend correctness; always add policy entry + tests + docs, then run report and gate.
 
 ---
 
@@ -51,6 +55,7 @@ Track and verify all version locations together:
 | 5 | `flatpak/io.github.sexol123.boxflat-qt.yml` | KDE runtime and PyQt BaseApp versions | `6.11` |
 | 6 | `.github/workflows/ci.yml` + `release.yml` | Flatpak runtime/BaseApp install and smoke assertions | `6.11`, version `0.2.0` |
 | 7 | `requirements-qt.txt` | Qt/KDE + core Python dependencies | `PyQt6>=6.6.0`, `pyserial>=3.5`, etc. |
+| 8 | `tools/upstream_baseline.json` | Last synced upstream commit/version/date (must match `data/version`) | commit `b9cc6a0`, upstream `v1.37.2` |
 
 > **GOTCHA (`boxflat/panels/others.py`):** the custom-command database link builds an upstream raw URL from `data/version`:
 > `https://raw.githubusercontent.com/Lawstorant/boxflat/refs/tags/{version}/data/serial.yml`
@@ -75,7 +80,8 @@ Track and verify all version locations together:
   - safe migration removes legacy `/usr/share/boxflat/icons-qt`; removes legacy tree only when `/usr/bin/boxflat` is absent and legacy `entrypoint.py` exists.
 - `boxflat/ui_qt/` — Qt6/KDE implementation: `branding.py`, `conflicts.py`, `connection.py`, `flatpak_portal.py`, `presets_io.py`, `runtime.py`, `single_instance.py`, `widgets.py`, `settings_panel.py`, `app.py`.
 - `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball `boxflat-qt-0.2.0.tar.gz` with prefix `boxflat-qt-0.2.0/` plus `.sha256`.
-- `tools/check_project.py` — mandatory verification gate.
+- `tools/check_project.py` — mandatory verification gate (includes upstream policy/baseline diff check).
+- `tools/upstream_baseline.json` / `tools/upstream_policy.py` / `tools/upstream_sync.py` — recorded upstream baseline, file-ownership policy + test requirements, and fetch/report/merge/record-baseline tool.
 - `tools/check_tooltips.py` — upstream AST tooltip verifier (baseline: 1 known missing tooltip in `boxflat/panels/wheel.py`).
 
 ### Packaging, metadata, workflows & docs
@@ -89,6 +95,7 @@ Track and verify all version locations together:
 - `README.md` — main standalone Boxflat-Qt user documentation (features, screenshots, native/Flatpak install, Flatpak udev rule, migration, troubleshooting, credits/license).
 - `README-QT.md` — detailed development, testing, installer, Flatpak build, release, and upstream-sync guide.
 - `docs/qt-only-distribution-plan.md` — agreed 0.2.0 distribution plan.
+- `docs/upstream-sync.md` — normative upstream sync workflow, Qt-only pruning boundary, fork-extension rules, and conflict cheat sheet.
 
 ### Shared data & assets
 
@@ -147,24 +154,26 @@ Whenever fork branding, repository URLs, or release versions change, audit every
 
 **Rule:** Every new module/helper/widget/installer/Flatpak behavior MUST have automated tests in `tests/` under `QT_QPA_PLATFORM=offscreen` without Moza hardware.
 
-Run before every commit:
+Run before every commit (and after every upstream sync):
 
 ```bash
+python3 tools/upstream_sync.py --no-fetch
 python3 tools/check_project.py
 appstreamcli validate --no-net io.github.sexol123.boxflat-qt.metainfo.xml
 ```
 
 `tools/check_project.py` checks:
-1. Required project/packaging/docs files exist.
+1. Required project/packaging/docs/upstream-tooling files exist.
 2. Fork version sync (`branding.py` `FORK_VERSION` ↔ Qt metainfo top release; `data/version` format).
 3. Shell syntax (`sh -n boxflat.sh`, `sh -n boxflat-qt.sh`, `bash -n install.sh`).
 4. Python compilation of `entrypoint.py`, `boxflat/`, `tools/`, `tests/`.
-5. Architectural purity: core backend modules have zero UI imports; 10 pure device panels have zero direct GTK/Qt imports.
-6. Qt security AST audit (`boxflat/ui_qt/`): forbids `eval()`, `exec()`, `pickle.loads()`, unsafe `yaml.load()`, `subprocess(..., shell=True)`.
-7. YAML validity (`data/serial.yml`, `data/descriptions.yml`, presets, Flatpak manifest/requirements) and bundled presets vs writable `data/serial.yml` commands.
-8. Flatpak metadata consistency (ID, command, runtime/BaseApp, required finish-args, module/source, pinned Python deps, AppStream id/launchable).
-9. HTTPS URL audit across source/metadata/workflow/README files.
-10. Full unittest suite, including Qt widgets/app/runtime/conflicts/connection/portal/branding/source-archive/installer staging & migration tests, project consistency tests, and Virtual Moza Hardware Simulator tests (`tests/test_hardware_simulation.py`).
+5. Architectural purity: core backend modules have zero UI imports; pure device panels (discovered dynamically, including new upstream panels) have zero direct GTK/Qt imports.
+6. Upstream sync policy: baseline JSON/date/version validity, policy paths/tests exist, and every tracked/staged change since the recorded upstream baseline is classified in `tools/upstream_policy.py` (unclassified edits fail; stage new files before gating).
+7. Qt security AST audit (`boxflat/ui_qt/`): forbids `eval()`, `exec()`, `pickle.loads()`, unsafe `yaml.load()`, `subprocess(..., shell=True)`.
+8. YAML validity (`data/serial.yml`, `data/descriptions.yml`, presets, Flatpak manifest/requirements) and bundled presets vs writable `data/serial.yml` commands.
+9. Flatpak metadata consistency (ID, command, runtime/BaseApp, required finish-args, module/source, pinned Python deps, AppStream id/launchable).
+10. HTTPS URL audit across source/metadata/workflow/README/docs files.
+11. Full unittest suite, including Qt widgets/app/runtime/conflicts/connection/portal/branding/source-archive/installer staging & migration tests, project consistency tests, upstream policy/sync tests, and Virtual Moza Hardware Simulator tests (`tests/test_hardware_simulation.py`).
 
 Optional upstream tooltip check (known pre-existing upstream missing tooltip at `boxflat/panels/wheel.py`):
 ```bash

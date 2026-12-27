@@ -67,6 +67,7 @@ from boxflat.ui_qt.conflicts import (
     terminate_conflicting_processes,
 )
 from boxflat.ui_qt.connection import QtConnectionManager
+from boxflat.ui_qt.i18n import set_active_language, tr, tr_format
 from boxflat.ui_qt.presets_io import list_preset_names, seed_bundled_presets
 from boxflat.ui_qt.runtime import (
     Notification,
@@ -119,13 +120,13 @@ SERIAL_DEVICE_DISPLAY_NAMES = {
 def format_connection_status(state: str | list[str]) -> str:
     """Format a concise connection status label for the KDE tray menu."""
     if isinstance(state, list):
-        return "Connected" if state else "Disconnected"
+        return tr("Connected") if state else tr("Disconnected")
     key = str(state).strip().lower()
     if key == "connected":
-        return "Connected"
+        return tr("Connected")
     if key == "connecting":
-        return "Connecting..."
-    return "Disconnected"
+        return tr("Connecting...")
+    return tr("Disconnected")
 
 
 class MainWindow(QMainWindow):
@@ -198,7 +199,8 @@ class MainWindow(QMainWindow):
         bottom_buttons: list[Any] = []
         for btn in sidebar_buttons:
             self._nav_group.addButton(btn)
-            if btn.text() == "About":
+            panel_key = btn.property("boxflatPanelKey") or btn.text()
+            if panel_key == "About":
                 bottom_buttons.append(btn)
             else:
                 nav_layout.addWidget(btn)
@@ -452,6 +454,7 @@ class MyApp:
         self._qt_app.aboutToQuit.connect(self._shutdown)
 
         self._settings = SettingsHandler(config_path)
+        set_active_language(self._settings.read_setting("language"), data_path)
         if self._settings.read_setting("moza-detection-fix-enabled") is None:
             self._settings.write_setting(1, "moza-detection-fix-enabled")
 
@@ -558,17 +561,17 @@ class MyApp:
         menu.addAction(self._tray_status_action)
         menu.addSeparator()
 
-        self._tray_toggle_action = QAction("Show Window", menu)
+        self._tray_toggle_action = QAction(tr("Show Window"), menu)
         self._tray_toggle_action.triggered.connect(self.toggle_window)
         menu.addAction(self._tray_toggle_action)
 
         self._tray_presets_sep = menu.addSeparator()
-        self._tray_presets_menu = QMenu("Presets", menu)
+        self._tray_presets_menu = QMenu(tr("Presets"), menu)
         self._tray_presets_menu.setIcon(kde_icon("document-save-symbolic"))
         self._tray_presets_action = menu.addMenu(self._tray_presets_menu)
 
         menu.addSeparator()
-        quit_action = QAction("Quit", menu)
+        quit_action = QAction(tr("Quit"), menu)
         quit_action.triggered.connect(self.quit)
         menu.addAction(quit_action)
 
@@ -586,7 +589,7 @@ class MyApp:
         if self._tray_toggle_action is None:
             return
         visible = self._window is not None and self._window.isVisible()
-        new_text = "Hide Window" if visible else "Show Window"
+        new_text = tr("Hide Window") if visible else tr("Show Window")
         if self._tray_toggle_action.text() != new_text:
             self._tray_toggle_action.setText(new_text)
             if self._tray is not None and self._tray_menu is not None:
@@ -720,7 +723,10 @@ class MyApp:
         self.refresh_tray_presets()
         self.send_notification(
             "preset",
-            Notification("Preset loaded", f"Active preset: {self._active_preset}"),
+            Notification(
+                tr("Preset loaded"),
+                tr_format("Active preset: {preset}", preset=self._active_preset),
+            ),
         )
 
     def _on_tray_activated(self, reason: QSystemTrayIcon.ActivationReason) -> None:
@@ -963,8 +969,8 @@ class MyApp:
 
         self._settings.write_setting(1, "background-notified")
         notif = Notification(
-            "Running in the background",
-            "You can disable this behavior in Other settings",
+            tr("Running in the background"),
+            tr("You can disable this behavior in Other settings"),
         )
         self.send_notification("background", notif)
 
@@ -982,7 +988,9 @@ class MyApp:
         pass
 
     def switch_panel(self, button: Any) -> None:
-        new_title = button.get_child().get_label()
+        new_title = button.property("boxflatPanelKey") if hasattr(button, "property") else None
+        if not new_title:
+            new_title = button.get_child().get_label()
         panel = self._panels.get(new_title)
         if panel is None:
             return

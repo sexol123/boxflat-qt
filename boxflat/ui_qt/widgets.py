@@ -53,6 +53,7 @@ from boxflat.ui_qt.branding import (
     UPSTREAM_URL,
     format_version_label,
 )
+from boxflat.ui_qt.i18n import tr, tr_format
 from boxflat.ui_qt.runtime import (
     Notification,
     NotificationPriority,
@@ -329,7 +330,7 @@ class BoxflatRow(QFrame, SimpleEventDispatcher):
         super().mouseReleaseEvent(event)
 
     def set_title(self, title: str) -> None:
-        text = "" if title is None else str(title)
+        text = "" if title is None else tr(str(title))
         invoke_main(self._apply_title, text)
 
     def _apply_title(self, text: str) -> None:
@@ -340,7 +341,7 @@ class BoxflatRow(QFrame, SimpleEventDispatcher):
         return self._title_label.text()
 
     def set_subtitle(self, subtitle: str) -> None:
-        text = "" if subtitle is None else str(subtitle)
+        text = "" if subtitle is None else tr(str(subtitle))
         invoke_main(self._apply_subtitle, text)
 
     def _apply_subtitle(self, text: str) -> None:
@@ -479,10 +480,13 @@ class BoxflatRow(QFrame, SimpleEventDispatcher):
 
     @staticmethod
     def _format_description(description: dict) -> str:
-        lines = [description.get("description", "")]
+        desc_text = description.get("description", "")
+        lines = [tr(desc_text) if isinstance(desc_text, str) else str(desc_text)]
         for key in ("range", "default", "recommended"):
             if key in description:
-                lines.append(f"{key.capitalize()}: {description[key]}")
+                val = description[key]
+                val_text = tr(val) if isinstance(val, str) else str(val)
+                lines.append(f"{tr(key.capitalize())}: {val_text}")
         return "\n\n".join(line for line in lines if line)
 
     def set_tooltip_text(self, text: str) -> None:
@@ -533,7 +537,8 @@ class BoxflatLabelRow(BoxflatRow):
 
     def set_label(self, label: Any) -> None:
         self._last_label_key = None
-        invoke_main(self._label.setText, str(label) + self._suffix)
+        text = tr(label) if isinstance(label, str) else str(label)
+        invoke_main(self._label.setText, text + self._suffix)
 
     def get_label(self) -> str:
         return self._label.text()
@@ -558,7 +563,7 @@ class BoxflatButtonRow(BoxflatRow):
         return round(_safe_eval_expr(1, self._expression))
 
     def add_button(self, button_label: str, callback: Callable[..., Any] | None = None, *args: Any) -> QtCompatButton:
-        button = QtCompatButton(button_label, self._buttons_container)
+        button = QtCompatButton(tr(button_label), self._buttons_container)
         self._buttons_layout.addWidget(button)
         if callback:
             button.clicked.connect(lambda _checked=False: callback(*args))
@@ -887,7 +892,7 @@ class BoxflatComboRow(BoxflatRow):
             return
         self.mute(True)
         try:
-            self._combo.addItem(str(text))
+            self._combo.addItem(tr(str(text)))
         finally:
             self.mute(False)
 
@@ -920,7 +925,7 @@ class BoxflatToggleButtonRow(BoxflatRow):
 
     def add_buttons(self, *labels: str) -> None:
         for label in labels:
-            button = QtCompatButton(str(label), self._buttons_container)
+            button = QtCompatButton(tr(str(label)), self._buttons_container)
             button.setObjectName("BoxflatToggleSegment")
             button.setCheckable(True)
             self._box_layout.addWidget(button)
@@ -1337,7 +1342,7 @@ class BoxflatEqRow(BoxflatToggleButtonRow):
 
     def add_label(self, text: str, index: int) -> None:
         if index is not None and isinstance(text, str) and 0 <= index < len(self._slider_labels):
-            self._slider_labels[index].setText(text)
+            self._slider_labels[index].setText(tr(text))
 
     def add_labels(self, *labels: str) -> None:
         if len(labels) != len(self._slider_labels):
@@ -1874,7 +1879,7 @@ class BoxflatPreferencesGroup(QWidget, SimpleEventDispatcher):
         self._header_widget.setVisible(has_header)
 
     def set_title(self, title: str) -> None:
-        text = "" if title is None else str(title)
+        text = "" if title is None else tr(str(title))
         invoke_main(self._apply_title, text)
 
     def _apply_title(self, text: str) -> None:
@@ -1883,7 +1888,7 @@ class BoxflatPreferencesGroup(QWidget, SimpleEventDispatcher):
         self._update_header_visibility()
 
     def set_description(self, description: str) -> None:
-        text = "" if description is None else str(description)
+        text = "" if description is None else tr(str(description))
         invoke_main(self._apply_description, text)
 
     def _apply_description(self, text: str) -> None:
@@ -2158,15 +2163,15 @@ def build_about_hero(
     layout.addWidget(title)
 
     if comments:
-        comments_lbl = QLabel(comments, hero)
+        comments_lbl = QLabel(tr(comments), hero)
         comments_lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)
         comments_lbl.setWordWrap(True)
         layout.addWidget(comments_lbl)
 
     details = [
-        f"Qt/KDE port: {FORK_AUTHOR}",
-        f"Upstream Boxflat: {developer or UPSTREAM_AUTHOR}",
-        f"License: {license_text or APP_LICENSE}",
+        tr_format("Qt/KDE port: {author}", author=FORK_AUTHOR),
+        tr_format("Upstream Boxflat: {author}", author=developer or UPSTREAM_AUTHOR),
+        tr_format("License: {license}", license=license_text or APP_LICENSE),
         f"{FORK_COPYRIGHT}",
         f"{UPSTREAM_COPYRIGHT}",
     ]
@@ -2190,7 +2195,7 @@ def build_about_links_group(
     resolved_website = website or FORK_REPO_URL
     resolved_issue_url = issue_url or FORK_ISSUES_URL
     link_items: list[tuple[str, str, str]] = [
-        (f"{app_name} repository", resolved_website, resolved_website),
+        (tr_format("{app} repository", app=app_name), resolved_website, resolved_website),
         ("Report a Qt/KDE issue", "", resolved_issue_url),
         ("Upstream Boxflat", UPSTREAM_URL, UPSTREAM_URL),
         ("FFB Driver (universal-pidff)", "", FFB_DRIVER_URL),

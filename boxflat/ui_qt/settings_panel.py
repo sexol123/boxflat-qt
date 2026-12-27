@@ -24,6 +24,7 @@ from boxflat.connection_manager import MozaConnectionManager
 from boxflat.description_handler import DescriptionHandler
 from boxflat.hid_handler import HidHandler
 from boxflat.subscription import EventDispatcher
+from boxflat.ui_qt.i18n import tr
 from boxflat.ui_qt.runtime import invoke_main, kde_icon, panel_icon
 from boxflat.ui_qt.widgets import BoxflatPreferencesGroup, BoxflatRow, QtCompatButton
 
@@ -111,7 +112,7 @@ class SettingsPanel(EventDispatcher):
         self._header_layout.setContentsMargins(20, 10, 20, 10)
         self._header_layout.setSpacing(12)
 
-        self._title_label = QLabel(title, self._header_frame)
+        self._title_label = QLabel(tr(title), self._header_frame)
         self._title_label.setObjectName("BoxflatPanelTitle")
         self._header_layout.addWidget(self._title_label)
         self._header_layout.addStretch(1)
@@ -130,7 +131,7 @@ class SettingsPanel(EventDispatcher):
             self._banner_icon.setPixmap(warn_icon.pixmap(16, 16))
         banner_layout.addWidget(self._banner_icon)
 
-        self._banner_title = QLabel("Device disconnected", self._banner)
+        self._banner_title = QLabel(tr("Device disconnected"), self._banner)
         banner_layout.addWidget(self._banner_title, 1)
 
         self._banner_button = QtCompatButton("", self._banner)
@@ -166,8 +167,9 @@ class SettingsPanel(EventDispatcher):
         # Parent the button to the (hidden) panel page so activating a panel before
         # MainWindow adopts it can never expose the button as a top-level window
         # (visible as tiny floating windows during hidden autostart startup).
-        button = QtCompatButton(title, self._page)
+        button = QtCompatButton(tr(title), self._page)
         button.setObjectName("BoxflatSidebarButton")
+        button.setProperty("boxflatPanelKey", title)
         button.setCheckable(True)
         button.setIcon(panel_icon(title))
         button.setVisible(False)
@@ -193,11 +195,11 @@ class SettingsPanel(EventDispatcher):
         invoke_main(self._banner.setVisible, False)
 
     def set_banner_title(self, new_title: str) -> None:
-        invoke_main(self._banner_title.setText, str(new_title))
+        invoke_main(self._banner_title.setText, tr(str(new_title)))
 
     def set_banner_label(self, new_label: str) -> None:
         def _apply() -> None:
-            text = str(new_label)
+            text = tr(str(new_label))
             self._banner_button.setText(text)
             self._banner_button.setVisible(bool(text))
 
@@ -205,7 +207,7 @@ class SettingsPanel(EventDispatcher):
 
     def show_toast(self, title: str, timeout: float = 0) -> None:
         def _apply() -> None:
-            self._toast_label.setText(str(title))
+            self._toast_label.setText(tr(str(title)))
             self._toast_label.setVisible(True)
             ms = int(float(timeout) * 1000) if timeout and timeout > 0 else 2500
             self._toast_timer.start(ms)
@@ -265,7 +267,8 @@ class SettingsPanel(EventDispatcher):
         else:
             self._current_stack.addWidget(page)
             if self._tab_bar is not None:
-                idx = self._tab_bar.addTab(kde_icon(icon), name or f"Tab {self._current_stack.count()}")
+                tab_label = tr(name) if name else tr("Tab {index}").format(index=self._current_stack.count())
+                idx = self._tab_bar.addTab(kde_icon(icon), tab_label)
                 if idx == 0:
                     self._tab_bar.setCurrentIndex(0)
 

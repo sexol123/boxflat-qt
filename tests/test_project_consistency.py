@@ -224,8 +224,24 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("Flatpak udev rule", main_readme)
         self.assertIn("~/.config/boxflat", main_readme)
         self.assertIn("install.sh", main_readme)
+        self.assertIn("quick-install.sh", main_readme)
         # The user-facing README is qBoxflat-only; upstream details live in README-QT.md.
         self.assertNotIn("gtk", main_readme.lower())
+
+    def test_quick_installer_is_executable_and_matches_documented_flow(self):
+        script = ROOT / "quick-install.sh"
+        self.assertTrue(script.is_file())
+        self.assertTrue(script.stat().st_mode & 0o111)
+        contents = script.read_text(encoding="utf-8")
+        for token in (
+            "releases/latest",
+            "apt-get install",
+            "dnf install",
+            "pacman -S",
+            'bash "$install_script"',
+            "qboxflat",
+        ):
+            self.assertIn(token, contents)
 
     def test_check_project_security_audit_passes(self):
         self.assertEqual(check_project.check_qt_security(), [])

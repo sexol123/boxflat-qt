@@ -155,6 +155,46 @@ class TestQtAppIntegration(unittest.TestCase):
             finally:
                 app._shutdown()
 
+    def test_native_install_requests_sudo_but_staging_does_not(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            base = Path(temp_dir)
+            fake_bin = base / "bin"
+            fake_bin.mkdir()
+            sudo_record = base / "sudo-args.txt"
+            sudo = fake_bin / "sudo"
+            sudo.write_text(
+                "#!/bin/sh\nprintf '%s\\n' \"$@\" > \"$SUDO_RECORD\"\n",
+                encoding="utf-8",
+            )
+            sudo.chmod(0o755)
+            env = os.environ.copy()
+            env["PATH"] = f"{fake_bin}{os.pathsep}{env.get('PATH', '')}"
+            env["SUDO_RECORD"] = str(sudo_record)
+
+            native = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "--qt-only"],
+                cwd=str(ROOT),
+                env=env,
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(native.returncode, 0, native.stderr)
+            sudo_args = sudo_record.read_text(encoding="utf-8").splitlines()
+            self.assertEqual(sudo_args[0], "--")
+            self.assertEqual(Path(sudo_args[1]), ROOT / "install.sh")
+            self.assertEqual(sudo_args[2:], ["--qt-only"])
+
+            stage = base / "stage"
+            staged = subprocess.run(
+                ["bash", str(ROOT / "install.sh"), "add-prefix", str(stage), "no-udev"],
+                cwd=str(ROOT),
+                env=env,
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(staged.returncode, 0, staged.stderr)
+            self.assertEqual(sudo_record.read_text(encoding="utf-8").splitlines(), sudo_args)
+
     def test_install_script_stages_qt_only_namespaced_install_and_remove(self):
         with tempfile.TemporaryDirectory() as prefix:
             base = Path(prefix)

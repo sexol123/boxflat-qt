@@ -178,7 +178,7 @@ class OtherSettings(SettingsPanel):
             language_subtitle = (
                 "Restart qBoxflat to apply language changes"
                 if translation_available(current_language, self._data_path)
-                else "! Translation unavailable; English fallback is active."
+                else "! Translation incomplete; untranslated text is shown in English."
             )
             lang_row = BoxflatComboRow("Language", language_subtitle)
             self._language_row = lang_row
@@ -312,7 +312,7 @@ class OtherSettings(SettingsPanel):
         subtitle = (
             "Restart qBoxflat to apply language changes"
             if translation_available(code, self._data_path)
-            else "! Translation unavailable; English fallback is active."
+            else "! Translation incomplete; untranslated text is shown in English."
         )
         if self._language_row is not None:
             self._language_row.set_subtitle(subtitle)

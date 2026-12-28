@@ -70,6 +70,15 @@ class TestQtI18n(unittest.TestCase):
         with mock.patch("boxflat.ui_qt.i18n.load_translations", return_value={}):
             self.assertFalse(translation_available("ru", DATA_PATH))
 
+    def test_new_languages_are_available_with_incomplete_translation_warning(self):
+        for lang in ("pl", "pt", "nl", "ro", "el", "zh"):
+            with self.subTest(lang=lang):
+                loaded = load_translations(lang, DATA_PATH)
+                self.assertGreaterEqual(len(loaded), 25)
+                self.assertTrue(all(value.strip() for value in loaded.values()))
+                self.assertFalse(translation_available(lang, DATA_PATH))
+        self.assertEqual(normalize_language_code("zh_CN.UTF-8"), "zh")
+
     def test_translated_app_switches_panels_and_persists_language_setting(self):
         with tempfile.TemporaryDirectory() as cfg:
             from boxflat.settings_handler import SettingsHandler

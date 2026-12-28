@@ -64,6 +64,8 @@ curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-instal
 
 It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
 
+The interface language list also includes Polish, Brazilian Portuguese, Dutch, Romanian, Greek, and Simplified Chinese. Their translated navigation and common controls are available; the settings row marks these dictionaries with `!` while additional text remains in English.
+
 ### Debian package
 
 GitHub Releases include an architecture-independent `.deb` package for Debian-based distributions, including Debian Sid, PikaOS, and Ubuntu. Download the package, then install it with Discover or run:

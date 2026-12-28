@@ -12,7 +12,7 @@ from typing import Any
 import yaml
 from PyQt6.QtCore import QLocale
 
-LANGUAGE_CODES: tuple[str, ...] = ("auto", "en", "de", "fr", "es", "it", "ru", "uk")
+LANGUAGE_CODES: tuple[str, ...] = ("auto", "en", "de", "fr", "es", "it", "ru", "uk", "pl", "pt", "nl", "ro", "el", "zh")
 LANGUAGE_LABELS: tuple[str, ...] = (
     "Automatic (system)",
     "English",
@@ -22,8 +22,14 @@ LANGUAGE_LABELS: tuple[str, ...] = (
     "Italiano",
     "Русский",
     "Українська",
+    "Polski",
+    "Português (Brasil)",
+    "Nederlands",
+    "Română",
+    "Ελληνικά",
+    "简体中文",
 )
-SUPPORTED_LANGUAGES: tuple[str, ...] = ("en", "de", "fr", "es", "it", "ru", "uk")
+SUPPORTED_LANGUAGES: tuple[str, ...] = ("en", "de", "fr", "es", "it", "ru", "uk", "pl", "pt", "nl", "ro", "el", "zh")
 
 _active_language: str = "en"
 _translations: dict[str, str] = {}
@@ -101,9 +107,13 @@ def load_translations(lang: str, data_path: str | None = None) -> dict[str, str]
 
 
 def translation_available(configured: str | int | None, data_path: str | None = None) -> bool:
-    """Return whether the resolved language has a usable translation file."""
+    """Return whether a language file completely covers the English source keys."""
     resolved = resolve_language(configured)
-    return resolved == "en" or bool(load_translations(resolved, data_path))
+    if resolved == "en":
+        return True
+    translations = load_translations(resolved, data_path)
+    reference = load_translations("de", data_path)
+    return bool(translations) and bool(reference) and reference.keys() <= translations.keys()
 
 
 def set_active_language(configured: str | int | None = "auto", data_path: str | None = None) -> str:

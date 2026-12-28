@@ -74,6 +74,34 @@ sudo apt install ./qboxflat_*_all.deb
 
 APT installs the required Qt and Python packages and sets up the launcher, desktop entry, AppStream metadata, and udev rule. The package is smoke-tested in CI on Debian Sid, Ubuntu 26.04 LTS, and Ubuntu 26.10; PikaOS uses a Debian Sid base.
 
+### Fedora and openSUSE RPM
+
+Release assets include RPM packages built and smoke-tested on Fedora and openSUSE Tumbleweed. Install the downloaded package with your distro's package manager, for example:
+
+```bash
+sudo dnf install ./qboxflat-*.rpm
+# or on openSUSE
+sudo zypper install ./qboxflat-*.rpm
+```
+
+The release RPMs are signed; the public key is attached as `RPM-GPG-KEY-QBOXFLAT`.
+
+### Arch Linux / AUR
+
+The `qboxflat-git` AUR `PKGBUILD` is included in this repository and is tested in an Arch Linux container in CI. Once the package is published to AUR, install it with an AUR helper such as:
+
+```bash
+yay -S qboxflat-git
+```
+
+### Snap
+
+GitHub Releases include a classic Snap package. Install the downloaded asset with:
+
+```bash
+sudo snap install --dangerous --classic ./qboxflat-<version>.snap
+```
+
 ### Native installation with `install.sh`
 
 Download the source archive from GitHub Releases and extract it, or use a git checkout. From the extracted directory, run:

@@ -202,10 +202,11 @@ After the version bump is merged to `main`, push a matching `v<VERSION>` tag. `.
 - a versioned source archive and `.sha256` from `tools/build_source_archive.py`;
 - an architecture-independent Debian package from `tools/build_deb.py`;
 - Fedora and openSUSE RPM packages from `tools/build_rpm.py`;
+- a Snap package from `snap/snapcraft.yaml`;
 - a versioned Flatpak bundle;
-- `SHA256SUMS` covering the archive, Flatpak, Debian package, and both RPMs.
+- `SHA256SUMS` covering the archive, DEB, RPMs, Snap, and Flatpak.
 
-The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Debian and RPM packages plus the Flatpak bundle, runs headless package and Flatpak smoke tests, signs RPMs, generates checksums, and publishes the GitHub Release. Before a release, configure GitHub Actions secrets `RPM_SIGNING_KEY` (ASCII-armored private key) and `RPM_SIGNING_KEY_ID` (full fingerprint). CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, and builds RPMs on Fedora and openSUSE Tumbleweed. Never move or reuse a release tag; prepare a new version instead.
+The workflow validates AppStream metadata, runs `tools/check_project.py`, builds DEB/RPM/Snap/Flatpak packages, runs package smoke tests, signs RPMs, generates checksums, and publishes the GitHub Release. Before a release, configure GitHub Actions secrets `RPM_SIGNING_KEY` (ASCII-armored private key) and `RPM_SIGNING_KEY_ID` (full fingerprint). CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, RPMs on Fedora and openSUSE Tumbleweed, and the AUR PKGBUILD on Arch Linux. Never move or reuse a release tag; prepare a new version instead.
 
 Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 

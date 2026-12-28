@@ -216,6 +216,8 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("tools/build_source_archive.py", release)
         self.assertIn("tools/build_deb.py", release)
         self.assertIn("tools/build_rpm.py", release)
+        self.assertIn("snapcraft --destructive-mode", release)
+        self.assertIn("dist/qboxflat-*.snap", release)
         self.assertIn("secrets.RPM_SIGNING_KEY", release)
         self.assertIn("secrets.RPM_SIGNING_KEY_ID", release)
         self.assertIn("dist/qboxflat_*.deb", release)

@@ -200,10 +200,11 @@ This updates `FORK_VERSION` and prepends a dated AppStream release entry. It ref
 After the version bump is merged to `main`, push a matching `v<VERSION>` tag. `.github/workflows/release.yml` verifies the tag against `FORK_VERSION`, then builds and publishes:
 
 - a versioned source archive and `.sha256` from `tools/build_source_archive.py`;
+- an architecture-independent Debian package from `tools/build_deb.py`;
 - a versioned Flatpak bundle;
-- `SHA256SUMS` covering archive and Flatpak.
+- `SHA256SUMS` covering the archive, Flatpak, and Debian package.
 
-The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Flatpak bundle, runs a headless Flatpak smoke test, generates checksums, and publishes the GitHub Release. Never move or reuse a release tag; prepare a new version instead.
+The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Debian package and Flatpak bundle, runs headless package and Flatpak smoke tests, generates checksums, and publishes the GitHub Release. CI checks the Debian package on Debian Sid and Ubuntu 26.04 LTS/26.10. Never move or reuse a release tag; prepare a new version instead.
 
 Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 

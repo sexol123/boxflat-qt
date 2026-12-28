@@ -199,6 +199,18 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_release_version.py",),
     ),
     PolicyEntry(
+        "tools/build_deb.py",
+        CATEGORY_FORK_OWNED,
+        "Stages the Qt-only native install into an architecture-independent Debian package with declared runtime dependencies.",
+        ("tests/test_deb_package.py",),
+    ),
+    PolicyEntry(
+        "packaging/debian/copyright",
+        CATEGORY_FORK_OWNED,
+        "Machine-readable GPL-3 copyright and license metadata installed in the Debian package.",
+        ("tests/test_deb_package.py",),
+    ),
+    PolicyEntry(
         "tools/check_project.py",
         CATEGORY_FORK_OWNED,
         "Fork mandatory verification gate.",

@@ -83,6 +83,7 @@ Track and verify all version locations together:
   - `udev.py`: Flatpak read/write access checks for `/dev/uinput` and connected Moza `/dev/ttyACM*`, with a copyable host udev command overlay and **Copy** button (no `pkexec`).
   - `conflicts.py`: detects classic GTK processes, autostart entries, and the `io.github.lawstorant.boxflat` session D-Bus name; inside Flatpak it warns only and disables host autostart cleanup.
 - `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball named from `FORK_VERSION` with a matching prefix and `.sha256`; excludes upstream GTK `screens/` (kept in git for merges).
+- `tools/build_deb.py` — stages the Qt-only native installer and builds an architecture-independent Debian package with runtime dependencies, desktop/AppStream integration, and the udev rule.
 - `tools/bump_release.py` — prepares a monotonically increasing fork version and matching top AppStream release entry from one command; refuses to reuse an existing release tag.
 - `tools/check_project.py` — mandatory verification gate (includes upstream policy/baseline diff check).
 - `tools/upstream_baseline.json` / `tools/upstream_policy.py` / `tools/upstream_sync.py` — recorded upstream baseline, file-ownership policy + test requirements, and fetch/report/merge/record-baseline tool.
@@ -178,6 +179,8 @@ appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 9. Flatpak metadata consistency (ID, command, runtime/BaseApp, required finish-args, module/source, pinned Python deps, AppStream id/launchable).
 10. HTTPS URL audit across source/metadata/workflow/README/docs files.
 11. Full unittest suite, including Qt widgets/app/runtime/conflicts/udev/device-access/connection/portal/branding/source-archive/installer staging & migration tests, Flatpak `flatpak-spawn` process-listing error tests (`tests/test_process_handler.py`), project consistency tests, upstream policy/sync tests, and Virtual Moza Hardware Simulator tests (`tests/test_hardware_simulation.py`).
+
+The Debian package builder is covered by `tests/test_deb_package.py`; CI installs it and smoke-tests it on Ubuntu, then tests dependency resolution and startup in Debian Sid and supported Ubuntu releases.
 
 Optional upstream tooltip check (known pre-existing upstream missing tooltip at `boxflat/panels/wheel.py`):
 ```bash

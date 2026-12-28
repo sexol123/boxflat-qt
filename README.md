@@ -64,6 +64,16 @@ curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-instal
 
 It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
 
+### Debian package
+
+GitHub Releases include an architecture-independent `.deb` package for Debian-based distributions, including Debian Sid, PikaOS, and Ubuntu. Download the package, then install it with Discover or run:
+
+```bash
+sudo apt install ./qboxflat_*_all.deb
+```
+
+APT installs the required Qt and Python packages and sets up the launcher, desktop entry, AppStream metadata, and udev rule. The package is smoke-tested in CI on Debian Sid, Ubuntu 26.04 LTS, and Ubuntu 26.10; PikaOS uses a Debian Sid base.
+
 ### Native installation with `install.sh`
 
 Download the source archive from GitHub Releases and extract it, or use a git checkout. From the extracted directory, run:
@@ -101,11 +111,13 @@ For packaging or staging into a temporary root without touching host udev:
 
 ### Flatpak
 
-Release assets include a prebuilt Flatpak bundle. Install the downloaded `.flatpak` file through Discover or with `flatpak install --user /path/to/downloaded.bundle`, then run:
+Release assets include a prebuilt Flatpak bundle. For a one-command user installation of the latest release, copy and run:
 
 ```bash
-flatpak run io.github.sexol123.qBoxflat
+python3 -c 'import json,urllib.request; r=json.load(urllib.request.urlopen("https://api.github.com/repos/sexol123/qBoxflat/releases/latest")); a=next(x for x in r["assets"] if x["name"].endswith(".flatpak")); urllib.request.urlretrieve(a["browser_download_url"],"/tmp/qboxflat-latest.flatpak")' && flatpak install --user -y /tmp/qboxflat-latest.flatpak && flatpak run io.github.sexol123.qBoxflat
 ```
+
+This installs the app for the current user and does not require `sudo`. You can also download the `.flatpak` asset from GitHub Releases and open it in Discover.
 
 The Flatpak uses the KDE runtime (`org.kde.Platform` / `org.kde.Sdk` 6.11) and `com.riverbankcomputing.PyQt.BaseApp` 6.11 so PyQt6 matches the KDE runtime and keeps KDE/Breeze theming.
 

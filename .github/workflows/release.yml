@@ -81,6 +81,24 @@ jobs:
             python3 tools/build_rpm.py --output-dir dist/rpm-opensuse
           '
 
+      - name: Sign RPM release packages
+        env:
+          RPM_SIGNING_KEY: ${{ secrets.RPM_SIGNING_KEY }}
+          RPM_SIGNING_KEY_ID: ${{ secrets.RPM_SIGNING_KEY_ID }}
+        run: |
+          test -n "$RPM_SIGNING_KEY" || { echo "Set the RPM_SIGNING_KEY Actions secret." >&2; exit 1; }
+          test -n "$RPM_SIGNING_KEY_ID" || { echo "Set the RPM_SIGNING_KEY_ID Actions secret." >&2; exit 1; }
+          export GNUPGHOME="$RUNNER_TEMP/rpm-gnupg"
+          mkdir -m 700 -p "$GNUPGHOME"
+          printf '%s' "$RPM_SIGNING_KEY" | gpg --batch --import
+          printf '%%_signature gpg\n%%_gpg_name %s\n%%_gpg_path %s\n' "$RPM_SIGNING_KEY_ID" "$GNUPGHOME" > "$HOME/.rpmmacros"
+          sudo apt-get install -y rpm
+          for package in dist/rpm-fedora/*.rpm dist/rpm-opensuse/*.rpm; do
+            rpmsign --addsign "$package"
+            rpm --checksig --verbose "$package"
+          done
+          gpg --armor --export "$RPM_SIGNING_KEY_ID" > dist/RPM-GPG-KEY-QBOXFLAT
+
       - name: Install and smoke-test Debian package
         run: |
           sudo apt-get install -y ./dist/qboxflat_*.deb
@@ -114,7 +132,7 @@ jobs:
       - name: Generate checksums
         run: |
           cd dist
-          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb rpm-fedora/*.rpm rpm-opensuse/*.rpm > SHA256SUMS
+          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb rpm-fedora/*.rpm rpm-opensuse/*.rpm RPM-GPG-KEY-QBOXFLAT > SHA256SUMS
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
@@ -126,5 +144,6 @@ jobs:
             dist/qboxflat_*.deb
             dist/rpm-fedora/*.rpm
             dist/rpm-opensuse/*.rpm
+            dist/RPM-GPG-KEY-QBOXFLAT
             dist/SHA256SUMS
           fail_on_unmatched_files: true

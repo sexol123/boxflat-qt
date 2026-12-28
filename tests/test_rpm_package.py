@@ -15,6 +15,7 @@ class TestRpmPackage(unittest.TestCase):
         self.assertIn("/usr/lib/udev/rules.d/99-boxflat.rules", spec)
         self.assertIn("/usr/share/qboxflat", spec)
         self.assertIn("udevadm control --reload-rules", spec)
+        self.assertIn("%changelog", spec)
         self.assertEqual(MODULES, ("PyQt6.QtSvg", "serial", "yaml", "evdev", "psutil"))
 
 

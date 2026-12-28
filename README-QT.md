@@ -205,7 +205,7 @@ After the version bump is merged to `main`, push a matching `v<VERSION>` tag. `.
 - a versioned Flatpak bundle;
 - `SHA256SUMS` covering the archive, Flatpak, Debian package, and both RPMs.
 
-The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Debian and RPM packages plus the Flatpak bundle, runs headless package and Flatpak smoke tests, generates checksums, and publishes the GitHub Release. CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, and builds RPMs on Fedora and openSUSE Tumbleweed. Never move or reuse a release tag; prepare a new version instead.
+The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Debian and RPM packages plus the Flatpak bundle, runs headless package and Flatpak smoke tests, signs RPMs, generates checksums, and publishes the GitHub Release. Before a release, configure GitHub Actions secrets `RPM_SIGNING_KEY` (ASCII-armored private key) and `RPM_SIGNING_KEY_ID` (full fingerprint). CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, and builds RPMs on Fedora and openSUSE Tumbleweed. Never move or reuse a release tag; prepare a new version instead.
 
 Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 

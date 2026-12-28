@@ -175,7 +175,7 @@ jobs:
               zypper --non-interactive install rpm-build python3-PyQt6 python3-pyserial python3-PyYAML python3-evdev python3-psutil
             fi
             python3 tools/build_rpm.py --output-dir dist
-            rpm -Uvh --replacepkgs dist/qboxflat-*.noarch.rpm
+            rpm -Uvh --nosignature --replacepkgs dist/qboxflat-*.noarch.rpm
             QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
           '
       - uses: actions/upload-artifact@v6

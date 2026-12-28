@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import re
 import subprocess
 import sys
@@ -38,6 +39,7 @@ def spec_text(dependencies: tuple[str, ...], stage: Path) -> str:
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", FORK_VERSION):
         raise ValueError(f"Invalid qBoxflat version: {FORK_VERSION}")
     requires = "\n".join(f"Requires:       {name}" for name in dependencies)
+    changelog_date = datetime.now().astimezone().strftime("%a %b %d %Y")
     return f"""Name:           qboxflat
 Version:        {FORK_VERSION}
 Release:        1%{{?dist}}
@@ -67,6 +69,10 @@ fi
 /usr/share/icons/hicolor/scalable/apps/io.github.sexol123.qBoxflat.svg
 /usr/share/doc/qboxflat
 /usr/lib/udev/rules.d/99-boxflat.rules
+
+%changelog
+* {changelog_date} qBoxflat contributors <sexol123@users.noreply.github.com> - {FORK_VERSION}-1
+- Initial RPM packaging.
 """
 
 

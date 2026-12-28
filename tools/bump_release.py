@@ -51,8 +51,10 @@ def bump_release_files(
 
     branding_path = root / "boxflat/ui_qt/branding.py"
     metainfo_path = root / "io.github.sexol123.qBoxflat.metainfo.xml"
+    snapcraft_path = root / "snap/snapcraft.yaml"
     branding = branding_path.read_text(encoding="utf-8")
     metainfo = metainfo_path.read_text(encoding="utf-8")
+    snapcraft = snapcraft_path.read_text(encoding="utf-8") if snapcraft_path.exists() else None
 
     matches = list(BRANDING_ASSIGNMENT_RE.finditer(branding))
     if len(matches) != 1:
@@ -100,8 +102,16 @@ def bump_release_files(
         raise ReleaseBumpError(f"Generated AppStream XML is invalid: {exc}") from exc
 
     updated_branding = branding[: matches[0].start(1)] + version + branding[matches[0].end(1) :]
+    if snapcraft is not None:
+        snap_version = re.compile(r"(?m)^version: ['\"]?([^'\"\n]+)['\"]?$")
+        snap_matches = list(snap_version.finditer(snapcraft))
+        if len(snap_matches) != 1 or snap_matches[0].group(1) != current_version:
+            raise ReleaseBumpError("Snapcraft version does not match FORK_VERSION")
+        snapcraft = snapcraft[: snap_matches[0].start(1)] + version + snapcraft[snap_matches[0].end(1) :]
     branding_path.write_text(updated_branding, encoding="utf-8")
     metainfo_path.write_text(updated_metainfo, encoding="utf-8")
+    if snapcraft is not None:
+        snapcraft_path.write_text(snapcraft, encoding="utf-8")
     return current_version
 
 

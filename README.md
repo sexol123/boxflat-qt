@@ -119,6 +119,8 @@ python3 -c 'import json,urllib.request; r=json.load(urllib.request.urlopen("http
 
 This installs the app for the current user and does not require `sudo`. You can also download the `.flatpak` asset from GitHub Releases and open it in Discover.
 
+GitHub Releases also provide a Snap package for classic Ubuntu-compatible systems. Install the downloaded `.snap` with `sudo snap install --dangerous --classic ./qboxflat-<version>.snap`.
+
 The Flatpak uses the KDE runtime (`org.kde.Platform` / `org.kde.Sdk` 6.11) and `com.riverbankcomputing.PyQt.BaseApp` 6.11 so PyQt6 matches the KDE runtime and keeps KDE/Breeze theming.
 
 To uninstall:

@@ -223,6 +223,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_project_consistency.py",),
     ),
     PolicyEntry(
+        "snap/",
+        CATEGORY_FORK_OWNED,
+        "Snapcraft definition and launcher for the Qt-only qBoxflat snap.",
+        ("tests/test_project_consistency.py",),
+    ),
+    PolicyEntry(
         "packaging/debian/copyright",
         CATEGORY_FORK_OWNED,
         "Machine-readable GPL-3 copyright and license metadata installed in the Debian package.",

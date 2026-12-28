@@ -97,6 +97,8 @@ REQUIRED_FILES = [
     "tools/build_rpm.py",
     "PKGBUILD",
     ".SRCINFO",
+    "snap/snapcraft.yaml",
+    "snap/qboxflat-snap",
     "packaging/debian/copyright",
     "requirements-qt.txt",
     "README-QT.md",

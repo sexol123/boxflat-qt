@@ -201,3 +201,23 @@ jobs:
             pacman -U --noconfirm /src/qboxflat-git-*.pkg.tar.zst
             QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
           '
+
+  snap:
+    runs-on: ubuntu-24.04
+    name: Snap build and smoke-test
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Install Snapcraft
+        run: sudo snap install snapcraft --classic
+      - name: Build snap
+        run: cd snap && sudo snapcraft --destructive-mode
+      - name: Install and smoke-test snap
+        run: |
+          sudo snap install --dangerous --classic snap/qboxflat_*.snap
+          qboxflat --help >/dev/null
+      - uses: actions/upload-artifact@v6
+        with:
+          name: qboxflat-snap
+          path: snap/qboxflat_*.snap

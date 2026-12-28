@@ -13,6 +13,8 @@ class TestBumpRelease(unittest.TestCase):
         branding = root / "boxflat/ui_qt/branding.py"
         branding.parent.mkdir(parents=True)
         branding.write_text('FORK_VERSION = "0.2.0"\nQT_PORT_VERSION = FORK_VERSION\n', encoding="utf-8")
+        (root / "snap").mkdir()
+        (root / "snap/snapcraft.yaml").write_text("name: qboxflat\nversion: '0.2.0'\n", encoding="utf-8")
         metainfo = root / "io.github.sexol123.qBoxflat.metainfo.xml"
         metainfo.write_text(
             "<?xml version=\"1.0\"?>\n"
@@ -39,6 +41,7 @@ class TestBumpRelease(unittest.TestCase):
             self.assertEqual(previous, "0.2.0")
             branding = (root / "boxflat/ui_qt/branding.py").read_text(encoding="utf-8")
             self.assertIn('FORK_VERSION = "0.3.0"', branding)
+            self.assertIn("version: '0.3.0'", (root / "snap/snapcraft.yaml").read_text())
             metadata = ET.parse(root / "io.github.sexol123.qBoxflat.metainfo.xml")
             releases = metadata.getroot().findall("./releases/release")
             self.assertEqual([entry.attrib["version"] for entry in releases], ["0.3.0", "0.2.0"])

@@ -81,6 +81,13 @@ jobs:
             python3 tools/build_rpm.py --output-dir dist/rpm-opensuse
           '
 
+      - name: Build Snap
+        run: |
+          sudo snap install snapcraft --classic
+          cd snap
+          sudo snapcraft --destructive-mode
+          mv qboxflat_*.snap ../dist/qboxflat-${GITHUB_REF_NAME#v}.snap
+
       - name: Sign RPM release packages
         env:
           RPM_SIGNING_KEY: ${{ secrets.RPM_SIGNING_KEY }}
@@ -132,7 +139,7 @@ jobs:
       - name: Generate checksums
         run: |
           cd dist
-          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb rpm-fedora/*.rpm rpm-opensuse/*.rpm RPM-GPG-KEY-QBOXFLAT > SHA256SUMS
+          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat-*.snap qboxflat_*.deb rpm-fedora/*.rpm rpm-opensuse/*.rpm RPM-GPG-KEY-QBOXFLAT > SHA256SUMS
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
@@ -141,6 +148,7 @@ jobs:
             dist/qboxflat-*.tar.gz
             dist/qboxflat-*.tar.gz.sha256
             dist/qboxflat-*.flatpak
+            dist/qboxflat-*.snap
             dist/qboxflat_*.deb
             dist/rpm-fedora/*.rpm
             dist/rpm-opensuse/*.rpm

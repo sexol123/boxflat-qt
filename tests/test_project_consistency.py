@@ -201,6 +201,12 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("opensuse/tumbleweed:latest", ci)
         self.assertIn("archlinux:latest", ci)
         self.assertIn("makepkg --noconfirm --syncdeps", ci)
+        snap = yaml.safe_load((ROOT / "snap/snapcraft.yaml").read_text(encoding="utf-8"))
+        from boxflat.ui_qt.branding import FORK_VERSION
+        self.assertEqual(snap["version"], FORK_VERSION)
+        self.assertEqual(snap["confinement"], "classic")
+        self.assertIn("snapcraft --destructive-mode", ci)
+        self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("rpm -Uvh --nosignature", ci)
         self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("tools/build_deb.py", ci)

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 "$SNAP/usr/share/qboxflat/entrypoint.py" --data-path "$SNAP/usr/share/qboxflat/data" --ui qt "$@"

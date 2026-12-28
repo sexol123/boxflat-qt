@@ -86,3 +86,67 @@ jobs:
         with:
           name: qboxflat-flatpak
           path: dist/qboxflat-flatpak.flatpak
+
+  deb:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install runtime dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            python3-pyqt6 \
+            python3-pyqt6.qtsvg \
+            python3-serial \
+            python3-yaml \
+            python3-evdev \
+            python3-psutil
+
+      - name: Build Debian package
+        run: python3 tools/build_deb.py --output-dir dist
+
+      - name: Install and smoke-test Debian package
+        run: |
+          sudo apt-get install -y ./dist/qboxflat_*.deb
+          QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+
+      - name: Upload Debian package
+        uses: actions/upload-artifact@v4
+        with:
+          name: qboxflat-deb
+          path: dist/qboxflat_*.deb
+
+  deb-distro-smoke:
+    needs: deb
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - distro: Debian Sid
+            image: debian:unstable-slim
+          - distro: Ubuntu 26.04 LTS
+            image: ubuntu:26.04
+          - distro: Ubuntu 26.10
+            image: ubuntu:26.10
+    name: Debian package on ${{ matrix.distro }}
+    steps:
+      - name: Download Debian package
+        uses: actions/download-artifact@v4
+        with:
+          name: qboxflat-deb
+          path: dist
+
+      - name: Install and smoke-test in ${{ matrix.distro }}
+        run: |
+          docker run --rm \
+            --mount "type=bind,source=$PWD/dist,target=/packages,readonly" \
+            "${{ matrix.image }}" sh -ec '
+              apt-get update
+              DEBIAN_FRONTEND=noninteractive apt-get install -y /packages/*.deb
+              QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+            '

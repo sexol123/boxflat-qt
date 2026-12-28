@@ -61,6 +61,14 @@ jobs:
       - name: Build source archive
         run: python3 tools/build_source_archive.py --output-dir dist --ref "$GITHUB_SHA"
 
+      - name: Build Debian package
+        run: python3 tools/build_deb.py --output-dir dist
+
+      - name: Install and smoke-test Debian package
+        run: |
+          sudo apt-get install -y ./dist/qboxflat_*.deb
+          QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+
       - name: Build Flatpak bundle
         run: |
           flatpak install --user -y flathub \
@@ -89,7 +97,7 @@ jobs:
       - name: Generate checksums
         run: |
           cd dist
-          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak > SHA256SUMS
+          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb > SHA256SUMS
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
@@ -98,5 +106,6 @@ jobs:
             dist/qboxflat-*.tar.gz
             dist/qboxflat-*.tar.gz.sha256
             dist/qboxflat-*.flatpak
+            dist/qboxflat_*.deb
             dist/SHA256SUMS
           fail_on_unmatched_files: true

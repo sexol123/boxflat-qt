@@ -64,6 +64,16 @@ curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-instal
 
 It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
 
+### Debian package
+
+GitHub Releases include an architecture-independent `.deb` package for Debian-based distributions, including Debian Sid, PikaOS, and Ubuntu. Download the package, then install it with Discover or run:
+
+```bash
+sudo apt install ./qboxflat_*_all.deb
+```
+
+APT installs the required Qt and Python packages and sets up the launcher, desktop entry, AppStream metadata, and udev rule. The package is smoke-tested in CI on Debian Sid, Ubuntu 26.04 LTS, and Ubuntu 26.10; PikaOS uses a Debian Sid base.
+
 ### Native installation with `install.sh`
 
 Download the source archive from GitHub Releases and extract it, or use a git checkout. From the extracted directory, run:

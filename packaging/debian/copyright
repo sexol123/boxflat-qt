@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: qBoxflat
+Source: https://github.com/sexol123/qBoxflat
+
+Files: *
+Copyright: 2025 Tomasz Pakuła
+           2026 Serhii Malieiev
+License: GPL-3
+ This program is licensed under the GNU General Public License, version 3 only.
+ .
+ On Debian systems, the complete text of the GNU GPL version 3 is available in
+ /usr/share/common-licenses/GPL-3.

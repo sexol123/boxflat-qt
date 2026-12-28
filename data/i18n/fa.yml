@@ -1,0 +1,703 @@
+Home: خانه
+Base: پایه فرمان
+Dash: نمایشگر
+Wheel: فرمان
+Wheel Old: فرمان (قدیمی)
+Pedals: پدال‌ها
+H-Pattern Shifter: دنده H-الگو
+Sequential Shifter: دنده سکوئنشال
+Handbrake: ترمز دستی
+Multifunction Stalks: دسته‌های چندکاره
+Universal Hub: هاب یونیورسال
+Presets: پیش‌تنظیم‌ها
+Generic Devices: دستگاه‌های عمومی
+Other: سایر
+About: درباره
+Effects: افکت‌ها
+EQ: اکولایزر (EQ)
+Curve: منحنی
+Misc: متفرقه
+Colors: رنگ‌ها
+General: عمومی
+RPM: دور موتور (RPM)
+Buttons: دکمه‌ها
+Throttle: گاز
+Brake: ترمز
+Clutch: کلاچ
+Info: اطلاعات
+Settings: تنظیمات
+Center: مرکزدهی
+Calibration: کالیبراسیون
+Calibrate: کالیبره کردن
+Reset: بازنشانی
+Save: ذخیره
+Load: بارگذاری
+Import: وارد کردن
+Open Folder: باز کردن پوشه
+Remove: حذف
+Go back: بازگشت
+Test: آزمایش
+Play: پخش
+Read: خواندن
+Write: نوشتن
+Database: پایگاه داده
+Close: بستن
+Connected: متصل
+Connecting...: در حال اتصال...
+Disconnected: قطع شده
+Enabled: فعال
+Disabled: غیرفعال
+Device disconnected: دستگاه قطع شد
+Show Window: نمایش پنجره
+Hide Window: پنهان کردن پنجره
+Quit: خروج
+Preset loaded: پیش‌تنظیم بارگذاری شد
+'Active preset: {preset}': 'پیش‌تنظیم فعال: {preset}'
+Running in the background: در حال اجرا در پس‌زمینه
+You can disable this behavior in Other settings: می‌توانید این رفتار را در بخش سایر تنظیمات غیرفعال کنید
+Moza Racing software suite — Qt6/KDE edition: مجموعه نرم‌افزار Moza Racing — نسخه Qt6/KDE
+'Qt/KDE port: {author}': 'نسخه Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat بالادستی: {author}'
+'License: {license}': 'مجوز: {license}'
+Links: پیوندها
+'{app} repository': مخزن {app}
+Report a Qt/KDE issue: گزارش مشکل Qt/KDE
+Upstream Boxflat: Boxflat بالادستی
+FFB Driver (universal-pidff): درایور FFB (universal-pidff)
+udev rules guide: راهنمای قوانین udev
+Request a feature: درخواست قابلیت
+Range: محدوده
+Default: پیش‌فرض
+Recommended: توصیه‌شده
+Wheelbase: پایه فرمان
+Steering position: موقعیت فرمان
+Adjust center point: تنظیم نقطه مرکز
+E-Stop status: وضعیت توقف اضطراری (E-Stop)
+Throttle input: ورودی گاز
+Brake input: ورودی ترمز
+Clutch input: ورودی کلاچ
+Input: ورودی
+Core settings: تنظیمات هسته
+Basic settings: تنظیمات پایه
+Protection: محافظت
+High Speed Damping: میرایی در سرعت بالا
+Steering input: ورودی فرمان
+Wheel Rotation Angle: زاویه چرخش فرمان
+Round and round: چرخش بی‌نهایت
+Standby mode: حالت آماده به کار
+Force Feedback: فورس فیدبک (FFB)
+E-Stop override: لغو توقف اضطراری (E-Stop)
+Base torque output: خروجی گشتاور پایه
+Game FFB strength: قدرت FFB بازی
+Maximum Wheel Speed: حداکثر سرعت چرخش فرمان
+Hands-Off Protection: محافظت رها کردن فرمان
+Protection Mode: حالت محافظت
+Mode 1: حالت ۱
+Mode 2: حالت ۲
+Steering Wheel Inertia: اینرسی فرمان
+Damping Level: سطح میرایی
+Trigger Speed: سرعت فعال‌سازی
+Wheelbase Effects: افکت‌های پایه فرمان
+Natural Inertia: اینرسی طبیعی
+Wheel Friction: اصطکاک فرمان
+Wheel Damper: میراگر فرمان
+Wheel Spring: فنر فرمان
+Game Effects: افکت‌های بازی
+Game Spring: فنر بازی
+Game Damper: میراگر بازی
+Game Friction: اصطکاک بازی
+Game Inertia: اینرسی بازی
+Soft limit: محدودکننده نرم
+Soft Limit Stiffness: سختی محدودکننده نرم
+Soft Limit Strength: قدرت محدودکننده نرم
+Soft Limit Retain Game FFB: حفظ FFB بازی در محدودکننده نرم
+Temperature Control Strategy: راهبرد کنترل دما
+Conservative: محافظه‌کارانه
+Radical: حداکثری
+Conservative = 50°C, Radical = 60°C: محافظه‌کارانه = ۵۰ درجه سانتی‌گراد، حداکثری = ۶۰ درجه سانتی‌گراد
+Force Feedback Reversal: معکوس کردن فورس فیدبک
+FFB interpolation: درون‌یابی FFB
+Road Sensitivity: حساسیت جاده
+Base Status Indicator: نشانگر وضعیت پایه
+Temperatures: دماها
+Motor Temperature: دمای موتور
+MOSFET Temperature: دمای MOSFET
+MCU Temperature: دمای MCU
+Compatibility modes: حالت‌های سازگاری
+Restore default settings: بازگردانی تنظیمات پیش‌فرض
+Other settings: سایر تنظیمات
+Application settings: تنظیمات برنامه
+Background settings: تنظیمات پس‌زمینه
+Base Bluetooth: بلوتوث پایه
+For the mobile app: برای برنامه موبایل
+Base FH5 compatibility mode: حالت سازگاری FH5 برای پایه
+Pedals FH5 compatibility mode: حالت سازگاری FH5 برای پدال‌ها
+Please, disable this on Linux: لطفاً در لینوکس غیرفعال کنید
+Load default preset on application startup: بارگذاری پیش‌تنظیم پیش‌فرض هنگام شروع برنامه
+Enable Brake Calibration: فعال‌سازی کالیبراسیون ترمز
+Do it at your own risk: با مسئولیت خودتان انجام دهید
+Enable Moza detection fixes: فعال‌سازی اصلاحات شناسایی Moza
+Not needed with Proton 10+: در Proton 10+ نیازی نیست
+Run in the background: اجرا در پس‌زمینه
+Run on startup: اجرا هنگام راه‌اندازی سیستم
+Start hidden: شروع به‌صورت پنهان
+Language: زبان
+Restart qBoxflat to apply language changes: برای اعمال تغییر زبان، qBoxflat را دوباره راه‌اندازی کنید
+Automatic (system): خودکار (سیستم)
+Select the interface language.: زبان رابط کاربری را انتخاب کنید.
+Use Automatic to follow your system locale, or choose a specific language.: برای پیروی از زبان سیستم گزینه خودکار را انتخاب کنید یا یک زبان مشخص برگزینید.
+Tray icon: آیکون سینی سیستم
+Match system theme or pick a specific icon: هماهنگ با پوسته سیستم یا انتخاب آیکون مشخص
+Automatic (follow theme): خودکار (پیروی از پوسته)
+Monochrome light: تک‌رنگ روشن
+Monochrome dark: تک‌رنگ تیره
+Full color (app icon): تمام‌رنگی (آیکون برنامه)
+Select the system tray icon style.: سبک آیکون سینی سیستم را انتخاب کنید.
+Use Automatic to match light and dark panels, or pick a fixed icon.: گزینه خودکار با پنل‌های روشن و تیره هماهنگ می‌شود، یا یک آیکون ثابت انتخاب کنید.
+Custom command: دستور سفارشی
+Command name: نام دستور
+Value: مقدار
+Execute command: اجرای دستور
+Linear: خطی
+S Curve: منحنی S
+Exponential: نمایی
+Parabolic: سهموی
+Inverted S: S معکوس
+Range Start: شروع محدوده
+Range End: پایان محدوده
+Reverse Direction: معکوس کردن جهت
+Sensor ratio: نسبت سنسور
+Handbrake settings: تنظیمات ترمز دستی
+Handbrake Mode: حالت ترمز دستی
+Handbrake Range: محدوده ترمز دستی
+Handbrake Curve: منحنی ترمز دستی
+Handbrake Calibration: کالیبراسیون ترمز دستی
+Axis: محور
+Button: دکمه
+Button threshold: آستانه دکمه
+Pull handbrake fully once: ترمز دستی را یک بار تا انتها بکشید
+Save preset: ذخیره پیش‌تنظیم
+Preset Name: نام پیش‌تنظیم
+Preset files: فایل‌های پیش‌تنظیم
+Preset list: فهرست پیش‌تنظیم‌ها
+No presets saved yet: هنوز پیش‌تنظیمی ذخیره نشده است
+Import a .yml preset from disk or open the presets folder: یک پیش‌تنظیم .yml از دیسک وارد کنید یا پوشه پیش‌تنظیم‌ها را باز کنید
+Save your current settings above or import a .yml preset: تنظیمات فعلی را در بالا ذخیره کنید یا یک پیش‌تنظیم .yml وارد نمایید
+Indicator modes: حالت‌های نشانگر
+RPM settings: تنظیمات دور موتور (RPM)
+Timings: زمان‌بندی‌ها
+Dash Colors: رنگ‌های نمایشگر
+RPM Colors: رنگ‌های RPM
+Wheel Colors: رنگ‌های فرمان
+Brightness: روشنایی
+RPM Brightness: روشنایی RPM
+Buttons Brightness: روشنایی دکمه‌ها
+Flag Brightness: روشنایی پرچم‌ها
+'Off': خاموش
+'On ': 'روشن '
+Early: زود
+Normal: عادی
+Late: دیر
+Soft: نرم
+Middle: متوسط
+Hard: سخت
+Left: چپ
+Right: راست
+None: هیچ‌کدام
+Static: ثابت
+Breathing: تنفسی
+Combined: ترکیبی
+Split: جداگانه
+Shift Settings: تنظیمات تعویض دنده
+Reverse Shift Direction: معکوس کردن جهت دنده
+Auto Downshift Throttle Blip: گاز خودکار هنگام دنده معکوس
+Auto Blip Output: شدت گاز خودکار
+Auto Blip Duration: مدت زمان گاز خودکار
+Device Calibration: کالیبراسیون دستگاه
+Connected joysticks: جوی‌استیک‌های متصل
+No configured devices: هیچ دستگاهی پیکربندی نشده است
+Fix Detection: اصلاح شناسایی
+Ignore Axes: نادیده گرفتن محورها
+Ignore Buttons: نادیده گرفتن دکمه‌ها
+Headlights: چراغ‌های جلو
+Wipers: برف‌پاک‌کن‌ها
+Lights: چراغ‌ها
+Turn Signals toggle: چراغ راهنما (تغییر وضعیت)
+Turn Signals hold: چراغ راهنما (نگه‌داشتن)
+Base Port: پورت پایه
+Pedals Port: پورت پدال‌ها
+Telemetry: تله‌متری
+Telemetry Mode: حالت تله‌متری
+Startup music: موسیقی شروع
+Volume: بلندی صدا
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = فقط سنسور زاویه
+
+  100% = فقط لودسل'
+Accessories: لوازم جانبی
+Blink interval (ms): فاصله چشمک‌زن (میلی‌ثانیه)
+Blinking Interval: فاصله چشمک‌زن
+Calibrate Paddles: کالیبراسیون پدال‌های تعویض دنده
+Clutch Paddles: پدال‌های کلاچ
+Clutch Split Point: نقطه جداسازی کلاچ
+Current Gear: دنده فعلی
+Cycling instead of discrete buttons: چرخه‌ای به‌جای دکمه‌های مجزا
+D-Pad: جهت‌نما (D-Pad)
+Dash indicator test: آزمایش نشانگر نمایشگر
+Default = 100%: پیش‌فرض = 100%
+Default = 50%: پیش‌فرض = 50%
+Devices with detection fix: دستگاه‌های دارای اصلاح شناسایی
+Does nothing if your base doesn't have it: اگر پایه شما این قابلیت را ندارد بی‌تأثیر است
+Dual Clutch Paddles Mode: حالت پدال‌های دوکلاچه
+Easy rev match: هماهنگ‌سازی آسان دور موتور
+FFB Curve: منحنی FFB
+FFB Equalizer: اکولایزر FFB
+Flag Default Colors: رنگ‌های پیش‌فرض پرچم
+Flags: پرچم‌ها
+Flags Indicator: نشانگر پرچم‌ها
+Follow instructions here: دستورالعمل‌های اینجا را دنبال کنید
+For games that only have on/off headlights: برای بازی‌هایی که فقط چراغ روشن/خاموش دارند
+Game FFB to Output FFB ratio: نسبت FFB بازی به FFB خروجی
+General mode: حالت عمومی
+Hold button as long as signal is active: تا زمانی که راهنما فعال است دکمه را نگه دارید
+Idle: بیکار
+Idle effect: افکت حالت بیکار
+Indicator settings: تنظیمات نشانگر
+Is it my turn now?: الان نوبت من است؟
+Knob (+/-): ولوم (+/-)
+Left Stick Mode: حالت استیک چپ
+Match: تطبیق
+Match with telemetry: تطبیق با تله‌متری
+Miliseconds: میلی‌ثانیه
+Mode: حالت
+Mostly causes issues: معمولاً باعث مشکل می‌شود
+No promising devices: دستگاه مناسبی یافت نشد
+Offsets first curve point to the left: نقطه اول منحنی را به چپ جابه‌جا می‌کند
+One and done: یک بار و تمام
+Paddle Shifter Synchronization: همگام‌سازی پدال‌های تعویض دنده
+Percent: درصد
+Perfectly balanced, as all things should be: کاملاً متعادل، همان‌طور که باید باشد
+Port 1: پورت ۱
+Port 2: پورت ۲
+Port 3: پورت ۳
+Press button again when canceling: هنگام لغو دوباره دکمه را فشار دهید
+Pretty immersive: بسیار واقع‌گرایانه
+Preview: پیش‌نمایش
+Quick wipe emulation: شبیه‌سازی پاک‌کردن سریع
+RPM Blinking: چشمک‌زدن RPM
+RPM Indicator Display Mode: حالت نمایش نشانگر RPM
+RPM Indicator Mode: حالت نشانگر RPM
+RPM Indicator Timing: زمان‌بندی نشانگر RPM
+RPM Mode: حالت RPM
+Rear wiper as ignition: برف‌پاک‌کن عقب به‌عنوان استارت
+Repaired non-monotonic handbrake response curve: منحنی پاسخ غیریکنواخت ترمز دستی اصلاح شد
+Rotary Encoder Mode: حالت انکودر چرخشی
+S1 Color: رنگ S1
+S2 Color: رنگ S2
+Saving: در حال ذخیره
+Select music: انتخاب موسیقی
+Shift into R > 7th > R > Neutral: دنده را به ترتیب R > 7 > R > خلاص بزنید
+Skip positional: رد کردن حالت‌های موقعیتی
+Startup music enabled: موسیقی شروع فعال است
+Stick D-Pad Mode: حالت استیک به D-Pad
+Stronger around center: قوی‌تر در اطراف مرکز
+Telemetry test: آزمایش تله‌متری
+Throttle blip: گاز لحظه‌ای
+Timeout minutes: زمان انتظار (دقیقه)
+Unsupported in firmware: در میان‌افزار پشتیبانی نمی‌شود
+Up/Down instead of discrete buttons: بالا/پایین به‌جای دکمه‌های مجزا
+Use the same buttons as paddle shifters. Works with USB now!: استفاده از همان دکمه‌های پدال تعویض دنده. اکنون از طریق USB نیز کار می‌کند!
+Very loud over 20: بالای ۲۰ بسیار بلند است
+We are so in sync!: کاملاً همگام هستیم!
+Wheel indicator test: آزمایش نشانگر فرمان
+Wipers alternative: برف‌پاک‌کن جایگزین
+'"Improves" FFB by interpolating between values.': با درون‌یابی بین مقادیر، FFB را «بهبود» می‌دهد.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = فقط زاویه؛ 100 % = فقط لودسل. اگر کیت لودسل دارید روی 100 % بگذارید.
+0 – 30 min: ۰ تا ۳۰ دقیقه
+10 for a centered curve.: ۱۰ برای یک منحنی متمرکز.
+10 for daytime; lower in a dark room.: ۱۰ برای روز؛ در اتاق تاریک کمتر کنید.
+10 min: ۱۰ دقیقه
+10 min, or 0 to keep idle lighting always off.: ۱۰ دقیقه، یا ۰ برای خاموش نگه داشتن همیشگی نورپردازی حالت بیکار.
+100 % for a linear brake curve.: 100 % برای منحنی ترمز خطی.
+100 % for a linear clutch curve.: 100 % برای منحنی کلاچ خطی.
+100 % for a linear curve.: 100 % برای منحنی خطی.
+100 % for a linear throttle curve.: 100 % برای منحنی گاز خطی.
+100 % for daytime; lower at night.: 100 % برای روز؛ در شب کمتر کنید.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % برای بیشتر کاربران؛ فقط اگر فرمان بیش از حد قوی است کمتر کنید. اگر FFB کار نمی‌کند 95 % را امتحان کنید.
+100 % if the game uses a centering spring; lower otherwise.: اگر بازی از فنر مرکزدهی استفاده می‌کند 100 %؛ در غیر این صورت کمتر.
+100–300 ms is typical; shorter for fast gearboxes.: ۱۰۰ تا ۳۰۰ میلی‌ثانیه معمول است؛ برای گیربکس‌های سریع‌تر کوتاه‌تر بگذارید.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: ۱۱۰۰ برای فرمان‌های KS/GS؛ مطابق علامت پیشنهادی فرمان خود تنظیم کنید.
+120 kph is a safe starting point.: ۱۲۰ کیلومتر بر ساعت نقطه شروع مطمئنی است.
+15 for daytime; lower at night.: ۱۵ برای روز؛ در شب کمتر کنید.
+20 % for a linear brake curve.: 20 % برای منحنی ترمز خطی.
+20 % for a linear clutch curve.: 20 % برای منحنی کلاچ خطی.
+20 % for a linear curve.: 20 % برای منحنی خطی.
+20 % for a linear throttle curve.: 20 % برای منحنی گاز خطی.
+20 or lower; the base speaker can be very loud above 20.: ۲۰ یا کمتر؛ بلندگوی پایه در مقادیر بالای ۲۰ می‌تواند بسیار بلند باشد.
+250 is a balanced starting point.: ۲۵۰ نقطه شروع متعادلی است.
+250 ms for a clear but not distracting blink.: ۲۵۰ میلی‌ثانیه برای چشمک‌زدن واضح اما غیرمزاحم.
+2500 ms for a gentle effect.: ۲۵۰۰ میلی‌ثانیه برای افکت ملایم.
+2500 ms for a gentle pulse.: ۲۵۰۰ میلی‌ثانیه برای پالس ملایم.
+40 % for a linear brake curve.: 40 % برای منحنی ترمز خطی.
+40 % for a linear clutch curve.: 40 % برای منحنی کلاچ خطی.
+40 % for a linear curve.: 40 % برای منحنی خطی.
+40 % for a linear throttle curve.: 40 % برای منحنی گاز خطی.
+5 is balanced; lower for smoother feel, higher for more detail.: ۵ متعادل است؛ کمتر برای حس نرم‌تر، بیشتر برای جزئیات بیشتر.
+50 % is a balanced starting point.: 50 % نقطه شروع متعادلی است.
+50 %; adjust to taste.: 50 %؛ بر اساس سلیقه تنظیم کنید.
+50 %; increase for more tire scrub feel.: 50 %؛ برای حس بیشتر لغزش تایر افزایش دهید.
+50 %; reduce if effects feel exaggerated.: 50 %؛ اگر افکت‌ها اغراق‌آمیز به نظر می‌رسند کاهش دهید.
+6 provides a clear but not harsh limit.: ۶ محدودیت واضحی ایجاد می‌کند که زننده نیست.
+60 % for a linear brake curve.: 60 % برای منحنی ترمز خطی.
+60 % for a linear clutch curve.: 60 % برای منحنی کلاچ خطی.
+60 % for a linear curve.: 60 % برای منحنی خطی.
+60 % for a linear throttle curve.: 60 % برای منحنی گاز خطی.
+80 % for a linear brake curve.: 80 % برای منحنی ترمز خطی.
+80 % for a linear clutch curve.: 80 % برای منحنی کلاچ خطی.
+80 % for a linear curve.: 80 % برای منحنی خطی.
+80 % for a linear throttle curve.: 80 % برای منحنی گاز خطی.
+Activation threshold when the handbrake is in Button mode.: آستانه فعال‌سازی وقتی ترمز دستی در حالت دکمه است.
+Adjust the strength of each force feedback frequency band.: قدرت هر باند فرکانسی فورس فیدبک را تنظیم کنید.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: از لغزنده حساسیت جاده برای اعمال پیش‌تنظیم استفاده کنید و سپس باندها را به‌صورت جداگانه تنظیم دقیق نمایید.
+Adjust to match your car's clutch engagement point.: متناسب با نقطه درگیری کلاچ خودروی خود تنظیم کنید.
+All off: همه خاموش
+Automatically blip the throttle on downshifts with an H-pattern shifter.: هنگام دنده معکوس با دنده H-الگو به‌طور خودکار گاز لحظه‌ای بدهد.
+Axis for analog control; Button if your game only supports digital handbrake input.: محور برای کنترل آنالوگ؛ دکمه اگر بازی شما فقط ورودی دیجیتال ترمز دستی را پشتیبانی می‌کند.
+Bite point for the split clutch paddles.: نقطه درگیری برای پدال‌های کلاچ جداگانه.
+Blend between angle sensor and load cell for brake input.: ترکیب بین سنسور زاویه و لودسل برای ورودی ترمز.
+Blink interval for the RPM indicator in milliseconds.: فاصله چشمک‌زدن نشانگر RPM بر حسب میلی‌ثانیه.
+Blink interval for the button idle LED effect.: فاصله چشمک‌زدن افکت LED حالت بیکار برای دکمه‌ها.
+Blink interval for the idle LED effect.: فاصله چشمک‌زدن افکت LED حالت بیکار.
+Blink interval for the older wheel's RPM indicator in milliseconds.: فاصله چشمک‌زدن نشانگر RPM فرمان‌های قدیمی بر حسب میلی‌ثانیه.
+Blink interval for the telemetry idle LED effect.: فاصله چشمک‌زدن افکت LED حالت بیکار تله‌متری.
+Calibrate automatically using the Calibration button.: به‌صورت خودکار با استفاده از دکمه کالیبراسیون کالیبره کنید.
+Choose by ear; preview with the Play button.: با گوش دادن انتخاب کنید؛ با دکمه پخش پیش‌نمایش بگیرید.
+Choose how the RPM LEDs are controlled.: نحوه کنترل LEDهای RPM را انتخاب کنید.
+Choose how the clutch paddles behave.: نحوه عملکرد پدال‌های کلاچ را انتخاب کنید.
+Choose how the dash RPM LEDs are controlled.: نحوه کنترل LEDهای RPM نمایشگر را انتخاب کنید.
+Choose how the dash flag LEDs are controlled.: نحوه کنترل LEDهای پرچم نمایشگر را انتخاب کنید.
+Choose how the older wheel's RPM LEDs are controlled.: نحوه کنترل LEDهای RPM فرمان‌های قدیمی را انتخاب کنید.
+Choose whether the handbrake is read as an analog axis or a digital button.: انتخاب کنید ترمز دستی به‌عنوان محور آنالوگ یا دکمه دیجیتال خوانده شود.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: محافظه‌کارانه (هدف ۵۰ درجه) برای عملکرد کم‌صداتر؛ حداکثری (۶۰ درجه) برای عملکرد پایدار.
+Constant: ثابت
+Buttons for most sims; Knob if the game supports encoder input.: دکمه برای بیشتر شبیه‌سازها؛ ولوم اگر بازی از ورودی انکودر پشتیبانی می‌کند.
+Cycle through headlight modes instead of using discrete buttons.: به‌جای دکمه‌های مجزا، بین حالت‌های چراغ جلو بچرخد.
+Cycle through wiper modes instead of using discrete buttons.: به‌جای دکمه‌های مجزا، بین حالت‌های برف‌پاک‌کن بچرخد.
+D-Pad for menu navigation; Buttons for extra inputs.: جهت‌نما برای پیمایش منو؛ دکمه‌ها برای ورودی‌های اضافی.
+Damping applied at high wheel speeds.: میرایی اعمال‌شده در سرعت‌های بالای چرخش فرمان.
+Damping effect generated by the wheel base.: افکت میرایی تولیدشده توسط پایه فرمان.
+Disable if you do not use the MOZA mobile app.: اگر از برنامه موبایل MOZA استفاده نمی‌کنید غیرفعال کنید.
+Disable on Linux; only enable if FH5 fails to detect the base.: در لینوکس غیرفعال کنید؛ فقط اگر FH5 پایه را شناسایی نکرد فعال کنید.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: در لینوکس غیرفعال کنید؛ فقط اگر FH5 پدال‌ها را شناسایی نکرد فعال کنید.
+Emulate a single quick wipe when a wiper mode is activated.: هنگام فعال‌شدن یک حالت برف‌پاک‌کن، یک حرکت سریع شبیه‌سازی کند.
+Enable Bluetooth on the wheel base for the mobile app.: بلوتوث پایه فرمان را برای برنامه موبایل فعال کنید.
+Enable Forza Horizon 5 compatibility mode on the pedals.: حالت سازگاری Forza Horizon 5 را روی پدال‌ها فعال کنید.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: حالت سازگاری Forza Horizon 5 را روی پایه فرمان فعال کنید.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'فعال‌سازی خروجی فورس فیدبک. (وضعیت کلید به‌صورت داخلی معکوس است: روشن یعنی FFB فعال است.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: محافظت رها کردن فرمان را فعال کنید تا حرکات ناخواسته فرمان هنگام رها کردن کاهش یابد.
+Enable the base status LED.: LED وضعیت پایه فرمان را فعال کنید.
+Fan and thermal control strategy.: راهبرد کنترل فن و دما.
+Friction effect generated by the wheel base.: افکت اصطکاک تولیدشده توسط پایه فرمان.
+Gain for game-generated damper effects.: بهره (Gain) برای افکت‌های میراگر تولیدشده توسط بازی.
+Gain for game-generated friction effects.: بهره (Gain) برای افکت‌های اصطکاک تولیدشده توسط بازی.
+Gain for game-generated inertia effects.: بهره (Gain) برای افکت‌های اینرسی تولیدشده توسط بازی.
+Gain for game-generated spring effects.: بهره (Gain) برای افکت‌های فنر تولیدشده توسط بازی.
+Global road texture and detail sensitivity.: حساسیت کلی به بافت جاده و جزئیات.
+Keep game FFB active when the soft limit is engaged.: هنگام درگیر شدن محدودکننده نرم، FFB بازی را فعال نگه دارد.
+Maximum rotational speed of the wheel.: حداکثر سرعت چرخش فرمان.
+Maximum torque output delivered by the wheel base.: حداکثر گشتاور خروجی ارائه‌شده توسط پایه فرمان.
+NEVER use it. It actually breaks FFB in a lot of games: هرگز از آن استفاده نکنید. در بسیاری از بازی‌ها FFB را خراب می‌کند
+Overall strength of game force feedback.: قدرت کلی فورس فیدبک بازی.
+Put the wheel base into standby mode.: پایه فرمان را در حالت آماده به کار قرار دهید.
+Reverse the direction of force feedback.: جهت فورس فیدبک را معکوس کنید.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: نقطه مرکز فرمان را تنظیم کنید. فرمان را به مرکز دلخواه بچرخانید و سپس مرکزدهی را بزنید.
+Total rotation angle from lock to lock.: مجموع زاویه چرخش از قفل تا قفل.
+Speed at which high-speed damping begins to apply.: سرعتی که میرایی سرعت بالا از آن شروع به اعمال می‌شود.
+Spring effect pulling the wheel to center.: افکت فنری که فرمان را به سمت مرکز می‌کشد.
+Stiffness of the soft limit at the rotation boundary.: سختی محدودکننده نرم در مرز زاویه چرخش.
+Strength of the soft limit effect.: قدرت افکت محدودکننده نرم.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: ابتدا حالت ۱ را امتحان کنید؛ اگر نوسان ادامه داشت به حالت ۲ بروید.
+Use sparingly; too much damping makes the wheel feel muddy.: به‌صورت محدود استفاده کنید؛ میرایی بیش از حد حس فرمان را سنگین و گنگ می‌کند.
+Leave at 0 % unless high-speed rotation feels unstable.: روی 0 % بگذارید مگر اینکه چرخش در سرعت بالا ناپایدار به نظر برسد.
+Leave at 100 % unless you need to limit wheel spin.: روی 100 % بگذارید مگر اینکه نیاز به محدود کردن سرعت چرخش فرمان داشته باشید.
+Start at 100 %.: با 100 % شروع کنید.
+Start at 100 %; cut rumble by lowering this band.: با 100 % شروع کنید؛ با کاهش این باند لرزش‌های بم را کم کنید.
+Start at 100 %; raise slightly for more high-frequency detail.: با 100 % شروع کنید؛ برای جزئیات فرکانس بالا کمی افزایش دهید.
+Start at 80 % and adjust per game.: با 80 % شروع کنید و برای هر بازی تنظیم نمایید.
+Keep on unless debugging or using an E-Stop.: روشن نگه دارید مگر هنگام اشکال‌زدایی یا استفاده از توقف اضطراری.
+Keep off during normal use.: در استفاده عادی خاموش نگه دارید.
+Off; enable only if a specific game inverts FFB.: خاموش؛ فقط اگر بازی خاصی FFB را معکوس می‌کند فعال کنید.
+Off for normal operation; enable only if the pedal input is inverted.: برای عملکرد عادی خاموش؛ فقط اگر ورودی پدال معکوس است فعال کنید.
+Off for normal operation; enable only if the input is inverted.: برای عملکرد عادی خاموش؛ فقط اگر ورودی معکوس است فعال کنید.
+Off for normal operation; enable only if upshift/downshift are swapped.: برای عملکرد عادی خاموش؛ فقط اگر دنده بالا و پایین جابه‌جا شده‌اند فعال کنید.
+Reverse the brake pedal direction.: جهت پدال ترمز را معکوس کنید.
+Reverse the clutch pedal direction.: جهت پدال کلاچ را معکوس کنید.
+Reverse the throttle pedal direction.: جهت پدال گاز را معکوس کنید.
+Reverse the handbrake input direction.: جهت ورودی ترمز دستی را معکوس کنید.
+Reverse the shift direction of the sequential shifter.: جهت تعویض دنده در دنده سکوئنشال را معکوس کنید.
+'On': روشن
+Play a startup sound when the base powers on.: هنگام روشن شدن پایه، صدای شروع پخش کند.
+Play the selected startup music track now.: قطعه موسیقی شروع انتخاب‌شده را اکنون پخش کن.
+Select the startup music track.: قطعه موسیقی شروع را انتخاب کنید.
+Startup music volume.: بلندی صدای موسیقی شروع.
+Use to preview the selected track and volume.: برای پیش‌شنیدن قطعه انتخاب‌شده و بلندی صدا استفاده کنید.
+Off if you prefer a silent startup.: اگر شروع بی‌صدا ترجیح می‌دهید خاموش بگذارید.
+FFB equalizer band at 10 Hz.: باند اکولایزر FFB در ۱۰ هرتز.
+FFB equalizer band at 15 Hz.: باند اکولایزر FFB در ۱۵ هرتز.
+FFB equalizer band at 25 Hz.: باند اکولایزر FFB در ۲۵ هرتز.
+FFB equalizer band at 40 Hz.: باند اکولایزر FFB در ۴۰ هرتز.
+FFB equalizer band at 60 Hz.: باند اکولایزر FFB در ۶۰ هرتز.
+FFB equalizer band at 100 Hz.: باند اکولایزر FFB در ۱۰۰ هرتز.
+FFB curve output at 20 % game FFB input.: خروجی منحنی FFB در ورودی 20 % FFB بازی.
+FFB curve output at 40 % game FFB input.: خروجی منحنی FFB در ورودی 40 % FFB بازی.
+FFB curve output at 60 % game FFB input.: خروجی منحنی FFB در ورودی 60 % FFB بازی.
+FFB curve output at 80 % game FFB input.: خروجی منحنی FFB در ورودی 80 % FFB بازی.
+FFB curve output at 100 % game FFB input.: خروجی منحنی FFB در ورودی 100 % FFB بازی.
+Brake curve output at 20 % raw input.: خروجی منحنی ترمز در 20 % ورودی خام.
+Brake curve output at 40 % raw input.: خروجی منحنی ترمز در 40 % ورودی خام.
+Brake curve output at 60 % raw input.: خروجی منحنی ترمز در 60 % ورودی خام.
+Brake curve output at 80 % raw input.: خروجی منحنی ترمز در 80 % ورودی خام.
+Brake curve output at 100 % raw input.: خروجی منحنی ترمز در 100 % ورودی خام.
+Throttle curve output at 20 % raw input.: خروجی منحنی گاز در 20 % ورودی خام.
+Throttle curve output at 40 % raw input.: خروجی منحنی گاز در 40 % ورودی خام.
+Throttle curve output at 60 % raw input.: خروجی منحنی گاز در 60 % ورودی خام.
+Throttle curve output at 80 % raw input.: خروجی منحنی گاز در 80 % ورودی خام.
+Throttle curve output at 100 % raw input.: خروجی منحنی گاز در 100 % ورودی خام.
+Clutch curve output at 20 % raw input.: خروجی منحنی کلاچ در 20 % ورودی خام.
+Clutch curve output at 40 % raw input.: خروجی منحنی کلاچ در 40 % ورودی خام.
+Clutch curve output at 60 % raw input.: خروجی منحنی کلاچ در 60 % ورودی خام.
+Clutch curve output at 80 % raw input.: خروجی منحنی کلاچ در 80 % ورودی خام.
+Clutch curve output at 100 % raw input.: خروجی منحنی کلاچ در 100 % ورودی خام.
+Handbrake curve output at 20 % raw input.: خروجی منحنی ترمز دستی در 20 % ورودی خام.
+Handbrake curve output at 40 % raw input.: خروجی منحنی ترمز دستی در 40 % ورودی خام.
+Handbrake curve output at 60 % raw input.: خروجی منحنی ترمز دستی در 60 % ورودی خام.
+Handbrake curve output at 80 % raw input.: خروجی منحنی ترمز دستی در 80 % ورودی خام.
+Handbrake curve output at 100 % raw input.: خروجی منحنی ترمز دستی در 100 % ورودی خام.
+Throttle pedal minimum raw value.: حداقل مقدار خام پدال گاز.
+Throttle pedal maximum raw value.: حداکثر مقدار خام پدال گاز.
+Brake pedal minimum raw value.: حداقل مقدار خام پدال ترمز.
+Brake pedal maximum raw value.: حداکثر مقدار خام پدال ترمز.
+Clutch pedal minimum raw value.: حداقل مقدار خام پدال کلاچ.
+Clutch pedal maximum raw value.: حداکثر مقدار خام پدال کلاچ.
+RPM at which the first (lowest) LED turns on.: دور موتوری که اولین (پایین‌ترین) LED در آن روشن می‌شود.
+RPM at which the second LED turns on.: دور موتوری که دومین LED در آن روشن می‌شود.
+RPM at which the third LED turns on.: دور موتوری که سومین LED در آن روشن می‌شود.
+RPM at which the fourth LED turns on.: دور موتوری که چهارمین LED در آن روشن می‌شود.
+RPM at which the fifth LED turns on.: دور موتوری که پنجمین LED در آن روشن می‌شود.
+RPM at which the sixth LED turns on.: دور موتوری که ششمین LED در آن روشن می‌شود.
+RPM at which the seventh LED turns on.: دور موتوری که هفتمین LED در آن روشن می‌شود.
+RPM at which the eighth LED turns on.: دور موتوری که هشتمین LED در آن روشن می‌شود.
+RPM at which the ninth LED turns on.: دور موتوری که نهمین LED در آن روشن می‌شود.
+RPM at which the tenth (highest) LED turns on.: دور موتوری که دهمین (بالاترین) LED در آن روشن می‌شود.
+Brightness of the RGB buttons.: روشنایی دکمه‌های RGB.
+Brightness of the RPM LEDs.: روشنایی LEDهای RPM.
+Brightness of the dash RPM LEDs.: روشنایی LEDهای RPM نمایشگر.
+Brightness of the dash flag LEDs.: روشنایی LEDهای پرچم نمایشگر.
+Brightness of the older wheel's RPM LEDs.: روشنایی LEDهای RPM فرمان‌های قدیمی.
+Brightness of the sequential shifter LEDs.: روشنایی LEDهای دنده سکوئنشال.
+Enable for cars without auto-blip if you heel-and-toe manually.: برای خودروهای بدون گاز خودکار (اگر خودتان پاشنه-پنجه انجام نمی‌دهید) فعال کنید.
+Enable for games that have only a simple headlight on/off control.: برای بازی‌هایی که فقط کنترل ساده روشن/خاموش چراغ جلو دارند فعال کنید.
+Enable for games that only support a single headlight toggle.: برای بازی‌هایی که فقط یک کلید تغییر وضعیت چراغ جلو پشتیبانی می‌کنند فعال کنید.
+Enable for games that only support a single wiper toggle.: برای بازی‌هایی که فقط یک کلید تغییر وضعیت برف‌پاک‌کن پشتیبانی می‌کنند فعال کنید.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: اگر چیدمان فرمان/دسته شما ورودی برف‌پاک‌کن عقب را به استارت متصل می‌کند، برای واقع‌گرایی فعال کنید.
+Enable for powerful bases if the wheel oscillates when released.: برای پایه‌های قدرتمند، اگر فرمان هنگام رها شدن نوسان می‌کند فعال کنید.
+Enable if the preset targets a car driven with a sequential shifter.: اگر پیش‌تنظیم برای خودرویی با دنده سکوئنشال است فعال کنید.
+Enable if the preset targets a car driven with an H-pattern shifter.: اگر پیش‌تنظیم برای خودرویی با دنده H-الگو است فعال کنید.
+Enable if the preset targets a car driven with multifunction stalks.: اگر پیش‌تنظیم برای خودرویی با دسته‌های چندکاره است فعال کنید.
+Enable if the preset targets a car that uses the handbrake.: اگر پیش‌تنظیم برای خودرویی است که از ترمز دستی استفاده می‌کند فعال کنید.
+Enable if you want the sequential module and paddles to share bindings.: اگر می‌خواهید ماژول سکوئنشال و پدال‌های تعویض دنده کلیدهای مشترک داشته باشند فعال کنید.
+Enable if you want to retain road feel at the limit.: اگر می‌خواهید حس جاده در انتهای محدوده حفظ شود فعال کنید.
+Enable if your car requires a brief wipe input before the selected mode takes over.: اگر خودروی شما پیش از اعمال حالت انتخاب‌شده به یک ورودی پاک‌کردن کوتاه نیاز دارد فعال کنید.
+Enable if your game expects a held input for turn signals.: اگر بازی شما برای چراغ راهنما ورودی نگه‌داشتنی انتظار دارد فعال کنید.
+Enable if your game expects a toggle input for turn signals.: اگر بازی شما برای چراغ راهنما ورودی تغییر وضعیت (تکی) انتظار دارد فعال کنید.
+Enable only the combinations you use frequently to avoid accidental triggers.: برای جلوگیری از فعال‌سازی تصادفی، فقط ترکیب‌هایی را که زیاد استفاده می‌کنید فعال نمایید.
+Enable or disable wheel button combinations for quick settings changes.: ترکیب دکمه‌های فرمان را برای تغییر سریع تنظیمات فعال یا غیرفعال کنید.
+Flags for game telemetry; On for a static display; Off to disable.: پرچم‌ها برای تله‌متری بازی؛ روشن برای نمایش ثابت؛ خاموش برای غیرفعال‌سازی.
+Games usually provide their own centering spring; set this low.: بازی‌ها معمولاً فنر مرکزدهی خود را دارند؛ این مقدار را کم بگذارید.
+General simulated rotational inertia added to all wheel movement.: اینرسی چرخشی شبیه‌سازی‌شده عمومی که به تمام حرکات فرمان اضافه می‌شود.
+Handbrake range end (maximum value).: پایان محدوده ترمز دستی (حداکثر مقدار).
+Handbrake range start (minimum value).: شروع محدوده ترمز دستی (حداقل مقدار).
+Hold the turn signal button for as long as the signal should stay active.: تا زمانی که راهنما باید فعال بماند، دکمه راهنما را نگه دارید.
+How long the throttle blip lasts.: مدت زمانی که گاز لحظه‌ای ادامه دارد.
+Include H-pattern shifter settings in this preset.: تنظیمات دنده H-الگو را در این پیش‌تنظیم بگنجانید.
+Include base (wheelbase) settings in this preset.: تنظیمات پایه فرمان را در این پیش‌تنظیم بگنجانید.
+Include dash LED colors in this preset.: رنگ‌های LED نمایشگر را در این پیش‌تنظیم بگنجانید.
+Include dash indicator settings in this preset.: تنظیمات نشانگر نمایشگر را در این پیش‌تنظیم بگنجانید.
+Include handbrake settings in this preset.: تنظیمات ترمز دستی را در این پیش‌تنظیم بگنجانید.
+Include multifunction stalk settings in this preset.: تنظیمات دسته‌های چندکاره را در این پیش‌تنظیم بگنجانید.
+Include pedal settings in this preset.: تنظیمات پدال‌ها را در این پیش‌تنظیم بگنجانید.
+Include sequential shifter settings in this preset.: تنظیمات دنده سکوئنشال را در این پیش‌تنظیم بگنجانید.
+Include wheel LED colors in this preset.: رنگ‌های LED فرمان را در این پیش‌تنظیم بگنجانید.
+Include wheel settings in this preset.: تنظیمات فرمان را در این پیش‌تنظیم بگنجانید.
+Inertia applied by hands-off protection when you release the wheel.: اینرسی اعمال‌شده توسط محافظت رها کردن فرمان هنگام رها کردن آن.
+LED animation played on the RGB buttons when telemetry shows idle.: انیمیشن LED پخش‌شده روی دکمه‌های RGB هنگام حالت بیکار در تله‌متری.
+LED animation played on the RPM LEDs when telemetry shows idle.: انیمیشن LED پخش‌شده روی LEDهای RPM هنگام حالت بیکار در تله‌متری.
+LED animation played when the wheel is idle.: انیمیشن LED پخش‌شده هنگام بیکار بودن فرمان.
+Low values add realism; high values can mask details.: مقادیر کم واقع‌گرایی را افزایش می‌دهند؛ مقادیر زیاد ممکن است جزئیات را بپوشانند.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: باعث می‌شود دنده سکوئنشال از همان ورودی دکمه‌های پدال‌های تعویض دنده فرمان استفاده کند.
+Make turn signals toggle on/off with each press instead of being held.: باعث می‌شود چراغ راهنما با هر بار فشار دادن روشن/خاموش شود به‌جای نگه‌داشتن.
+Middle for most users; Soft for quieter operation.: متوسط برای بیشتر کاربران؛ نرم برای عملکرد کم‌صداتر.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: دقایق بی‌تحرکی پیش از شروع نورپردازی حالت بیکار. ۰ زمان انتظار را غیرفعال می‌کند.
+Off by default; enable only if you want per-preset wheel colors.: به‌صورت پیش‌فرض خاموش است؛ فقط اگر رنگ فرمان مجزا برای هر پیش‌تنظیم می‌خواهید فعال کنید.
+Off to disable idle lighting; Breathing for a subtle effect.: خاموش برای غیرفعال کردن نور حالت بیکار؛ تنفسی برای افکت ملایم.
+Off to disable; Color cycle for a rainbow effect.: خاموش برای غیرفعال کردن؛ چرخه رنگ برای افکت رنگین‌کمانی.
+Off to disable; Color cycle to match the RPM LEDs.: خاموش برای غیرفعال کردن؛ چرخه رنگ برای هماهنگی با LEDهای RPM.
+Offset the first curve point to the left or right.: نقطه اول منحنی را به چپ یا راست جابه‌جا کنید.
+On for a complete car-specific setup.: روشن برای یک پیکربندی کامل مخصوص خودرو.
+On if the preset should restore dash LED behavior.: روشن اگر پیش‌تنظیم باید رفتار LED نمایشگر را بازیابی کند.
+On if the preset should restore dash color settings.: روشن اگر پیش‌تنظیم باید تنظیمات رنگ نمایشگر را بازیابی کند.
+On if your base has the LED.: روشن اگر پایه شما دارای این LED است.
+Percent is easier to transfer between cars; RPM is more precise.: درصد برای انتقال بین خودروها آسان‌تر است؛ RPM دقیق‌تر است.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM برای دور موتور از بازی؛ خاموش برای غیرفعال‌سازی؛ روشن برای نمایش ثابت.
+Select the RPM LED display layout on older wheels.: چیدمان نمایش LEDهای RPM را در فرمان‌های قدیمی انتخاب کنید.
+Select the RPM LED display layout.: چیدمان نمایش LEDهای RPM را انتخاب کنید.
+Select the hands-off protection algorithm.: الگوریتم محافظت رها کردن فرمان را انتخاب کنید.
+Set according to your car's power band.: مطابق محدوده قدرت خودروی خود تنظیم کنید.
+Set the left analog stick to behave as buttons or as a D-pad.: رفتار استیک آنالوگ چپ را به‌عنوان دکمه یا جهت‌نما (D-Pad) تنظیم کنید.
+Set the rotary encoder to behave as buttons or as a knob.: رفتار انکودر چرخشی را به‌عنوان دکمه یا ولوم تنظیم کنید.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: ابتدا از طریق نسبت فرمان داخل بازی تنظیم کنید؛ ۵۴۰ تا ۹۰۰ درجه برای خودروهای جاده‌ای معمول است.
+Skip positional headlight states and use only on/off.: از حالت‌های موقعیتی چراغ جلو بگذرد و فقط از روشن/خاموش استفاده کند.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: جداگانه برای کنترل مستقل کلاچ/نقطه درگیری؛ ترکیبی برای یک کلاچ آنالوگ واحد.
+Start around 50 % and adjust until downshifts are smooth.: حدود 50 % شروع کنید و تا نرم شدن دنده معکوس‌ها تنظیم نمایید.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: تله‌متری برای RPM از بازی؛ ثابت برای رنگ یکنواخت؛ خاموش برای غیرفعال‌سازی.
+Throttle output level used for the auto blip.: سطح خروجی گاز استفاده‌شده برای گاز خودکار.
+Try both modes to see which matches your dash hardware.: هر دو حالت را امتحان کنید تا ببینید کدام با سخت‌افزار نمایشگر شما هماهنگ است.
+Try both modes to see which matches your wheel hardware.: هر دو حالت را امتحان کنید تا ببینید کدام با سخت‌افزار فرمان شما هماهنگ است.
+Try this alternative if the standard wiper compatibility does not work.: اگر حالت سازگاری استاندارد برف‌پاک‌کن کار نمی‌کند این جایگزین را امتحان کنید.
+Use only when the in-game wheel does not match your physical wheel.: فقط زمانی استفاده کنید که فرمان داخل بازی با فرمان فیزیکی شما مطابقت ندارد.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: برای نقاط زمان‌بندی فرمان‌های قدیمی از درصد حداکثر RPM یا مقادیر دقیق RPM استفاده کنید.
+Use percentage of max RPM or exact RPM values for timing points.: برای نقاط زمان‌بندی از درصد حداکثر RPM یا مقادیر دقیق RPM استفاده کنید.
+Use the rear wiper stalk input as an ignition/start button.: از ورودی دسته برف‌پاک‌کن عقب به‌عنوان دکمه استارت/سوییچ استفاده کنید.
+Use up/down rocker motion for wiper control instead of discrete buttons.: به‌جای دکمه‌های مجزا، از حرکت الاکلنگی بالا/پایین برای کنترل برف‌پاک‌کن استفاده کنید.
+Key Combination Settings: تنظیمات ترکیب کلیدها
+Include Devices: شامل کردن دستگاه‌ها
+Limit = {limit}°: محدودیت = {limit}°
+Fully depress throttle once: پدال گاز را یک بار تا انتها فشار دهید
+Fully depress brake once: پدال ترمز را یک بار تا انتها فشار دهید
+Fully depress clutch once: پدال کلاچ را یک بار تا انتها فشار دهید
+Fully depress the pedal once, then press Calibrate.: پدال را یک بار تا انتها فشار دهید و سپس دکمه کالیبره را بزنید.
+If you don't have ES wheel, please update it to the newest firmware: اگر فرمان ES ندارید، لطفاً میان‌افزار را به جدیدترین نسخه به‌روزرسانی کنید
+These colors are not saved to the dash: این رنگ‌ها روی نمایشگر ذخیره نمی‌شوند
+More to come...: موارد بیشتر به‌زودی...
+Doesn't overwrite unavailable devices: دستگاه‌های در دسترس‌نبوده را بازنویسی نمی‌کند
+These colors are not saved to the wheel: این رنگ‌ها روی فرمان ذخیره نمی‌شوند
+'Default: {name}': 'پیش‌فرض: {name}'
+Rotary {n} mode: حالت ولوم {n}
+Device disconnected...: دستگاه قطع شد...
+'Device disconnected. Trying wheel id: {id}...': 'دستگاه قطع شد. در حال آزمایش شناسه فرمان: {id}...'
+Preset settings: تنظیمات پیش‌تنظیم
+Preset name: نام پیش‌تنظیم
+Automatic activation: فعال‌سازی خودکار
+Apply automatically: اعمال خودکار
+Apply when selected process is running: اعمال هنگام اجرای فرآیند انتخاب‌شده
+Process name: نام فرآیند
+Select running process: انتخاب فرآیند در حال اجرا
+Default preset: پیش‌تنظیم پیش‌فرض
+Activate if no other automatic preset applies: فعال‌سازی در صورتی که هیچ پیش‌تنظیم خودکار دیگری اعمال نشود
+Delete: حذف
+Back: بازگشت
+Process name filter: فیلتر نام فرآیند
+Process list: فهرست فرآیندها
+Enter at least three letters: حداقل سه حرف وارد کنید
+Map game force feedback strength to wheel base output strength at different input levels.: قدرت فورس فیدبک بازی را در سطوح مختلف ورودی به قدرت خروجی پایه فرمان نگاشت می‌کند.
+Reset all base settings to their default values.: بازنشانی تمام تنظیمات پایه به مقادیر پیش‌فرض.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: با پیش‌تنظیم خطی شروع کنید؛ سایر پیش‌تنظیم‌ها را فقط اگر پاسخ غیرخطی خاصی می‌خواهید استفاده کنید.
+Use this if the wheel base behaves unexpectedly after tuning.: اگر پایه فرمان پس از تنظیم رفتار غیرمنتظره‌ای دارد از این استفاده کنید.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: رنگ‌های LED نشانگر RPM نمایشگر از دور موتور پایین تا بالا.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: رنگ‌های استفاده‌شده در توالی چشمک‌زن آزمایش نشانگر نمایشگر. روی نمایشگر ذخیره نمی‌شوند.
+Default colors for the telemetry flag LEDs on the dash.: رنگ‌های پیش‌فرض برای LEDهای پرچم تله‌متری روی نمایشگر.
+Green (low), Red (mid), Magenta (high): سبز (پایین)، قرمز (متوسط)، سرخابی (بالا)
+Only visible in RPM mode; tune per car and track.: فقط در حالت RPM قابل مشاهده است؛ برای هر خودرو و پیست تنظیم کنید.
+RPM LED activation points as exact RPM values.: نقاط فعال‌سازی LEDهای RPM به‌عنوان مقادیر دقیق RPM.
+RPM LED activation points as percentages of max RPM.: نقاط فعال‌سازی LEDهای RPM به‌عنوان درصدی از حداکثر RPM.
+Reset all dash indicator settings to their default values.: بازنشانی تمام تنظیمات نشانگر نمایشگر به مقادیر پیش‌فرض.
+Run a preview of the dash RPM and flag indicator patterns.: اجرای پیش‌نمایش الگوهای RPM و نشانگر پرچم نمایشگر.
+Set colors that match your preferred flag meanings.: رنگ‌هایی متناسب با معانی پرچم دلخواه خود تنظیم کنید.
+Use distinct colors for each RPM range so they are easy to read at a glance.: برای هر محدوده RPM رنگ‌های متمایز انتخاب کنید تا در یک نگاه به‌راحتی خوانده شوند.
+Use the Early/Normal/Late presets as a starting point.: از پیش‌تنظیم‌های زود/عادی/دیر به‌عنوان نقطه شروع استفاده کنید.
+Use this if LED timing or colors become inconsistent.: اگر زمان‌بندی یا رنگ LEDها ناهماهنگ شد از این استفاده کنید.
+Use to verify LED placement and colors without launching a game.: برای بررسی جایگاه و رنگ LEDها بدون نیاز به اجرای بازی استفاده کنید.
+Used only for the Test button preview.: فقط برای پیش‌نمایش دکمه آزمایش استفاده می‌شود.
+No generic devices have been added to the detection fix list yet.: هنوز هیچ دستگاه عمومی به فهرست اصلاح شناسایی اضافه نشده است.
+No suitable generic joysticks were found to add to the detection fix list.: هیچ جوی‌استیک عمومی مناسبی برای افزودن به فهرست اصلاح شناسایی یافت نشد.
+Return to the list of configured generic devices.: بازگشت به فهرست دستگاه‌های عمومی پیکربندی‌شده.
+Use after reviewing available joysticks to add to the detection fix list.: پس از بررسی جوی‌استیک‌های موجود، برای افزودن به فهرست اصلاح شناسایی استفاده کنید.
+Calibrate the H-pattern shifter gate positions.: موقعیت دروازه‌های دنده H-الگو را کالیبره کنید.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'توالی نمایش‌داده‌شده در سطر را دنبال کنید: R، 7، R، خلاص.'
+Reset the H-pattern auto-blip settings to their default values.: بازنشانی تنظیمات گاز خودکار دنده H-الگو به مقادیر پیش‌فرض.
+Use this if throttle blip behavior becomes inconsistent.: اگر رفتار گاز لحظه‌ای ناهماهنگ شد از این استفاده کنید.
+Calibrate the handbrake input range.: محدوده ورودی ترمز دستی را کالیبره کنید.
+Handbrake response curve from raw input to game output.: منحنی پاسخ ترمز دستی از ورودی خام به خروجی بازی.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: خطی برای پاسخ ۱ به ۱؛ سایر پیش‌تنظیم‌ها را فقط اگر حس خاصی نیاز دارید استفاده کنید.
+Pull the handbrake fully once when prompted.: هنگام درخواست، ترمز دستی را یک بار تا انتها بکشید.
+Reset the handbrake settings to their default values.: بازنشانی تنظیمات ترمز دستی به مقادیر پیش‌فرض.
+Use this if the handbrake response feels wrong after tuning.: اگر پاسخ ترمز دستی پس از تنظیم نادرست به نظر می‌رسد از این استفاده کنید.
+Show information about the Boxflat application and version.: نمایش اطلاعات درباره برنامه Boxflat و نسخه آن.
+Use to check the installed version and project links.: برای بررسی نسخه نصب‌شده و پیوندهای پروژه استفاده کنید.
+Apply workarounds so some games detect MOZA devices correctly.: اعمال راه‌حل‌هایی تا برخی بازی‌ها دستگاه‌های MOZA را به‌درستی شناسایی کنند.
+Automatically load the default preset when Boxflat starts.: بارگذاری خودکار پیش‌تنظیم پیش‌فرض هنگام شروع Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: در Proton 10+ یا Wine 10+ غیرفعال کنید؛ فقط اگر بازی همچنان فرمان را شناسایی نکرد فعال نمایید.
+Enable if you want Boxflat available without manually launching it.: اگر می‌خواهید Boxflat بدون اجرای دستی در دسترس باشد فعال کنید.
+Enable if you want your default preset applied at startup.: اگر می‌خواهید پیش‌تنظیم پیش‌فرض هنگام شروع اعمال شود فعال کنید.
+Enable only when running on startup with background mode active.: فقط هنگام اجرا در راه‌اندازی سیستم با حالت پس‌زمینه فعال استفاده کنید.
+Enable to keep presets and device handling active.: برای فعال نگه داشتن پیش‌تنظیم‌ها و مدیریت دستگاه‌ها فعال کنید.
+Enter a number; click Read first to see the current value.: یک عدد وارد کنید؛ ابتدا برای دیدن مقدار فعلی روی خواندن کلیک کنید.
+Expose brake calibration controls in the Pedals panel.: نمایش کنترل‌های کالیبراسیون ترمز در پنل پدال‌ها.
+Keep Boxflat running in the background after the window is closed.: پس از بستن پنجره، Boxflat را در پس‌زمینه در حال اجرا نگه دارد.
+Only enable if you need to recalibrate brake limits; use with care.: فقط اگر نیاز به کالیبراسیون مجدد حدود ترمز دارید فعال کنید؛ با احتیاط استفاده نمایید.
+Read the current value, write a new value, or open the command database.: مقدار فعلی را بخوانید، مقدار جدید بنویسید یا پایگاه داده دستورات را باز کنید.
+Serial command name to read or write.: نام دستور سریال برای خواندن یا نوشتن.
+Start Boxflat automatically when you log in.: اجرای خودکار Boxflat هنگام ورود به سیستم.
+Start Boxflat without showing the main window.: اجرای Boxflat بدون نمایش پنجره اصلی.
+Use names from the serial command database.: از نام‌های موجود در پایگاه داده دستورات سریال استفاده کنید.
+Use only if you know what the command does.: فقط اگر می‌دانید دستور چه کاری انجام می‌دهد استفاده کنید.
+Value to send with the write command.: مقداری که با دستور نوشتن ارسال می‌شود.
+Use this if the pedal response feels wrong after tuning.: اگر پاسخ پدال پس از تنظیم نادرست به نظر می‌رسد از این استفاده کنید.
+Choose which device settings are included when saving or loading this preset.: انتخاب کنید تنظیمات کدام دستگاه‌ها هنگام ذخیره یا بارگذاری این پیش‌تنظیم لحاظ شوند.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: یک فایل پیش‌تنظیم .yml برنامه Boxflat را از هر جای رایانه وارد کنید یا پوشه پیش‌تنظیم‌ها را باز کنید.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: یک فایل پیش‌تنظیم .yml اشتراکی را وارد کرده و سپس روی بارگذاری کلیک کنید تا روی سخت‌افزار Moza اعمال شود.
+Include only the devices you want the preset to control.: فقط دستگاه‌هایی را که می‌خواهید پیش‌تنظیم کنترل کند شامل نمایید.
+Make sure the desired devices are included before saving.: پیش از ذخیره، از شامل شدن دستگاه‌های دلخواه مطمئن شوید.
+Name for the preset being saved.: نام پیش‌تنظیمی که ذخیره می‌شود.
+Save the current device settings as a preset with the given name.: ذخیره تنظیمات فعلی دستگاه با نام داده‌شده به‌عنوان پیش‌تنظیم.
+Use a descriptive name that identifies the car or game.: از نامی توصیفی که خودرو یا بازی را مشخص کند استفاده نمایید.
+Color of the first sequential shifter LED.: رنگ اولین LED دنده سکوئنشال.
+Color of the second sequential shifter LED.: رنگ دومین LED دنده سکوئنشال.
+Reset the sequential shifter settings to their default values.: بازنشانی تنظیمات دنده سکوئنشال به مقادیر پیش‌فرض.
+Use this if shift direction or LED behavior becomes inconsistent.: اگر جهت تعویض دنده یا رفتار LEDها ناهماهنگ شد از این استفاده کنید.
+Reset all multifunction stalk compatibility settings to their default values.: بازنشانی تمام تنظیمات سازگاری دسته‌های چندکاره به مقادیر پیش‌فرض.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: اگر چراغ راهنما، چراغ‌های جلو یا برف‌پاک‌کن‌ها رفتار غیرمنتظره‌ای دارند از این استفاده کنید.
+Calibrate the analog clutch paddle range.: محدوده پدال‌های کلاچ آنالوگ را کالیبره کنید.
+Color of the idle LED effect on the wheel.: رنگ افکت LED حالت بیکار روی فرمان.
+Colors of the RGB buttons on the wheel.: رنگ‌های دکمه‌های RGB روی فرمان.
+Colors of the RPM indicator LEDs from low to high engine speed.: رنگ‌های LEDهای نشانگر RPM از دور موتور پایین تا بالا.
+Colors of the additional TSW/Racing-style button cluster.: رنگ‌های مجموعه دکمه‌های اضافی سبک TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: رنگ‌های استفاده‌شده در توالی چشمک‌زن آزمایش تله‌متری. روی فرمان ذخیره نمی‌شوند.
+Copy the current telemetry idle effect and interval to the button idle settings.: کپی کردن افکت و فاصله حالت بیکار تله‌متری فعلی به تنظیمات حالت بیکار دکمه‌ها.
+Follow the on-screen instructions and fully depress both paddles.: دستورالعمل‌های روی صفحه را دنبال کنید و هر دو پدال را تا انتها فشار دهید.
+Green (low), Red (mid), Blue (high): سبز (پایین)، قرمز (متوسط)، آبی (بالا)
+Only visible on wheels that have the extra TSW buttons.: فقط در فرمان‌هایی که دکمه‌های اضافی TSW دارند قابل مشاهده است.
+Reset all wheel settings to their default values.: بازنشانی تمام تنظیمات فرمان به مقادیر پیش‌فرض.
+Run a preview of the RPM and button LED telemetry patterns.: اجرای پیش‌نمایش الگوهای تله‌متری LEDهای RPM و دکمه‌ها.
+Set per-button colors to help identify controls in the dark.: تنظیم رنگ برای هر دکمه جهت شناسایی آسان‌تر کنترل‌ها در تاریکی.
+Use this if LED, paddle, or button behavior becomes inconsistent.: اگر رفتار LED، پدال یا دکمه‌ها ناهماهنگ شد از این استفاده کنید.
+Use this to keep button and RPM idle animations consistent.: برای یکدست نگه داشتن انیمیشن‌های حالت بیکار دکمه‌ها و RPM استفاده کنید.
+White: سفید
+White or any dim color to avoid distraction.: سفید یا هر رنگ ملایمی برای جلوگیری از حواس‌پرتی.
+Calibrate the analog clutch paddle range for older wheel firmware.: کالیبراسیون محدوده پدال‌های کلاچ آنالوگ برای میان‌افزار فرمان‌های قدیمی.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: رنگ‌های LEDهای نشانگر RPM فرمان‌های قدیمی از دور موتور پایین تا بالا.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: رنگ‌های استفاده‌شده در توالی چشمک‌زن آزمایش نشانگر فرمان. روی فرمان ذخیره نمی‌شوند.
+Reset all old-wheel settings to their default values.: بازنشانی تمام تنظیمات فرمان قدیمی به مقادیر پیش‌فرض.
+Run a preview of the older wheel's RPM LED patterns.: اجرای پیش‌نمایش الگوهای LED RPM فرمان‌های قدیمی.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: اگر رفتار LED، پدال یا دکمه‌ها در فرمان قدیمی ناهماهنگ شد از این استفاده کنید.
+Language changed: زبان تغییر یافت
+Restart qBoxflat now to apply the selected language?: آیا برای اعمال زبان انتخاب‌شده، qBoxflat اکنون دوباره راه‌اندازی شود؟
+You can keep using qBoxflat and restart later.: می‌توانید به استفاده از qBoxflat ادامه دهید و بعداً دوباره راه‌اندازی کنید.
+Restart now: راه‌اندازی مجدد اکنون
+Later: بعداً
+Restart failed: راه‌اندازی مجدد ناموفق بود
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat نتوانست دوباره راه‌اندازی شود. لطفاً آن را به‌صورت دستی دوباره اجرا کنید.
+Apply the selected language now?: زبان انتخاب‌شده اکنون اعمال شود؟
+Apply now: اعمال اکنون

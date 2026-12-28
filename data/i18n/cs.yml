@@ -1,0 +1,703 @@
+Home: Domů
+Base: Základna
+Dash: Displej
+Wheel: Volant
+Wheel Old: Volant (starší)
+Pedals: Pedály
+H-Pattern Shifter: H-řazení
+Sequential Shifter: Sekvenční řazení
+Handbrake: Ruční brzda
+Multifunction Stalks: Multifunkční páčky
+Universal Hub: Univerzální hub
+Presets: Předvolby
+Generic Devices: Obecná zařízení
+Other: Ostatní
+About: O aplikaci
+Effects: Efekty
+EQ: EQ
+Curve: Křivka
+Misc: Různé
+Colors: Barvy
+General: Obecné
+RPM: Otáčky
+Buttons: Tlačítka
+Throttle: Plyn
+Brake: Brzda
+Clutch: Spojka
+Info: Informace
+Settings: Nastavení
+Center: Vycentrovat
+Calibration: Kalibrace
+Calibrate: Kalibrovat
+Reset: Obnovit
+Save: Uložit
+Load: Načíst
+Import: Importovat
+Open Folder: Otevřít složku
+Remove: Odebrat
+Go back: Zpět
+Test: Test
+Play: Přehrát
+Read: Číst
+Write: Zapsat
+Database: Databáze
+Close: Zavřít
+Connected: Připojeno
+Connecting...: Připojování...
+Disconnected: Odpojeno
+Enabled: Povoleno
+Disabled: Zakázáno
+Device disconnected: Zařízení odpojeno
+Show Window: Zobrazit okno
+Hide Window: Skrýt okno
+Quit: Ukončit
+Preset loaded: Předvolba načtena
+'Active preset: {preset}': 'Aktivní předvolba: {preset}'
+Running in the background: Běží na pozadí
+You can disable this behavior in Other settings: Toto chování lze zakázat v nastavení Ostatní
+Moza Racing software suite — Qt6/KDE edition: Softwarová sada Moza Racing — edice Qt6/KDE
+'Qt/KDE port: {author}': 'Port Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Původní Boxflat: {author}'
+'License: {license}': 'Licence: {license}'
+Links: Odkazy
+'{app} repository': Repozitář {app}
+Report a Qt/KDE issue: Nahlásit chybu Qt/KDE
+Upstream Boxflat: Původní Boxflat
+FFB Driver (universal-pidff): Ovladač FFB (universal-pidff)
+udev rules guide: Průvodce pravidly udev
+Request a feature: Navrhnout funkci
+Range: Rozsah
+Default: Výchozí
+Recommended: Doporučeno
+Wheelbase: Základna volantu
+Steering position: Poloha řízení
+Adjust center point: Upravit středový bod
+E-Stop status: Stav nouzového zastavení
+Throttle input: Vstup plynu
+Brake input: Vstup brzdy
+Clutch input: Vstup spojky
+Input: Vstup
+Core settings: Základní nastavení
+Basic settings: Hlavní nastavení
+Protection: Ochrana
+High Speed Damping: Tlumení při vysoké rychlosti
+Steering input: Vstup řízení
+Wheel Rotation Angle: Úhel otočení volantu
+Round and round: Stále dokola
+Standby mode: Pohotovostní režim
+Force Feedback: Force Feedback
+E-Stop override: Přemostění nouzového zastavení
+Base torque output: Výstupní moment základny
+Game FFB strength: Síla FFB ze hry
+Maximum Wheel Speed: Maximální rychlost volantu
+Hands-Off Protection: Ochrana při puštění volantu
+Protection Mode: Režim ochrany
+Mode 1: Režim 1
+Mode 2: Režim 2
+Steering Wheel Inertia: Setrvačnost volantu
+Damping Level: Úroveň tlumení
+Trigger Speed: Spouštěcí rychlost
+Wheelbase Effects: Efekty základny
+Natural Inertia: Přirozená setrvačnost
+Wheel Friction: Tření volantu
+Wheel Damper: Tlumič volantu
+Wheel Spring: Pružina volantu
+Game Effects: Herní efekty
+Game Spring: Herní pružina
+Game Damper: Herní tlumič
+Game Friction: Herní tření
+Game Inertia: Herní setrvačnost
+Soft limit: Měkký doraz
+Soft Limit Stiffness: Tuhost měkkého dorazu
+Soft Limit Strength: Síla měkkého dorazu
+Soft Limit Retain Game FFB: Zachovat herní FFB na dorazu
+Temperature Control Strategy: Strategie řízení teploty
+Conservative: Konzervativní
+Radical: Radikální
+Conservative = 50°C, Radical = 60°C: Konzervativní = 50°C, Radikální = 60°C
+Force Feedback Reversal: Obrácení Force Feedbacku
+FFB interpolation: Interpolace FFB
+Road Sensitivity: Citlivost na vozovku
+Base Status Indicator: Stavová kontrolka základny
+Temperatures: Teploty
+Motor Temperature: Teplota motoru
+MOSFET Temperature: Teplota MOSFET
+MCU Temperature: Teplota MCU
+Compatibility modes: Režimy kompatibility
+Restore default settings: Obnovit výchozí nastavení
+Other settings: Další nastavení
+Application settings: Nastavení aplikace
+Background settings: Nastavení na pozadí
+Base Bluetooth: Bluetooth základny
+For the mobile app: Pro mobilní aplikaci
+Base FH5 compatibility mode: Režim kompatibility FH5 pro základnu
+Pedals FH5 compatibility mode: Režim kompatibility FH5 pro pedály
+Please, disable this on Linux: Na Linuxu prosím zakažte
+Load default preset on application startup: Načíst výchozí předvolbu při spuštění
+Enable Brake Calibration: Povolit kalibraci brzdy
+Do it at your own risk: Na vlastní nebezpečí
+Enable Moza detection fixes: Povolit opravy detekce Moza
+Not needed with Proton 10+: S Protonem 10+ není potřeba
+Run in the background: Spustit na pozadí
+Run on startup: Spustit při startu systému
+Start hidden: Spustit skrytě
+Language: Jazyk
+Restart qBoxflat to apply language changes: Restartujte qBoxflat pro použití změny jazyka
+Automatic (system): Automaticky (systém)
+Select the interface language.: Vyberte jazyk rozhraní.
+Use Automatic to follow your system locale, or choose a specific language.: Automaticky sleduje jazyk systému, nebo zvolte konkrétní jazyk.
+Tray icon: Ikona v oznamovací oblasti
+Match system theme or pick a specific icon: Přizpůsobit motivu systému nebo vybrat ikonu
+Automatic (follow theme): Automaticky (podle motivu)
+Monochrome light: Monochromatická světlá
+Monochrome dark: Monochromatická tmavá
+Full color (app icon): Barevná (ikona aplikace)
+Select the system tray icon style.: Vyberte styl ikony v oznamovací oblasti.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automaticky se přizpůsobí světlým i tmavým panelům, nebo zvolte pevnou ikonu.
+Custom command: Vlastní příkaz
+Command name: Název příkazu
+Value: Hodnota
+Execute command: Spustit příkaz
+Linear: Lineární
+S Curve: S-křivka
+Exponential: Exponenciální
+Parabolic: Parabolická
+Inverted S: Obrácené S
+Range Start: Začátek rozsahu
+Range End: Konec rozsahu
+Reverse Direction: Obrátit směr
+Sensor ratio: Poměr snímačů
+Handbrake settings: Nastavení ruční brzdy
+Handbrake Mode: Režim ruční brzdy
+Handbrake Range: Rozsah ruční brzdy
+Handbrake Curve: Křivka ruční brzdy
+Handbrake Calibration: Kalibrace ruční brzdy
+Axis: Osa
+Button: Tlačítko
+Button threshold: Práh tlačítka
+Pull handbrake fully once: Jednou úplně zatáhněte ruční brzdu
+Save preset: Uložit předvolbu
+Preset Name: Název předvolby
+Preset files: Soubory předvoleb
+Preset list: Seznam předvoleb
+No presets saved yet: Zatím nejsou uloženy žádné předvolby
+Import a .yml preset from disk or open the presets folder: Importujte předvolbu .yml z disku nebo otevřete složku předvoleb
+Save your current settings above or import a .yml preset: Uložte aktuální nastavení výše nebo importujte předvolbu .yml
+Indicator modes: Režimy indikátorů
+RPM settings: Nastavení otáček
+Timings: Časování
+Dash Colors: Barvy displeje
+RPM Colors: Barvy otáček
+Wheel Colors: Barvy volantu
+Brightness: Jas
+RPM Brightness: Jas otáčkoměru
+Buttons Brightness: Jas tlačítek
+Flag Brightness: Jas vlajek
+'Off': Vypnuto
+'On ': 'Zapnuto '
+Early: Brzy
+Normal: Normální
+Late: Pozdě
+Soft: Měkký
+Middle: Střední
+Hard: Tvrdý
+Left: Vlevo
+Right: Vpravo
+None: Žádný
+Static: Statický
+Breathing: Dýchání
+Combined: Kombinovaný
+Split: Rozdělený
+Shift Settings: Nastavení řazení
+Reverse Shift Direction: Obrátit směr řazení
+Auto Downshift Throttle Blip: Automatický meziplyn při podřazení
+Auto Blip Output: Úroveň meziplynu
+Auto Blip Duration: Délka meziplynu
+Device Calibration: Kalibrace zařízení
+Connected joysticks: Připojené joysticky
+No configured devices: Žádná nakonfigurovaná zařízení
+Fix Detection: Opravit detekci
+Ignore Axes: Ignorovat osy
+Ignore Buttons: Ignorovat tlačítka
+Headlights: Světlomety
+Wipers: Stěrače
+Lights: Světla
+Turn Signals toggle: Blinkry (přepínání)
+Turn Signals hold: Blinkry (podržení)
+Base Port: Port základny
+Pedals Port: Port pedálů
+Telemetry: Telemetrie
+Telemetry Mode: Režim telemetrie
+Startup music: Úvodní hudba
+Volume: Hlasitost
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0 % = pouze snímač úhlu
+
+  100 % = pouze tenzometr'
+Accessories: Příslušenství
+Blink interval (ms): Interval blikání (ms)
+Blinking Interval: Interval blikání
+Calibrate Paddles: Kalibrovat pádla
+Clutch Paddles: Spojková pádla
+Clutch Split Point: Bod záběru spojky
+Current Gear: Aktuální stupeň
+Cycling instead of discrete buttons: Přepínání v cyklu místo jednotlivých tlačítek
+D-Pad: Směrový kříž
+Dash indicator test: Test indikátorů displeje
+Default = 100%: Výchozí = 100 %
+Default = 50%: Výchozí = 50 %
+Devices with detection fix: Zařízení s opravou detekce
+Does nothing if your base doesn't have it: Nemá žádný vliv, pokud to základna nepodporuje
+Dual Clutch Paddles Mode: Režim dvojitých spojkových pádel
+Easy rev match: Snadné srovnání otáček
+FFB Curve: Křivka FFB
+FFB Equalizer: Ekvalizér FFB
+Flag Default Colors: Výchozí barvy vlajek
+Flags: Vlajky
+Flags Indicator: Indikátor vlajek
+Follow instructions here: Postupujte podle pokynů zde
+For games that only have on/off headlights: Pro hry, které mají jen zapnutí/vypnutí světel
+Game FFB to Output FFB ratio: Poměr herního FFB k výstupnímu FFB
+General mode: Obecný režim
+Hold button as long as signal is active: Podržet tlačítko po dobu aktivního signálu
+Idle: Nečinnost
+Idle effect: Efekt při nečinnosti
+Indicator settings: Nastavení indikátorů
+Is it my turn now?: Jsem teď na řadě?
+Knob (+/-): Otočný ovladač (+/-)
+Left Stick Mode: Režim levé páčky
+Match: Sladit
+Match with telemetry: Sladit s telemetrií
+Miliseconds: Milisekundy
+Mode: Režim
+Mostly causes issues: Většinou způsobuje problémy
+No promising devices: Žádná vhodná zařízení
+Offsets first curve point to the left: Posune první bod křivky doleva
+One and done: Jednou a hotovo
+Paddle Shifter Synchronization: Synchronizace řadicích pádel
+Percent: Procenta
+Perfectly balanced, as all things should be: Dokonale vyvážené, jak má vše být
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Při zrušení stiskněte tlačítko znovu
+Pretty immersive: Velmi realistické
+Preview: Náhled
+Quick wipe emulation: Emulace krátkého setření
+RPM Blinking: Blikání otáček
+RPM Indicator Display Mode: Režim zobrazení indikátoru otáček
+RPM Indicator Mode: Režim indikátoru otáček
+RPM Indicator Timing: Časování indikátoru otáček
+RPM Mode: Režim otáček
+Rear wiper as ignition: Zadní stěrač jako zapalování
+Repaired non-monotonic handbrake response curve: Opravena nemonotónní křivka odezvy ruční brzdy
+Rotary Encoder Mode: Režim otočného enkodéru
+S1 Color: Barva S1
+S2 Color: Barva S2
+Saving: Ukládání
+Select music: Vybrat hudbu
+Shift into R > 7th > R > Neutral: Zařaďte R > 7. > R > Neutrál
+Skip positional: Přeskočit polohové
+Startup music enabled: Úvodní hudba povolena
+Stick D-Pad Mode: Režim směrového kříže páčky
+Stronger around center: Silnější kolem středu
+Telemetry test: Test telemetrie
+Throttle blip: Meziplyn
+Timeout minutes: Časový limit (minuty)
+Unsupported in firmware: Nepodporováno ve firmwaru
+Up/Down instead of discrete buttons: Nahoru/Dolů místo jednotlivých tlačítek
+Use the same buttons as paddle shifters. Works with USB now!: Použít stejná tlačítka jako řadicí pádla. Nyní funguje i přes USB!
+Very loud over 20: Nad 20 velmi hlasité
+We are so in sync!: Dokonale synchronizováno!
+Wheel indicator test: Test indikátorů volantu
+Wipers alternative: Alternativní stěrače
+'"Improves" FFB by interpolating between values.': „Vylepšuje“ FFB interpolací mezi hodnotami.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = pouze snímač úhlu; 100 % = pouze tenzometr. Pokud máte tenzometrickou sadu, nastavte 100 %.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 pro vycentrovanou křivku.
+10 for daytime; lower in a dark room.: 10 pro denní světlo; v tmavé místnosti snižte.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, nebo 0 pro trvalé vypnutí podsvícení při nečinnosti.
+100 % for a linear brake curve.: 100 % pro lineární křivku brzdy.
+100 % for a linear clutch curve.: 100 % pro lineární křivku spojky.
+100 % for a linear curve.: 100 % pro lineární křivku.
+100 % for a linear throttle curve.: 100 % pro lineární křivku plynu.
+100 % for daytime; lower at night.: 100 % pro denní světlo; v noci snižte.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % pro většinu uživatelů; snižte jen pokud je volant příliš silný. Pokud FFB nefunguje, zkuste 95 %.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, pokud hra používá centrovací pružinu; jinak méně.
+100–300 ms is typical; shorter for fast gearboxes.: Obvykle 100–300 ms; kratší pro rychlé převodovky.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 pro volanty KS/GS; přizpůsobte podle doporučené značky pro váš volant.
+120 kph is a safe starting point.: 120 km/h je bezpečný výchozí bod.
+15 for daytime; lower at night.: 15 pro denní světlo; v noci snižte.
+20 % for a linear brake curve.: 20 % pro lineární křivku brzdy.
+20 % for a linear clutch curve.: 20 % pro lineární křivku spojky.
+20 % for a linear curve.: 20 % pro lineární křivku.
+20 % for a linear throttle curve.: 20 % pro lineární křivku plynu.
+20 or lower; the base speaker can be very loud above 20.: 20 nebo méně; reproduktor základny může být nad 20 velmi hlasitý.
+250 is a balanced starting point.: 250 je vyvážený výchozí bod.
+250 ms for a clear but not distracting blink.: 250 ms pro zřetelné, ale nerušivé blikání.
+2500 ms for a gentle effect.: 2500 ms pro jemný efekt.
+2500 ms for a gentle pulse.: 2500 ms pro jemné pulzování.
+40 % for a linear brake curve.: 40 % pro lineární křivku brzdy.
+40 % for a linear clutch curve.: 40 % pro lineární křivku spojky.
+40 % for a linear curve.: 40 % pro lineární křivku.
+40 % for a linear throttle curve.: 40 % pro lineární křivku plynu.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 je vyvážené; nižší hodnota pro hladší pocit, vyšší pro více detailů.
+50 % is a balanced starting point.: 50 % je vyvážený výchozí bod.
+50 %; adjust to taste.: 50 %; upravte podle chuti.
+50 %; increase for more tire scrub feel.: 50 %; zvyšte pro výraznější odezvu pneumatik.
+50 %; reduce if effects feel exaggerated.: 50 %; snižte, pokud efekty působí přehnaně.
+6 provides a clear but not harsh limit.: 6 poskytuje zřetelný, ale ne tvrdý doraz.
+60 % for a linear brake curve.: 60 % pro lineární křivku brzdy.
+60 % for a linear clutch curve.: 60 % pro lineární křivku spojky.
+60 % for a linear curve.: 60 % pro lineární křivku.
+60 % for a linear throttle curve.: 60 % pro lineární křivku plynu.
+80 % for a linear brake curve.: 80 % pro lineární křivku brzdy.
+80 % for a linear clutch curve.: 80 % pro lineární křivku spojky.
+80 % for a linear curve.: 80 % pro lineární křivku.
+80 % for a linear throttle curve.: 80 % pro lineární křivku plynu.
+Activation threshold when the handbrake is in Button mode.: Práh aktivace, když je ruční brzda v režimu tlačítka.
+Adjust the strength of each force feedback frequency band.: Upravte sílu jednotlivých frekvenčních pásem Force Feedbacku.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Pomocí posuvníku Citlivost na vozovku vyberte předvolbu a poté dolaďte jednotlivá pásma.
+Adjust to match your car's clutch engagement point.: Upravte podle bodu záběru spojky vašeho vozu.
+All off: Vše vypnuto
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Automaticky přidat meziplyn při podřazení s H-řazením.
+Axis for analog control; Button if your game only supports digital handbrake input.: Osa pro analogové ovládání; Tlačítko, pokud hra podporuje jen digitální ruční brzdu.
+Bite point for the split clutch paddles.: Bod záběru pro rozdělená spojková pádla.
+Blend between angle sensor and load cell for brake input.: Poměr mezi snímačem úhlu a tenzometrem pro vstup brzdy.
+Blink interval for the RPM indicator in milliseconds.: Interval blikání indikátoru otáček v milisekundách.
+Blink interval for the button idle LED effect.: Interval blikání LED efektu tlačítek při nečinnosti.
+Blink interval for the idle LED effect.: Interval blikání LED efektu při nečinnosti.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Interval blikání indikátoru otáček staršího volantu v milisekundách.
+Blink interval for the telemetry idle LED effect.: Interval blikání LED efektu telemetrie při nečinnosti.
+Calibrate automatically using the Calibration button.: Kalibrujte automaticky pomocí tlačítka Kalibrace.
+Choose by ear; preview with the Play button.: Vyberte podle sluchu; vyzkoušejte tlačítkem Přehrát.
+Choose how the RPM LEDs are controlled.: Zvolte způsob ovládání LED otáčkoměru.
+Choose how the clutch paddles behave.: Zvolte chování spojkových pádel.
+Choose how the dash RPM LEDs are controlled.: Zvolte způsob ovládání LED otáčkoměru na displeji.
+Choose how the dash flag LEDs are controlled.: Zvolte způsob ovládání LED vlajek na displeji.
+Choose how the older wheel's RPM LEDs are controlled.: Zvolte způsob ovládání LED otáčkoměru staršího volantu.
+Choose whether the handbrake is read as an analog axis or a digital button.: Zvolte, zda se ruční brzda čte jako analogová osa nebo digitální tlačítko.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konzervativní (cíl 50 °C) pro tišší chod; Radikální (60 °C) pro trvalý výkon.
+Constant: Konstantní
+Buttons for most sims; Knob if the game supports encoder input.: Tlačítka pro většinu simulátorů; Otočný ovladač, pokud hra podporuje enkodér.
+Cycle through headlight modes instead of using discrete buttons.: Přepínat režimy světlometů v cyklu místo jednotlivých tlačítek.
+Cycle through wiper modes instead of using discrete buttons.: Přepínat režimy stěračů v cyklu místo jednotlivých tlačítek.
+D-Pad for menu navigation; Buttons for extra inputs.: Směrový kříž pro pohyb v nabídkách; Tlačítka pro další vstupy.
+Damping applied at high wheel speeds.: Tlumení působící při vysokých rychlostech otáčení volantu.
+Damping effect generated by the wheel base.: Efekt tlumení generovaný základnou volantu.
+Disable if you do not use the MOZA mobile app.: Zakažte, pokud nepoužíváte mobilní aplikaci MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Na Linuxu zakažte; povolte jen pokud FH5 nerozpozná základnu.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Na Linuxu zakažte; povolte jen pokud FH5 nerozpozná pedály.
+Emulate a single quick wipe when a wiper mode is activated.: Emulovat jedno krátké setření při aktivaci režimu stěračů.
+Enable Bluetooth on the wheel base for the mobile app.: Povolit Bluetooth na základně volantu pro mobilní aplikaci.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Povolit režim kompatibility Forza Horizon 5 na pedálech.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Povolit režim kompatibility Forza Horizon 5 na základně volantu.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Povolit výstup Force Feedbacku. (ZAP znamená aktivní FFB.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Povolit ochranu při puštění volantu pro omezení nežádoucích pohybů.
+Enable the base status LED.: Povolit stavovou LED základny volantu.
+Fan and thermal control strategy.: Strategie řízení ventilátoru a teploty.
+Friction effect generated by the wheel base.: Efekt tření generovaný základnou volantu.
+Gain for game-generated damper effects.: Zesílení efektů tlumiče generovaných hrou.
+Gain for game-generated friction effects.: Zesílení efektů tření generovaných hrou.
+Gain for game-generated inertia effects.: Zesílení efektů setrvačnosti generovaných hrou.
+Gain for game-generated spring effects.: Zesílení efektů pružiny generovaných hrou.
+Global road texture and detail sensitivity.: Celková citlivost na texturu a detaily vozovky.
+Keep game FFB active when the soft limit is engaged.: Zachovat herní FFB aktivní, když zabere měkký doraz.
+Maximum rotational speed of the wheel.: Maximální rychlost otáčení volantu.
+Maximum torque output delivered by the wheel base.: Maximální výstupní točivý moment základny volantu.
+NEVER use it. It actually breaks FFB in a lot of games: NIKDY nepoužívejte. V mnoha hrách to rozbíjí FFB
+Overall strength of game force feedback.: Celková síla Force Feedbacku ze hry.
+Put the wheel base into standby mode.: Přepnout základnu volantu do pohotovostního režimu.
+Reverse the direction of force feedback.: Obrátit směr Force Feedbacku.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Nastavit středový bod volantu. Otočte volant do požadovaného středu a stiskněte Vycentrovat.
+Total rotation angle from lock to lock.: Celkový úhel otočení od dorazu k dorazu.
+Speed at which high-speed damping begins to apply.: Rychlost, od které se začne uplatňovat vysokorychlostní tlumení.
+Spring effect pulling the wheel to center.: Efekt pružiny vracející volant do středu.
+Stiffness of the soft limit at the rotation boundary.: Tuhost měkkého dorazu na hranici úhlu otočení.
+Strength of the soft limit effect.: Síla efektu měkkého dorazu.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Nejprve vyzkoušejte Režim 1; pokud oscilace přetrvávají, přepněte na Režim 2.
+Use sparingly; too much damping makes the wheel feel muddy.: Používejte s mírou; přílišné tlumení dělá volant tupým.
+Leave at 0 % unless high-speed rotation feels unstable.: Nechte na 0 %, pokud není rychlé otáčení nestabilní.
+Leave at 100 % unless you need to limit wheel spin.: Nechte na 100 %, pokud nepotřebujete omezit rychlost otáčení volantu.
+Start at 100 %.: Začněte na 100 %.
+Start at 100 %; cut rumble by lowering this band.: Začněte na 100 %; dunění omezíte snížením tohoto pásma.
+Start at 100 %; raise slightly for more high-frequency detail.: Začněte na 100 %; mírně zvyšte pro více vysokofrekvenčních detailů.
+Start at 80 % and adjust per game.: Začněte na 80 % a upravte podle hry.
+Keep on unless debugging or using an E-Stop.: Nechte zapnuté, pokud neladíte nebo nepoužíváte nouzové zastavení.
+Keep off during normal use.: Při běžném používání nechte vypnuté.
+Off; enable only if a specific game inverts FFB.: Vypnuto; povolte jen pokud konkrétní hra obrací FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Pro běžný provoz vypnuto; povolte jen pokud je vstup pedálu obrácený.
+Off for normal operation; enable only if the input is inverted.: Pro běžný provoz vypnuto; povolte jen pokud je vstup obrácený.
+Off for normal operation; enable only if upshift/downshift are swapped.: Pro běžný provoz vypnuto; povolte jen pokud je prohozené řazení nahoru a dolů.
+Reverse the brake pedal direction.: Obrátit směr brzdového pedálu.
+Reverse the clutch pedal direction.: Obrátit směr spojkového pedálu.
+Reverse the throttle pedal direction.: Obrátit směr plynového pedálu.
+Reverse the handbrake input direction.: Obrátit směr vstupu ruční brzdy.
+Reverse the shift direction of the sequential shifter.: Obrátit směr řazení sekvenční převodovky.
+'On': Zapnuto
+Play a startup sound when the base powers on.: Přehrát úvodní zvuk při zapnutí základny.
+Play the selected startup music track now.: Přehrát vybranou úvodní skladbu nyní.
+Select the startup music track.: Vybrat skladbu úvodní hudby.
+Startup music volume.: Hlasitost úvodní hudby.
+Use to preview the selected track and volume.: Slouží k poslechu vybrané skladby a hlasitosti.
+Off if you prefer a silent startup.: Vypněte, pokud dáváte přednost tichému spuštění.
+FFB equalizer band at 10 Hz.: Pásmo ekvalizéru FFB na 10 Hz.
+FFB equalizer band at 15 Hz.: Pásmo ekvalizéru FFB na 15 Hz.
+FFB equalizer band at 25 Hz.: Pásmo ekvalizéru FFB na 25 Hz.
+FFB equalizer band at 40 Hz.: Pásmo ekvalizéru FFB na 40 Hz.
+FFB equalizer band at 60 Hz.: Pásmo ekvalizéru FFB na 60 Hz.
+FFB equalizer band at 100 Hz.: Pásmo ekvalizéru FFB na 100 Hz.
+FFB curve output at 20 % game FFB input.: Výstup křivky FFB při 20 % vstupu FFB ze hry.
+FFB curve output at 40 % game FFB input.: Výstup křivky FFB při 40 % vstupu FFB ze hry.
+FFB curve output at 60 % game FFB input.: Výstup křivky FFB při 60 % vstupu FFB ze hry.
+FFB curve output at 80 % game FFB input.: Výstup křivky FFB při 80 % vstupu FFB ze hry.
+FFB curve output at 100 % game FFB input.: Výstup křivky FFB při 100 % vstupu FFB ze hry.
+Brake curve output at 20 % raw input.: Výstup křivky brzdy při 20 % hrubého vstupu.
+Brake curve output at 40 % raw input.: Výstup křivky brzdy při 40 % hrubého vstupu.
+Brake curve output at 60 % raw input.: Výstup křivky brzdy při 60 % hrubého vstupu.
+Brake curve output at 80 % raw input.: Výstup křivky brzdy při 80 % hrubého vstupu.
+Brake curve output at 100 % raw input.: Výstup křivky brzdy při 100 % hrubého vstupu.
+Throttle curve output at 20 % raw input.: Výstup křivky plynu při 20 % hrubého vstupu.
+Throttle curve output at 40 % raw input.: Výstup křivky plynu při 40 % hrubého vstupu.
+Throttle curve output at 60 % raw input.: Výstup křivky plynu při 60 % hrubého vstupu.
+Throttle curve output at 80 % raw input.: Výstup křivky plynu při 80 % hrubého vstupu.
+Throttle curve output at 100 % raw input.: Výstup křivky plynu při 100 % hrubého vstupu.
+Clutch curve output at 20 % raw input.: Výstup křivky spojky při 20 % hrubého vstupu.
+Clutch curve output at 40 % raw input.: Výstup křivky spojky při 40 % hrubého vstupu.
+Clutch curve output at 60 % raw input.: Výstup křivky spojky při 60 % hrubého vstupu.
+Clutch curve output at 80 % raw input.: Výstup křivky spojky při 80 % hrubého vstupu.
+Clutch curve output at 100 % raw input.: Výstup křivky spojky při 100 % hrubého vstupu.
+Handbrake curve output at 20 % raw input.: Výstup křivky ruční brzdy při 20 % hrubého vstupu.
+Handbrake curve output at 40 % raw input.: Výstup křivky ruční brzdy při 40 % hrubého vstupu.
+Handbrake curve output at 60 % raw input.: Výstup křivky ruční brzdy při 60 % hrubého vstupu.
+Handbrake curve output at 80 % raw input.: Výstup křivky ruční brzdy při 80 % hrubého vstupu.
+Handbrake curve output at 100 % raw input.: Výstup křivky ruční brzdy při 100 % hrubého vstupu.
+Throttle pedal minimum raw value.: Minimální hrubá hodnota plynového pedálu.
+Throttle pedal maximum raw value.: Maximální hrubá hodnota plynového pedálu.
+Brake pedal minimum raw value.: Minimální hrubá hodnota brzdového pedálu.
+Brake pedal maximum raw value.: Maximální hrubá hodnota brzdového pedálu.
+Clutch pedal minimum raw value.: Minimální hrubá hodnota spojkového pedálu.
+Clutch pedal maximum raw value.: Maximální hrubá hodnota spojkového pedálu.
+RPM at which the first (lowest) LED turns on.: Otáčky, při kterých se rozsvítí první (nejnižší) LED.
+RPM at which the second LED turns on.: Otáčky, při kterých se rozsvítí druhá LED.
+RPM at which the third LED turns on.: Otáčky, při kterých se rozsvítí třetí LED.
+RPM at which the fourth LED turns on.: Otáčky, při kterých se rozsvítí čtvrtá LED.
+RPM at which the fifth LED turns on.: Otáčky, při kterých se rozsvítí pátá LED.
+RPM at which the sixth LED turns on.: Otáčky, při kterých se rozsvítí šestá LED.
+RPM at which the seventh LED turns on.: Otáčky, při kterých se rozsvítí sedmá LED.
+RPM at which the eighth LED turns on.: Otáčky, při kterých se rozsvítí osmá LED.
+RPM at which the ninth LED turns on.: Otáčky, při kterých se rozsvítí devátá LED.
+RPM at which the tenth (highest) LED turns on.: Otáčky, při kterých se rozsvítí desátá (nejvyšší) LED.
+Brightness of the RGB buttons.: Jas RGB tlačítek.
+Brightness of the RPM LEDs.: Jas LED otáčkoměru.
+Brightness of the dash RPM LEDs.: Jas LED otáčkoměru na displeji.
+Brightness of the dash flag LEDs.: Jas LED vlajek na displeji.
+Brightness of the older wheel's RPM LEDs.: Jas LED otáčkoměru staršího volantu.
+Brightness of the sequential shifter LEDs.: Jas LED sekvenčního řazení.
+Enable for cars without auto-blip if you heel-and-toe manually.: Povolte pro vozy bez automatického meziplynu.
+Enable for games that have only a simple headlight on/off control.: Povolte pro hry s jednoduchým zapnutím/vypnutím světlometů.
+Enable for games that only support a single headlight toggle.: Povolte pro hry, které podporují jen jedno přepnutí světlometů.
+Enable for games that only support a single wiper toggle.: Povolte pro hry, které podporují jen jedno přepnutí stěračů.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Povolte, pokud používáte vstup zadního stěrače pro zapalování.
+Enable for powerful bases if the wheel oscillates when released.: Povolte u silných základen, pokud volant po puštění osciluje.
+Enable if the preset targets a car driven with a sequential shifter.: Povolte, pokud je předvolba určena pro vůz se sekvenčním řazením.
+Enable if the preset targets a car driven with an H-pattern shifter.: Povolte, pokud je předvolba určena pro vůz s H-řazením.
+Enable if the preset targets a car driven with multifunction stalks.: Povolte, pokud je předvolba určena pro vůz s multifunkčními páčkami.
+Enable if the preset targets a car that uses the handbrake.: Povolte, pokud je předvolba určena pro vůz využívající ruční brzdu.
+Enable if you want the sequential module and paddles to share bindings.: Povolte, pokud chcete, aby sekvenční modul a pádla sdílely tlačítka.
+Enable if you want to retain road feel at the limit.: Povolte, pokud chcete zachovat cit pro vozovku na dorazu.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Povolte, pokud vůz před změnou režimu vyžaduje krátké setření.
+Enable if your game expects a held input for turn signals.: Povolte, pokud hra vyžaduje podržení tlačítka pro blinkry.
+Enable if your game expects a toggle input for turn signals.: Povolte, pokud hra očekává přepínání blinkrů stiskem.
+Enable only the combinations you use frequently to avoid accidental triggers.: Povolte pouze často používané kombinace, abyste předešli nechtěnému spuštění.
+Enable or disable wheel button combinations for quick settings changes.: Povolte nebo zakažte kombinace tlačítek na volantu pro rychlou změnu nastavení.
+Flags for game telemetry; On for a static display; Off to disable.: Vlajky pro herní telemetrii; Zapnuto pro statické zobrazení; Vypnuto pro zákaz.
+Games usually provide their own centering spring; set this low.: Hry obvykle poskytují vlastní centrovací pružinu; nastavte nízko.
+General simulated rotational inertia added to all wheel movement.: Obecná simulovaná rotační setrvačnost přidaná ke všem pohybům volantu.
+Handbrake range end (maximum value).: Konec rozsahu ruční brzdy (maximální hodnota).
+Handbrake range start (minimum value).: Začátek rozsahu ruční brzdy (minimální hodnota).
+Hold the turn signal button for as long as the signal should stay active.: Podržte tlačítko blinkru po celou dobu, kdy má být signál aktivní.
+How long the throttle blip lasts.: Jak dlouho trvá meziplyn.
+Include H-pattern shifter settings in this preset.: Zahrnout nastavení H-řazení do této předvolby.
+Include base (wheelbase) settings in this preset.: Zahrnout nastavení základny do této předvolby.
+Include dash LED colors in this preset.: Zahrnout barvy LED displeje do této předvolby.
+Include dash indicator settings in this preset.: Zahrnout nastavení indikátorů displeje do této předvolby.
+Include handbrake settings in this preset.: Zahrnout nastavení ruční brzdy do této předvolby.
+Include multifunction stalk settings in this preset.: Zahrnout nastavení multifunkčních páček do této předvolby.
+Include pedal settings in this preset.: Zahrnout nastavení pedálů do této předvolby.
+Include sequential shifter settings in this preset.: Zahrnout nastavení sekvenčního řazení do této předvolby.
+Include wheel LED colors in this preset.: Zahrnout barvy LED volantu do této předvolby.
+Include wheel settings in this preset.: Zahrnout nastavení volantu do této předvolby.
+Inertia applied by hands-off protection when you release the wheel.: Setrvačnost použitá ochranou při puštění volantu.
+LED animation played on the RGB buttons when telemetry shows idle.: LED animace přehrávaná na RGB tlačítkách při nečinnosti telemetrie.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED animace přehrávaná na LED otáčkoměru při nečinnosti telemetrie.
+LED animation played when the wheel is idle.: LED animace přehrávaná při nečinnosti volantu.
+Low values add realism; high values can mask details.: Nízké hodnoty přidávají realismus; vysoké hodnoty mohou skrýt detaily.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sekvenční řazení bude používat stejné vstupy tlačítek jako řadicí pádla na volantu.
+Make turn signals toggle on/off with each press instead of being held.: Blinkry se budou zapínat a vypínat každým stiskem místo držení.
+Middle for most users; Soft for quieter operation.: Střední pro většinu uživatelů; Měkký pro tišší chod.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuty nečinnosti před spuštěním podsvícení při nečinnosti. 0 limit vypne.
+Off by default; enable only if you want per-preset wheel colors.: Ve výchozím stavu vypnuto; povolte jen pokud chcete barvy volantu pro každou předvolbu.
+Off to disable idle lighting; Breathing for a subtle effect.: Vypnuto pro zákaz; Dýchání pro jemný efekt.
+Off to disable; Color cycle for a rainbow effect.: Vypnuto pro zákaz; Barevný cyklus pro duhový efekt.
+Off to disable; Color cycle to match the RPM LEDs.: Vypnuto pro zákaz; Barevný cyklus pro sladění s LED otáčkoměru.
+Offset the first curve point to the left or right.: Posune první bod křivky doleva nebo doprava.
+On for a complete car-specific setup.: Zapnuto pro kompletní nastavení konkrétního vozu.
+On if the preset should restore dash LED behavior.: Zapnuto, pokud má předvolba obnovit chování LED displeje.
+On if the preset should restore dash color settings.: Zapnuto, pokud má předvolba obnovit nastavení barev displeje.
+On if your base has the LED.: Zapnuto, pokud má vaše základna tuto LED.
+Percent is easier to transfer between cars; RPM is more precise.: Procenta se snáze přenášejí mezi vozy; Otáčky (RPM) jsou přesnější.
+RPM for game-driven RPM; Off to disable; On for a static display.: Otáčky pro řízení hrou; Vypnuto pro zákaz; Zapnuto pro statické zobrazení.
+Select the RPM LED display layout on older wheels.: Vyberte rozložení LED otáčkoměru na starších volantech.
+Select the RPM LED display layout.: Vyberte rozložení LED otáčkoměru.
+Select the hands-off protection algorithm.: Vyberte algoritmus ochrany při puštění volantu.
+Set according to your car's power band.: Nastavte podle pásma otáček vašeho vozu.
+Set the left analog stick to behave as buttons or as a D-pad.: Nastavte levou analogovou páčku jako tlačítka nebo směrový kříž.
+Set the rotary encoder to behave as buttons or as a knob.: Nastavte otočný enkodér jako tlačítka nebo otočný ovladač.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Nejprve nastavte převod řízení ve hře; pro silniční vozy je běžných 540–900 °.
+Skip positional headlight states and use only on/off.: Přeskočit polohové stavy světel a používat jen zapnuto/vypnuto.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Rozdělený pro nezávislý bod záběru; Kombinovaný pro jednu analogovou spojku.
+Start around 50 % and adjust until downshifts are smooth.: Začněte kolem 50 % a dolaďte, dokud nebudou podřazení plynulá.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrie pro otáčky ze hry; Statický pro pevnou barvu; Vypnuto pro zákaz.
+Throttle output level used for the auto blip.: Úroveň plynu použitá pro automatický meziplyn.
+Try both modes to see which matches your dash hardware.: Vyzkoušejte oba režimy a zjistěte, který odpovídá vašemu displeji.
+Try both modes to see which matches your wheel hardware.: Vyzkoušejte oba režimy a zjistěte, který odpovídá vašemu volantu.
+Try this alternative if the standard wiper compatibility does not work.: Zkuste tuto alternativu, pokud standardní režim stěračů nefunguje.
+Use only when the in-game wheel does not match your physical wheel.: Použijte jen tehdy, když virtuální volant ve hře neodpovídá fyzickému.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Použít procento max. otáček nebo přesné hodnoty RPM pro starší volanty.
+Use percentage of max RPM or exact RPM values for timing points.: Použít procento max. otáček nebo přesné hodnoty RPM pro spínací body.
+Use the rear wiper stalk input as an ignition/start button.: Použít vstup zadního stěrače na páčce jako tlačítko zapalování/startu.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Použít kolébkový pohyb nahoru/dolů pro ovládání stěračů místo jednotlivých tlačítek.
+Key Combination Settings: Nastavení klávesových zkratek
+Include Devices: Zahrnout zařízení
+Limit = {limit}°: Limit = {limit}°
+Fully depress throttle once: Jednou úplně sešlápněte plyn
+Fully depress brake once: Jednou úplně sešlápněte brzdu
+Fully depress clutch once: Jednou úplně sešlápněte spojku
+Fully depress the pedal once, then press Calibrate.: Jednou úplně sešlápněte pedál a poté stiskněte Kalibrovat.
+If you don't have ES wheel, please update it to the newest firmware: Pokud nemáte volant ES, aktualizujte prosím firmware na nejnovější verzi
+These colors are not saved to the dash: Tyto barvy se neukládají do displeje
+More to come...: Další již brzy...
+Doesn't overwrite unavailable devices: Nepřepisuje nedostupná zařízení
+These colors are not saved to the wheel: Tyto barvy se neukládají do volantu
+'Default: {name}': 'Výchozí: {name}'
+Rotary {n} mode: Režim otočného ovladače {n}
+Device disconnected...: Zařízení odpojeno...
+'Device disconnected. Trying wheel id: {id}...': 'Zařízení odpojeno. Zkouším ID volantu: {id}...'
+Preset settings: Nastavení předvolby
+Preset name: Název předvolby
+Automatic activation: Automatická aktivace
+Apply automatically: Použít automaticky
+Apply when selected process is running: Použít, když běží vybraný proces
+Process name: Název procesu
+Select running process: Vybrat běžící proces
+Default preset: Výchozí předvolba
+Activate if no other automatic preset applies: Aktivovat, pokud neplatí žádná jiná automatická předvolba
+Delete: Smazat
+Back: Zpět
+Process name filter: Filtr názvu procesu
+Process list: Seznam procesů
+Enter at least three letters: Zadejte alespoň tři písmena
+Map game force feedback strength to wheel base output strength at different input levels.: Mapuje sílu herního Force Feedbacku na výstupní sílu základny při různých úrovních vstupu.
+Reset all base settings to their default values.: Obnovit všechna nastavení základny na výchozí hodnoty.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Začněte s lineární předvolbou; ostatní použijte jen pro specifickou nelineární odezvu.
+Use this if the wheel base behaves unexpectedly after tuning.: Použijte, pokud se základna volantu po ladění chová neočekávaně.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Barvy LED indikátoru otáček na displeji od nízkých po vysoké otáčky.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Barvy použité při testovací sekvenci blikání displeje. Neukládají se do displeje.
+Default colors for the telemetry flag LEDs on the dash.: Výchozí barvy pro LED vlajek telemetrie na displeji.
+Green (low), Red (mid), Magenta (high): Zelená (nízké), Červená (střední), Purpurová (vysoké)
+Only visible in RPM mode; tune per car and track.: Viditelné pouze v režimu otáček; dolaďte podle vozu a tratě.
+RPM LED activation points as exact RPM values.: Spínací body LED otáčkoměru jako přesné hodnoty otáček.
+RPM LED activation points as percentages of max RPM.: Spínací body LED otáčkoměru jako procenta maximálních otáček.
+Reset all dash indicator settings to their default values.: Obnovit všechna nastavení indikátorů displeje na výchozí hodnoty.
+Run a preview of the dash RPM and flag indicator patterns.: Spustit náhled vzorů otáčkoměru a vlajek na displeji.
+Set colors that match your preferred flag meanings.: Nastavte barvy odpovídající vašim preferovaným významům vlajek.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Pro snadné čtení na první pohled použijte výrazné barvy pro každé pásmo otáček.
+Use the Early/Normal/Late presets as a starting point.: Jako výchozí bod použijte předvolby Brzy/Normální/Pozdě.
+Use this if LED timing or colors become inconsistent.: Použijte, pokud jsou časování nebo barvy LED nekonzistentní.
+Use to verify LED placement and colors without launching a game.: Slouží k ověření rozmístění a barev LED bez spouštění hry.
+Used only for the Test button preview.: Používá se pouze pro náhled tlačítkem Test.
+No generic devices have been added to the detection fix list yet.: Do seznamu oprav detekce zatím nebyla přidána žádná obecná zařízení.
+No suitable generic joysticks were found to add to the detection fix list.: Nebyly nalezeny žádné vhodné obecné joysticky pro přidání do seznamu oprav detekce.
+Return to the list of configured generic devices.: Vrátit se na seznam nakonfigurovaných obecných zařízení.
+Use after reviewing available joysticks to add to the detection fix list.: Použijte po kontrole dostupných joysticků pro přidání do seznamu oprav detekce.
+Calibrate the H-pattern shifter gate positions.: Kalibrovat polohy kulisy H-řazení.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Postupujte podle zobrazené sekvence: R, 7., R, Neutrál.'
+Reset the H-pattern auto-blip settings to their default values.: Obnovit nastavení automatického meziplynu H-řazení na výchozí hodnoty.
+Use this if throttle blip behavior becomes inconsistent.: Použijte, pokud se meziplyn chová nepravidelně.
+Calibrate the handbrake input range.: Kalibrovat vstupní rozsah ruční brzdy.
+Handbrake response curve from raw input to game output.: Křivka odezvy ruční brzdy od hrubého vstupu po výstup do hry.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineární pro odezvu 1:1; ostatní použijte jen pro specifický pocit.
+Pull the handbrake fully once when prompted.: Po vyzvání jednou úplně zatáhněte ruční brzdu.
+Reset the handbrake settings to their default values.: Obnovit nastavení ruční brzdy na výchozí hodnoty.
+Use this if the handbrake response feels wrong after tuning.: Použijte, pokud je odezva ruční brzdy po ladění nesprávná.
+Show information about the Boxflat application and version.: Zobrazit informace o aplikaci a verzi.
+Use to check the installed version and project links.: Slouží ke kontrole nainstalované verze a odkazů na projekt.
+Apply workarounds so some games detect MOZA devices correctly.: Použít opravy, aby některé hry správně rozpoznaly zařízení MOZA.
+Automatically load the default preset when Boxflat starts.: Automaticky načíst výchozí předvolbu při spuštění aplikace.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: V Protonu 10+ nebo Wine 10+ zakažte; povolte jen pokud hra stále nerozpozná volant.
+Enable if you want Boxflat available without manually launching it.: Povolte, pokud chcete mít qBoxflat k dispozici bez ručního spouštění.
+Enable if you want your default preset applied at startup.: Povolte, pokud chcete použít výchozí předvolbu při spuštění.
+Enable only when running on startup with background mode active.: Povolte pouze při spuštění po startu systému s aktivním režimem na pozadí.
+Enable to keep presets and device handling active.: Povolte pro udržení předvoleb a správy zařízení v chodu.
+Enter a number; click Read first to see the current value.: Zadejte číslo; pro zobrazení aktuální hodnoty nejprve klikněte na Číst.
+Expose brake calibration controls in the Pedals panel.: Zobrazit ovládací prvky kalibrace brzdy v panelu Pedály.
+Keep Boxflat running in the background after the window is closed.: Ponechat aplikaci spuštěnou na pozadí po zavření okna.
+Only enable if you need to recalibrate brake limits; use with care.: Povolte jen pokud potřebujete znovu kalibrovat limity brzdy; používejte opatrně.
+Read the current value, write a new value, or open the command database.: Přečíst aktuální hodnotu, zapsat novou hodnotu nebo otevřít databázi příkazů.
+Serial command name to read or write.: Název sériového příkazu pro čtení nebo zápis.
+Start Boxflat automatically when you log in.: Spustit aplikaci automaticky po přihlášení.
+Start Boxflat without showing the main window.: Spustit aplikaci bez zobrazení hlavního okna.
+Use names from the serial command database.: Použijte názvy z databáze sériových příkazů.
+Use only if you know what the command does.: Používejte jen pokud víte, co příkaz dělá.
+Value to send with the write command.: Hodnota k odeslání příkazem zápisu.
+Use this if the pedal response feels wrong after tuning.: Použijte, pokud je odezva pedálu po ladění nesprávná.
+Choose which device settings are included when saving or loading this preset.: Vyberte, která nastavení zařízení se zahrnou při ukládání nebo načítání této předvolby.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importujte soubor předvolby .yml odkudkoli z počítače nebo otevřete složku předvoleb.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importujte sdílený soubor .yml a poté klikněte na Načíst pro použití na vašem hardwaru Moza.
+Include only the devices you want the preset to control.: Zahrňte pouze zařízení, která má tato předvolba ovládat.
+Make sure the desired devices are included before saving.: Před uložením se ujistěte, že jsou zahrnuta požadovaná zařízení.
+Name for the preset being saved.: Název ukládané předvolby.
+Save the current device settings as a preset with the given name.: Uložit aktuální nastavení zařízení jako předvolbu pod zadaným názvem.
+Use a descriptive name that identifies the car or game.: Použijte výstižný název označující vůz nebo hru.
+Color of the first sequential shifter LED.: Barva první LED sekvenčního řazení.
+Color of the second sequential shifter LED.: Barva druhé LED sekvenčního řazení.
+Reset the sequential shifter settings to their default values.: Obnovit nastavení sekvenčního řazení na výchozí hodnoty.
+Use this if shift direction or LED behavior becomes inconsistent.: Použijte, pokud je směr řazení nebo chování LED nekonzistentní.
+Reset all multifunction stalk compatibility settings to their default values.: Obnovit všechna nastavení kompatibility multifunkčních páček na výchozí hodnoty.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Použijte, pokud se blinkry, světlomety nebo stěrače chovají neočekávaně.
+Calibrate the analog clutch paddle range.: Kalibrovat rozsah analogových spojkových pádel.
+Color of the idle LED effect on the wheel.: Barva LED efektu při nečinnosti na volantu.
+Colors of the RGB buttons on the wheel.: Barvy RGB tlačítek na volantu.
+Colors of the RPM indicator LEDs from low to high engine speed.: Barvy LED indikátoru otáček od nízkých po vysoké otáčky motoru.
+Colors of the additional TSW/Racing-style button cluster.: Barvy doplňkové skupiny tlačítek TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Barvy použité při testovací sekvenci telemetrie. Neukládají se do volantu.
+Copy the current telemetry idle effect and interval to the button idle settings.: Zkopírovat aktuální efekt a interval nečinnosti telemetrie do nastavení tlačítek.
+Follow the on-screen instructions and fully depress both paddles.: Postupujte podle pokynů na obrazovce a úplně stiskněte obě pádla.
+Green (low), Red (mid), Blue (high): Zelená (nízké), Červená (střední), Modrá (vysoké)
+Only visible on wheels that have the extra TSW buttons.: Viditelné pouze na volantech s doplňkovými tlačítky TSW.
+Reset all wheel settings to their default values.: Obnovit všechna nastavení volantu na výchozí hodnoty.
+Run a preview of the RPM and button LED telemetry patterns.: Spustit náhled vzorů telemetrie pro LED otáčkoměru a tlačítek.
+Set per-button colors to help identify controls in the dark.: Nastavte barvy jednotlivých tlačítek pro snadnější orientaci ve tmě.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Použijte, pokud je chování LED, pádel nebo tlačítek nekonzistentní.
+Use this to keep button and RPM idle animations consistent.: Použijte pro sjednocení animací tlačítek a otáčkoměru při nečinnosti.
+White: Bílá
+White or any dim color to avoid distraction.: Bílá nebo jakákoli tlumená barva, aby nerušila.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibrovat rozsah analogových spojkových pádel pro starší firmware volantu.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Barvy LED indikátoru otáček staršího volantu od nízkých po vysoké otáčky.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Barvy použité při testovací sekvenci indikátoru volantu. Neukládají se.
+Reset all old-wheel settings to their default values.: Obnovit všechna nastavení staršího volantu na výchozí hodnoty.
+Run a preview of the older wheel's RPM LED patterns.: Spustit náhled vzorů LED otáčkoměru staršího volantu.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Použijte, pokud je chování LED, pádel nebo tlačítek na starším volantu nekonzistentní.
+Language changed: Jazyk změněn
+Restart qBoxflat now to apply the selected language?: Restartovat qBoxflat nyní pro použití vybraného jazyka?
+You can keep using qBoxflat and restart later.: Můžete qBoxflat dále používat a restartovat později.
+Restart now: Restartovat nyní
+Later: Později
+Restart failed: Restart se nezdařil
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat se nepodařilo restartovat. Spusťte jej prosím znovu ručně.
+Apply the selected language now?: Použít vybraný jazyk nyní?
+Apply now: Použít nyní

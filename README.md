@@ -64,7 +64,7 @@ curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-instal
 
 It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
 
-The interface language list also includes Polish, Brazilian Portuguese, Dutch, Romanian, Greek, and Simplified Chinese. Their translated navigation and common controls are available; the settings row marks these dictionaries with `!` while additional text remains in English.
+The interface is fully translated into English, German, French, Spanish, Italian, Russian, Ukrainian, Polish, Brazilian Portuguese, Dutch, Romanian, Greek, Simplified Chinese, Traditional Chinese, Japanese, Korean, Tatar, Kazakh, Belarusian, Moldovan, Turkish, Czech, Slovak, Hungarian, Swedish, Danish, Finnish, Norwegian Bokmål, Bulgarian, Croatian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Indonesian, Vietnamese, Thai, Hindi, Azerbaijani, Uzbek, Georgian, Armenian, Kyrgyz, Catalan, Albanian, Icelandic, Macedonian, Arabic, Hebrew, Persian, Pre-revolutionary Russian, Classical Latin, Swabian, and Pirate English.
 
 ### Debian package
 

@@ -1,10 +1,12 @@
 import os
+import re
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
 import yaml
+from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import QPushButton
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
@@ -17,6 +19,7 @@ from boxflat.ui_qt.i18n import (
     SUPPORTED_LANGUAGES,
     detect_system_language,
     get_active_language,
+    is_rtl_language,
     load_translations,
     normalize_language_code,
     set_active_language,
@@ -33,7 +36,7 @@ class TestQtI18n(unittest.TestCase):
         set_active_language("en", DATA_PATH)
 
     def test_all_translation_files_share_same_non_empty_keys(self):
-        expected_langs = ("de", "fr", "es", "it", "ru", "uk")
+        expected_langs = tuple(lang for lang in SUPPORTED_LANGUAGES if lang != "en")
         dictionaries: dict[str, dict[str, str]] = {}
         for lang in expected_langs:
             self.assertIn(lang, SUPPORTED_LANGUAGES)
@@ -50,6 +53,12 @@ class TestQtI18n(unittest.TestCase):
             self.assertEqual(set(data.keys()), base_keys, f"Key mismatch in {lang}.yml")
             for k, v in data.items():
                 self.assertTrue(v.strip(), f"Empty translation for {k!r} in {lang}.yml")
+                self.assertTrue(
+                    set(re.findall(r"\{[^{}]+\}", k)) == set(re.findall(r"\{[^{}]+\}", v)),
+                    f"Placeholder mismatch for {k!r} in {lang}.yml",
+                )
+                if "\n" in k:
+                    self.assertIn("\n", v, f"Missing newline for {k!r} in {lang}.yml")
 
     def test_normalize_and_system_detection(self):
         self.assertEqual(normalize_language_code(None), "auto")
@@ -70,14 +79,93 @@ class TestQtI18n(unittest.TestCase):
         with mock.patch("boxflat.ui_qt.i18n.load_translations", return_value={}):
             self.assertFalse(translation_available("ru", DATA_PATH))
 
-    def test_new_languages_are_available_with_incomplete_translation_warning(self):
-        for lang in ("pl", "pt", "nl", "ro", "el", "zh"):
+    def test_all_languages_are_complete_and_available(self):
+        for lang in SUPPORTED_LANGUAGES:
+            if lang == "en":
+                continue
             with self.subTest(lang=lang):
                 loaded = load_translations(lang, DATA_PATH)
-                self.assertGreaterEqual(len(loaded), 25)
+                self.assertEqual(len(loaded), 698)
                 self.assertTrue(all(value.strip() for value in loaded.values()))
-                self.assertFalse(translation_available(lang, DATA_PATH))
+                self.assertTrue(translation_available(lang, DATA_PATH))
         self.assertEqual(normalize_language_code("zh_CN.UTF-8"), "zh")
+        self.assertEqual(normalize_language_code("ja_JP.UTF-8"), "ja")
+        self.assertEqual(normalize_language_code("ko_KR"), "ko")
+        self.assertEqual(normalize_language_code("tt_RU"), "tt")
+        self.assertEqual(normalize_language_code("kk_KZ.UTF-8"), "kk")
+        self.assertEqual(normalize_language_code("be_BY"), "be")
+        self.assertEqual(normalize_language_code("mo_MD"), "mo")
+        self.assertEqual(normalize_language_code("tr_TR.UTF-8"), "tr")
+        self.assertEqual(normalize_language_code("cs_CZ"), "cs")
+        self.assertEqual(normalize_language_code("sk_SK"), "sk")
+        self.assertEqual(normalize_language_code("hu_HU"), "hu")
+        self.assertEqual(normalize_language_code("sv_SE"), "sv")
+        self.assertEqual(normalize_language_code("da_DK"), "da")
+        self.assertEqual(normalize_language_code("fi_FI"), "fi")
+        self.assertEqual(normalize_language_code("nb_NO"), "nb")
+        self.assertEqual(normalize_language_code("bg_BG"), "bg")
+        self.assertEqual(normalize_language_code("hr_HR"), "hr")
+        self.assertEqual(normalize_language_code("sr_RS"), "sr")
+        self.assertEqual(normalize_language_code("sl_SI"), "sl")
+        self.assertEqual(normalize_language_code("lt_LT"), "lt")
+        self.assertEqual(normalize_language_code("lv_LV"), "lv")
+        self.assertEqual(normalize_language_code("et_EE"), "et")
+        self.assertEqual(normalize_language_code("zh_TW.UTF-8"), "zh_TW")
+        self.assertEqual(normalize_language_code("zh-Hant"), "zh_TW")
+        self.assertEqual(normalize_language_code("zh_HK"), "zh_TW")
+        self.assertEqual(normalize_language_code("id_ID"), "id")
+        self.assertEqual(normalize_language_code("vi_VN"), "vi")
+        self.assertEqual(normalize_language_code("th_TH"), "th")
+        self.assertEqual(normalize_language_code("hi_IN"), "hi")
+        self.assertEqual(normalize_language_code("az_AZ"), "az")
+        self.assertEqual(normalize_language_code("uz_UZ"), "uz")
+        self.assertEqual(normalize_language_code("ka_GE"), "ka")
+        self.assertEqual(normalize_language_code("hy_AM"), "hy")
+        self.assertEqual(normalize_language_code("ky_KG"), "ky")
+        self.assertEqual(normalize_language_code("ca_ES"), "ca")
+        self.assertEqual(normalize_language_code("sq_AL"), "sq")
+        self.assertEqual(normalize_language_code("is_IS"), "is")
+        self.assertEqual(normalize_language_code("mk_MK"), "mk")
+        self.assertEqual(normalize_language_code("ar_SA"), "ar")
+        self.assertEqual(normalize_language_code("he_IL"), "he")
+        self.assertEqual(normalize_language_code("iw_IL"), "he")
+        self.assertEqual(normalize_language_code("fa_IR"), "fa")
+        self.assertEqual(normalize_language_code("ru_old"), "ru_old")
+        self.assertEqual(normalize_language_code("la_VA"), "la")
+        self.assertEqual(normalize_language_code("swg"), "swg")
+        self.assertEqual(normalize_language_code("swg_DE"), "swg")
+        self.assertEqual(normalize_language_code("en_PT"), "en_PT")
+        self.assertEqual(normalize_language_code("en-PT"), "en_PT")
+        self.assertEqual(normalize_language_code("en_US"), "en")
+        self.assertTrue(is_rtl_language("ar"))
+        self.assertTrue(is_rtl_language("he"))
+        self.assertTrue(is_rtl_language("fa"))
+        self.assertFalse(is_rtl_language("en"))
+        with mock.patch.dict(os.environ, {"LC_ALL": "zh_TW.UTF-8"}, clear=False):
+            self.assertEqual(detect_system_language(), "zh_TW")
+
+    def test_rtl_language_sets_right_to_left_layout_direction(self):
+        with tempfile.TemporaryDirectory() as cfg:
+            from boxflat.settings_handler import SettingsHandler
+
+            SettingsHandler(cfg).write_setting("ar", "language")
+            app = MyApp(
+                DATA_PATH,
+                cfg,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=True,
+                enable_tray=False,
+            )
+            try:
+                self.assertEqual(get_active_language(), "ar")
+                self.assertEqual(
+                    app._qt_app.layoutDirection(), Qt.LayoutDirection.RightToLeft
+                )
+            finally:
+                app._qt_app.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
+                app.quit()
 
     def test_translated_app_switches_panels_and_persists_language_setting(self):
         with tempfile.TemporaryDirectory() as cfg:
@@ -195,6 +283,15 @@ class TestQtI18n(unittest.TestCase):
                 self.assertEqual(get_active_language(), "de")
                 relaunched.on_activate()
                 self.assertTrue(relaunched._panels["Other"]._language_restart_banner.isHidden())
+
+                re_lang_row = relaunched._panels["Other"]._language_row
+                sep_idx = LANGUAGE_CODES.index("ru_old")
+                self.assertEqual(re_lang_row._combo.itemText(sep_idx), "")
+                swg_idx = re_lang_row._combo.findData("swg")
+                self.assertGreater(swg_idx, sep_idx)
+                re_lang_row._combo.setCurrentIndex(swg_idx)
+                self.assertEqual(relaunched._settings.read_setting("language"), "swg")
+                self.assertEqual(get_active_language(), "swg")
             finally:
                 relaunched._shutdown()
 

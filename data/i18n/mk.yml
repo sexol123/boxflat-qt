@@ -1,0 +1,703 @@
+Home: Почетна
+Base: База
+Dash: Дисплеј
+Wheel: Волан
+Wheel Old: Волан (стар)
+Pedals: Педали
+H-Pattern Shifter: H-менувач
+Sequential Shifter: Секвенцијален менувач
+Handbrake: Рачна сопирачка
+Multifunction Stalks: Мултифункционални рачки
+Universal Hub: Универзален хаб
+Presets: Пресети
+Generic Devices: Општи уреди
+Other: Друго
+About: За програмата
+Effects: Ефекти
+EQ: EQ
+Curve: Крива
+Misc: Разно
+Colors: Бои
+General: Општо
+RPM: RPM
+Buttons: Копчиња
+Throttle: Гас
+Brake: Сопирачка
+Clutch: Спојка
+Info: Информации
+Settings: Поставки
+Center: Центрирај
+Calibration: Калибрација
+Calibrate: Калибрирај
+Reset: Ресетирај
+Save: Зачувај
+Load: Вчитај
+Import: Увези
+Open Folder: Отвори папка
+Remove: Отстрани
+Go back: Назад
+Test: Тест
+Play: Пушти
+Read: Прочитај
+Write: Запиши
+Database: База на податоци
+Close: Затвори
+Connected: Поврзано
+Connecting...: Се поврзува...
+Disconnected: Исклучено
+Enabled: Овозможено
+Disabled: Оневозможено
+Device disconnected: Уредот е исклучен
+Show Window: Прикажи прозорец
+Hide Window: Скриј прозорец
+Quit: Излез
+Preset loaded: Пресетот е вчитан
+'Active preset: {preset}': 'Активен пресет: {preset}'
+Running in the background: Работи во заднина
+You can disable this behavior in Other settings: Ова однесување можете да го исклучите во Други поставки
+Moza Racing software suite — Qt6/KDE edition: Софтверски пакет за Moza Racing — Qt6/KDE издание
+'Qt/KDE port: {author}': 'Qt/KDE порт: {author}'
+'Upstream Boxflat: {author}': 'Изворен Boxflat: {author}'
+'License: {license}': 'Лиценца: {license}'
+Links: Врски
+'{app} repository': Репозиториум на {app}
+Report a Qt/KDE issue: Пријави Qt/KDE проблем
+Upstream Boxflat: Изворен Boxflat
+FFB Driver (universal-pidff): FFB драјвер (universal-pidff)
+udev rules guide: Водич за udev правила
+Request a feature: Побарај функција
+Range: Опсег
+Default: Стандардно
+Recommended: Препорачано
+Wheelbase: База на волан
+Steering position: Позиција на волан
+Adjust center point: Прилагоди централна точка
+E-Stop status: Статус на итно запирање
+Throttle input: Влез за гас
+Brake input: Влез за сопирачка
+Clutch input: Влез за спојка
+Input: Влез
+Core settings: Основни поставки
+Basic settings: Општи поставки
+Protection: Заштита
+High Speed Damping: Придушување при висока брзина
+Steering input: Влез за управување
+Wheel Rotation Angle: Агол на ротација на воланот
+Round and round: Во круг и во круг
+Standby mode: Режим на подготвеност
+Force Feedback: Force Feedback
+E-Stop override: Премостување на итно запирање
+Base torque output: Излезен вртежен момент на базата
+Game FFB strength: Јачина на FFB од играта
+Maximum Wheel Speed: Максимална брзина на воланот
+Hands-Off Protection: Заштита при пуштен волан
+Protection Mode: Режим на заштита
+Mode 1: Режим 1
+Mode 2: Режим 2
+Steering Wheel Inertia: Инерција на воланот
+Damping Level: Ниво на придушување
+Trigger Speed: Брзина на активирање
+Wheelbase Effects: Ефекти на базата
+Natural Inertia: Природна инерција
+Wheel Friction: Триење на воланот
+Wheel Damper: Придушувач на воланот
+Wheel Spring: Пружина на воланот
+Game Effects: Ефекти од играта
+Game Spring: Пружина од играта
+Game Damper: Придушувач од играта
+Game Friction: Триење од играта
+Game Inertia: Инерција од играта
+Soft limit: Мек граничник
+Soft Limit Stiffness: Цврстина на мекиот граничник
+Soft Limit Strength: Јачина на мекиот граничник
+Soft Limit Retain Game FFB: Задржи FFB од играта на граничникот
+Temperature Control Strategy: Стратегија за контрола на температурата
+Conservative: Конзервативна
+Radical: Радикална
+Conservative = 50°C, Radical = 60°C: Конзервативна = 50°C, Радикална = 60°C
+Force Feedback Reversal: Превртување на Force Feedback
+FFB interpolation: FFB интерполација
+Road Sensitivity: Чувствителност на патот
+Base Status Indicator: Индикатор за статус на базата
+Temperatures: Температури
+Motor Temperature: Температура на моторот
+MOSFET Temperature: Температура на MOSFET
+MCU Temperature: Температура на MCU
+Compatibility modes: Режими на компатибилност
+Restore default settings: Врати стандардни поставки
+Other settings: Други поставки
+Application settings: Поставки на апликацијата
+Background settings: Поставки за работа во заднина
+Base Bluetooth: Bluetooth на базата
+For the mobile app: За мобилната апликација
+Base FH5 compatibility mode: FH5 режим на компатибилност за базата
+Pedals FH5 compatibility mode: FH5 режим на компатибилност за педалите
+Please, disable this on Linux: Ве молиме исклучете го ова на Linux
+Load default preset on application startup: Вчитај стандарден пресет при стартување
+Enable Brake Calibration: Овозможи калибрација на сопирачката
+Do it at your own risk: На сопствен ризик
+Enable Moza detection fixes: Овозможи поправки за препознавање на Moza
+Not needed with Proton 10+: Не е потребно со Proton 10+
+Run in the background: Работи во заднина
+Run on startup: Стартувај при вклучување на системот
+Start hidden: Стартувај скриено
+Language: Јазик
+Restart qBoxflat to apply language changes: Рестартирајте го qBoxflat за да се применат промените на јазикот
+Automatic (system): Автоматски (системски)
+Select the interface language.: Изберете го јазикот на интерфејсот.
+Use Automatic to follow your system locale, or choose a specific language.: Користете Автоматски за да го следи системскиот јазик или изберете конкретен јазик.
+Tray icon: Икона во системската лента
+Match system theme or pick a specific icon: Усогласи со системската тема или избери конкретна икона
+Automatic (follow theme): Автоматски (следи тема)
+Monochrome light: Монохроматска светла
+Monochrome dark: Монохроматска темна
+Full color (app icon): Во боја (икона на апликацијата)
+Select the system tray icon style.: Изберете го стилот на иконата во системската лента.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Користете Автоматски за усогласување со светли и темни панели или изберете фиксна икона.
+Custom command: Прилагодена команда
+Command name: Име на команда
+Value: Вредност
+Execute command: Изврши команда
+Linear: Линеарна
+S Curve: S-крива
+Exponential: Експоненцијална
+Parabolic: Параболична
+Inverted S: Превртена S-крива
+Range Start: Почеток на опсегот
+Range End: Крај на опсегот
+Reverse Direction: Спротивна насока
+Sensor ratio: Сооднос на сензорите
+Handbrake settings: Поставки за рачна сопирачка
+Handbrake Mode: Режим на рачна сопирачка
+Handbrake Range: Опсег на рачна сопирачка
+Handbrake Curve: Крива на рачна сопирачка
+Handbrake Calibration: Калибрација на рачна сопирачка
+Axis: Оска
+Button: Копче
+Button threshold: Праг на копчето
+Pull handbrake fully once: Повлечете ја рачната сопирачка до крај еднаш
+Save preset: Зачувај пресет
+Preset Name: Име на пресетот
+Preset files: Датотеки со пресети
+Preset list: Листа на пресети
+No presets saved yet: Сè уште нема зачувани пресети
+Import a .yml preset from disk or open the presets folder: Увезете .yml пресет од дискот или отворете ја папката со пресети
+Save your current settings above or import a .yml preset: Зачувајте ги тековните поставки погоре или увезете .yml пресет
+Indicator modes: Режими на индикатори
+RPM settings: Поставки за RPM
+Timings: Временски точки
+Dash Colors: Бои на дисплејот
+RPM Colors: Бои за RPM
+Wheel Colors: Бои на воланот
+Brightness: Осветленост
+RPM Brightness: Осветленост на RPM
+Buttons Brightness: Осветленост на копчиња
+Flag Brightness: Осветленост на знамиња
+'Off': Исклучено
+'On ': 'Вклучено '
+Early: Рано
+Normal: Нормално
+Late: Доцна
+Soft: Меко
+Middle: Средно
+Hard: Тврдо
+Left: Лево
+Right: Десно
+None: Нема
+Static: Статично
+Breathing: Дишење
+Combined: Комбинирано
+Split: Поделено
+Shift Settings: Поставки за менување
+Reverse Shift Direction: Обратна насока на менување
+Auto Downshift Throttle Blip: Автоматски меѓугас при спуштање брзина
+Auto Blip Output: Ниво на автоматски меѓугас
+Auto Blip Duration: Времетраење на автоматски меѓугас
+Device Calibration: Калибрација на уред
+Connected joysticks: Поврзани џојстици
+No configured devices: Нема конфигурирани уреди
+Fix Detection: Поправи препознавање
+Ignore Axes: Игнорирај оски
+Ignore Buttons: Игнорирај копчиња
+Headlights: Фарови
+Wipers: Бришачи
+Lights: Светла
+Turn Signals toggle: Трепкачи (вклучи/исклучи)
+Turn Signals hold: Трепкачи (држење)
+Base Port: Порта на базата
+Pedals Port: Порта на педалите
+Telemetry: Телеметрија
+Telemetry Mode: Режим на телеметрија
+Startup music: Музика при вклучување
+Volume: Јачина на звук
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Само сензор за агол
+
+  100% = Само мерна ќелија'
+Accessories: Додатоци
+Blink interval (ms): Интервал на трепкање (ms)
+Blinking Interval: Интервал на трепкање
+Calibrate Paddles: Калибрирај лопатки
+Clutch Paddles: Лопатки за спојка
+Clutch Split Point: Точка на одвојување на спојката
+Current Gear: Тековна брзина
+Cycling instead of discrete buttons: Менување по ред наместо посебни копчиња
+D-Pad: D-Pad
+Dash indicator test: Тест на индикатори на дисплејот
+Default = 100%: Стандардно = 100%
+Default = 50%: Стандардно = 50%
+Devices with detection fix: Уреди со поправка за препознавање
+Does nothing if your base doesn't have it: Не прави ништо ако вашата база го нема ова
+Dual Clutch Paddles Mode: Режим на двојни лопатки за спојка
+Easy rev match: Лесно усогласување на вртежите
+FFB Curve: FFB крива
+FFB Equalizer: FFB еквилајзер
+Flag Default Colors: Стандардни бои за знамиња
+Flags: Знамиња
+Flags Indicator: Индикатор за знамиња
+Follow instructions here: Следете ги упатствата тука
+For games that only have on/off headlights: За игри кои имаат само вклучено/исклучено за фарови
+Game FFB to Output FFB ratio: Сооднос на FFB од играта кон излезниот FFB
+General mode: Општ режим
+Hold button as long as signal is active: Држете го копчето додека сигналот е активен
+Idle: Мирување
+Idle effect: Ефект при мирување
+Indicator settings: Поставки за индикатори
+Is it my turn now?: Дали е сега мојот ред?
+Knob (+/-): Вртливо копче (+/-)
+Left Stick Mode: Режим на левата палка
+Match: Усогласи
+Match with telemetry: Усогласи со телеметрија
+Miliseconds: Милисекунди
+Mode: Режим
+Mostly causes issues: Најчесто предизвикува проблеми
+No promising devices: Нема соодветни уреди
+Offsets first curve point to the left: Ја поместува првата точка од кривата налево
+One and done: Еднаш и готово
+Paddle Shifter Synchronization: Синхронизација на лопатките за менување
+Percent: Процент
+Perfectly balanced, as all things should be: Совршено избалансирано, како што треба да биде
+Port 1: Порта 1
+Port 2: Порта 2
+Port 3: Порта 3
+Press button again when canceling: Притиснете го копчето повторно при откажување
+Pretty immersive: Прилично реалистично
+Preview: Преглед
+Quick wipe emulation: Емулација на брзо бришење
+RPM Blinking: Трепкање на RPM
+RPM Indicator Display Mode: Режим на приказ на RPM индикаторот
+RPM Indicator Mode: Режим на RPM индикатор
+RPM Indicator Timing: Временско подесување на RPM индикаторот
+RPM Mode: RPM режим
+Rear wiper as ignition: Заден бришач како палење
+Repaired non-monotonic handbrake response curve: Поправена немонотона крива на одзив на рачната сопирачка
+Rotary Encoder Mode: Режим на вртливиот енкодер
+S1 Color: Боја на S1
+S2 Color: Боја на S2
+Saving: Зачувување
+Select music: Избери музика
+Shift into R > 7th > R > Neutral: Префрлете во R > 7-ма > R > Неутрална
+Skip positional: Прескокни позициски
+Startup music enabled: Овозможена музика при вклучување
+Stick D-Pad Mode: D-Pad режим на палката
+Stronger around center: Посилно околу центарот
+Telemetry test: Тест на телеметрија
+Throttle blip: Меѓугас
+Timeout minutes: Време на неактивност (минути)
+Unsupported in firmware: Неподдржано во фирмверот
+Up/Down instead of discrete buttons: Горе/Долу наместо посебни копчиња
+Use the same buttons as paddle shifters. Works with USB now!: Користи ги истите копчиња како лопатките. Сега работи преку USB!
+Very loud over 20: Многу гласно над 20
+We are so in sync!: Целосно сме синхронизирани!
+Wheel indicator test: Тест на индикатори на воланот
+Wipers alternative: Алтернативни бришачи
+'"Improves" FFB by interpolating between values.': Го „подобрува“ FFB со интерполација меѓу вредностите.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = само агол; 100 % = само мерна ќелија. Поставете на 100 % ако имате комплет со мерна ќелија.
+0 – 30 min: 0 – 30 мин
+10 for a centered curve.: 10 за центрирана крива.
+10 for daytime; lower in a dark room.: 10 за дење; намалете во темна просторија.
+10 min: 10 мин
+10 min, or 0 to keep idle lighting always off.: 10 мин, или 0 за осветлувањето при мирување да остане исклучено.
+100 % for a linear brake curve.: 100 % за линеарна крива на сопирачката.
+100 % for a linear clutch curve.: 100 % за линеарна крива на спојката.
+100 % for a linear curve.: 100 % за линеарна крива.
+100 % for a linear throttle curve.: 100 % за линеарна крива на гасот.
+100 % for daytime; lower at night.: 100 % за дење; намалете ноќе.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % за повеќето корисници; намалете само ако воланот е пресилен. Пробајте 95 % ако FFB не ви работи.
+100 % if the game uses a centering spring; lower otherwise.: 100 % ако играта користи пружина за центрирање; инаку пониско.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms е вообичаено; пократко за брзи менувачи.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 за KS/GS волани; усогласете со предложената ознака за вашиот волан.
+120 kph is a safe starting point.: 120 km/h е безбедна почетна точка.
+15 for daytime; lower at night.: 15 за дење; намалете ноќе.
+20 % for a linear brake curve.: 20 % за линеарна крива на сопирачката.
+20 % for a linear clutch curve.: 20 % за линеарна крива на спојката.
+20 % for a linear curve.: 20 % за линеарна крива.
+20 % for a linear throttle curve.: 20 % за линеарна крива на гасот.
+20 or lower; the base speaker can be very loud above 20.: 20 или помалку; звучникот на базата може да биде многу гласен над 20.
+250 is a balanced starting point.: 250 е избалансирана почетна точка.
+250 ms for a clear but not distracting blink.: 250 ms за јасно, но ненаметливо трепкање.
+2500 ms for a gentle effect.: 2500 ms за нежен ефект.
+2500 ms for a gentle pulse.: 2500 ms за нежно пулсирање.
+40 % for a linear brake curve.: 40 % за линеарна крива на сопирачката.
+40 % for a linear clutch curve.: 40 % за линеарна крива на спојката.
+40 % for a linear curve.: 40 % за линеарна крива.
+40 % for a linear throttle curve.: 40 % за линеарна крива на гасот.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 е избалансирано; пониско за помазен осет, повисоко за повеќе детали.
+50 % is a balanced starting point.: 50 % е избалансирана почетна точка.
+50 %; adjust to taste.: 50 %; прилагодете по вкус.
+50 %; increase for more tire scrub feel.: 50 %; зголемете за посилен осет на триење на гумите.
+50 %; reduce if effects feel exaggerated.: 50 %; намалете ако ефектите изгледаат претерано.
+6 provides a clear but not harsh limit.: 6 обезбедува јасен, но не преостар граничник.
+60 % for a linear brake curve.: 60 % за линеарна крива на сопирачката.
+60 % for a linear clutch curve.: 60 % за линеарна крива на спојката.
+60 % for a linear curve.: 60 % за линеарна крива.
+60 % for a linear throttle curve.: 60 % за линеарна крива на гасот.
+80 % for a linear brake curve.: 80 % за линеарна крива на сопирачката.
+80 % for a linear clutch curve.: 80 % за линеарна крива на спојката.
+80 % for a linear curve.: 80 % за линеарна крива.
+80 % for a linear throttle curve.: 80 % за линеарна крива на гасот.
+Activation threshold when the handbrake is in Button mode.: Праг на активирање кога рачната сопирачка е во режим на копче.
+Adjust the strength of each force feedback frequency band.: Прилагодете ја јачината на секој фреквентен опсег на Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Користете го лизгачот за чувствителност на патот за да примените пресет, па прецизно прилагодете ги поединечните опсези.
+Adjust to match your car's clutch engagement point.: Прилагодете го според точката на фаќање на спојката на вашето возило.
+All off: Сите исклучени
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Автоматски давај меѓугас при спуштање брзина со H-менувач.
+Axis for analog control; Button if your game only supports digital handbrake input.: Оска за аналогна контрола; Копче ако играта поддржува само дигитален влез за рачна сопирачка.
+Bite point for the split clutch paddles.: Точка на фаќање за поделените лопатки на спојката.
+Blend between angle sensor and load cell for brake input.: Мешање меѓу сензорот за агол и мерната ќелија за влезот на сопирачката.
+Blink interval for the RPM indicator in milliseconds.: Интервал на трепкање на RPM индикаторот во милисекунди.
+Blink interval for the button idle LED effect.: Интервал на трепкање за LED ефектот на копчињата при мирување.
+Blink interval for the idle LED effect.: Интервал на трепкање за LED ефектот при мирување.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Интервал на трепкање на RPM индикаторот за постари волани во милисекунди.
+Blink interval for the telemetry idle LED effect.: Интервал на трепкање за LED ефектот на телеметрија при мирување.
+Calibrate automatically using the Calibration button.: Калибрирајте автоматски со помош на копчето Калибрација.
+Choose by ear; preview with the Play button.: Изберете по слух; слушнете однапред со копчето Пушти.
+Choose how the RPM LEDs are controlled.: Изберете како се контролираат RPM LED диодите.
+Choose how the clutch paddles behave.: Изберете како се однесуваат лопатките за спојка.
+Choose how the dash RPM LEDs are controlled.: Изберете како се контролираат RPM LED диодите на дисплејот.
+Choose how the dash flag LEDs are controlled.: Изберете како се контролираат LED диодите за знамиња на дисплејот.
+Choose how the older wheel's RPM LEDs are controlled.: Изберете како се контролираат RPM LED диодите на постарите волани.
+Choose whether the handbrake is read as an analog axis or a digital button.: Изберете дали рачната сопирачка се чита како аналогна оска или дигитално копче.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Конзервативна (цел 50 °C) за потивка работа; Радикална (60 °C) за постојани перформанси.
+Constant: Постојано
+Buttons for most sims; Knob if the game supports encoder input.: Копчиња за повеќето симулации; Вртливо копче ако играта поддржува влез од енкодер.
+Cycle through headlight modes instead of using discrete buttons.: Менувајте ги режимите на фаровите по ред наместо со посебни копчиња.
+Cycle through wiper modes instead of using discrete buttons.: Менувајте ги режимите на бришачите по ред наместо со посебни копчиња.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad за навигација низ менија; Копчиња за дополнителни влезови.
+Damping applied at high wheel speeds.: Придушување што се применува при високи брзини на воланот.
+Damping effect generated by the wheel base.: Ефект на придушување генериран од базата на воланот.
+Disable if you do not use the MOZA mobile app.: Исклучете ако не ја користите мобилната апликација MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Исклучете на Linux; вклучете само ако FH5 не ја препознава базата.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Исклучете на Linux; вклучете само ако FH5 не ги препознава педалите.
+Emulate a single quick wipe when a wiper mode is activated.: Емулирај едно брзо бришење кога ќе се активира режим на бришачи.
+Enable Bluetooth on the wheel base for the mobile app.: Овозможете Bluetooth на базата на воланот за мобилната апликација.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Овозможете режим на компатибилност за Forza Horizon 5 на педалите.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Овозможете режим на компатибилност за Forza Horizon 5 на базата на воланот.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Овозможи излез за Force Feedback. (Состојбата на прекинувачот е внатрешно превртена: ВКЛУЧЕНО значи FFB е активен.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Овозможете заштита при пуштен волан за да ги намалите несаканите движења кога ќе го пуштите воланот.
+Enable the base status LED.: Овозможи ја статусната LED диода на базата.
+Fan and thermal control strategy.: Стратегија за вентилаторот и термичка контрола.
+Friction effect generated by the wheel base.: Ефект на триење генериран од базата на воланот.
+Gain for game-generated damper effects.: Засилување за ефектите на придушување генерирани од играта.
+Gain for game-generated friction effects.: Засилување за ефектите на триење генерирани од играта.
+Gain for game-generated inertia effects.: Засилување за ефектите на инерција генерирани од играта.
+Gain for game-generated spring effects.: Засилување за ефектите на пружина генерирани од играта.
+Global road texture and detail sensitivity.: Глобална чувствителност на текстурата и деталите на патот.
+Keep game FFB active when the soft limit is engaged.: Задржи го FFB од играта активен кога е вклучен мекиот граничник.
+Maximum rotational speed of the wheel.: Максимална брзина на ротација на воланот.
+Maximum torque output delivered by the wheel base.: Максимален излезен вртежен момент што го испорачува базата.
+NEVER use it. It actually breaks FFB in a lot of games: НИКОГАШ не го користете. Всушност го расипува FFB во многу игри
+Overall strength of game force feedback.: Севкупна јачина на Force Feedback од играта.
+Put the wheel base into standby mode.: Ставете ја базата на воланот во режим на подготвеност.
+Reverse the direction of force feedback.: Свртете ја насоката на Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Поставете ја централната точка на воланот. Свртете го воланот во саканиот центар и притиснете Центрирај.
+Total rotation angle from lock to lock.: Вкупен агол на ротација од крај до крај.
+Speed at which high-speed damping begins to apply.: Брзина при која почнува да се применува придушувањето при висока брзина.
+Spring effect pulling the wheel to center.: Ефект на пружина што го влече воланот кон центарот.
+Stiffness of the soft limit at the rotation boundary.: Цврстина на мекиот граничник на границата на ротација.
+Strength of the soft limit effect.: Јачина на ефектот на мекиот граничник.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Прво пробајте Режим 1; префрлете на Режим 2 ако осцилациите продолжат.
+Use sparingly; too much damping makes the wheel feel muddy.: Користете умерено; премногу придушување го прави воланот тап.
+Leave at 0 % unless high-speed rotation feels unstable.: Оставете на 0 % освен ако ротацијата при висока брзина не е нестабилна.
+Leave at 100 % unless you need to limit wheel spin.: Оставете на 100 % освен ако не треба да ја ограничите брзината на вртење.
+Start at 100 %.: Започнете со 100 %.
+Start at 100 %; cut rumble by lowering this band.: Започнете со 100 %; намалете го бучењето со спуштање на овој опсег.
+Start at 100 %; raise slightly for more high-frequency detail.: Започнете со 100 %; малку зголемете за повеќе високофреквентни детали.
+Start at 80 % and adjust per game.: Започнете со 80 % и прилагодете според играта.
+Keep on unless debugging or using an E-Stop.: Држете вклучено освен при дебагирање или користење итно запирање.
+Keep off during normal use.: Држете исклучено при нормална употреба.
+Off; enable only if a specific game inverts FFB.: Исклучено; вклучете само ако одредена игра го превртува FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Исклучено при нормална работа; вклучете само ако влезот на педалата е превртен.
+Off for normal operation; enable only if the input is inverted.: Исклучено при нормална работа; вклучете само ако влезот е превртен.
+Off for normal operation; enable only if upshift/downshift are swapped.: Исклучено при нормална работа; вклучете само ако качувањето и спуштањето брзина се заменети.
+Reverse the brake pedal direction.: Свртете ја насоката на педалата за сопирачка.
+Reverse the clutch pedal direction.: Свртете ја насоката на педалата за спојка.
+Reverse the throttle pedal direction.: Свртете ја насоката на педалата за гас.
+Reverse the handbrake input direction.: Свртете ја насоката на влезот на рачната сопирачка.
+Reverse the shift direction of the sequential shifter.: Свртете ја насоката на менување на секвенцијалниот менувач.
+'On': Вклучено
+Play a startup sound when the base powers on.: Пушти звук при вклучување на базата.
+Play the selected startup music track now.: Пушти ја избраната музика за вклучување веднаш.
+Select the startup music track.: Изберете ја музиката при вклучување.
+Startup music volume.: Јачина на музиката при вклучување.
+Use to preview the selected track and volume.: Користете за пробно слушање на избраната песна и јачина.
+Off if you prefer a silent startup.: Исклучено ако претпочитате тивко вклучување.
+FFB equalizer band at 10 Hz.: FFB еквилајзер опсег на 10 Hz.
+FFB equalizer band at 15 Hz.: FFB еквилајзер опсег на 15 Hz.
+FFB equalizer band at 25 Hz.: FFB еквилајзер опсег на 25 Hz.
+FFB equalizer band at 40 Hz.: FFB еквилајзер опсег на 40 Hz.
+FFB equalizer band at 60 Hz.: FFB еквилајзер опсег на 60 Hz.
+FFB equalizer band at 100 Hz.: FFB еквилајзер опсег на 100 Hz.
+FFB curve output at 20 % game FFB input.: Излез на FFB кривата при 20 % FFB влез од играта.
+FFB curve output at 40 % game FFB input.: Излез на FFB кривата при 40 % FFB влез од играта.
+FFB curve output at 60 % game FFB input.: Излез на FFB кривата при 60 % FFB влез од играта.
+FFB curve output at 80 % game FFB input.: Излез на FFB кривата при 80 % FFB влез од играта.
+FFB curve output at 100 % game FFB input.: Излез на FFB кривата при 100 % FFB влез од играта.
+Brake curve output at 20 % raw input.: Излез на кривата на сопирачката при 20 % суров влез.
+Brake curve output at 40 % raw input.: Излез на кривата на сопирачката при 40 % суров влез.
+Brake curve output at 60 % raw input.: Излез на кривата на сопирачката при 60 % суров влез.
+Brake curve output at 80 % raw input.: Излез на кривата на сопирачката при 80 % суров влез.
+Brake curve output at 100 % raw input.: Излез на кривата на сопирачката при 100 % суров влез.
+Throttle curve output at 20 % raw input.: Излез на кривата на гасот при 20 % суров влез.
+Throttle curve output at 40 % raw input.: Излез на кривата на гасот при 40 % суров влез.
+Throttle curve output at 60 % raw input.: Излез на кривата на гасот при 60 % суров влез.
+Throttle curve output at 80 % raw input.: Излез на кривата на гасот при 80 % суров влез.
+Throttle curve output at 100 % raw input.: Излез на кривата на гасот при 100 % суров влез.
+Clutch curve output at 20 % raw input.: Излез на кривата на спојката при 20 % суров влез.
+Clutch curve output at 40 % raw input.: Излез на кривата на спојката при 40 % суров влез.
+Clutch curve output at 60 % raw input.: Излез на кривата на спојката при 60 % суров влез.
+Clutch curve output at 80 % raw input.: Излез на кривата на спојката при 80 % суров влез.
+Clutch curve output at 100 % raw input.: Излез на кривата на спојката при 100 % суров влез.
+Handbrake curve output at 20 % raw input.: Излез на кривата на рачната сопирачка при 20 % суров влез.
+Handbrake curve output at 40 % raw input.: Излез на кривата на рачната сопирачка при 40 % суров влез.
+Handbrake curve output at 60 % raw input.: Излез на кривата на рачната сопирачка при 60 % суров влез.
+Handbrake curve output at 80 % raw input.: Излез на кривата на рачната сопирачка при 80 % суров влез.
+Handbrake curve output at 100 % raw input.: Излез на кривата на рачната сопирачка при 100 % суров влез.
+Throttle pedal minimum raw value.: Минимална сурова вредност на педалата за гас.
+Throttle pedal maximum raw value.: Максимална сурова вредност на педалата за гас.
+Brake pedal minimum raw value.: Минимална сурова вредност на педалата за сопирачка.
+Brake pedal maximum raw value.: Максимална сурова вредност на педалата за сопирачка.
+Clutch pedal minimum raw value.: Минимална сурова вредност на педалата за спојка.
+Clutch pedal maximum raw value.: Максимална сурова вредност на педалата за спојка.
+RPM at which the first (lowest) LED turns on.: Вртежи при кои се пали првата (најниската) LED диода.
+RPM at which the second LED turns on.: Вртежи при кои се пали втората LED диода.
+RPM at which the third LED turns on.: Вртежи при кои се пали третата LED диода.
+RPM at which the fourth LED turns on.: Вртежи при кои се пали четвртата LED диода.
+RPM at which the fifth LED turns on.: Вртежи при кои се пали петтата LED диода.
+RPM at which the sixth LED turns on.: Вртежи при кои се пали шестата LED диода.
+RPM at which the seventh LED turns on.: Вртежи при кои се пали седмата LED диода.
+RPM at which the eighth LED turns on.: Вртежи при кои се пали осмата LED диода.
+RPM at which the ninth LED turns on.: Вртежи при кои се пали деветтата LED диода.
+RPM at which the tenth (highest) LED turns on.: Вртежи при кои се пали десеттата (највисоката) LED диода.
+Brightness of the RGB buttons.: Осветленост на RGB копчињата.
+Brightness of the RPM LEDs.: Осветленост на RPM LED диодите.
+Brightness of the dash RPM LEDs.: Осветленост на RPM LED диодите на дисплејот.
+Brightness of the dash flag LEDs.: Осветленост на LED диодите за знамиња на дисплејот.
+Brightness of the older wheel's RPM LEDs.: Осветленост на RPM LED диодите на постарите волани.
+Brightness of the sequential shifter LEDs.: Осветленост на LED диодите на секвенцијалниот менувач.
+Enable for cars without auto-blip if you heel-and-toe manually.: Вклучете за автомобили без автоматски меѓугас ако рачно применувате пета-прсти.
+Enable for games that have only a simple headlight on/off control.: Вклучете за игри кои имаат само едноставна контрола вклучи/исклучи за фарови.
+Enable for games that only support a single headlight toggle.: Вклучете за игри кои поддржуваат само едно копче за префрлање на фаровите.
+Enable for games that only support a single wiper toggle.: Вклучете за игри кои поддржуваат само едно копче за префрлање на бришачите.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Вклучете за поголем реализам ако вашата конфигурација го мапира задниот бришач за палење.
+Enable for powerful bases if the wheel oscillates when released.: Вклучете за моќни бази ако воланот осцилира кога ќе се пушти.
+Enable if the preset targets a car driven with a sequential shifter.: Вклучете ако пресетот е наменет за автомобил со секвенцијален менувач.
+Enable if the preset targets a car driven with an H-pattern shifter.: Вклучете ако пресетот е наменет за автомобил со H-менувач.
+Enable if the preset targets a car driven with multifunction stalks.: Вклучете ако пресетот е наменет за автомобил со мултифункционални рачки.
+Enable if the preset targets a car that uses the handbrake.: Вклучете ако пресетот е наменет за автомобил што користи рачна сопирачка.
+Enable if you want the sequential module and paddles to share bindings.: Вклучете ако сакате секвенцијалниот модул и лопатките да делат исти копчиња.
+Enable if you want to retain road feel at the limit.: Вклучете ако сакате да го задржите осетот на патот на границата.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Вклучете ако вашиот автомобил бара краток сигнал за бришење пред да се преземе избраниот режим.
+Enable if your game expects a held input for turn signals.: Вклучете ако играта очекува држење на копчето за трепкачи.
+Enable if your game expects a toggle input for turn signals.: Вклучете ако играта очекува притискање за вклучување/исклучување на трепкачите.
+Enable only the combinations you use frequently to avoid accidental triggers.: Вклучете ги само комбинациите што често ги користите за да избегнете случајно активирање.
+Enable or disable wheel button combinations for quick settings changes.: Овозможете или оневозможете комбинации на копчиња на воланот за брзи промени.
+Flags for game telemetry; On for a static display; Off to disable.: Знамиња за телеметрија од играта; Вклучено за статичен приказ; Исклучено за да се оневозможи.
+Games usually provide their own centering spring; set this low.: Игрите обично обезбедуваат сопствена пружина за центрирање; поставете го ова ниско.
+General simulated rotational inertia added to all wheel movement.: Општа симулирана ротациона инерција додадена на сите движења на воланот.
+Handbrake range end (maximum value).: Крај на опсегот на рачната сопирачка (максимална вредност).
+Handbrake range start (minimum value).: Почеток на опсегот на рачната сопирачка (минимална вредност).
+Hold the turn signal button for as long as the signal should stay active.: Држете го копчето за трепкач онолку долго колку што сигналот треба да остане активен.
+How long the throttle blip lasts.: Колку долго трае меѓугасот.
+Include H-pattern shifter settings in this preset.: Вклучи ги поставките за H-менувачот во овој пресет.
+Include base (wheelbase) settings in this preset.: Вклучи ги поставките за базата во овој пресет.
+Include dash LED colors in this preset.: Вклучи ги боите на LED диодите на дисплејот во овој пресет.
+Include dash indicator settings in this preset.: Вклучи ги поставките за индикаторите на дисплејот во овој пресет.
+Include handbrake settings in this preset.: Вклучи ги поставките за рачната сопирачка во овој пресет.
+Include multifunction stalk settings in this preset.: Вклучи ги поставките за мултифункционалните рачки во овој пресет.
+Include pedal settings in this preset.: Вклучи ги поставките за педалите во овој пресет.
+Include sequential shifter settings in this preset.: Вклучи ги поставките за секвенцијалниот менувач во овој пресет.
+Include wheel LED colors in this preset.: Вклучи ги боите на LED диодите на воланот во овој пресет.
+Include wheel settings in this preset.: Вклучи ги поставките за воланот во овој пресет.
+Inertia applied by hands-off protection when you release the wheel.: Инерција применета од заштитата при пуштен волан кога ќе го пуштите воланот.
+LED animation played on the RGB buttons when telemetry shows idle.: LED анимација на RGB копчињата кога телеметријата покажува мирување.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED анимација на RPM диодите кога телеметријата покажува мирување.
+LED animation played when the wheel is idle.: LED анимација кога воланот мирува.
+Low values add realism; high values can mask details.: Ниските вредности додаваат реализам; високите можат да ги прикријат деталите.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Направете секвенцијалниот менувач да ги користи истите влезови како лопатките на воланот.
+Make turn signals toggle on/off with each press instead of being held.: Направете трепкачите да се вклучуваат/исклучуваат со секое притискање наместо со држење.
+Middle for most users; Soft for quieter operation.: Средно за повеќето корисници; Меко за потивка работа.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Минути неактивност пред да започне осветлувањето при мирување. 0 го исклучува времето на чекање.
+Off by default; enable only if you want per-preset wheel colors.: Стандардно исклучено; вклучете само ако сакате бои на воланот по пресет.
+Off to disable idle lighting; Breathing for a subtle effect.: Исклучено за да се оневозможи осветлувањето при мирување; Дишење за суптилен ефект.
+Off to disable; Color cycle for a rainbow effect.: Исклучено за да се оневозможи; Циклус на бои за ефект на виножито.
+Off to disable; Color cycle to match the RPM LEDs.: Исклучено за да се оневозможи; Циклус на бои за усогласување со RPM LED диодите.
+Offset the first curve point to the left or right.: Поместете ја првата точка од кривата налево или надесно.
+On for a complete car-specific setup.: Вклучено за целосно подесување специфично за автомобил.
+On if the preset should restore dash LED behavior.: Вклучено ако пресетот треба да го врати однесувањето на LED диодите на дисплејот.
+On if the preset should restore dash color settings.: Вклучено ако пресетот треба да ги врати поставките за бои на дисплејот.
+On if your base has the LED.: Вклучено ако вашата база има LED диода.
+Percent is easier to transfer between cars; RPM is more precise.: Процентот полесно се пренесува меѓу автомобили; RPM е попрецизен.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM за вртежи од играта; Исклучено за да се оневозможи; Вклучено за статичен приказ.
+Select the RPM LED display layout on older wheels.: Изберете го распоредот на RPM LED диодите на постарите волани.
+Select the RPM LED display layout.: Изберете го распоредот на RPM LED диодите.
+Select the hands-off protection algorithm.: Изберете го алгоритмот за заштита при пуштен волан.
+Set according to your car's power band.: Поставете според опсегот на моќност на вашиот автомобил.
+Set the left analog stick to behave as buttons or as a D-pad.: Поставете ја левата аналогна палка да се однесува како копчиња или како D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: Поставете го вртливиот енкодер да се однесува како копчиња или како вртливо копче.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Прво поставете преку соодносот на управување во играта; 540–900 ° е вообичаено за патнички автомобили.
+Skip positional headlight states and use only on/off.: Прескокнете ги позициските состојби на фаровите и користете само вклучи/исклучи.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Поделено за независна контрола на спојката/точката на фаќање; Комбинирано за една аналогна спојка.
+Start around 50 % and adjust until downshifts are smooth.: Започнете околу 50 % и прилагодувајте додека спуштањето брзина не стане мазно.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Телеметрија за RPM од играта; Статично за фиксна боја; Исклучено за да се оневозможи.
+Throttle output level used for the auto blip.: Ниво на гас што се користи за автоматскиот меѓугас.
+Try both modes to see which matches your dash hardware.: Пробајте ги двата режима за да видите кој одговара на вашиот дисплеј.
+Try both modes to see which matches your wheel hardware.: Пробајте ги двата режима за да видите кој одговара на вашиот волан.
+Try this alternative if the standard wiper compatibility does not work.: Пробајте ја оваа алтернатива ако стандардната компатибилност за бришачи не работи.
+Use only when the in-game wheel does not match your physical wheel.: Користете само кога воланот во играта не се совпаѓа со вашиот физички волан.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Користете процент од максималните RPM или точни RPM вредности за временските точки на постарите волани.
+Use percentage of max RPM or exact RPM values for timing points.: Користете процент од максималните RPM или точни RPM вредности за временските точки.
+Use the rear wiper stalk input as an ignition/start button.: Користете го влезот на рачката за заден бришач како копче за палење/старт.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Користете движење горе/долу за контрола на бришачите наместо посебни копчиња.
+Key Combination Settings: Поставки за комбинации на копчиња
+Include Devices: Вклучи уреди
+Limit = {limit}°: Граница = {limit}°
+Fully depress throttle once: Притиснете го гасот до крај еднаш
+Fully depress brake once: Притиснете ја сопирачката до крај еднаш
+Fully depress clutch once: Притиснете ја спојката до крај еднаш
+Fully depress the pedal once, then press Calibrate.: Притиснете ја педалата до крај еднаш, па притиснете Калибрирај.
+If you don't have ES wheel, please update it to the newest firmware: Ако немате ES волан, ажурирајте го на најновиот фирмвер
+These colors are not saved to the dash: Овие бои не се зачувуваат на дисплејот
+More to come...: Наскоро повеќе...
+Doesn't overwrite unavailable devices: Не ги пребришува недостапните уреди
+These colors are not saved to the wheel: Овие бои не се зачувуваат на воланот
+'Default: {name}': 'Стандардно: {name}'
+Rotary {n} mode: Режим на енкодер {n}
+Device disconnected...: Уредот е исклучен...
+'Device disconnected. Trying wheel id: {id}...': 'Уредот е исклучен. Се пробува ID на волан: {id}...'
+Preset settings: Поставки за пресет
+Preset name: Име на пресет
+Automatic activation: Автоматско активирање
+Apply automatically: Примени автоматски
+Apply when selected process is running: Примени кога избраниот процес е активен
+Process name: Име на процес
+Select running process: Избери активен процес
+Default preset: Стандарден пресет
+Activate if no other automatic preset applies: Активирај ако не важи ниеден друг автоматски пресет
+Delete: Избриши
+Back: Назад
+Process name filter: Филтер за име на процес
+Process list: Листа на процеси
+Enter at least three letters: Внесете најмалку три букви
+Map game force feedback strength to wheel base output strength at different input levels.: Мапирајте ја јачината на FFB од играта кон излезната јачина на базата на различни влезни нивоа.
+Reset all base settings to their default values.: Ресетирајте ги сите поставки на базата на стандардните вредности.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Започнете со линеарниот пресет; користете други пресети само ако сакате специфичен нелинеарен одзив.
+Use this if the wheel base behaves unexpectedly after tuning.: Користете го ова ако базата на воланот се однесува неочекувано по подесувањето.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Бои на RPM LED диодите на дисплејот од ниски до високи вртежи.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Бои што се користат при тест-секвенцата за трепкање на дисплејот. Не се зачувуваат на дисплејот.
+Default colors for the telemetry flag LEDs on the dash.: Стандардни бои за LED диодите за знамиња од телеметрија на дисплејот.
+Green (low), Red (mid), Magenta (high): Зелена (ниски), Црвена (средни), Магента (високи)
+Only visible in RPM mode; tune per car and track.: Видливо само во RPM режим; прилагодете по автомобил и патека.
+RPM LED activation points as exact RPM values.: Точки на активирање на RPM LED диодите како точни RPM вредности.
+RPM LED activation points as percentages of max RPM.: Точки на активирање на RPM LED диодите како проценти од максималните RPM.
+Reset all dash indicator settings to their default values.: Ресетирајте ги сите поставки за индикатори на дисплејот на стандардните вредности.
+Run a preview of the dash RPM and flag indicator patterns.: Стартувајте преглед на шаблоните за RPM и знамиња на дисплејот.
+Set colors that match your preferred flag meanings.: Поставете бои што одговараат на вашите претпочитани значења на знамињата.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Користете јасни бои за секој RPM опсег за лесно читање на прв поглед.
+Use the Early/Normal/Late presets as a starting point.: Користете ги пресетите Рано/Нормално/Доцна како почетна точка.
+Use this if LED timing or colors become inconsistent.: Користете го ова ако временските точки или боите на LED диодите станат недоследни.
+Use to verify LED placement and colors without launching a game.: Користете за проверка на распоредот и боите на LED диодите без стартување игра.
+Used only for the Test button preview.: Се користи само за преглед со копчето Тест.
+No generic devices have been added to the detection fix list yet.: Сè уште нема додадено општи уреди во листата за поправка на препознавање.
+No suitable generic joysticks were found to add to the detection fix list.: Не се пронајдени соодветни општи џојстици за додавање во листата за поправка на препознавање.
+Return to the list of configured generic devices.: Вратете се на листата на конфигурирани општи уреди.
+Use after reviewing available joysticks to add to the detection fix list.: Користете по прегледување на достапните џојстици за да додадете во листата за поправка.
+Calibrate the H-pattern shifter gate positions.: Калибрирајте ги позициите на брзините на H-менувачот.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Следете го редоследот прикажан во редот: R, 7-ма, R, Неутрална.'
+Reset the H-pattern auto-blip settings to their default values.: Ресетирајте ги поставките за автоматски меѓугас на H-менувачот на стандардните вредности.
+Use this if throttle blip behavior becomes inconsistent.: Користете го ова ако меѓугасот почне да реагира недоследно.
+Calibrate the handbrake input range.: Калибрирајте го влезниот опсег на рачната сопирачка.
+Handbrake response curve from raw input to game output.: Крива на одзив на рачната сопирачка од суров влез до излез во играта.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Линеарна за одзив 1:1; користете други пресети само ако сакате посебен осет.
+Pull the handbrake fully once when prompted.: Повлечете ја рачната сопирачка до крај еднаш кога ќе бидете известени.
+Reset the handbrake settings to their default values.: Ресетирајте ги поставките на рачната сопирачка на стандардните вредности.
+Use this if the handbrake response feels wrong after tuning.: Користете го ова ако одзивот на рачната сопирачка изгледа погрешен по подесувањето.
+Show information about the Boxflat application and version.: Прикажи информации за апликацијата Boxflat и верзијата.
+Use to check the installed version and project links.: Користете за проверка на инсталираната верзија и врските до проектот.
+Apply workarounds so some games detect MOZA devices correctly.: Применете заобиколни решенија за некои игри правилно да ги препознаваат уредите на MOZA.
+Automatically load the default preset when Boxflat starts.: Автоматски вчитај го стандардниот пресет при стартување на Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Исклучете со Proton 10+ или Wine 10+; вклучете само ако играта сè уште не го препознава воланот.
+Enable if you want Boxflat available without manually launching it.: Вклучете ако сакате Boxflat да биде достапен без рачно стартување.
+Enable if you want your default preset applied at startup.: Вклучете ако сакате вашиот стандарден пресет да се примени при стартување.
+Enable only when running on startup with background mode active.: Вклучете само при стартување со системот со активен режим во заднина.
+Enable to keep presets and device handling active.: Вклучете за пресетите и управувањето со уредите да останат активни.
+Enter a number; click Read first to see the current value.: Внесете број; прво кликнете Прочитај за да ја видите тековната вредност.
+Expose brake calibration controls in the Pedals panel.: Прикажи ги контролите за калибрација на сопирачката во панелот Педали.
+Keep Boxflat running in the background after the window is closed.: Остави го Boxflat да работи во заднина по затворањето на прозорецот.
+Only enable if you need to recalibrate brake limits; use with care.: Вклучете само ако треба повторно да ги калибрирате границите на сопирачката; користете внимателно.
+Read the current value, write a new value, or open the command database.: Прочитајте ја тековната вредност, запишете нова вредност или отворете ја базата на команди.
+Serial command name to read or write.: Име на сериската команда за читање или запишување.
+Start Boxflat automatically when you log in.: Автоматски стартувај го Boxflat при најавување.
+Start Boxflat without showing the main window.: Стартувај го Boxflat без прикажување на главниот прозорец.
+Use names from the serial command database.: Користете имиња од базата на сериски команди.
+Use only if you know what the command does.: Користете само ако знаете што прави командата.
+Value to send with the write command.: Вредност што се испраќа со командата за запишување.
+Use this if the pedal response feels wrong after tuning.: Користете го ова ако одзивот на педалите изгледа погрешен по подесувањето.
+Choose which device settings are included when saving or loading this preset.: Изберете кои поставки на уредите се вклучени при зачувување или вчитување на овој пресет.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Увезете Boxflat .yml датотека со пресет од вашиот компјутер или отворете ја папката со пресети.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Увезете споделена .yml датотека со пресет и кликнете Вчитај за да ја примените на вашиот Moza хардвер.
+Include only the devices you want the preset to control.: Вклучете ги само уредите што сакате пресетот да ги контролира.
+Make sure the desired devices are included before saving.: Проверете дали саканите уреди се вклучени пред зачувување.
+Name for the preset being saved.: Име за пресетот што се зачувува.
+Save the current device settings as a preset with the given name.: Зачувајте ги тековните поставки на уредите како пресет со зададеното име.
+Use a descriptive name that identifies the car or game.: Користете описно име што го означува автомобилот или играта.
+Color of the first sequential shifter LED.: Боја на првата LED диода на секвенцијалниот менувач.
+Color of the second sequential shifter LED.: Боја на втората LED диода на секвенцијалниот менувач.
+Reset the sequential shifter settings to their default values.: Ресетирајте ги поставките на секвенцијалниот менувач на стандардните вредности.
+Use this if shift direction or LED behavior becomes inconsistent.: Користете го ова ако насоката на менување или LED диодите станат недоследни.
+Reset all multifunction stalk compatibility settings to their default values.: Ресетирајте ги сите поставки за компатибилност на мултифункционалните рачки на стандардните вредности.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Користете го ова ако трепкачите, фаровите или бришачите се однесуваат неочекувано.
+Calibrate the analog clutch paddle range.: Калибрирајте го опсегот на аналогните лопатки за спојка.
+Color of the idle LED effect on the wheel.: Боја на LED ефектот при мирување на воланот.
+Colors of the RGB buttons on the wheel.: Бои на RGB копчињата на воланот.
+Colors of the RPM indicator LEDs from low to high engine speed.: Бои на RPM LED диодите од ниски до високи вртежи.
+Colors of the additional TSW/Racing-style button cluster.: Бои на дополнителната група копчиња во стил на TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Бои што се користат при тест-секвенцата за трепкање на телеметријата. Не се зачувуваат на воланот.
+Copy the current telemetry idle effect and interval to the button idle settings.: Копирајте го тековниот ефект и интервал на телеметрија при мирување во поставките за мирување на копчињата.
+Follow the on-screen instructions and fully depress both paddles.: Следете ги упатствата на екранот и притиснете ги двете лопатки до крај.
+Green (low), Red (mid), Blue (high): Зелена (ниски), Црвена (средни), Сина (високи)
+Only visible on wheels that have the extra TSW buttons.: Видливо само на волани што имаат дополнителни TSW копчиња.
+Reset all wheel settings to their default values.: Ресетирајте ги сите поставки на воланот на стандардните вредности.
+Run a preview of the RPM and button LED telemetry patterns.: Стартувајте преглед на шаблоните за телеметрија на RPM и LED диодите на копчињата.
+Set per-button colors to help identify controls in the dark.: Поставете бои за секое копче за полесно препознавање на контролите во темнина.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Користете го ова ако LED диодите, лопатките или копчињата станат недоследни.
+Use this to keep button and RPM idle animations consistent.: Користете го ова за анимациите при мирување на копчињата и RPM да останат усогласени.
+White: Бела
+White or any dim color to avoid distraction.: Бела или некоја придушена боја за да не ви го одвлекува вниманието.
+Calibrate the analog clutch paddle range for older wheel firmware.: Калибрирајте го опсегот на аналогните лопатки за спојка за постар фирмвер на воланот.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Бои на RPM LED диодите на постарите волани од ниски до високи вртежи.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Бои што се користат при тест-секвенцата за трепкање на индикаторите на воланот. Не се зачувуваат на воланот.
+Reset all old-wheel settings to their default values.: Ресетирајте ги сите поставки за постар волан на стандардните вредности.
+Run a preview of the older wheel's RPM LED patterns.: Стартувајте преглед на RPM LED шаблоните на постариот волан.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Користете го ова ако LED диодите, лопатките или копчињата станат недоследни на постар волан.
+Language changed: Јазикот е променет
+Restart qBoxflat now to apply the selected language?: Да се рестартира ли qBoxflat сега за да се примени избраниот јазик?
+You can keep using qBoxflat and restart later.: Можете да продолжите да го користите qBoxflat и да го рестартирате подоцна.
+Restart now: Рестартирај сега
+Later: Подоцна
+Restart failed: Рестартирањето не успеа
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat не можеше да се рестартира. Ве молиме стартувајте го повторно рачно.
+Apply the selected language now?: Да се примени ли избраниот јазик сега?
+Apply now: Примени сега

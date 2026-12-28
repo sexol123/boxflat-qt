@@ -2,30 +2,702 @@ Home: Acasă
 Base: Bază
 Dash: Afișaj
 Wheel: Volan
+Wheel Old: Volan vechi
 Pedals: Pedale
+H-Pattern Shifter: Schimbător în H
+Sequential Shifter: Schimbător secvențial
+Handbrake: Frână de mână
+Multifunction Stalks: Manete multifuncționale
+Universal Hub: Hub universal
 Presets: Presetări
+Generic Devices: Dispozitive generice
 Other: Altele
 About: Despre
-Settings: Setări
+Effects: Efecte
+EQ: EQ
+Curve: Curbă
+Misc: Diverse
+Colors: Culori
 General: General
+RPM: RPM
+Buttons: Butoane
+Throttle: Accelerație
+Brake: Frână
+Clutch: Ambreiaj
+Info: Info
+Settings: Setări
+Center: Centrează
+Calibration: Calibrare
+Calibrate: Calibrează
+Reset: Resetează
 Save: Salvează
 Load: Încarcă
 Import: Importă
+Open Folder: Deschide folderul
 Remove: Elimină
+Go back: Înapoi
+Test: Test
+Play: Redă
+Read: Citește
+Write: Scrie
+Database: Bază de date
 Close: Închide
 Connected: Conectat
 Connecting...: Se conectează...
 Disconnected: Deconectat
 Enabled: Activat
 Disabled: Dezactivat
+Device disconnected: Dispozitiv deconectat
+Show Window: Afișează fereastra
+Hide Window: Ascunde fereastra
+Quit: Ieși
+Preset loaded: Presetare încărcată
+'Active preset: {preset}': 'Presetare activă: {preset}'
+Running in the background: Rulează în fundal
+You can disable this behavior in Other settings: Poți dezactiva acest comportament în Altele din Setări
+Moza Racing software suite — Qt6/KDE edition: Suita software Moza Racing — ediția Qt6/KDE
+'Qt/KDE port: {author}': 'Port Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat original: {author}'
+'License: {license}': 'Licență: {license}'
+Links: Legături
+'{app} repository': Repozitoriu {app}
+Report a Qt/KDE issue: Raportează o problemă Qt/KDE
+Upstream Boxflat: Boxflat original
+FFB Driver (universal-pidff): Driver FFB (universal-pidff)
+udev rules guide: Ghid pentru regulile udev
+Request a feature: Solicită o funcție
+Range: Interval
+Default: Implicit
+Recommended: Recomandat
+Wheelbase: Bază volan
+Steering position: Poziția direcției
+Adjust center point: Ajustează punctul central
+E-Stop status: Starea E-Stop
+Throttle input: Intrare accelerație
+Brake input: Intrare frână
+Clutch input: Intrare ambreiaj
+Input: Intrare
+Core settings: Setări principale
+Basic settings: Setări de bază
+Protection: Protecție
+High Speed Damping: Amortizare la viteză mare
+Steering input: Intrare direcție
+Wheel Rotation Angle: Unghiul de rotație al volanului
+Round and round: Rotire continuă
+Standby mode: Mod standby
+Force Feedback: Force Feedback
+E-Stop override: Suprascriere E-Stop
+Base torque output: Cuplu de ieșire al bazei
+Game FFB strength: Intensitatea FFB din joc
+Maximum Wheel Speed: Viteza maximă de rotație a volanului
+Hands-Off Protection: Protecție la eliberarea volanului (Hands-Off)
+Protection Mode: Mod de protecție
+Mode 1: Modul 1
+Mode 2: Modul 2
+Steering Wheel Inertia: Inerția volanului
+Damping Level: Nivel de amortizare
+Trigger Speed: Viteza de declanșare
+Wheelbase Effects: Efecte bază volan
+Natural Inertia: Inerție naturală
+Wheel Friction: Frecare volan
+Wheel Damper: Amortizare volan
+Wheel Spring: Arc volan
+Game Effects: Efecte joc
+Game Spring: Arc joc
+Game Damper: Amortizare joc
+Game Friction: Frecare joc
+Game Inertia: Inerție joc
+Soft limit: Limită moale
+Soft Limit Stiffness: Rigiditatea limitei moi
+Soft Limit Strength: Puterea limitei moi
+Soft Limit Retain Game FFB: Păstrează FFB din joc la limită moale
+Temperature Control Strategy: Strategia de control al temperaturii
+Conservative: Conservator
+Radical: Radical
+Conservative = 50°C, Radical = 60°C: Conservator = 50°C, Radical = 60°C
+Force Feedback Reversal: Inversare Force Feedback
+FFB interpolation: Interpolare FFB
+Road Sensitivity: Sensibilitate drum
+Base Status Indicator: Indicator de stare al bazei
+Temperatures: Temperaturi
+Motor Temperature: Temperatura motorului
+MOSFET Temperature: Temperatura MOSFET
+MCU Temperature: Temperatura MCU
+Compatibility modes: Moduri de compatibilitate
+Restore default settings: Restabilește setările implicite
+Other settings: Alte setări
+Application settings: Setări aplicație
+Background settings: Setări rulare în fundal
+Base Bluetooth: Bluetooth bază
+For the mobile app: Pentru aplicația mobilă
+Base FH5 compatibility mode: Mod de compatibilitate FH5 pentru bază
+Pedals FH5 compatibility mode: Mod de compatibilitate FH5 pentru pedale
+Please, disable this on Linux: Dezactivează această opțiune pe Linux
+Load default preset on application startup: Încarcă presetarea implicită la pornirea aplicației
+Enable Brake Calibration: Activează calibrarea frânei
+Do it at your own risk: O faci pe propriul risc
+Enable Moza detection fixes: Activează corecțiile de detectare Moza
+Not needed with Proton 10+: Nu este necesar cu Proton 10+
+Run in the background: Rulează în fundal
+Run on startup: Rulează la pornirea sistemului
+Start hidden: Pornește ascuns
 Language: Limbă
+Restart qBoxflat to apply language changes: Repornește qBoxflat pentru a aplica modificările de limbă
 Automatic (system): Automat (sistem)
-Tray icon: Pictograma din tavă
-Apply now: Aplică acum
-Apply the selected language now?: Aplici limba selectată acum?
-Restart qBoxflat to apply language changes: Repornește qBoxflat pentru a aplica schimbarea limbii
+Select the interface language.: Selectează limba interfeței.
+Use Automatic to follow your system locale, or choose a specific language.: Folosește Automat pentru a urma limba sistemului sau alege o limbă anume.
+Tray icon: Pictogramă tavă
+Match system theme or pick a specific icon: Potrivește tema sistemului sau alege o pictogramă anume
+Automatic (follow theme): Automat (urmează tema)
+Monochrome light: Monocrom deschis
+Monochrome dark: Monocrom închis
+Full color (app icon): Multicolor (pictograma aplicației)
+Select the system tray icon style.: Selectează stilul pictogramei din tavă.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Folosește Automat pentru a se potrivi cu panourile deschise sau închise, sau alege o pictogramă fixă.
+Custom command: Comandă personalizată
+Command name: Numele comenzii
+Value: Valoare
+Execute command: Execută comanda
+Linear: Liniar
+S Curve: Curbă S
+Exponential: Exponențial
+Parabolic: Parabolic
+Inverted S: S inversat
+Range Start: Început interval
+Range End: Sfârșit interval
+Reverse Direction: Inversează direcția
+Sensor ratio: Raport senzor
+Handbrake settings: Setări frână de mână
+Handbrake Mode: Mod frână de mână
+Handbrake Range: Cursa frânei de mână
+Handbrake Curve: Curba frânei de mână
+Handbrake Calibration: Calibrarea frânei de mână
+Axis: Axă
+Button: Buton
+Button threshold: Prag buton
+Pull handbrake fully once: Trage frâna de mână complet o dată
+Save preset: Salvează presetarea
+Preset Name: Nume presetare
+Preset files: Fișiere de presetare
+Preset list: Listă de presetări
+No presets saved yet: Nu există presetări salvate încă
+Import a .yml preset from disk or open the presets folder: Importă o presetare .yml de pe disc sau deschide folderul de presetări
+Save your current settings above or import a .yml preset: Salvează setările curente de mai sus sau importă o presetare .yml
+Indicator modes: Moduri de indicator
+RPM settings: Setări RPM
+Timings: Sincronizări
+Dash Colors: Culori afișaj
+RPM Colors: Culori RPM
+Wheel Colors: Culori volan
+Brightness: Luminozitate
+RPM Brightness: Luminozitate RPM
+Buttons Brightness: Luminozitate butoane
+Flag Brightness: Luminozitate steaguri
+'Off': Oprit
+'On ': 'Pornit '
+Early: Devreme
+Normal: Normal
+Late: Târziu
+Soft: Moale
+Middle: Mijloc
+Hard: Tare
+Left: Stânga
+Right: Dreapta
+None: Niciunul
+Static: Static
+Breathing: Respirație
+Combined: Combinat
+Split: Separat
+Shift Settings: Setări schimbare trepte
+Reverse Shift Direction: Inversează direcția schimbării treptelor
+Auto Downshift Throttle Blip: Blip automat al accelerației la retrogradare
+Auto Blip Output: Ieșire blip automat
+Auto Blip Duration: Durata blipului automat
+Device Calibration: Calibrare dispozitiv
+Connected joysticks: Joystickuri conectate
+No configured devices: Niciun dispozitiv configurat
+Fix Detection: Corecție detectare
+Ignore Axes: Ignoră axele
+Ignore Buttons: Ignoră butoanele
+Headlights: Faruri
+Wipers: Ștergătoare
+Lights: Lumini
+Turn Signals toggle: Semnalizări cu comutare
+Turn Signals hold: Semnalizări cu menținere
+Base Port: Port bază
+Pedals Port: Port pedale
+Telemetry: Telemetrie
+Telemetry Mode: Mod telemetrie
+Startup music: Muzică de pornire
+Volume: Volum
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Doar senzor de unghi
+
+  100% = Doar celulă de sarcină'
+Accessories: Accesorii
+Blink interval (ms): Interval de clipire (ms)
+Blinking Interval: Interval de clipire
+Calibrate Paddles: Calibrează paletele
+Clutch Paddles: Palete ambreiaj
+Clutch Split Point: Punct de cuplare a ambreiajului
+Current Gear: Treapta curentă
+Cycling instead of discrete buttons: Parcurgere ciclică în loc de butoane separate
+D-Pad: D-pad
+Dash indicator test: Test indicator afișaj
+Default = 100%: Implicit = 100%
+Default = 50%: Implicit = 50%
+Devices with detection fix: Dispozitive cu corecție de detectare
+Does nothing if your base doesn't have it: Nu face nimic dacă baza ta nu dispune de această funcție
+Dual Clutch Paddles Mode: Mod palete ambreiaj dublu
+Easy rev match: Potrivire ușoară a turației
+FFB Curve: Curbă FFB
+FFB Equalizer: Egalizator FFB
+Flag Default Colors: Culori implicite steaguri
+Flags: Steaguri
+Flags Indicator: Indicator steaguri
+Follow instructions here: Urmează instrucțiunile de aici
+For games that only have on/off headlights: Pentru jocuri cu faruri doar pornit/oprit
+Game FFB to Output FFB ratio: Raport FFB joc / FFB ieșire
+General mode: Mod general
+Hold button as long as signal is active: Ține butonul apăsat cât timp semnalul este activ
+Idle: Inactiv
+Idle effect: Efect inactiv
+Indicator settings: Setări indicator
+Is it my turn now?: E rândul meu acum?
+Knob (+/-): Buton rotativ (+/-)
+Left Stick Mode: Mod stick stâng
+Match: Potrivește
+Match with telemetry: Potrivește cu telemetria
+Miliseconds: Milisecunde
+Mode: Mod
+Mostly causes issues: De obicei cauzează probleme
+No promising devices: Niciun dispozitiv potrivit
+Offsets first curve point to the left: Decalează primul punct al curbei spre stânga
+One and done: O singură dată și gata
+Paddle Shifter Synchronization: Sincronizare palete de schimbare
+Percent: Procent
+Perfectly balanced, as all things should be: Perfect echilibrat, cum ar trebui să fie totul
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Apasă din nou butonul când anulezi
+Pretty immersive: Destul de captivant
+Preview: Previzualizare
+Quick wipe emulation: Emulare ștergere rapidă
+RPM Blinking: Clipire RPM
+RPM Indicator Display Mode: Mod afișare indicator RPM
+RPM Indicator Mode: Mod indicator RPM
+RPM Indicator Timing: Sincronizare indicator RPM
+RPM Mode: Mod RPM
+Rear wiper as ignition: Ștergător spate ca contact
+Repaired non-monotonic handbrake response curve: Curbă de răspuns nemonotonă a frânei de mână reparată
+Rotary Encoder Mode: Mod encoder rotativ
+S1 Color: Culoare S1
+S2 Color: Culoare S2
+Saving: Se salvează
+Select music: Selectează muzica
+Shift into R > 7th > R > Neutral: Schimbă în R > a 7-a > R > Liber
+Skip positional: Sari peste poziții
+Startup music enabled: Muzică de pornire activată
+Stick D-Pad Mode: Mod D-pad pe stick
+Stronger around center: Mai puternic în jurul centrului
+Telemetry test: Test telemetrie
+Throttle blip: Blip accelerație
+Timeout minutes: Minute până la expirare
+Unsupported in firmware: Neacceptat în firmware
+Up/Down instead of discrete buttons: Sus/Jos în loc de butoane separate
+Use the same buttons as paddle shifters. Works with USB now!: Folosește aceleași butoane ca paletele de schimbare. Acum funcționează prin USB!
+Very loud over 20: Foarte tare peste 20
+We are so in sync!: Suntem atât de sincronizați!
+Wheel indicator test: Test indicator volan
+Wipers alternative: Alternativă ștergătoare
+'"Improves" FFB by interpolating between values.': „Îmbunătățește” FFB prin interpolare între valori.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = doar senzor de unghi; 100 % = doar celulă de sarcină. Setează la 100 % dacă ai un kit cu celulă de sarcină.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 pentru o curbă centrată.
+10 for daytime; lower in a dark room.: 10 pentru lumină de zi; mai puțin într-o cameră întunecată.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min sau 0 pentru ca iluminarea în inactivitate să fie mereu oprită.
+100 % for a linear brake curve.: 100 % pentru o curbă liniară a frânei.
+100 % for a linear clutch curve.: 100 % pentru o curbă liniară a ambreiajului.
+100 % for a linear curve.: 100 % pentru o curbă liniară.
+100 % for a linear throttle curve.: 100 % pentru o curbă liniară a accelerației.
+100 % for daytime; lower at night.: 100 % pentru lumină de zi; mai puțin noaptea.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % pentru majoritatea utilizatorilor; scade doar dacă volanul pare prea puternic. Încearcă 95 % dacă FFB nu funcționează.
+100 % if the game uses a centering spring; lower otherwise.: 100 % dacă jocul folosește un arc de centrare; altfel mai puțin.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms este valoarea tipică; mai scurt pentru cutii de viteze rapide.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 pentru volanele KS/GS; alege marcajul sugerat pentru volanul tău.
+120 kph is a safe starting point.: 120 km/h este un punct de pornire sigur.
+15 for daytime; lower at night.: 15 pentru lumină de zi; mai puțin noaptea.
+20 % for a linear brake curve.: 20 % pentru o curbă liniară a frânei.
+20 % for a linear clutch curve.: 20 % pentru o curbă liniară a ambreiajului.
+20 % for a linear curve.: 20 % pentru o curbă liniară.
+20 % for a linear throttle curve.: 20 % pentru o curbă liniară a accelerației.
+20 or lower; the base speaker can be very loud above 20.: 20 sau mai puțin; difuzorul bazei poate fi foarte puternic peste 20.
+250 is a balanced starting point.: 250 este un punct de pornire echilibrat.
+250 ms for a clear but not distracting blink.: 250 ms pentru o clipire clară, dar care să nu distragă atenția.
+2500 ms for a gentle effect.: 2500 ms pentru un efect discret.
+2500 ms for a gentle pulse.: 2500 ms pentru un puls discret.
+40 % for a linear brake curve.: 40 % pentru o curbă liniară a frânei.
+40 % for a linear clutch curve.: 40 % pentru o curbă liniară a ambreiajului.
+40 % for a linear curve.: 40 % pentru o curbă liniară.
+40 % for a linear throttle curve.: 40 % pentru o curbă liniară a accelerației.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 este echilibrat; mai puțin pentru o senzație mai lină, mai mult pentru mai multe detalii.
+50 % is a balanced starting point.: 50 % este un punct de pornire echilibrat.
+50 %; adjust to taste.: 50 %; ajustează după preferință.
+50 %; increase for more tire scrub feel.: 50 %; crește pentru a simți mai bine frecarea anvelopelor.
+50 %; reduce if effects feel exaggerated.: 50 %; redu dacă efectele par exagerate.
+6 provides a clear but not harsh limit.: 6 oferă o limită clară, dar nu dură.
+60 % for a linear brake curve.: 60 % pentru o curbă liniară a frânei.
+60 % for a linear clutch curve.: 60 % pentru o curbă liniară a ambreiajului.
+60 % for a linear curve.: 60 % pentru o curbă liniară.
+60 % for a linear throttle curve.: 60 % pentru o curbă liniară a accelerației.
+80 % for a linear brake curve.: 80 % pentru o curbă liniară a frânei.
+80 % for a linear clutch curve.: 80 % pentru o curbă liniară a ambreiajului.
+80 % for a linear curve.: 80 % pentru o curbă liniară.
+80 % for a linear throttle curve.: 80 % pentru o curbă liniară a accelerației.
+Activation threshold when the handbrake is in Button mode.: Pragul de activare când frâna de mână este în modul Buton.
+Adjust the strength of each force feedback frequency band.: Ajustează intensitatea fiecărei benzi de frecvență Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Folosește glisorul Sensibilitate drum pentru a aplica o presetare, apoi reglează fin fiecare bandă.
+Adjust to match your car's clutch engagement point.: Ajustează pentru a potrivi punctul de cuplare al ambreiajului mașinii tale.
+All off: Toate oprite
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Dă automat blip accelerației la retrogradările cu schimbător în H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Axă pentru control analogic; Buton dacă jocul acceptă doar intrare digitală pentru frâna de mână.
+Bite point for the split clutch paddles.: Punct de cuplare pentru paletele de ambreiaj separate.
+Blend between angle sensor and load cell for brake input.: Amestec între senzorul de unghi și celula de sarcină pentru intrarea de frână.
+Blink interval for the RPM indicator in milliseconds.: Interval de clipire pentru indicatorul RPM, în milisecunde.
+Blink interval for the button idle LED effect.: Interval de clipire pentru efectul LED de inactivitate al butoanelor.
+Blink interval for the idle LED effect.: Interval de clipire pentru efectul LED de inactivitate.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Interval de clipire pentru indicatorul RPM al volanului vechi, în milisecunde.
+Blink interval for the telemetry idle LED effect.: Interval de clipire pentru efectul LED de inactivitate al telemetriei.
+Calibrate automatically using the Calibration button.: Calibrează automat folosind butonul Calibrare.
+Choose by ear; preview with the Play button.: Alege după ureche; ascultă în avans cu butonul Redă.
+Choose how the RPM LEDs are controlled.: Alege cum sunt controlate LED-urile RPM.
+Choose how the clutch paddles behave.: Alege comportamentul paletelor de ambreiaj.
+Choose how the dash RPM LEDs are controlled.: Alege cum sunt controlate LED-urile RPM ale afișajului.
+Choose how the dash flag LEDs are controlled.: Alege cum sunt controlate LED-urile de steaguri ale afișajului.
+Choose how the older wheel's RPM LEDs are controlled.: Alege cum sunt controlate LED-urile RPM ale volanului vechi.
+Choose whether the handbrake is read as an analog axis or a digital button.: Alege dacă frâna de mână este citită ca axă analogică sau ca buton digital.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservator (țintă 50 °C) pentru funcționare mai silențioasă; Radical (60 °C) pentru performanță susținută.
+Constant: Constant
+Buttons for most sims; Knob if the game supports encoder input.: Butoane pentru majoritatea simulatoarelor; Buton rotativ dacă jocul acceptă intrare de la encoder.
+Cycle through headlight modes instead of using discrete buttons.: Parcurge ciclic modurile farurilor în loc de butoane separate.
+Cycle through wiper modes instead of using discrete buttons.: Parcurge ciclic modurile ștergătoarelor în loc de butoane separate.
+D-Pad for menu navigation; Buttons for extra inputs.: D-pad pentru navigarea în meniu; Butoane pentru intrări suplimentare.
+Damping applied at high wheel speeds.: Amortizare aplicată la viteze mari de rotație ale volanului.
+Damping effect generated by the wheel base.: Efect de amortizare generat de baza volanului.
+Disable if you do not use the MOZA mobile app.: Dezactivează dacă nu folosești aplicația mobilă MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Dezactivează pe Linux; activează doar dacă FH5 nu detectează baza.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Dezactivează pe Linux; activează doar dacă FH5 nu detectează pedalele.
+Emulate a single quick wipe when a wiper mode is activated.: Emulează o singură ștergere rapidă la activarea unui mod al ștergătoarelor.
+Enable Bluetooth on the wheel base for the mobile app.: Activează Bluetooth pe baza volanului pentru aplicația mobilă.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Activează modul de compatibilitate Forza Horizon 5 pe pedale.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Activează modul de compatibilitate Forza Horizon 5 pe baza volanului.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Activează ieșirea Force Feedback. (Starea comutatorului este inversată intern: PORNIT înseamnă FFB activ.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Activează protecția la eliberarea volanului pentru a reduce mișcările nedorite ale volanului când îl dai drumul.
+Enable the base status LED.: Activează LED-ul de stare al bazei.
+Fan and thermal control strategy.: Strategia de control al ventilatorului și al temperaturii.
+Friction effect generated by the wheel base.: Efect de frecare generat de baza volanului.
+Gain for game-generated damper effects.: Câștigul pentru efectele de amortizare generate de joc.
+Gain for game-generated friction effects.: Câștigul pentru efectele de frecare generate de joc.
+Gain for game-generated inertia effects.: Câștigul pentru efectele de inerție generate de joc.
+Gain for game-generated spring effects.: Câștigul pentru efectele de arc generate de joc.
+Global road texture and detail sensitivity.: Sensibilitate globală la textura drumului și detalii.
+Keep game FFB active when the soft limit is engaged.: Menține FFB din joc activ când limita moale este activă.
+Maximum rotational speed of the wheel.: Viteza maximă de rotație a volanului.
+Maximum torque output delivered by the wheel base.: Cuplul maxim de ieșire furnizat de baza volanului.
+NEVER use it. It actually breaks FFB in a lot of games: NICIODATĂ nu o folosi. Strică de fapt FFB în multe jocuri
+Overall strength of game force feedback.: Intensitatea generală a Force Feedback din joc.
+Put the wheel base into standby mode.: Pune baza volanului în mod standby.
+Reverse the direction of force feedback.: Inversează direcția Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Setează punctul central al volanului. Rotește volanul în poziția centrală dorită, apoi apasă Centrează.
+Total rotation angle from lock to lock.: Unghiul total de rotație de la opritor la opritor.
+Speed at which high-speed damping begins to apply.: Viteza de la care începe amortizarea la viteză mare.
+Spring effect pulling the wheel to center.: Efect de arc care trage volanul spre centru.
+Stiffness of the soft limit at the rotation boundary.: Rigiditatea limitei moi la limita de rotație.
+Strength of the soft limit effect.: Intensitatea efectului limitei moi.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Încearcă mai întâi Modul 1; treci la Modul 2 dacă oscilațiile persistă.
+Use sparingly; too much damping makes the wheel feel muddy.: Folosește cu moderație; prea multă amortizare face volanul să pară greoi.
+Leave at 0 % unless high-speed rotation feels unstable.: Lasă la 0 % cu excepția cazului în care rotația la viteză mare pare instabilă.
+Leave at 100 % unless you need to limit wheel spin.: Lasă la 100 % cu excepția cazului în care trebuie să limitezi viteza de rotație a volanului.
+Start at 100 %.: Începe cu 100 %.
+Start at 100 %; cut rumble by lowering this band.: Începe cu 100 %; redu vibrațiile puternice coborând această bandă.
+Start at 100 %; raise slightly for more high-frequency detail.: Începe cu 100 %; crește ușor pentru mai multe detalii de înaltă frecvență.
+Start at 80 % and adjust per game.: Începe cu 80 % și ajustează în funcție de joc.
+Keep on unless debugging or using an E-Stop.: Lasă activată, cu excepția depanării sau când folosești un E-Stop.
+Keep off during normal use.: Lasă dezactivată în utilizarea normală.
+Off; enable only if a specific game inverts FFB.: Oprit; activează doar dacă un anumit joc inversează FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Oprit pentru funcționarea normală; activează doar dacă intrarea pedalei este inversată.
+Off for normal operation; enable only if the input is inverted.: Oprit pentru funcționarea normală; activează doar dacă intrarea este inversată.
+Off for normal operation; enable only if upshift/downshift are swapped.: Oprit pentru funcționarea normală; activează doar dacă urcarea/coborârea treptelor sunt inversate.
+Reverse the brake pedal direction.: Inversează direcția pedalei de frână.
+Reverse the clutch pedal direction.: Inversează direcția pedalei de ambreiaj.
+Reverse the throttle pedal direction.: Inversează direcția pedalei de accelerație.
+Reverse the handbrake input direction.: Inversează direcția de intrare a frânei de mână.
+Reverse the shift direction of the sequential shifter.: Inversează direcția de schimbare a schimbătorului secvențial.
+'On': Pornit
+Play a startup sound when the base powers on.: Redă un sunet de pornire la alimentarea bazei.
+Play the selected startup music track now.: Redă acum piesa de pornire selectată.
+Select the startup music track.: Selectează piesa de pornire.
+Startup music volume.: Volumul muzicii de pornire.
+Use to preview the selected track and volume.: Folosește pentru a asculta în avans piesa și volumul selectate.
+Off if you prefer a silent startup.: Oprit dacă preferi o pornire silențioasă.
+FFB equalizer band at 10 Hz.: Bandă a egalizatorului FFB la 10 Hz.
+FFB equalizer band at 15 Hz.: Bandă a egalizatorului FFB la 15 Hz.
+FFB equalizer band at 25 Hz.: Bandă a egalizatorului FFB la 25 Hz.
+FFB equalizer band at 40 Hz.: Bandă a egalizatorului FFB la 40 Hz.
+FFB equalizer band at 60 Hz.: Bandă a egalizatorului FFB la 60 Hz.
+FFB equalizer band at 100 Hz.: Bandă a egalizatorului FFB la 100 Hz.
+FFB curve output at 20 % game FFB input.: Ieșirea curbei FFB la 20 % intrare FFB din joc.
+FFB curve output at 40 % game FFB input.: Ieșirea curbei FFB la 40 % intrare FFB din joc.
+FFB curve output at 60 % game FFB input.: Ieșirea curbei FFB la 60 % intrare FFB din joc.
+FFB curve output at 80 % game FFB input.: Ieșirea curbei FFB la 80 % intrare FFB din joc.
+FFB curve output at 100 % game FFB input.: Ieșirea curbei FFB la 100 % intrare FFB din joc.
+Brake curve output at 20 % raw input.: Ieșirea curbei de frână la 20 % intrare brută.
+Brake curve output at 40 % raw input.: Ieșirea curbei de frână la 40 % intrare brută.
+Brake curve output at 60 % raw input.: Ieșirea curbei de frână la 60 % intrare brută.
+Brake curve output at 80 % raw input.: Ieșirea curbei de frână la 80 % intrare brută.
+Brake curve output at 100 % raw input.: Ieșirea curbei de frână la 100 % intrare brută.
+Throttle curve output at 20 % raw input.: Ieșirea curbei de accelerație la 20 % intrare brută.
+Throttle curve output at 40 % raw input.: Ieșirea curbei de accelerație la 40 % intrare brută.
+Throttle curve output at 60 % raw input.: Ieșirea curbei de accelerație la 60 % intrare brută.
+Throttle curve output at 80 % raw input.: Ieșirea curbei de accelerație la 80 % intrare brută.
+Throttle curve output at 100 % raw input.: Ieșirea curbei de accelerație la 100 % intrare brută.
+Clutch curve output at 20 % raw input.: Ieșirea curbei de ambreiaj la 20 % intrare brută.
+Clutch curve output at 40 % raw input.: Ieșirea curbei de ambreiaj la 40 % intrare brută.
+Clutch curve output at 60 % raw input.: Ieșirea curbei de ambreiaj la 60 % intrare brută.
+Clutch curve output at 80 % raw input.: Ieșirea curbei de ambreiaj la 80 % intrare brută.
+Clutch curve output at 100 % raw input.: Ieșirea curbei de ambreiaj la 100 % intrare brută.
+Handbrake curve output at 20 % raw input.: Ieșirea curbei frânei de mână la 20 % intrare brută.
+Handbrake curve output at 40 % raw input.: Ieșirea curbei frânei de mână la 40 % intrare brută.
+Handbrake curve output at 60 % raw input.: Ieșirea curbei frânei de mână la 60 % intrare brută.
+Handbrake curve output at 80 % raw input.: Ieșirea curbei frânei de mână la 80 % intrare brută.
+Handbrake curve output at 100 % raw input.: Ieșirea curbei frânei de mână la 100 % intrare brută.
+Throttle pedal minimum raw value.: Valoarea brută minimă a pedalei de accelerație.
+Throttle pedal maximum raw value.: Valoarea brută maximă a pedalei de accelerație.
+Brake pedal minimum raw value.: Valoarea brută minimă a pedalei de frână.
+Brake pedal maximum raw value.: Valoarea brută maximă a pedalei de frână.
+Clutch pedal minimum raw value.: Valoarea brută minimă a pedalei de ambreiaj.
+Clutch pedal maximum raw value.: Valoarea brută maximă a pedalei de ambreiaj.
+RPM at which the first (lowest) LED turns on.: RPM la care se aprinde primul LED (cel mai scăzut).
+RPM at which the second LED turns on.: RPM la care se aprinde al doilea LED.
+RPM at which the third LED turns on.: RPM la care se aprinde al treilea LED.
+RPM at which the fourth LED turns on.: RPM la care se aprinde al patrulea LED.
+RPM at which the fifth LED turns on.: RPM la care se aprinde al cincilea LED.
+RPM at which the sixth LED turns on.: RPM la care se aprinde al șaselea LED.
+RPM at which the seventh LED turns on.: RPM la care se aprinde al șaptelea LED.
+RPM at which the eighth LED turns on.: RPM la care se aprinde al optulea LED.
+RPM at which the ninth LED turns on.: RPM la care se aprinde al nouălea LED.
+RPM at which the tenth (highest) LED turns on.: RPM la care se aprinde al zecelea LED (cel mai ridicat).
+Brightness of the RGB buttons.: Luminozitatea butoanelor RGB.
+Brightness of the RPM LEDs.: Luminozitatea LED-urilor RPM.
+Brightness of the dash RPM LEDs.: Luminozitatea LED-urilor RPM ale afișajului.
+Brightness of the dash flag LEDs.: Luminozitatea LED-urilor de steaguri ale afișajului.
+Brightness of the older wheel's RPM LEDs.: Luminozitatea LED-urilor RPM ale volanului vechi.
+Brightness of the sequential shifter LEDs.: Luminozitatea LED-urilor schimbătorului secvențial.
+Enable for cars without auto-blip if you heel-and-toe manually.: Activează pentru mașinile fără blip automat dacă faci manual călcâi-vârf (heel-and-toe).
+Enable for games that have only a simple headlight on/off control.: Activează pentru jocurile care au doar un control simplu pornit/oprit pentru faruri.
+Enable for games that only support a single headlight toggle.: Activează pentru jocurile care acceptă doar o singură comutare a farurilor.
+Enable for games that only support a single wiper toggle.: Activează pentru jocurile care acceptă doar o singură comutare a ștergătoarelor.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Activează pentru imersiune dacă configurația volanului/manetelor asociază intrarea ștergătorului spate cu contactul.
+Enable for powerful bases if the wheel oscillates when released.: Activează pentru baze puternice dacă volanul oscilează când este eliberat.
+Enable if the preset targets a car driven with a sequential shifter.: Activează dacă presetarea este pentru o mașină cu schimbător secvențial.
+Enable if the preset targets a car driven with an H-pattern shifter.: Activează dacă presetarea este pentru o mașină cu schimbător în H.
+Enable if the preset targets a car driven with multifunction stalks.: Activează dacă presetarea este pentru o mașină cu manete multifuncționale.
+Enable if the preset targets a car that uses the handbrake.: Activează dacă presetarea este pentru o mașină care folosește frâna de mână.
+Enable if you want the sequential module and paddles to share bindings.: Activează dacă vrei ca modulul secvențial și paletele să folosească aceleași butoane.
+Enable if you want to retain road feel at the limit.: Activează dacă vrei să păstrezi senzația drumului la limită.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Activează dacă mașina ta necesită o scurtă acționare a ștergătoarelor înainte de a prelua modul selectat.
+Enable if your game expects a held input for turn signals.: Activează dacă jocul așteaptă o intrare menținută pentru semnalizări.
+Enable if your game expects a toggle input for turn signals.: Activează dacă jocul așteaptă o intrare cu comutare pentru semnalizări.
+Enable only the combinations you use frequently to avoid accidental triggers.: Activează doar combinațiile pe care le folosești frecvent, pentru a evita declanșările accidentale.
+Enable or disable wheel button combinations for quick settings changes.: Activează sau dezactivează combinațiile de butoane ale volanului pentru modificări rapide ale setărilor.
+Flags for game telemetry; On for a static display; Off to disable.: Steaguri pentru telemetria jocului; Pornit pentru afișare statică; Oprit pentru a dezactiva.
+Games usually provide their own centering spring; set this low.: Jocurile oferă de obicei propriul arc de centrare; setează această valoare scăzută.
+General simulated rotational inertia added to all wheel movement.: Inerție de rotație simulată generală adăugată tuturor mișcărilor volanului.
+Handbrake range end (maximum value).: Sfârșitul cursei frânei de mână (valoare maximă).
+Handbrake range start (minimum value).: Începutul cursei frânei de mână (valoare minimă).
+Hold the turn signal button for as long as the signal should stay active.: Ține apăsat butonul de semnalizare atât timp cât semnalul trebuie să rămână activ.
+How long the throttle blip lasts.: Cât durează blipul accelerației.
+Include H-pattern shifter settings in this preset.: Include setările schimbătorului în H în această presetare.
+Include base (wheelbase) settings in this preset.: Include setările bazei volanului în această presetare.
+Include dash LED colors in this preset.: Include culorile LED-urilor afișajului în această presetare.
+Include dash indicator settings in this preset.: Include setările indicatorului afișajului în această presetare.
+Include handbrake settings in this preset.: Include setările frânei de mână în această presetare.
+Include multifunction stalk settings in this preset.: Include setările manetelor multifuncționale în această presetare.
+Include pedal settings in this preset.: Include setările pedalelor în această presetare.
+Include sequential shifter settings in this preset.: Include setările schimbătorului secvențial în această presetare.
+Include wheel LED colors in this preset.: Include culorile LED-urilor volanului în această presetare.
+Include wheel settings in this preset.: Include setările volanului în această presetare.
+Inertia applied by hands-off protection when you release the wheel.: Inerția aplicată de protecția la eliberarea volanului când dai drumul volanului.
+LED animation played on the RGB buttons when telemetry shows idle.: Animație LED redată pe butoanele RGB când telemetria indică inactivitate.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animație LED redată pe LED-urile RPM când telemetria indică inactivitate.
+LED animation played when the wheel is idle.: Animație LED redată când volanul este inactiv.
+Low values add realism; high values can mask details.: Valorile mici adaugă realism; valorile mari pot masca detaliile.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Configurează schimbătorul secvențial să folosească aceleași intrări de butoane ca paletele volanului.
+Make turn signals toggle on/off with each press instead of being held.: Configurează semnalizările să comute pornit/oprit la fiecare apăsare, în loc să fie menținute.
+Middle for most users; Soft for quieter operation.: Mijloc pentru majoritatea utilizatorilor; Moale pentru funcționare mai silențioasă.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minute de inactivitate până când pornește iluminarea în inactivitate. 0 dezactivează expirarea.
+Off by default; enable only if you want per-preset wheel colors.: Oprit implicit; activează doar dacă vrei culori ale volanului pentru fiecare presetare.
+Off to disable idle lighting; Breathing for a subtle effect.: Oprit pentru a dezactiva iluminarea în inactivitate; Respirație pentru un efect discret.
+Off to disable; Color cycle for a rainbow effect.: Oprit pentru a dezactiva; Ciclu de culori pentru un efect de curcubeu.
+Off to disable; Color cycle to match the RPM LEDs.: Oprit pentru a dezactiva; Ciclu de culori pentru a se potrivi cu LED-urile RPM.
+Offset the first curve point to the left or right.: Decalează primul punct al curbei spre stânga sau spre dreapta.
+On for a complete car-specific setup.: Pornit pentru o configurație completă specifică mașinii.
+On if the preset should restore dash LED behavior.: Pornit dacă presetarea trebuie să restabilească comportamentul LED-urilor afișajului.
+On if the preset should restore dash color settings.: Pornit dacă presetarea trebuie să restabilească setările de culoare ale afișajului.
+On if your base has the LED.: Pornit dacă baza ta are acest LED.
+Percent is easier to transfer between cars; RPM is more precise.: Procentul este mai ușor de transferat între mașini; RPM este mai precis.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM pentru RPM generat de joc; Oprit pentru a dezactiva; Pornit pentru afișare statică.
+Select the RPM LED display layout on older wheels.: Selectează aspectul afișării LED-urilor RPM pe volanele vechi.
+Select the RPM LED display layout.: Selectează aspectul afișării LED-urilor RPM.
+Select the hands-off protection algorithm.: Selectează algoritmul de protecție la eliberarea volanului.
+Set according to your car's power band.: Setează în funcție de plaja de turații a mașinii tale.
+Set the left analog stick to behave as buttons or as a D-pad.: Setează stickul analogic stâng să funcționeze ca butoane sau ca D-pad.
+Set the rotary encoder to behave as buttons or as a knob.: Setează encoderul rotativ să funcționeze ca butoane sau ca buton rotativ.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Setează mai întâi raportul de direcție din joc; 540–900 ° este tipic pentru mașinile de stradă.
+Skip positional headlight states and use only on/off.: Sari peste stările de poziție ale farurilor și folosește doar pornit/oprit.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Separat pentru control independent al ambreiajului/punctului de cuplare; Combinat pentru un singur ambreiaj analogic.
+Start around 50 % and adjust until downshifts are smooth.: Începe în jur de 50 % și ajustează până când retrogradările sunt line.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrie pentru RPM generat de joc; Static pentru o culoare fixă; Oprit pentru a dezactiva.
+Throttle output level used for the auto blip.: Nivelul de ieșire al accelerației folosit pentru blipul automat.
+Try both modes to see which matches your dash hardware.: Încearcă ambele moduri pentru a vedea care se potrivește cu hardware-ul afișajului tău.
+Try both modes to see which matches your wheel hardware.: Încearcă ambele moduri pentru a vedea care se potrivește cu hardware-ul volanului tău.
+Try this alternative if the standard wiper compatibility does not work.: Încearcă această alternativă dacă compatibilitatea standard cu ștergătoarele nu funcționează.
+Use only when the in-game wheel does not match your physical wheel.: Folosește doar când volanul din joc nu corespunde volanului tău fizic.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Folosește procentul din RPM maxim sau valori RPM exacte pentru punctele de sincronizare ale volanului vechi.
+Use percentage of max RPM or exact RPM values for timing points.: Folosește procentul din RPM maxim sau valori RPM exacte pentru punctele de sincronizare.
+Use the rear wiper stalk input as an ignition/start button.: Folosește intrarea manetei ștergătorului spate ca buton de contact/pornire.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Folosește mișcarea basculantă sus/jos pentru controlul ștergătoarelor, în loc de butoane separate.
+Key Combination Settings: Setări combinații de butoane
+Include Devices: Include dispozitive
+Limit = {limit}°: Limită = {limit}°
+Fully depress throttle once: Apasă complet accelerația o dată
+Fully depress brake once: Apasă complet frâna o dată
+Fully depress clutch once: Apasă complet ambreiajul o dată
+Fully depress the pedal once, then press Calibrate.: Apasă pedala complet o dată, apoi apasă Calibrează.
+If you don't have ES wheel, please update it to the newest firmware: Dacă nu ai volan ES, te rugăm să îl actualizezi la cel mai recent firmware
+These colors are not saved to the dash: Aceste culori nu sunt salvate în afișaj
+More to come...: Mai multe în curând...
+Doesn't overwrite unavailable devices: Nu suprascrie dispozitivele indisponibile
+These colors are not saved to the wheel: Aceste culori nu sunt salvate în volan
+'Default: {name}': 'Implicit: {name}'
+Rotary {n} mode: Mod encoder rotativ {n}
+Device disconnected...: Dispozitiv deconectat...
+'Device disconnected. Trying wheel id: {id}...': 'Dispozitiv deconectat. Se încearcă ID-ul volanului: {id}...'
+Preset settings: Setări presetare
+Preset name: Nume presetare
+Automatic activation: Activare automată
+Apply automatically: Aplică automat
+Apply when selected process is running: Aplică atunci când rulează procesul selectat
+Process name: Nume proces
+Select running process: Selectează procesul activ
+Default preset: Presetare implicită
+Activate if no other automatic preset applies: Activează dacă nu se aplică nicio altă presetare automată
+Delete: Șterge
+Back: Înapoi
+Process name filter: Filtru nume proces
+Process list: Listă procese
+Enter at least three letters: Introdu cel puțin trei litere
+Map game force feedback strength to wheel base output strength at different input levels.: Mapează intensitatea Force Feedback a jocului la intensitatea de ieșire a bazei volanului pentru diferite niveluri de intrare.
+Reset all base settings to their default values.: Resetează toate setările bazei la valorile implicite.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Începe cu presetarea Liniar; folosește alte presetări doar dacă vrei un răspuns neliniar specific.
+Use this if the wheel base behaves unexpectedly after tuning.: Folosește această opțiune dacă baza volanului se comportă neașteptat după reglare.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Culorile LED-urilor indicatoare RPM ale afișajului, de la turație mică la turație mare.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Culorile folosite în secvența de clipire a testului indicatorului afișajului. Acestea nu sunt salvate în afișaj.
+Default colors for the telemetry flag LEDs on the dash.: Culori implicite pentru LED-urile steagurilor de telemetrie de pe afișaj.
+Green (low), Red (mid), Magenta (high): Verde (scăzut), Roșu (mijloc), Magenta (ridicat)
+Only visible in RPM mode; tune per car and track.: Vizibil doar în modul RPM; reglează pentru fiecare mașină și circuit.
+RPM LED activation points as exact RPM values.: Puncte de activare ale LED-urilor RPM ca valori RPM exacte.
+RPM LED activation points as percentages of max RPM.: Puncte de activare ale LED-urilor RPM ca procent din RPM maxim.
+Reset all dash indicator settings to their default values.: Resetează toate setările indicatorului afișajului la valorile implicite.
+Run a preview of the dash RPM and flag indicator patterns.: Rulează o previzualizare a modelelor LED-urilor RPM și de steaguri ale afișajului.
+Set colors that match your preferred flag meanings.: Setează culori care corespund semnificațiilor preferate pentru steaguri.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Folosește culori distincte pentru fiecare interval de turație, astfel încât să fie ușor de citit dintr-o privire.
+Use the Early/Normal/Late presets as a starting point.: Folosește presetările Devreme/Normal/Târziu ca punct de pornire.
+Use this if LED timing or colors become inconsistent.: Folosește această opțiune dacă sincronizarea sau culorile LED-urilor devin inconsistente.
+Use to verify LED placement and colors without launching a game.: Folosește pentru a verifica amplasarea și culorile LED-urilor fără a lansa un joc.
+Used only for the Test button preview.: Folosit doar pentru previzualizarea butonului Test.
+No generic devices have been added to the detection fix list yet.: Nu au fost adăugate încă dispozitive generice în lista de corecții de detectare.
+No suitable generic joysticks were found to add to the detection fix list.: Nu s-au găsit joystickuri generice potrivite pentru a fi adăugate în lista de corecții de detectare.
+Return to the list of configured generic devices.: Revino la lista de dispozitive generice configurate.
+Use after reviewing available joysticks to add to the detection fix list.: Folosește după ce ai analizat joystickurile disponibile pentru adăugare în lista de corecții de detectare.
+Calibrate the H-pattern shifter gate positions.: Calibrează pozițiile ghidajelor schimbătorului în H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Urmează secvența afișată în rând: R, a 7-a, R, Liber.'
+Reset the H-pattern auto-blip settings to their default values.: Resetează setările de blip automat ale schimbătorului în H la valorile implicite.
+Use this if throttle blip behavior becomes inconsistent.: Folosește această opțiune dacă comportamentul blipului accelerației devine inconsistent.
+Calibrate the handbrake input range.: Calibrează intervalul de intrare al frânei de mână.
+Handbrake response curve from raw input to game output.: Curbă de răspuns a frânei de mână de la intrarea brută la ieșirea din joc.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Liniar pentru un răspuns 1:1; folosește alte presetări doar dacă ai nevoie de o senzație specifică.
+Pull the handbrake fully once when prompted.: Trage complet frâna de mână o dată când ți se solicită.
+Reset the handbrake settings to their default values.: Resetează setările frânei de mână la valorile implicite.
+Use this if the handbrake response feels wrong after tuning.: Folosește această opțiune dacă răspunsul frânei de mână pare greșit după reglare.
+Show information about the Boxflat application and version.: Afișează informații despre aplicația Boxflat și versiune.
+Use to check the installed version and project links.: Folosește pentru a verifica versiunea instalată și linkurile proiectului.
+Apply workarounds so some games detect MOZA devices correctly.: Aplică soluții temporare pentru ca unele jocuri să detecteze corect dispozitivele MOZA.
+Automatically load the default preset when Boxflat starts.: Încarcă automat presetarea implicită la pornirea Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Dezactivează cu Proton 10+ sau Wine 10+; activează doar dacă un joc tot nu detectează volanul.
+Enable if you want Boxflat available without manually launching it.: Activează dacă vrei ca Boxflat să fie disponibil fără a-l lansa manual.
+Enable if you want your default preset applied at startup.: Activează dacă vrei ca presetarea implicită să fie aplicată la pornire.
+Enable only when running on startup with background mode active.: Activează doar când rulează la pornire cu modul de fundal activ.
+Enable to keep presets and device handling active.: Activează pentru a menține active presetările și gestionarea dispozitivelor.
+Enter a number; click Read first to see the current value.: Introdu un număr; apasă mai întâi Citește pentru a vedea valoarea curentă.
+Expose brake calibration controls in the Pedals panel.: Afișează comenzile de calibrare a frânei în panoul Pedale.
+Keep Boxflat running in the background after the window is closed.: Păstrează Boxflat rulând în fundal după închiderea ferestrei.
+Only enable if you need to recalibrate brake limits; use with care.: Activează doar dacă trebuie să recalibrezi limitele frânei; folosește cu grijă.
+Read the current value, write a new value, or open the command database.: Citește valoarea curentă, scrie o valoare nouă sau deschide baza de date de comenzi.
+Serial command name to read or write.: Numele comenzii seriale de citit sau scris.
+Start Boxflat automatically when you log in.: Pornește Boxflat automat la autentificare.
+Start Boxflat without showing the main window.: Pornește Boxflat fără a afișa fereastra principală.
+Use names from the serial command database.: Folosește nume din baza de date de comenzi seriale.
+Use only if you know what the command does.: Folosește doar dacă știi ce face comanda.
+Value to send with the write command.: Valoarea de trimis cu comanda de scriere.
+Use this if the pedal response feels wrong after tuning.: Folosește această opțiune dacă răspunsul pedalei pare greșit după reglare.
+Choose which device settings are included when saving or loading this preset.: Alege ce setări de dispozitiv sunt incluse la salvarea sau încărcarea acestei presetări.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importă un fișier de presetare Boxflat .yml de oriunde de pe computer sau deschide folderul de presetări.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importă un fișier de presetare .yml partajat, apoi apasă Încarcă pentru a-l aplica pe hardware-ul tău Moza.
+Include only the devices you want the preset to control.: Include doar dispozitivele pe care vrei ca presetarea să le controleze.
+Make sure the desired devices are included before saving.: Asigură-te că dispozitivele dorite sunt incluse înainte de salvare.
+Name for the preset being saved.: Nume pentru presetarea care se salvează.
+Save the current device settings as a preset with the given name.: Salvează setările curente ale dispozitivelor ca presetare cu numele dat.
+Use a descriptive name that identifies the car or game.: Folosește un nume descriptiv care identifică mașina sau jocul.
+Color of the first sequential shifter LED.: Culoarea primului LED al schimbătorului secvențial.
+Color of the second sequential shifter LED.: Culoarea celui de-al doilea LED al schimbătorului secvențial.
+Reset the sequential shifter settings to their default values.: Resetează setările schimbătorului secvențial la valorile implicite.
+Use this if shift direction or LED behavior becomes inconsistent.: Folosește această opțiune dacă direcția schimbării sau comportamentul LED-urilor devine inconsistent.
+Reset all multifunction stalk compatibility settings to their default values.: Resetează toate setările de compatibilitate ale manetelor multifuncționale la valorile implicite.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Folosește această opțiune dacă semnalizările, farurile sau ștergătoarele se comportă neașteptat.
+Calibrate the analog clutch paddle range.: Calibrează intervalul paletelor de ambreiaj analogice.
+Color of the idle LED effect on the wheel.: Culoarea efectului LED de inactivitate al volanului.
+Colors of the RGB buttons on the wheel.: Culorile butoanelor RGB de pe volan.
+Colors of the RPM indicator LEDs from low to high engine speed.: Culorile LED-urilor indicatoare RPM, de la turație mică la turație mare.
+Colors of the additional TSW/Racing-style button cluster.: Culorile grupului suplimentar de butoane în stil TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Culorile folosite în secvența de clipire a testului de telemetrie. Acestea nu sunt salvate în volan.
+Copy the current telemetry idle effect and interval to the button idle settings.: Copiază efectul și intervalul curente de inactivitate ale telemetriei în setările de inactivitate ale butoanelor.
+Follow the on-screen instructions and fully depress both paddles.: Urmează instrucțiunile de pe ecran și apasă complet ambele palete.
+Green (low), Red (mid), Blue (high): Verde (scăzut), Roșu (mijloc), Albastru (ridicat)
+Only visible on wheels that have the extra TSW buttons.: Vizibil doar pe volanele care au butoanele TSW suplimentare.
+Reset all wheel settings to their default values.: Resetează toate setările volanului la valorile implicite.
+Run a preview of the RPM and button LED telemetry patterns.: Rulează o previzualizare a modelelor de telemetrie cu LED-uri RPM și butoane.
+Set per-button colors to help identify controls in the dark.: Setează culori pentru fiecare buton pentru a identifica mai ușor comenzile pe întuneric.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Folosește această opțiune dacă comportamentul LED-urilor, paletelor sau butoanelor devine inconsistent.
+Use this to keep button and RPM idle animations consistent.: Folosește această opțiune pentru a păstra consecvența animațiilor de inactivitate ale butoanelor și RPM.
+White: Alb
+White or any dim color to avoid distraction.: Alb sau orice culoare discretă pentru a evita distragerea.
+Calibrate the analog clutch paddle range for older wheel firmware.: Calibrează intervalul paletelor de ambreiaj analogice pentru firmware-ul mai vechi al volanului.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Culorile LED-urilor indicatoare RPM ale volanului vechi, de la turație mică la turație mare.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Culorile folosite în secvența de clipire a testului indicatorului volanului. Acestea nu sunt salvate în volan.
+Reset all old-wheel settings to their default values.: Resetează toate setările volanului vechi la valorile implicite.
+Run a preview of the older wheel's RPM LED patterns.: Rulează o previzualizare a modelelor LED-urilor RPM ale volanului vechi.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Folosește această opțiune dacă comportamentul LED-urilor, paletelor sau butoanelor devine inconsistent pe un volan vechi.
+Language changed: Limba a fost schimbată
+Restart qBoxflat now to apply the selected language?: Repornești qBoxflat acum pentru a aplica limba selectată?
+You can keep using qBoxflat and restart later.: Poți continua să folosești qBoxflat și să repornești mai târziu.
+Restart now: Repornește acum
 Later: Mai târziu
 Restart failed: Repornirea a eșuat
-Back: Înapoi
-Delete: Șterge
-Default: Implicit
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat nu a putut fi repornit. Te rugăm să îl pornești manual din nou.
+Apply the selected language now?: Aplici acum limba selectată?
+Apply now: Aplică acum

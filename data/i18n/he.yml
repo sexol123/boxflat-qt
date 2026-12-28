@@ -1,0 +1,703 @@
+Home: דף הבית
+Base: בסיס
+Dash: לוח מחוונים
+Wheel: הגה
+Wheel Old: הגה (ישן)
+Pedals: דוושות
+H-Pattern Shifter: ידית הילוכים H
+Sequential Shifter: ידית הילוכים סקוונסיאלית
+Handbrake: בלם יד
+Multifunction Stalks: ידיות רב-תכליתיות
+Universal Hub: רכזת אוניברסלית
+Presets: הגדרות קבועות מראש
+Generic Devices: התקנים כלליים
+Other: אחר
+About: אודות
+Effects: אפקטים
+EQ: EQ
+Curve: עקומה
+Misc: שונות
+Colors: צבעים
+General: כללי
+RPM: סל"ד
+Buttons: כפתורים
+Throttle: מצערת
+Brake: בלם
+Clutch: מצמד
+Info: מידע
+Settings: הגדרות
+Center: מרכוז
+Calibration: כיול
+Calibrate: כייל
+Reset: איפוס
+Save: שמור
+Load: טען
+Import: ייבוא
+Open Folder: פתח תיקייה
+Remove: הסר
+Go back: חזור
+Test: בדיקה
+Play: נגן
+Read: קרא
+Write: כתוב
+Database: מסד נתונים
+Close: סגור
+Connected: מחובר
+Connecting...: מתחבר...
+Disconnected: מנותק
+Enabled: מופעל
+Disabled: מושבת
+Device disconnected: ההתקן נותק
+Show Window: הצג חלון
+Hide Window: הסתר חלון
+Quit: יציאה
+Preset loaded: ההגדרה הקבועה נטענה
+'Active preset: {preset}': 'הגדרה פעילה: {preset}'
+Running in the background: פועל ברקע
+You can disable this behavior in Other settings: ניתן להשבית התנהגות זו בהגדרות "אחר"
+Moza Racing software suite — Qt6/KDE edition: חבילת התוכנה של Moza Racing — מהדורת Qt6/KDE
+'Qt/KDE port: {author}': 'הסבה ל-Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'פרויקט המקור Boxflat: {author}'
+'License: {license}': 'רישיון: {license}'
+Links: קישורים
+'{app} repository': מאגר {app}
+Report a Qt/KDE issue: דווח על תקלה ב-Qt/KDE
+Upstream Boxflat: פרויקט המקור Boxflat
+FFB Driver (universal-pidff): מנהל התקן FFB (universal-pidff)
+udev rules guide: מדריך כללי udev
+Request a feature: בקש תכונה
+Range: טווח
+Default: ברירת מחדל
+Recommended: מומלץ
+Wheelbase: בסיס הגה
+Steering position: מיקום היגוי
+Adjust center point: התאם נקודת מרכז
+E-Stop status: מצב עצירת חירום
+Throttle input: קלט מצערת
+Brake input: קלט בלם
+Clutch input: קלט מצמד
+Input: קלט
+Core settings: הגדרות ליבה
+Basic settings: הגדרות בסיסיות
+Protection: הגנה
+High Speed Damping: שיכוך במהירות גבוהה
+Steering input: קלט היגוי
+Wheel Rotation Angle: זווית סיבוב ההגה
+Round and round: סיבוב אינסופי
+Standby mode: מצב המתנה
+Force Feedback: משוב כוח (FFB)
+E-Stop override: עקיפת עצירת חירום
+Base torque output: פלט מומנט הבסיס
+Game FFB strength: עוצמת FFB מהמשחק
+Maximum Wheel Speed: מהירות הגה מרבית
+Hands-Off Protection: הגנת עזיבת ידיים
+Protection Mode: מצב הגנה
+Mode 1: מצב 1
+Mode 2: מצב 2
+Steering Wheel Inertia: אינרציית גלגל ההגה
+Damping Level: רמת שיכוך
+Trigger Speed: מהירות הפעלה
+Wheelbase Effects: אפקטי בסיס ההגה
+Natural Inertia: אינרציה טבעית
+Wheel Friction: חיכוך הגה
+Wheel Damper: משכך הגה
+Wheel Spring: קפיץ הגה
+Game Effects: אפקטי משחק
+Game Spring: קפיץ משחק
+Game Damper: משכך משחק
+Game Friction: חיכוך משחק
+Game Inertia: אינרציית משחק
+Soft limit: גבול רך
+Soft Limit Stiffness: קשיחות גבול רך
+Soft Limit Strength: עוצמת גבול רך
+Soft Limit Retain Game FFB: שמור FFB משחק בגבול רך
+Temperature Control Strategy: אסטרטגיית בקרת טמפרטורה
+Conservative: שמרני
+Radical: אגרסיבי
+Conservative = 50°C, Radical = 60°C: שמרני = 50°C, אגרסיבי = 60°C
+Force Feedback Reversal: היפוך משוב כוח (FFB)
+FFB interpolation: אינטרפולציית FFB
+Road Sensitivity: רגישות כביש
+Base Status Indicator: נורית מצב הבסיס
+Temperatures: טמפרטורות
+Motor Temperature: טמפרטורת מנוע
+MOSFET Temperature: טמפרטורת MOSFET
+MCU Temperature: טמפרטורת MCU
+Compatibility modes: מצבי תאימות
+Restore default settings: שחזר הגדרות ברירת מחדל
+Other settings: הגדרות נוספות
+Application settings: הגדרות יישום
+Background settings: הגדרות רקע
+Base Bluetooth: Bluetooth של הבסיס
+For the mobile app: לאפליקציה לנייד
+Base FH5 compatibility mode: מצב תאימות FH5 לבסיס
+Pedals FH5 compatibility mode: מצב תאימות FH5 לדוושות
+Please, disable this on Linux: נא להשבית זאת ב-Linux
+Load default preset on application startup: טען הגדרת ברירת מחדל בהפעלת היישום
+Enable Brake Calibration: אפשר כיול בלם
+Do it at your own risk: על אחריותך בלבד
+Enable Moza detection fixes: אפשר תיקוני זיהוי Moza
+Not needed with Proton 10+: לא נדרש עם Proton 10+
+Run in the background: הפעל ברקע
+Run on startup: הפעל בעליית המערכת
+Start hidden: התחל מוסתר
+Language: שפה
+Restart qBoxflat to apply language changes: הפעל מחדש את qBoxflat כדי להחיל את שינויי השפה
+Automatic (system): אוטומטי (מערכת)
+Select the interface language.: בחר את שפת הממשק.
+Use Automatic to follow your system locale, or choose a specific language.: בחר "אוטומטי" כדי לעקוב אחר שפת המערכת, או בחר שפה מסוימת.
+Tray icon: סמל מגש המערכת
+Match system theme or pick a specific icon: התאם לערכת הנושא או בחר סמל קבוע
+Automatic (follow theme): אוטומטי (לפי ערכת הנושא)
+Monochrome light: מונוכרום בהיר
+Monochrome dark: מונוכרום כהה
+Full color (app icon): צבע מלא (סמל היישום)
+Select the system tray icon style.: בחר את סגנון סמל מגש המערכת.
+Use Automatic to match light and dark panels, or pick a fixed icon.: בחר "אוטומטי" להתאמה לפאנלים בהירים וכהים, או בחר סמל קבוע.
+Custom command: פקודה מותאמת אישית
+Command name: שם פקודה
+Value: ערך
+Execute command: בצע פקודה
+Linear: ליניארית
+S Curve: עקומת S
+Exponential: מעריכית
+Parabolic: פרבולית
+Inverted S: S הפוכה
+Range Start: תחילת טווח
+Range End: סוף טווח
+Reverse Direction: היפוך כיוון
+Sensor ratio: יחס חיישנים
+Handbrake settings: הגדרות בלם יד
+Handbrake Mode: מצב בלם יד
+Handbrake Range: טווח בלם יד
+Handbrake Curve: עקומת בלם יד
+Handbrake Calibration: כיול בלם יד
+Axis: ציר
+Button: כפתור
+Button threshold: סף כפתור
+Pull handbrake fully once: משוך את בלם היד עד הסוף פעם אחת
+Save preset: שמור הגדרה קבועה
+Preset Name: שם ההגדרה
+Preset files: קבצי הגדרות
+Preset list: רשימת הגדרות
+No presets saved yet: עדיין לא נשמרו הגדרות קבועות
+Import a .yml preset from disk or open the presets folder: ייבא קובץ ‎.yml מהכונן או פתח את תיקיית ההגדרות
+Save your current settings above or import a .yml preset: שמור את ההגדרות הנוכחיות למעלה או ייבא קובץ ‎.yml
+Indicator modes: מצבי מחוון
+RPM settings: הגדרות סל"ד
+Timings: תזמונים
+Dash Colors: צבעי לוח מחוונים
+RPM Colors: צבעי סל"ד
+Wheel Colors: צבעי הגה
+Brightness: בהירות
+RPM Brightness: בהירות נורות סל"ד
+Buttons Brightness: בהירות כפתורים
+Flag Brightness: בהירות דגלים
+'Off': כבוי
+'On ': 'פועל '
+Early: מוקדם
+Normal: רגיל
+Late: מאוחר
+Soft: רך
+Middle: בינוני
+Hard: קשה
+Left: שמאל
+Right: ימין
+None: ללא
+Static: קבוע
+Breathing: נשימה
+Combined: משולב
+Split: מפוצל
+Shift Settings: הגדרות העברת הילוכים
+Reverse Shift Direction: הפוך כיוון העברה
+Auto Downshift Throttle Blip: מכת גז אוטומטית בהורדת הילוך
+Auto Blip Output: עוצמת מכת גז אוטומטית
+Auto Blip Duration: משך מכת גז אוטומטית
+Device Calibration: כיול התקן
+Connected joysticks: ג'ויסטיקים מחוברים
+No configured devices: אין התקנים מוגדרים
+Fix Detection: תקן זיהוי
+Ignore Axes: התעלם מצירים
+Ignore Buttons: התעלם מכפתורים
+Headlights: פנסים קדמיים
+Wipers: מגבים
+Lights: אורות
+Turn Signals toggle: איתותים (לחיצה להחלפה)
+Turn Signals hold: איתותים (החזקה)
+Base Port: חיבור בסיס
+Pedals Port: חיבור דוושות
+Telemetry: טלמטריה
+Telemetry Mode: מצב טלמטריה
+Startup music: מוזיקת הפעלה
+Volume: עוצמת שמע
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = חיישן זווית בלבד
+
+  100% = תא עומס (Load Cell) בלבד'
+Accessories: אביזרים
+Blink interval (ms): מרווח הבהוב (מ"ש)
+Blinking Interval: מרווח הבהוב
+Calibrate Paddles: כייל משוטים
+Clutch Paddles: משוטי מצמד
+Clutch Split Point: נקודת הפרדת מצמד
+Current Gear: הילוך נוכחי
+Cycling instead of discrete buttons: מעבר מחזורי במקום כפתורים נפרדים
+D-Pad: משטח כיוונים (D-Pad)
+Dash indicator test: בדיקת מחווני לוח המחוונים
+Default = 100%: ברירת מחדל = 100%
+Default = 50%: ברירת מחדל = 50%
+Devices with detection fix: התקנים עם תיקון זיהוי
+Does nothing if your base doesn't have it: חסר השפעה אם הבסיס אינו תומך בכך
+Dual Clutch Paddles Mode: מצב משוטי מצמד כפול
+Easy rev match: התאמת סל"ד קלה
+FFB Curve: עקומת FFB
+FFB Equalizer: אקולייזר FFB
+Flag Default Colors: צבעי ברירת מחדל לדגלים
+Flags: דגלים
+Flags Indicator: מחוון דגלים
+Follow instructions here: עקוב אחר ההוראות כאן
+For games that only have on/off headlights: למשחקים עם פנסי הפעלה/כיבוי בלבד
+Game FFB to Output FFB ratio: יחס FFB משחק ל-FFB פלט
+General mode: מצב כללי
+Hold button as long as signal is active: החזק כפתור כל עוד האות פעיל
+Idle: סרק
+Idle effect: אפקט סרק
+Indicator settings: הגדרות מחוון
+Is it my turn now?: עכשיו תורי?
+Knob (+/-): חוגה (+/-)
+Left Stick Mode: מצב ג'ויסטיק שמאלי
+Match: התאם
+Match with telemetry: התאם לטלמטריה
+Miliseconds: מילישניות
+Mode: מצב
+Mostly causes issues: גורם לבעיות לרוב
+No promising devices: אין התקנים מתאימים
+Offsets first curve point to the left: מזיז את נקודת העקומה הראשונה שמאלה
+One and done: פעם אחת וזהו
+Paddle Shifter Synchronization: סנכרון משוטי ההילוכים
+Percent: אחוזים
+Perfectly balanced, as all things should be: מאוזן לחלוטין, כפי שכל דבר צריך להיות
+Port 1: יציאה 1
+Port 2: יציאה 2
+Port 3: יציאה 3
+Press button again when canceling: לחץ שוב על הכפתור בעת ביטול
+Pretty immersive: מציאותי למדי
+Preview: תצוגה מקדימה
+Quick wipe emulation: הדמיית ניגוב מהיר
+RPM Blinking: הבהוב סל"ד
+RPM Indicator Display Mode: מצב תצוגת מחוון סל"ד
+RPM Indicator Mode: מצב מחוון סל"ד
+RPM Indicator Timing: תזמון מחוון סל"ד
+RPM Mode: מצב סל"ד
+Rear wiper as ignition: מגב אחורי כהצתה
+Repaired non-monotonic handbrake response curve: תוקנה עקומת תגובה לא מונוטונית של בלם היד
+Rotary Encoder Mode: מצב מקודד סיבובי
+S1 Color: צבע S1
+S2 Color: צבע S2
+Saving: שמירה
+Select music: בחר מוזיקה
+Shift into R > 7th > R > Neutral: 'העבר להילוך: R > 7 > R > ניוטרל'
+Skip positional: דלג על מצבי ביניים
+Startup music enabled: מוזיקת הפעלה מופעלת
+Stick D-Pad Mode: מצב D-Pad של הג'ויסטיק
+Stronger around center: חזק יותר סביב המרכז
+Telemetry test: בדיקת טלמטריה
+Throttle blip: מכת גז
+Timeout minutes: זמן המתנה (דקות)
+Unsupported in firmware: אינו נתמך בקושחה
+Up/Down instead of discrete buttons: למעלה/למטה במקום כפתורים נפרדים
+Use the same buttons as paddle shifters. Works with USB now!: השתמש באותם כפתורים כמו משוטי ההגה. עובד כעת דרך USB!
+Very loud over 20: רועש מאוד מעל 20
+We are so in sync!: בסנכרון מושלם!
+Wheel indicator test: בדיקת מחווני ההגה
+Wipers alternative: מצב מגבים חלופי
+'"Improves" FFB by interpolating between values.': '"משפר" את ה-FFB באמצעות אינטרפולציה בין ערכים.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0% = חיישן זווית בלבד; 100% = תא עומס בלבד. הגדר 100% אם יש לך ערכת Load Cell.
+0 – 30 min: 0 – 30 דקות
+10 for a centered curve.: 10 לעקומה ממורכזת.
+10 for daytime; lower in a dark room.: 10 לאור יום; הנמך בחדר חשוך.
+10 min: 10 דקות
+10 min, or 0 to keep idle lighting always off.: 10 דקות, או 0 להשארת תאורת סרק כבויה תמיד.
+100 % for a linear brake curve.: 100% לעקומת בלם ליניארית.
+100 % for a linear clutch curve.: 100% לעקומת מצמד ליניארית.
+100 % for a linear curve.: 100% לעקומה ליניארית.
+100 % for a linear throttle curve.: 100% לעקומת מצערת ליניארית.
+100 % for daytime; lower at night.: 100% לאור יום; הנמך בלילה.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100% לרוב המשתמשים; הנמך רק אם ההגה חזק מדי. נסה 95% אם ה-FFB אינו פועל.
+100 % if the game uses a centering spring; lower otherwise.: 100% אם המשחק משתמש בקפיץ מרכוז; אחרת הנמך.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 מ"ש הוא טווח מקובל; קצר יותר לתיבות הילוכים מהירות.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 להגהי KS/GS; התאם לסימון המומלץ להגה שלך.
+120 kph is a safe starting point.: 120 קמ"ש היא נקודת פתיחה בטוחה.
+15 for daytime; lower at night.: 15 לאור יום; הנמך בלילה.
+20 % for a linear brake curve.: 20% לעקומת בלם ליניארית.
+20 % for a linear clutch curve.: 20% לעקומת מצמד ליניארית.
+20 % for a linear curve.: 20% לעקומה ליניארית.
+20 % for a linear throttle curve.: 20% לעקומת מצערת ליניארית.
+20 or lower; the base speaker can be very loud above 20.: 20 ומטה; רמקול הבסיס עלול להיות רועש מאוד מעל 20.
+250 is a balanced starting point.: 250 היא נקודת פתיחה מאוזנת.
+250 ms for a clear but not distracting blink.: 250 מ"ש להבהוב ברור שאינו מסיח את הדעת.
+2500 ms for a gentle effect.: 2500 מ"ש לאפקט עדין.
+2500 ms for a gentle pulse.: 2500 מ"ש לפעימה עדינה.
+40 % for a linear brake curve.: 40% לעקומת בלם ליניארית.
+40 % for a linear clutch curve.: 40% לעקומת מצמד ליניארית.
+40 % for a linear curve.: 40% לעקומה ליניארית.
+40 % for a linear throttle curve.: 40% לעקומת מצערת ליניארית.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 מאוזן; נמוך יותר לתחושה חלקה, גבוה יותר לפרטים נוספים.
+50 % is a balanced starting point.: 50% היא נקודת פתיחה מאוזנת.
+50 %; adjust to taste.: 50%; התאם לפי הטעם.
+50 %; increase for more tire scrub feel.: 50%; העלה לתחושת חיכוך צמיגים מוגברת.
+50 %; reduce if effects feel exaggerated.: 50%; הפחת אם האפקטים מרגישים מוגזמים.
+6 provides a clear but not harsh limit.: 6 מספק גבול ברור אך לא נוקשה מדי.
+60 % for a linear brake curve.: 60% לעקומת בלם ליניארית.
+60 % for a linear clutch curve.: 60% לעקומת מצמד ליניארית.
+60 % for a linear curve.: 60% לעקומה ליניארית.
+60 % for a linear throttle curve.: 60% לעקומת מצערת ליניארית.
+80 % for a linear brake curve.: 80% לעקומת בלם ליניארית.
+80 % for a linear clutch curve.: 80% לעקומת מצמד ליניארית.
+80 % for a linear curve.: 80% לעקומה ליניארית.
+80 % for a linear throttle curve.: 80% לעקומת מצערת ליניארית.
+Activation threshold when the handbrake is in Button mode.: סף ההפעלה כאשר בלם היד במצב כפתור.
+Adjust the strength of each force feedback frequency band.: כוונן את העוצמה של כל תחום תדר במשוב הכוח.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: השתמש במחוון רגישות הכביש להחלת הגדרה מראש, ולאחר מכן כוונן כל תחום בנפרד.
+Adjust to match your car's clutch engagement point.: התאם לנקודת החיבור של המצמד ברכב שלך.
+All off: הכל כבוי
+Automatically blip the throttle on downshifts with an H-pattern shifter.: בצע מכת גז אוטומטית בהורדת הילוך עם ידית H.
+Axis for analog control; Button if your game only supports digital handbrake input.: ציר לשליטה אנלוגית; כפתור אם המשחק תומך בקלט דיגיטלי בלבד.
+Bite point for the split clutch paddles.: נקודת הנשיכה למשוטי המצמד המפוצל.
+Blend between angle sensor and load cell for brake input.: שילוב בין חיישן הזווית לתא העומס (Load Cell) עבור קלט הבלם.
+Blink interval for the RPM indicator in milliseconds.: מרווח ההבהוב של מחוון הסל"ד במילישניות.
+Blink interval for the button idle LED effect.: מרווח ההבהוב לאפקט תאורת הסרק של הכפתורים.
+Blink interval for the idle LED effect.: מרווח ההבהוב לאפקט תאורת הסרק.
+Blink interval for the older wheel's RPM indicator in milliseconds.: מרווח ההבהוב של מחוון הסל"ד בהגאים ישנים במילישניות.
+Blink interval for the telemetry idle LED effect.: מרווח ההבהוב לאפקט תאורת הסרק של הטלמטריה.
+Calibrate automatically using the Calibration button.: כייל אוטומטית באמצעות כפתור הכיול.
+Choose by ear; preview with the Play button.: בחר לפי שמיעה; האזן לתצוגה מקדימה עם כפתור הנגינה.
+Choose how the RPM LEDs are controlled.: בחר כיצד נורות הסל"ד נשלטות.
+Choose how the clutch paddles behave.: בחר כיצד משוטי המצמד פועלים.
+Choose how the dash RPM LEDs are controlled.: בחר כיצד נורות הסל"ד בלוח המחוונים נשלטות.
+Choose how the dash flag LEDs are controlled.: בחר כיצד נורות הדגלים בלוח המחוונים נשלטות.
+Choose how the older wheel's RPM LEDs are controlled.: בחר כיצד נורות הסל"ד בהגה הישן נשלטות.
+Choose whether the handbrake is read as an analog axis or a digital button.: בחר אם בלם היד ייקרא כציר אנלוגי או ככפתור דיגיטלי.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: שמרני (יעד 50°C) לפעולה שקטה יותר; אגרסיבי (60°C) לביצועים ממושכים.
+Constant: קבוע
+Buttons for most sims; Knob if the game supports encoder input.: כפתורים לרוב הסימולטורים; חוגה אם המשחק תומך בקלט מקודד.
+Cycle through headlight modes instead of using discrete buttons.: עבור בין מצבי הפנסים במחזוריות במקום בכפתורים נפרדים.
+Cycle through wiper modes instead of using discrete buttons.: עבור בין מצבי המגבים במחזוריות במקום בכפתורים נפרדים.
+D-Pad for menu navigation; Buttons for extra inputs.: משטח כיוונים לניווט בתפריטים; כפתורים לקלטים נוספים.
+Damping applied at high wheel speeds.: שיכוך המופעל במהירויות סיבוב הגה גבוהות.
+Damping effect generated by the wheel base.: אפקט שיכוך המיוצר על ידי בסיס ההגה.
+Disable if you do not use the MOZA mobile app.: השבת אם אינך משתמש באפליקציית MOZA לנייד.
+Disable on Linux; only enable if FH5 fails to detect the base.: השבת ב-Linux; הפעל רק אם FH5 אינו מזהה את הבסיס.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: השבת ב-Linux; הפעל רק אם FH5 אינו מזהה את הדוושות.
+Emulate a single quick wipe when a wiper mode is activated.: הדמה ניגוב מהיר יחיד בעת הפעלת מצב מגבים.
+Enable Bluetooth on the wheel base for the mobile app.: הפעל Bluetooth בבסיס ההגה עבור האפליקציה לנייד.
+Enable Forza Horizon 5 compatibility mode on the pedals.: הפעל מצב תאימות Forza Horizon 5 עבור הדוושות.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: הפעל מצב תאימות Forza Horizon 5 עבור בסיס ההגה.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'הפעל פלט משוב כוח (FFB). (מצב המתג הפוך פנימית: פועל משמעו FFB פעיל.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: הפעל הגנת עזיבת ידיים להפחתת תנועות לא רצויות של ההגה בעת עזיבה.
+Enable the base status LED.: הפעל את נורית המצב של בסיס ההגה.
+Fan and thermal control strategy.: אסטרטגיית בקרת מאוורר וחום.
+Friction effect generated by the wheel base.: אפקט חיכוך המיוצר על ידי בסיס ההגה.
+Gain for game-generated damper effects.: הגבר עבור אפקטי שיכוך מהמשחק.
+Gain for game-generated friction effects.: הגבר עבור אפקטי חיכוך מהמשחק.
+Gain for game-generated inertia effects.: הגבר עבור אפקטי אינרציה מהמשחק.
+Gain for game-generated spring effects.: הגבר עבור אפקטי קפיץ מהמשחק.
+Global road texture and detail sensitivity.: רגישות כללית למרקם הכביש ולפרטים.
+Keep game FFB active when the soft limit is engaged.: השאר את ה-FFB מהמשחק פעיל כאשר הגבול הרך מופעל.
+Maximum rotational speed of the wheel.: מהירות הסיבוב המרבית של ההגה.
+Maximum torque output delivered by the wheel base.: פלט המומנט המרבי של בסיס ההגה.
+NEVER use it. It actually breaks FFB in a lot of games: לעולם אל תשתמש בזה. זה שובר את ה-FFB בהרבה משחקים
+Overall strength of game force feedback.: העוצמה הכללית של משוב הכוח מהמשחק.
+Put the wheel base into standby mode.: העבר את בסיס ההגה למצב המתנה.
+Reverse the direction of force feedback.: הפוך את כיוון משוב הכוח.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: הגדר את נקודת המרכז של ההגה. סובב את ההגה למרכז הרצוי ולחץ על מרכוז.
+Total rotation angle from lock to lock.: זווית הסיבוב הכוללת מקצה לקצה.
+Speed at which high-speed damping begins to apply.: המהירות שממנה מתחיל לפעול שיכוך במהירות גבוהה.
+Spring effect pulling the wheel to center.: אפקט קפיץ המושך את ההגה למרכז.
+Stiffness of the soft limit at the rotation boundary.: קשיחות הגבול הרך בקצה טווח הסיבוב.
+Strength of the soft limit effect.: עוצמת אפקט הגבול הרך.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: נסה תחילה מצב 1; עבור למצב 2 אם הרעידות נמשכות.
+Use sparingly; too much damping makes the wheel feel muddy.: השתמש במתינות; שיכוך יתר גורם להגה להרגיש כבד ועמום.
+Leave at 0 % unless high-speed rotation feels unstable.: השאר על 0% אלא אם סיבוב מהיר מרגיש לא יציב.
+Leave at 100 % unless you need to limit wheel spin.: השאר על 100% אלא אם יש צורך להגביל את מהירות הסיבוב.
+Start at 100 %.: התחל ב-100%.
+Start at 100 %; cut rumble by lowering this band.: התחל ב-100%; הפחת רטט עמום על ידי הנמכת תחום זה.
+Start at 100 %; raise slightly for more high-frequency detail.: התחל ב-100%; העלה מעט לפירוט רב יותר בתדרים הגבוהים.
+Start at 80 % and adjust per game.: התחל ב-80% והתאם לכל משחק.
+Keep on unless debugging or using an E-Stop.: השאר מופעל אלא אם מבצעים ניפוי שגיאות או משתמשים בעצירת חירום.
+Keep off during normal use.: השאר כבוי בשימוש רגיל.
+Off; enable only if a specific game inverts FFB.: כבוי; הפעל רק אם משחק מסוים הופך את ה-FFB.
+Off for normal operation; enable only if the pedal input is inverted.: כבוי לפעולה רגילה; הפעל רק אם קלט הדוושה הפוך.
+Off for normal operation; enable only if the input is inverted.: כבוי לפעולה רגילה; הפעל רק אם הקלט הפוך.
+Off for normal operation; enable only if upshift/downshift are swapped.: כבוי לפעולה רגילה; הפעל רק אם העלאת והורדת הילוך מוחלפות.
+Reverse the brake pedal direction.: הפוך את כיוון דוושת הבלם.
+Reverse the clutch pedal direction.: הפוך את כיוון דוושת המצמד.
+Reverse the throttle pedal direction.: הפוך את כיוון דוושת המצערת.
+Reverse the handbrake input direction.: הפוך את כיוון קלט בלם היד.
+Reverse the shift direction of the sequential shifter.: הפוך את כיוון ההעברה של הידית הסקוונסיאלית.
+'On': פועל
+Play a startup sound when the base powers on.: נגן צליל הפעלה כאשר הבסיס נדלק.
+Play the selected startup music track now.: נגן כעת את רצועת מוזיקת ההפעלה שנבחרה.
+Select the startup music track.: בחר את רצועת מוזיקת ההפעלה.
+Startup music volume.: עוצמת השמע של מוזיקת ההפעלה.
+Use to preview the selected track and volume.: השתמש לתצוגה מקדימה של הרצועה והעוצמה שנבחרו.
+Off if you prefer a silent startup.: כבוי אם אתה מעדיף הפעלה שקטה.
+FFB equalizer band at 10 Hz.: תחום אקולייזר FFB ב-10 Hz.
+FFB equalizer band at 15 Hz.: תחום אקולייזר FFB ב-15 Hz.
+FFB equalizer band at 25 Hz.: תחום אקולייזר FFB ב-25 Hz.
+FFB equalizer band at 40 Hz.: תחום אקולייזר FFB ב-40 Hz.
+FFB equalizer band at 60 Hz.: תחום אקולייזר FFB ב-60 Hz.
+FFB equalizer band at 100 Hz.: תחום אקולייזר FFB ב-100 Hz.
+FFB curve output at 20 % game FFB input.: פלט עקומת FFB ב-20% קלט FFB מהמשחק.
+FFB curve output at 40 % game FFB input.: פלט עקומת FFB ב-40% קלט FFB מהמשחק.
+FFB curve output at 60 % game FFB input.: פלט עקומת FFB ב-60% קלט FFB מהמשחק.
+FFB curve output at 80 % game FFB input.: פלט עקומת FFB ב-80% קלט FFB מהמשחק.
+FFB curve output at 100 % game FFB input.: פלט עקומת FFB ב-100% קלט FFB מהמשחק.
+Brake curve output at 20 % raw input.: פלט עקומת בלם ב-20% קלט גולמי.
+Brake curve output at 40 % raw input.: פלט עקומת בלם ב-40% קלט גולמי.
+Brake curve output at 60 % raw input.: פלט עקומת בלם ב-60% קלט גולמי.
+Brake curve output at 80 % raw input.: פלט עקומת בלם ב-80% קלט גולמי.
+Brake curve output at 100 % raw input.: פלט עקומת בלם ב-100% קלט גולמי.
+Throttle curve output at 20 % raw input.: פלט עקומת מצערת ב-20% קלט גולמי.
+Throttle curve output at 40 % raw input.: פלט עקומת מצערת ב-40% קלט גולמי.
+Throttle curve output at 60 % raw input.: פלט עקומת מצערת ב-60% קלט גולמי.
+Throttle curve output at 80 % raw input.: פלט עקומת מצערת ב-80% קלט גולמי.
+Throttle curve output at 100 % raw input.: פלט עקומת מצערת ב-100% קלט גולמי.
+Clutch curve output at 20 % raw input.: פלט עקומת מצמד ב-20% קלט גולמי.
+Clutch curve output at 40 % raw input.: פלט עקומת מצמד ב-40% קלט גולמי.
+Clutch curve output at 60 % raw input.: פלט עקומת מצמד ב-60% קלט גולמי.
+Clutch curve output at 80 % raw input.: פלט עקומת מצמד ב-80% קלט גולמי.
+Clutch curve output at 100 % raw input.: פלט עקומת מצמד ב-100% קלט גולמי.
+Handbrake curve output at 20 % raw input.: פלט עקומת בלם יד ב-20% קלט גולמי.
+Handbrake curve output at 40 % raw input.: פלט עקומת בלם יד ב-40% קלט גולמי.
+Handbrake curve output at 60 % raw input.: פלט עקומת בלם יד ב-60% קלט גולמי.
+Handbrake curve output at 80 % raw input.: פלט עקומת בלם יד ב-80% קלט גולמי.
+Handbrake curve output at 100 % raw input.: פלט עקומת בלם יד ב-100% קלט גולמי.
+Throttle pedal minimum raw value.: ערך גולמי מינימלי של דוושת המצערת.
+Throttle pedal maximum raw value.: ערך גולמי מקסימלי של דוושת המצערת.
+Brake pedal minimum raw value.: ערך גולמי מינימלי של דוושת הבלם.
+Brake pedal maximum raw value.: ערך גולמי מקסימלי של דוושת הבלם.
+Clutch pedal minimum raw value.: ערך גולמי מינימלי של דוושת המצמד.
+Clutch pedal maximum raw value.: ערך גולמי מקסימלי של דוושת המצמד.
+RPM at which the first (lowest) LED turns on.: הסל"ד שבו הנורה הראשונה (הנמוכה ביותר) נדלקת.
+RPM at which the second LED turns on.: הסל"ד שבו הנורה השנייה נדלקת.
+RPM at which the third LED turns on.: הסל"ד שבו הנורה השלישית נדלקת.
+RPM at which the fourth LED turns on.: הסל"ד שבו הנורה הרביעית נדלקת.
+RPM at which the fifth LED turns on.: הסל"ד שבו הנורה החמישית נדלקת.
+RPM at which the sixth LED turns on.: הסל"ד שבו הנורה השישית נדלקת.
+RPM at which the seventh LED turns on.: הסל"ד שבו הנורה השביעית נדלקת.
+RPM at which the eighth LED turns on.: הסל"ד שבו הנורה השמינית נדלקת.
+RPM at which the ninth LED turns on.: הסל"ד שבו הנורה התשיעית נדלקת.
+RPM at which the tenth (highest) LED turns on.: הסל"ד שבו הנורה העשירית (הגבוהה ביותר) נדלקת.
+Brightness of the RGB buttons.: בהירות כפתורי ה-RGB.
+Brightness of the RPM LEDs.: בהירות נורות הסל"ד.
+Brightness of the dash RPM LEDs.: בהירות נורות הסל"ד בלוח המחוונים.
+Brightness of the dash flag LEDs.: בהירות נורות הדגלים בלוח המחוונים.
+Brightness of the older wheel's RPM LEDs.: בהירות נורות הסל"ד בהגה הישן.
+Brightness of the sequential shifter LEDs.: בהירות הנורות בידית הסקוונסיאלית.
+Enable for cars without auto-blip if you heel-and-toe manually.: הפעל למכוניות ללא מכת גז אוטומטית אם אינך מבצע גז-עקב ידנית.
+Enable for games that have only a simple headlight on/off control.: הפעל למשחקים עם שליטת הדלקה/כיבוי פשוטה לפנסים.
+Enable for games that only support a single headlight toggle.: הפעל למשחקים התומכים במתג פנסים יחיד בלבד.
+Enable for games that only support a single wiper toggle.: הפעל למשחקים התומכים במתג מגבים יחיד בלבד.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: הפעל לחוויה מציאותית אם המגב האחורי ממופה להצתה.
+Enable for powerful bases if the wheel oscillates when released.: הפעל בבסיסים חזקים אם ההגה מתנדנד בעת עזיבה.
+Enable if the preset targets a car driven with a sequential shifter.: הפעל אם ההגדרה מיועדת לרכב עם תיבת הילוכים סקוונסיאלית.
+Enable if the preset targets a car driven with an H-pattern shifter.: הפעל אם ההגדרה מיועדת לרכב עם תיבת הילוכים ידנית H.
+Enable if the preset targets a car driven with multifunction stalks.: הפעל אם ההגדרה מיועדת לרכב עם ידיות רב-תכליתיות.
+Enable if the preset targets a car that uses the handbrake.: הפעל אם ההגדרה מיועדת לרכב המשתמש בבלם יד.
+Enable if you want the sequential module and paddles to share bindings.: הפעל אם ברצונך שהידית הסקוונסיאלית והמשוטים ישתפו שיוך כפתורים.
+Enable if you want to retain road feel at the limit.: הפעל כדי לשמור על תחושת הכביש בגבול הסיבוב.
+Enable if your car requires a brief wipe input before the selected mode takes over.: הפעל אם הרכב דורש ניגוב קצר לפני שמצב המגבים הנבחר נכנס לפעולה.
+Enable if your game expects a held input for turn signals.: הפעל אם המשחק מצפה להחזקת כפתור עבור איתותים.
+Enable if your game expects a toggle input for turn signals.: הפעל אם המשחק מצפה ללחיצת החלפה עבור איתותים.
+Enable only the combinations you use frequently to avoid accidental triggers.: הפעל רק צירופים שבשימוש תכוף כדי למנוע הפעלות מקריות.
+Enable or disable wheel button combinations for quick settings changes.: הפעל או השבת צירופי כפתורים בהגה לשינוי הגדרות מהיר.
+Flags for game telemetry; On for a static display; Off to disable.: דגלים לטלמטריית משחק; פועל לתצוגה קבועה; כבוי להשבתה.
+Games usually provide their own centering spring; set this low.: משחקים מספקים לרוב קפיץ מרכוז משלהם; הגדר ערך נמוך.
+General simulated rotational inertia added to all wheel movement.: אינרציה סיבובית כללית מדומה המתווספת לכל תנועת הגה.
+Handbrake range end (maximum value).: סוף טווח בלם היד (ערך מרבי).
+Handbrake range start (minimum value).: תחילת טווח בלם היד (ערך מזערי).
+Hold the turn signal button for as long as the signal should stay active.: החזק את כפתור האיתות כל עוד האיתות צריך להישאר פעיל.
+How long the throttle blip lasts.: משך הזמן של מכת הגז.
+Include H-pattern shifter settings in this preset.: כלול את הגדרות ידית הילוכים H בהגדרה קבועה זו.
+Include base (wheelbase) settings in this preset.: כלול את הגדרות בסיס ההגה בהגדרה קבועה זו.
+Include dash LED colors in this preset.: כלול את צבעי נורות לוח המחוונים בהגדרה קבועה זו.
+Include dash indicator settings in this preset.: כלול את הגדרות מחווני לוח המחוונים בהגדרה קבועה זו.
+Include handbrake settings in this preset.: כלול את הגדרות בלם היד בהגדרה קבועה זו.
+Include multifunction stalk settings in this preset.: כלול את הגדרות הידיות הרב-תכליתיות בהגדרה קבועה זו.
+Include pedal settings in this preset.: כלול את הגדרות הדוושות בהגדרה קבועה זו.
+Include sequential shifter settings in this preset.: כלול את הגדרות הידית הסקוונסיאלית בהגדרה קבועה זו.
+Include wheel LED colors in this preset.: כלול את צבעי נורות ההגה בהגדרה קבועה זו.
+Include wheel settings in this preset.: כלול את הגדרות ההגה בהגדרה קבועה זו.
+Inertia applied by hands-off protection when you release the wheel.: אינרציה המופעלת על ידי הגנת עזיבת ידיים בעת עזיבת ההגה.
+LED animation played on the RGB buttons when telemetry shows idle.: הנפשת תאורה בכפתורי RGB כאשר הטלמטריה מציגה מצב סרק.
+LED animation played on the RPM LEDs when telemetry shows idle.: הנפשת תאורה בנורות הסל"ד כאשר הטלמטריה מציגה מצב סרק.
+LED animation played when the wheel is idle.: הנפשת תאורה המופעלת כאשר ההגה במצב סרק.
+Low values add realism; high values can mask details.: ערכים נמוכים מוסיפים ריאליזם; ערכים גבוהים עלולים להסתיר פרטים.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: גרום לידית הסקוונסיאלית להשתמש באותם כפתורים כמו משוטי ההגה.
+Make turn signals toggle on/off with each press instead of being held.: הפוך את האיתותים להפעלה/כיבוי בכל לחיצה במקום החזקה.
+Middle for most users; Soft for quieter operation.: בינוני לרוב המשתמשים; רך לפעולה שקטה יותר.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: דקות חוסר פעילות לפני הפעלת תאורת סרק. 0 משבית את ההמתנה.
+Off by default; enable only if you want per-preset wheel colors.: כבוי כברירת מחדל; הפעל רק אם ברצונך לשמור צבעי הגה לכל הגדרה קבועה.
+Off to disable idle lighting; Breathing for a subtle effect.: כבוי להשבתת תאורת סרק; נשימה לאפקט עדין.
+Off to disable; Color cycle for a rainbow effect.: כבוי להשבתה; מחזור צבעים לאפקט קשת בענן.
+Off to disable; Color cycle to match the RPM LEDs.: כבוי להשבתה; מחזור צבעים להתאמה לנורות הסל"ד.
+Offset the first curve point to the left or right.: הזז את נקודת העקומה הראשונה שמאלה או ימינה.
+On for a complete car-specific setup.: פועל להגדרה מלאה המותאמת לרכב.
+On if the preset should restore dash LED behavior.: פועל אם ההגדרה הקבועה צריכה לשחזר את התנהגות נורות לוח המחוונים.
+On if the preset should restore dash color settings.: פועל אם ההגדרה הקבועה צריכה לשחזר את צבעי לוח המחוונים.
+On if your base has the LED.: פועל אם לבסיס שלך יש נורה זו.
+Percent is easier to transfer between cars; RPM is more precise.: אחוזים קלים יותר להעברה בין רכבים; סל"ד מדויק יותר.
+RPM for game-driven RPM; Off to disable; On for a static display.: סל"ד לסל"ד מהמשחק; כבוי להשבתה; פועל לתצוגה קבועה.
+Select the RPM LED display layout on older wheels.: בחר את פריסת תצוגת נורות הסל"ד בהגאים ישנים.
+Select the RPM LED display layout.: בחר את פריסת תצוגת נורות הסל"ד.
+Select the hands-off protection algorithm.: בחר את אלגוריתם הגנת עזיבת הידיים.
+Set according to your car's power band.: הגדר בהתאם לרצועת הכוח של הרכב שלך.
+Set the left analog stick to behave as buttons or as a D-pad.: הגדר את הג'ויסטיק השמאלי להתנהג ככפתורים או כמשטח כיוונים (D-Pad).
+Set the rotary encoder to behave as buttons or as a knob.: הגדר את המקודד הסיבובי להתנהג ככפתורים או כחוגה.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: הגדר תחילה דרך יחס ההיגוי במשחק; 540–900° אופייני למכוניות כביש.
+Skip positional headlight states and use only on/off.: דלג על מצבי תאורת חניה והשתמש בהפעלה/כיבוי בלבד.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: מפוצל לשליטה נפרדת בנקודת נשיכה; משולב למצמד אנלוגי יחיד.
+Start around 50 % and adjust until downshifts are smooth.: התחל בסביבות 50% והתאם עד שהורדות ההילוכים חלקות.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: טלמטריה לסל"ד מהמשחק; קבוע לצבע אחיד; כבוי להשבתה.
+Throttle output level used for the auto blip.: עוצמת המצערת המשמשת למכת הגז האוטומטית.
+Try both modes to see which matches your dash hardware.: נסה את שני המצבים כדי לראות מה מתאים ללוח המחוונים שלך.
+Try both modes to see which matches your wheel hardware.: נסה את שני המצבים כדי לראות מה מתאים להגה שלך.
+Try this alternative if the standard wiper compatibility does not work.: נסה חלופה זו אם תאימות המגבים הרגילה אינה עובדת.
+Use only when the in-game wheel does not match your physical wheel.: השתמש רק כאשר ההגה במשחק אינו תואם להגה הפיזי שלך.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: השתמש באחוזים מהסל"ד המרבי או בערכי סל"ד מדויקים לנקודות התזמון בהגאים ישנים.
+Use percentage of max RPM or exact RPM values for timing points.: השתמש באחוזים מהסל"ד המרבי או בערכי סל"ד מדויקים לנקודות התזמון.
+Use the rear wiper stalk input as an ignition/start button.: השתמש בקלט המגב האחורי בידית ככפתור הצתה/התנעה.
+Use up/down rocker motion for wiper control instead of discrete buttons.: השתמש בתנועת מעלה/מטה לשליטה במגבים במקום כפתורים נפרדים.
+Key Combination Settings: הגדרות צירופי מקשים
+Include Devices: כלול התקנים
+Limit = {limit}°: מגבלה = {limit}°
+Fully depress throttle once: לחץ על המצערת עד הסוף פעם אחת
+Fully depress brake once: לחץ על הבלם עד הסוף פעם אחת
+Fully depress clutch once: לחץ על המצמד עד הסוף פעם אחת
+Fully depress the pedal once, then press Calibrate.: לחץ על הדוושה עד הסוף פעם אחת, ואז לחץ על כייל.
+If you don't have ES wheel, please update it to the newest firmware: אם אין ברשותך הגה ES, נא לעדכן אותו לקושחה העדכנית ביותר
+These colors are not saved to the dash: צבעים אלה אינם נשמרים בלוח המחוונים
+More to come...: עוד בהמשך...
+Doesn't overwrite unavailable devices: אינו דורס התקנים שאינם זמינים
+These colors are not saved to the wheel: צבעים אלה אינם נשמרים בהגה
+'Default: {name}': 'ברירת מחדל: {name}'
+Rotary {n} mode: מצב חוגה {n}
+Device disconnected...: ההתקן נותק...
+'Device disconnected. Trying wheel id: {id}...': 'ההתקן נותק. מנסה מזהה הגה: {id}...'
+Preset settings: הגדרות קבועות מראש
+Preset name: שם ההגדרה
+Automatic activation: הפעלה אוטומטית
+Apply automatically: החל אוטומטית
+Apply when selected process is running: החל כאשר התהליך הנבחר פועל
+Process name: שם תהליך
+Select running process: בחר תהליך פועל
+Default preset: הגדרת ברירת מחדל
+Activate if no other automatic preset applies: הפעל אם אף הגדרה אוטומטית אחרת אינה חלה
+Delete: מחק
+Back: חזור
+Process name filter: מסנן שם תהליך
+Process list: רשימת תהליכים
+Enter at least three letters: הזן שלוש אותיות לפחות
+Map game force feedback strength to wheel base output strength at different input levels.: מפה את עוצמת משוב הכוח מהמשחק לעוצמת הפלט של הבסיס ברמות קלט שונות.
+Reset all base settings to their default values.: אפס את כל הגדרות הבסיס לערכי ברירת המחדל.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: התחל בהגדרה הליניארית; השתמש באחרות רק לתגובה לא ליניארית מסוימת.
+Use this if the wheel base behaves unexpectedly after tuning.: השתמש בזה אם בסיס ההגה מתנהג באופן בלתי צפוי לאחר כוונון.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: צבעי נורות הסל"ד בלוח המחוונים ממהירות מנוע נמוכה לגבוהה.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: צבעים המשמשים לרצף ההבהוב בבדיקת לוח המחוונים. אינם נשמרים במכשיר.
+Default colors for the telemetry flag LEDs on the dash.: צבעי ברירת המחדל של נורות הדגלים בלוח המחוונים.
+Green (low), Red (mid), Magenta (high): ירוק (נמוך), אדום (בינוני), מג'נטה (גבוה)
+Only visible in RPM mode; tune per car and track.: נראה רק במצב סל"ד; כוונן לפי רכב ומסלול.
+RPM LED activation points as exact RPM values.: נקודות ההדלקה של נורות הסל"ד כערכי סל"ד מדויקים.
+RPM LED activation points as percentages of max RPM.: נקודות ההדלקה של נורות הסל"ד כאחוזים מהסל"ד המרבי.
+Reset all dash indicator settings to their default values.: אפס את כל הגדרות המחוונים של לוח המחוונים לברירת המחדל.
+Run a preview of the dash RPM and flag indicator patterns.: הפעל תצוגה מקדימה של דפוסי הסל"ד והדגלים בלוח המחוונים.
+Set colors that match your preferred flag meanings.: הגדר צבעים התואמים למשמעויות הדגלים המועדפות עליך.
+Use distinct colors for each RPM range so they are easy to read at a glance.: השתמש בצבעים מובחנים לכל טווח סל"ד לקריאה מהירה במבט חטוף.
+Use the Early/Normal/Late presets as a starting point.: השתמש בהגדרות מוקדם/רגיל/מאוחר כנקודת פתיחה.
+Use this if LED timing or colors become inconsistent.: השתמש בזה אם תזמון הנורות או הצבעים הופכים ללא עקביים.
+Use to verify LED placement and colors without launching a game.: השתמש לבדיקת מיקום הנורות והצבעים ללא הפעלת משחק.
+Used only for the Test button preview.: משמש רק לתצוגה מקדימה של כפתור הבדיקה.
+No generic devices have been added to the detection fix list yet.: עדיין לא נוספו התקנים כלליים לרשימת תיקוני הזיהוי.
+No suitable generic joysticks were found to add to the detection fix list.: לא נמצאו ג'ויסטיקים כלליים מתאימים להוספה לרשימת תיקוני הזיהוי.
+Return to the list of configured generic devices.: חזור לרשימת ההתקנים הכלליים המוגדרים.
+Use after reviewing available joysticks to add to the detection fix list.: השתמש לאחר בדיקת הג'ויסטיקים הזמינים להוספה לרשימת תיקוני הזיהוי.
+Calibrate the H-pattern shifter gate positions.: כייל את מיקומי השערים של ידית ההילוכים H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'עקוב אחר הרצף המוצג בשורה: R, 7, R, ניוטרל.'
+Reset the H-pattern auto-blip settings to their default values.: אפס את הגדרות מכת הגז האוטומטית של ידית H לברירת המחדל.
+Use this if throttle blip behavior becomes inconsistent.: השתמש בזה אם התנהגות מכת הגז הופכת ללא עקבית.
+Calibrate the handbrake input range.: כייל את טווח הקלט של בלם היד.
+Handbrake response curve from raw input to game output.: עקומת תגובת בלם היד מקלט גולמי לפלט משחק.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: ליניארית לתגובה של 1:1; השתמש באחרות רק לתחושה מסוימת.
+Pull the handbrake fully once when prompted.: משוך את בלם היד עד הסוף פעם אחת כשתתבקש.
+Reset the handbrake settings to their default values.: אפס את הגדרות בלם היד לברירת המחדל.
+Use this if the handbrake response feels wrong after tuning.: השתמש בזה אם תגובת בלם היד מרגישה שגויה לאחר הכוונון.
+Show information about the Boxflat application and version.: הצג מידע על היישום Boxflat ועל הגרסה.
+Use to check the installed version and project links.: השתמש לבדיקת הגרסה המותקנת וקישורי הפרויקט.
+Apply workarounds so some games detect MOZA devices correctly.: החל מעקפים כדי שמשחקים מסוימים יזהו התקני MOZA כראוי.
+Automatically load the default preset when Boxflat starts.: טען אוטומטית את הגדרת ברירת המחדל בעת הפעלת Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: השבת עם Proton 10+ או Wine 10+; הפעל רק אם משחק עדיין אינו מזהה את ההגה.
+Enable if you want Boxflat available without manually launching it.: הפעל אם ברצונך ש-Boxflat יהיה זמין ללא הפעלה ידנית.
+Enable if you want your default preset applied at startup.: הפעל אם ברצונך שהגדרת ברירת המחדל תחול בהפעלה.
+Enable only when running on startup with background mode active.: הפעל רק בעליית מערכת כאשר מצב הרקע פעיל.
+Enable to keep presets and device handling active.: הפעל כדי לשמור על הגדרות קבועות וניהול התקנים פעילים.
+Enter a number; click Read first to see the current value.: הזן מספר; לחץ תחילה על קרא כדי לראות את הערך הנוכחי.
+Expose brake calibration controls in the Pedals panel.: הצג את בקרי כיול הבלם בחלונית הדוושות.
+Keep Boxflat running in the background after the window is closed.: השאר את Boxflat פועל ברקע לאחר סגירת החלון.
+Only enable if you need to recalibrate brake limits; use with care.: הפעל רק אם יש צורך לכייל מחדש את מגבלות הבלם; השתמש בזהירות.
+Read the current value, write a new value, or open the command database.: קרא את הערך הנוכחי, כתוב ערך חדש או פתח את מסד נתוני הפקודות.
+Serial command name to read or write.: שם הפקודה הטורית לקריאה או לכתיבה.
+Start Boxflat automatically when you log in.: הפעל את Boxflat אוטומטית בעת הכניסה למערכת.
+Start Boxflat without showing the main window.: הפעל את Boxflat מבלי להציג את החלון הראשי.
+Use names from the serial command database.: השתמש בשמות מתוך מסד נתוני הפקודות הטוריות.
+Use only if you know what the command does.: השתמש רק אם אתה יודע מה הפקודה עושה.
+Value to send with the write command.: הערך לשליחה עם פקודת הכתיבה.
+Use this if the pedal response feels wrong after tuning.: השתמש בזה אם תגובת הדוושות מרגישה שגויה לאחר הכוונון.
+Choose which device settings are included when saving or loading this preset.: בחר אילו הגדרות התקן ייכללו בעת שמירה או טעינה של הגדרה קבועה זו.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: ייבא קובץ הגדרות ‎.yml מכל מקום במחשב או פתח את תיקיית ההגדרות.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: ייבא קובץ ‎.yml משותף ולאחר מכן לחץ על טען להחלה על חומרת Moza שלך.
+Include only the devices you want the preset to control.: כלול רק את ההתקנים שברצונך שההגדרה הקבועה תשלוט עליהם.
+Make sure the desired devices are included before saving.: ודא שההתקנים הרצויים כלולים לפני השמירה.
+Name for the preset being saved.: שם להגדרה הקבועה הנשמרת.
+Save the current device settings as a preset with the given name.: שמור את הגדרות ההתקן הנוכחיות כהגדרה קבועה בשם זה.
+Use a descriptive name that identifies the car or game.: השתמש בשם תיאורי המזהה את הרכב או המשחק.
+Color of the first sequential shifter LED.: צבע הנורה הראשונה בידית הסקוונסיאלית.
+Color of the second sequential shifter LED.: צבע הנורה השנייה בידית הסקוונסיאלית.
+Reset the sequential shifter settings to their default values.: אפס את הגדרות הידית הסקוונסיאלית לברירת המחדל.
+Use this if shift direction or LED behavior becomes inconsistent.: השתמש בזה אם כיוון ההעברה או התנהגות הנורות הופכים ללא עקביים.
+Reset all multifunction stalk compatibility settings to their default values.: אפס את כל הגדרות התאימות של הידיות הרב-תכליתיות לברירת המחדל.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: השתמש בזה אם האיתותים, הפנסים או המגבים מתנהגים באופן בלתי צפוי.
+Calibrate the analog clutch paddle range.: כייל את הטווח של משוטי המצמד האנלוגיים.
+Color of the idle LED effect on the wheel.: צבע אפקט תאורת הסרק בהגה.
+Colors of the RGB buttons on the wheel.: צבעי כפתורי ה-RGB בהגה.
+Colors of the RPM indicator LEDs from low to high engine speed.: צבעי נורות הסל"ד בהגה ממהירות מנוע נמוכה לגבוהה.
+Colors of the additional TSW/Racing-style button cluster.: צבעי קבוצת הכפתורים הנוספת בסגנון TSW/מרוצים.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: צבעים המשמשים לרצף ההבהוב בבדיקת הטלמטריה. אינם נשמרים בהגה.
+Copy the current telemetry idle effect and interval to the button idle settings.: העתק את אפקט הסרק והמרווח של הטלמטריה להגדרות הסרק של הכפתורים.
+Follow the on-screen instructions and fully depress both paddles.: עקוב אחר ההוראות על המסך ולחץ עד הסוף על שני המשוטים.
+Green (low), Red (mid), Blue (high): ירוק (נמוך), אדום (בינוני), כחול (גבוה)
+Only visible on wheels that have the extra TSW buttons.: נראה רק בהגאים הכוללים את כפתורי ה-TSW הנוספים.
+Reset all wheel settings to their default values.: אפס את כל הגדרות ההגה לברירת המחדל.
+Run a preview of the RPM and button LED telemetry patterns.: הפעל תצוגה מקדימה של דפוסי הטלמטריה לנורות הסל"ד והכפתורים.
+Set per-button colors to help identify controls in the dark.: הגדר צבעים לכל כפתור לזיהוי קל של הפקדים בחושך.
+Use this if LED, paddle, or button behavior becomes inconsistent.: השתמש בזה אם התנהגות הנורות, המשוטים או הכפתורים הופכת ללא עקבית.
+Use this to keep button and RPM idle animations consistent.: השתמש בזה לשמירה על אחידות הנפשות הסרק של הכפתורים והסל"ד.
+White: לבן
+White or any dim color to avoid distraction.: לבן או כל צבע עמום כדי למנוע הסחת דעת.
+Calibrate the analog clutch paddle range for older wheel firmware.: כייל את טווח משוטי המצמד האנלוגיים עבור קושחת הגה ישנה.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: צבעי נורות הסל"ד בהגה הישן ממהירות מנוע נמוכה לגבוהה.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: צבעים המשמשים לרצף ההבהוב בבדיקת מחווני ההגה. אינם נשמרים בהגה.
+Reset all old-wheel settings to their default values.: אפס את כל הגדרות ההגה הישן לברירת המחדל.
+Run a preview of the older wheel's RPM LED patterns.: הפעל תצוגה מקדימה של דפוסי נורות הסל"ד בהגה הישן.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: השתמש בזה אם התנהגות הנורות, המשוטים או הכפתורים הופכת ללא עקבית בהגה ישן.
+Language changed: השפה שונתה
+Restart qBoxflat now to apply the selected language?: להפעיל מחדש את qBoxflat כעת כדי להחיל את השפה שנבחרה?
+You can keep using qBoxflat and restart later.: ניתן להמשיך להשתמש ב-qBoxflat ולהפעיל מחדש מאוחר יותר.
+Restart now: הפעל מחדש כעת
+Later: מאוחר יותר
+Restart failed: ההפעלה מחדש נכשלה
+qBoxflat could not be restarted. Please start it again manually.: לא ניתן היה להפעיל מחדש את qBoxflat. נא להפעיל אותו שוב ידנית.
+Apply the selected language now?: להחיל את השפה שנבחרה כעת?
+Apply now: החל כעת

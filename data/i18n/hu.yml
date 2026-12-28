@@ -1,0 +1,703 @@
+Home: Kezdőlap
+Base: Bázis
+Dash: Kijelző
+Wheel: Kormány
+Wheel Old: Kormány (régi)
+Pedals: Pedálok
+H-Pattern Shifter: H-váltó
+Sequential Shifter: Szekvenciális váltó
+Handbrake: Kézifék
+Multifunction Stalks: Bajuszkapcsolók
+Universal Hub: Univerzális hub
+Presets: Előbeállítások
+Generic Devices: Általános eszközök
+Other: Egyéb
+About: Névjegy
+Effects: Effektek
+EQ: EQ
+Curve: Görbe
+Misc: Vegyes
+Colors: Színek
+General: Általános
+RPM: Fordulatszám
+Buttons: Gombok
+Throttle: Gáz
+Brake: Fék
+Clutch: Kuplung
+Info: Információ
+Settings: Beállítások
+Center: Középre állítás
+Calibration: Kalibrálás
+Calibrate: Kalibrálás
+Reset: Visszaállítás
+Save: Mentés
+Load: Betöltés
+Import: Importálás
+Open Folder: Mappa megnyitása
+Remove: Eltávolítás
+Go back: Vissza
+Test: Teszt
+Play: Lejátszás
+Read: Olvasás
+Write: Írás
+Database: Adatbázis
+Close: Bezárás
+Connected: Csatlakoztatva
+Connecting...: Csatlakozás...
+Disconnected: Leválasztva
+Enabled: Engedélyezve
+Disabled: Letiltva
+Device disconnected: Eszköz leválasztva
+Show Window: Ablak megjelenítése
+Hide Window: Ablak elrejtése
+Quit: Kilépés
+Preset loaded: Előbeállítás betöltve
+'Active preset: {preset}': 'Aktív előbeállítás: {preset}'
+Running in the background: A háttérben fut
+You can disable this behavior in Other settings: Ezt a működést az Egyéb beállításokban tilthatja le
+Moza Racing software suite — Qt6/KDE edition: Moza Racing szoftvercsomag — Qt6/KDE kiadás
+'Qt/KDE port: {author}': 'Qt/KDE port: {author}'
+'Upstream Boxflat: {author}': 'Eredeti Boxflat: {author}'
+'License: {license}': 'Licenc: {license}'
+Links: Hivatkozások
+'{app} repository': '{app} tároló'
+Report a Qt/KDE issue: Qt/KDE hiba jelentése
+Upstream Boxflat: Eredeti Boxflat
+FFB Driver (universal-pidff): FFB illesztőprogram (universal-pidff)
+udev rules guide: udev szabályok útmutató
+Request a feature: Funkció igénylése
+Range: Tartomány
+Default: Alapértelmezett
+Recommended: Ajánlott
+Wheelbase: Kormánybázis
+Steering position: Kormányállás
+Adjust center point: Középpont beállítása
+E-Stop status: Vészleállító állapota
+Throttle input: Gáz bemenet
+Brake input: Fék bemenet
+Clutch input: Kuplung bemenet
+Input: Bemenet
+Core settings: Alapvető beállítások
+Basic settings: Alapbeállítások
+Protection: Védelem
+High Speed Damping: Nagy sebességű csillapítás
+Steering input: Kormánybemenet
+Wheel Rotation Angle: Kormányelfordulási szög
+Round and round: Körbe-körbe
+Standby mode: Készenléti mód
+Force Feedback: Force Feedback
+E-Stop override: Vészleállító felülbírálása
+Base torque output: Bázis nyomatékkimenet
+Game FFB strength: Játék FFB erősség
+Maximum Wheel Speed: Maximális kormánysebesség
+Hands-Off Protection: Kézlevétel elleni védelem
+Protection Mode: Védelmi mód
+Mode 1: 1. mód
+Mode 2: 2. mód
+Steering Wheel Inertia: Kormánykerék tehetetlensége
+Damping Level: Csillapítási szint
+Trigger Speed: Aktiválási sebesség
+Wheelbase Effects: Kormánybázis effektek
+Natural Inertia: Természetes tehetetlenség
+Wheel Friction: Kormány súrlódás
+Wheel Damper: Kormány csillapítás
+Wheel Spring: Kormány rugó
+Game Effects: Játékeffektek
+Game Spring: Játék rugó
+Game Damper: Játék csillapítás
+Game Friction: Játék súrlódás
+Game Inertia: Játék tehetetlenség
+Soft limit: Puha ütköző
+Soft Limit Stiffness: Puha ütköző merevsége
+Soft Limit Strength: Puha ütköző erőssége
+Soft Limit Retain Game FFB: Játék FFB megtartása az ütközőnél
+Temperature Control Strategy: Hőmérséklet-szabályozási stratégia
+Conservative: Konzervatív
+Radical: Radikális
+Conservative = 50°C, Radical = 60°C: Konzervatív = 50°C, Radikális = 60°C
+Force Feedback Reversal: Force Feedback megfordítása
+FFB interpolation: FFB interpoláció
+Road Sensitivity: Útérzékenység
+Base Status Indicator: Bázis állapotjelző
+Temperatures: Hőmérsékletek
+Motor Temperature: Motorhőmérséklet
+MOSFET Temperature: MOSFET hőmérséklet
+MCU Temperature: MCU hőmérséklet
+Compatibility modes: Kompatibilitási módok
+Restore default settings: Alapértelmezett beállítások visszaállítása
+Other settings: Egyéb beállítások
+Application settings: Alkalmazás beállításai
+Background settings: Háttérbeállítások
+Base Bluetooth: Bázis Bluetooth
+For the mobile app: A mobilalkalmazáshoz
+Base FH5 compatibility mode: Bázis FH5 kompatibilitási mód
+Pedals FH5 compatibility mode: Pedálok FH5 kompatibilitási mód
+Please, disable this on Linux: Kérjük, Linuxon tiltsa le ezt
+Load default preset on application startup: Alapértelmezett előbeállítás betöltése indításkor
+Enable Brake Calibration: Fékkalibrálás engedélyezése
+Do it at your own risk: Csak saját felelősségre
+Enable Moza detection fixes: Moza felismerési javítások engedélyezése
+Not needed with Proton 10+: Proton 10+ verzióval nem szükséges
+Run in the background: Futtatás a háttérben
+Run on startup: Indítás a rendszerrel
+Start hidden: Indítás rejtve
+Language: Nyelv
+Restart qBoxflat to apply language changes: Indítsa újra a qBoxflat alkalmazást a nyelvi változtatások alkalmazásához
+Automatic (system): Automatikus (rendszer)
+Select the interface language.: Válassza ki a felület nyelvét.
+Use Automatic to follow your system locale, or choose a specific language.: Az Automatikus követi a rendszer nyelvét, vagy válasszon egy konkrét nyelvet.
+Tray icon: Tálcaikon
+Match system theme or pick a specific icon: Rendszertéma követése vagy konkrét ikon választása
+Automatic (follow theme): Automatikus (téma követése)
+Monochrome light: Monokróm világos
+Monochrome dark: Monokróm sötét
+Full color (app icon): Színes (alkalmazásikon)
+Select the system tray icon style.: Válassza ki a tálcaikon stílusát.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Az Automatikus illeszkedik a világos és sötét panelekhez, vagy válasszon rögzített ikont.
+Custom command: Egyéni parancs
+Command name: Parancs neve
+Value: Érték
+Execute command: Parancs végrehajtása
+Linear: Lineáris
+S Curve: S-görbe
+Exponential: Exponenciális
+Parabolic: Parabolikus
+Inverted S: Fordított S
+Range Start: Tartomány kezdete
+Range End: Tartomány vége
+Reverse Direction: Irány megfordítása
+Sensor ratio: Szenzorarány
+Handbrake settings: Kézifék beállítások
+Handbrake Mode: Kézifék mód
+Handbrake Range: Kézifék tartomány
+Handbrake Curve: Kézifék görbe
+Handbrake Calibration: Kézifék kalibrálás
+Axis: Tengely
+Button: Gomb
+Button threshold: Gomb küszöbérték
+Pull handbrake fully once: Húzza be teljesen a kéziféket egyszer
+Save preset: Előbeállítás mentése
+Preset Name: Előbeállítás neve
+Preset files: Előbeállítás fájlok
+Preset list: Előbeállítások listája
+No presets saved yet: Még nincsenek mentett előbeállítások
+Import a .yml preset from disk or open the presets folder: Importáljon egy .yml előbeállítást lemezről, vagy nyissa meg az előbeállítások mappáját
+Save your current settings above or import a .yml preset: Mentse a jelenlegi beállításokat fent, vagy importáljon egy .yml előbeállítást
+Indicator modes: Jelzőfény módok
+RPM settings: RPM beállítások
+Timings: Időzítések
+Dash Colors: Kijelző színek
+RPM Colors: RPM színek
+Wheel Colors: Kormány színek
+Brightness: Fényerő
+RPM Brightness: RPM fényerő
+Buttons Brightness: Gombok fényereje
+Flag Brightness: Zászló fényereje
+'Off': Ki
+'On ': 'Be '
+Early: Korai
+Normal: Normál
+Late: Késői
+Soft: Lágy
+Middle: Közepes
+Hard: Kemény
+Left: Bal
+Right: Jobb
+None: Nincs
+Static: Statikus
+Breathing: Lélegző
+Combined: Kombinált
+Split: Osztott
+Shift Settings: Váltási beállítások
+Reverse Shift Direction: Váltás irányának megfordítása
+Auto Downshift Throttle Blip: Automatikus gázfröccs visszaváltáskor
+Auto Blip Output: Automatikus gázfröccs erőssége
+Auto Blip Duration: Automatikus gázfröccs időtartama
+Device Calibration: Eszköz kalibrálása
+Connected joysticks: Csatlakoztatott joystickok
+No configured devices: Nincsenek beállított eszközök
+Fix Detection: Felismerés javítása
+Ignore Axes: Tengelyek figyelmen kívül hagyása
+Ignore Buttons: Gombok figyelmen kívül hagyása
+Headlights: Fényszórók
+Wipers: Ablaktörlők
+Lights: Lámpák
+Turn Signals toggle: Irányjelzők (kapcsolás)
+Turn Signals hold: Irányjelzők (tartás)
+Base Port: Bázis port
+Pedals Port: Pedálok port
+Telemetry: Telemetria
+Telemetry Mode: Telemetria mód
+Startup music: Indulási zene
+Volume: Hangerő
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Csak szögszenzor
+
+  100% = Csak erőmérő cella'
+Accessories: Kiegészítők
+Blink interval (ms): Villogási intervallum (ms)
+Blinking Interval: Villogási intervallum
+Calibrate Paddles: Váltófülek kalibrálása
+Clutch Paddles: Kuplungfülek
+Clutch Split Point: Kuplung fogáspont
+Current Gear: Aktuális fokozat
+Cycling instead of discrete buttons: Léptetés külön gombok helyett
+D-Pad: Iránygombok (D-Pad)
+Dash indicator test: Kijelző jelzőfény teszt
+Default = 100%: Alapértelmezett = 100%
+Default = 50%: Alapértelmezett = 50%
+Devices with detection fix: Felismerés-javítással rendelkező eszközök
+Does nothing if your base doesn't have it: Nincs hatása, ha a bázis nem támogatja
+Dual Clutch Paddles Mode: Dupla kuplungfülek módja
+Easy rev match: Könnyű fordulatszám-illesztés
+FFB Curve: FFB görbe
+FFB Equalizer: FFB hangszínszabályzó
+Flag Default Colors: Zászló alapértelmezett színek
+Flags: Zászlók
+Flags Indicator: Zászló jelzőfény
+Follow instructions here: Kövesse az itteni utasításokat
+For games that only have on/off headlights: Olyan játékokhoz, ahol csak ki/be fényszóró van
+Game FFB to Output FFB ratio: Játék FFB és kimeneti FFB aránya
+General mode: Általános mód
+Hold button as long as signal is active: Gomb nyomva tartása, amíg a jelzés aktív
+Idle: Üresjárat
+Idle effect: Üresjárati effekt
+Indicator settings: Jelzőfény beállítások
+Is it my turn now?: Most én jövök?
+Knob (+/-): Tekerőgomb (+/-)
+Left Stick Mode: Bal kar mód
+Match: Illesztés
+Match with telemetry: Illesztés a telemetriával
+Miliseconds: Ezredmásodperc
+Mode: Mód
+Mostly causes issues: Többnyire problémát okoz
+No promising devices: Nincs megfelelő eszköz
+Offsets first curve point to the left: Az első görbepontot balra tolja
+One and done: Egyszeri és kész
+Paddle Shifter Synchronization: Váltófülek szinkronizálása
+Percent: Százalék
+Perfectly balanced, as all things should be: Tökéletes egyensúlyban, ahogy lennie kell
+Port 1: 1. port
+Port 2: 2. port
+Port 3: 3. port
+Press button again when canceling: Nyomja meg újra a gombot a megszakításkor
+Pretty immersive: Elég élethű
+Preview: Előnézet
+Quick wipe emulation: Gyors törlés emulálása
+RPM Blinking: RPM villogás
+RPM Indicator Display Mode: RPM jelzőfény megjelenítési mód
+RPM Indicator Mode: RPM jelzőfény mód
+RPM Indicator Timing: RPM jelzőfény időzítés
+RPM Mode: RPM mód
+Rear wiper as ignition: Hátsó ablaktörlő gyújtásként
+Repaired non-monotonic handbrake response curve: Nem monoton kézifék válaszgörbe javítva
+Rotary Encoder Mode: Forgójeladó mód
+S1 Color: S1 szín
+S2 Color: S2 szín
+Saving: Mentés
+Select music: Zene kiválasztása
+Shift into R > 7th > R > Neutral: 'Váltson: R > 7. > R > Üres'
+Skip positional: Pozíciók átugrása
+Startup music enabled: Indulási zene engedélyezve
+Stick D-Pad Mode: Kar iránygomb (D-Pad) mód
+Stronger around center: Erősebb középtájon
+Telemetry test: Telemetria teszt
+Throttle blip: Gázfröccs
+Timeout minutes: Időtúllépés (perc)
+Unsupported in firmware: A firmware nem támogatja
+Up/Down instead of discrete buttons: Fel/Le külön gombok helyett
+Use the same buttons as paddle shifters. Works with USB now!: Ugyanazokat a gombokat használja, mint a váltófülek. Már USB-n is működik!
+Very loud over 20: 20 felett nagyon hangos
+We are so in sync!: Teljes szinkronban vagyunk!
+Wheel indicator test: Kormány jelzőfény teszt
+Wipers alternative: Alternatív ablaktörlők
+'"Improves" FFB by interpolating between values.': „Javítja” az FFB-t az értékek közötti interpolációval.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = csak szögszenzor; 100 % = csak erőmérő cella. Állítsa 100 %-ra, ha load cell készlete van.
+0 – 30 min: 0 – 30 perc
+10 for a centered curve.: 10 a középre igazított görbéhez.
+10 for daytime; lower in a dark room.: 10 nappal; sötét szobában csökkentse.
+10 min: 10 perc
+10 min, or 0 to keep idle lighting always off.: 10 perc, vagy 0 az üresjárati világítás kikapcsolva tartásához.
+100 % for a linear brake curve.: 100 % a lineáris fékgörbéhez.
+100 % for a linear clutch curve.: 100 % a lineáris kuplunggörbéhez.
+100 % for a linear curve.: 100 % a lineáris görbéhez.
+100 % for a linear throttle curve.: 100 % a lineáris gázgörbéhez.
+100 % for daytime; lower at night.: 100 % nappal; éjszaka csökkentse.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % a legtöbb felhasználónak; csak akkor csökkentse, ha túl erős. Próbálja a 95 %-ot, ha nem működik az FFB.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, ha a játék használ központosító rugót; különben alacsonyabb.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms a jellemző; gyors váltókhoz rövidebb.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 a KS/GS kormányokhoz; igazítsa a kormányához ajánlott értékhez.
+120 kph is a safe starting point.: 120 km/h biztonságos kiindulási pont.
+15 for daytime; lower at night.: 15 nappal; éjszaka csökkentse.
+20 % for a linear brake curve.: 20 % a lineáris fékgörbéhez.
+20 % for a linear clutch curve.: 20 % a lineáris kuplunggörbéhez.
+20 % for a linear curve.: 20 % a lineáris görbéhez.
+20 % for a linear throttle curve.: 20 % a lineáris gázgörbéhez.
+20 or lower; the base speaker can be very loud above 20.: 20 vagy kevesebb; a bázis hangszórója 20 felett nagyon hangos lehet.
+250 is a balanced starting point.: 250 egy kiegyensúlyozott kiindulási érték.
+250 ms for a clear but not distracting blink.: 250 ms a jól látható, de nem zavaró villogáshoz.
+2500 ms for a gentle effect.: 2500 ms a lágy effekthez.
+2500 ms for a gentle pulse.: 2500 ms a lágy pulzáláshoz.
+40 % for a linear brake curve.: 40 % a lineáris fékgörbéhez.
+40 % for a linear clutch curve.: 40 % a lineáris kuplunggörbéhez.
+40 % for a linear curve.: 40 % a lineáris görbéhez.
+40 % for a linear throttle curve.: 40 % a lineáris gázgörbéhez.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 a kiegyensúlyozott; alacsonyabb a lágyabb érzetért, magasabb a több részletért.
+50 % is a balanced starting point.: 50 % egy kiegyensúlyozott kiindulási érték.
+50 %; adjust to taste.: 50 %; állítsa ízlés szerint.
+50 %; increase for more tire scrub feel.: 50 %; növelje a jobb gumiérzetért.
+50 %; reduce if effects feel exaggerated.: 50 %; csökkentse, ha az effektek túlzónak tűnnek.
+6 provides a clear but not harsh limit.: A 6-os érték határozott, de nem durva ütközőt ad.
+60 % for a linear brake curve.: 60 % a lineáris fékgörbéhez.
+60 % for a linear clutch curve.: 60 % a lineáris kuplunggörbéhez.
+60 % for a linear curve.: 60 % a lineáris görbéhez.
+60 % for a linear throttle curve.: 60 % a lineáris gázgörbéhez.
+80 % for a linear brake curve.: 80 % a lineáris fékgörbéhez.
+80 % for a linear clutch curve.: 80 % a lineáris kuplunggörbéhez.
+80 % for a linear curve.: 80 % a lineáris görbéhez.
+80 % for a linear throttle curve.: 80 % a lineáris gázgörbéhez.
+Activation threshold when the handbrake is in Button mode.: Aktiválási küszöbérték, amikor a kézifék Gomb módban van.
+Adjust the strength of each force feedback frequency band.: Állítsa be az egyes Force Feedback frekvenciasávok erősségét.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Az Útérzékenység csúszkával válasszon kiindulást, majd finomhangolja az egyes sávokat.
+Adjust to match your car's clutch engagement point.: Igazítsa az autója kuplungfogási pontjához.
+All off: Mind ki
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Automatikus gázfröccs H-váltóval történő visszaváltáskor.
+Axis for analog control; Button if your game only supports digital handbrake input.: Tengely az analóg vezérléshez; Gomb, ha a játék csak digitális kéziféket támogat.
+Bite point for the split clutch paddles.: Fogáspont az osztott kuplungfülekhez.
+Blend between angle sensor and load cell for brake input.: Keverés a szögszenzor és az erőmérő cella között a fékbemenethez.
+Blink interval for the RPM indicator in milliseconds.: Az RPM jelzőfény villogási intervalluma ezredmásodpercben.
+Blink interval for the button idle LED effect.: A gombok üresjárati LED effektjének villogási intervalluma.
+Blink interval for the idle LED effect.: Az üresjárati LED effekt villogási intervalluma.
+Blink interval for the older wheel's RPM indicator in milliseconds.: A régebbi kormány RPM jelzőfényének villogási intervalluma ezredmásodpercben.
+Blink interval for the telemetry idle LED effect.: A telemetria üresjárati LED effektjének villogási intervalluma.
+Calibrate automatically using the Calibration button.: Kalibráljon automatikusan a Kalibrálás gombbal.
+Choose by ear; preview with the Play button.: Válasszon hallás alapján; hallgassa meg a Lejátszás gombbal.
+Choose how the RPM LEDs are controlled.: Válassza ki az RPM LED-ek vezérlési módját.
+Choose how the clutch paddles behave.: Válassza ki a kuplungfülek működését.
+Choose how the dash RPM LEDs are controlled.: Válassza ki a kijelző RPM LED-jeinek vezérlési módját.
+Choose how the dash flag LEDs are controlled.: Válassza ki a kijelző zászló LED-jeinek vezérlési módját.
+Choose how the older wheel's RPM LEDs are controlled.: Válassza ki a régebbi kormány RPM LED-jeinek vezérlési módját.
+Choose whether the handbrake is read as an analog axis or a digital button.: Válassza ki, hogy a kézifék analóg tengelyként vagy digitális gombként működjön.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konzervatív (50 °C cél) a halkabb működésért; Radikális (60 °C) a tartós teljesítményért.
+Constant: Állandó
+Buttons for most sims; Knob if the game supports encoder input.: Gombok a legtöbb szimulátorhoz; Tekerőgomb, ha a játék támogatja a jeladó bemenetet.
+Cycle through headlight modes instead of using discrete buttons.: Lépkedés a fényszóró módok között külön gombok helyett.
+Cycle through wiper modes instead of using discrete buttons.: Lépkedés az ablaktörlő módok között külön gombok helyett.
+D-Pad for menu navigation; Buttons for extra inputs.: Iránygombok (D-Pad) a menüben való navigáláshoz; Gombok extra funkciókhoz.
+Damping applied at high wheel speeds.: Nagy kormánysebességnél alkalmazott csillapítás.
+Damping effect generated by the wheel base.: A kormánybázis által keltett csillapítási effekt.
+Disable if you do not use the MOZA mobile app.: Tiltsa le, ha nem használja a MOZA mobilalkalmazást.
+Disable on Linux; only enable if FH5 fails to detect the base.: Linuxon tiltsa le; csak akkor engedélyezze, ha az FH5 nem ismeri fel a bázist.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linuxon tiltsa le; csak akkor engedélyezze, ha az FH5 nem ismeri fel a pedálokat.
+Emulate a single quick wipe when a wiper mode is activated.: Egy gyors törlés emulálása az ablaktörlő mód aktiválásakor.
+Enable Bluetooth on the wheel base for the mobile app.: Bluetooth engedélyezése a kormánybázison a mobilalkalmazáshoz.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Forza Horizon 5 kompatibilitási mód engedélyezése a pedálokon.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Forza Horizon 5 kompatibilitási mód engedélyezése a kormánybázison.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Force Feedback kimenet engedélyezése. (A BE állapot azt jelenti, hogy az FFB aktív.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Kézlevétel elleni védelem engedélyezése az akaratlan kormánymozgás csökkentésére elengedéskor.
+Enable the base status LED.: A bázis állapotjelző LED-jének engedélyezése.
+Fan and thermal control strategy.: Ventilátor- és hőszabályozási stratégia.
+Friction effect generated by the wheel base.: A kormánybázis által keltett súrlódási effekt.
+Gain for game-generated damper effects.: A játék által keltett csillapítási effektek erősítése.
+Gain for game-generated friction effects.: A játék által keltett súrlódási effektek erősítése.
+Gain for game-generated inertia effects.: A játék által keltett tehetetlenségi effektek erősítése.
+Gain for game-generated spring effects.: A játék által keltett rugóeffektek erősítése.
+Global road texture and detail sensitivity.: Globális útfelszín- és részletérzékenység.
+Keep game FFB active when the soft limit is engaged.: A játék FFB aktívan tartása, amikor a puha ütköző aktiválódik.
+Maximum rotational speed of the wheel.: A kormány maximális forgási sebessége.
+Maximum torque output delivered by the wheel base.: A kormánybázis által leadott maximális nyomaték.
+NEVER use it. It actually breaks FFB in a lot of games: SOHA ne használja! Sok játékban tönkreteszi az FFB-t
+Overall strength of game force feedback.: A játék Force Feedbackjének általános erőssége.
+Put the wheel base into standby mode.: A kormánybázis készenléti módba helyezése.
+Reverse the direction of force feedback.: A Force Feedback irányának megfordítása.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Középpont beállítása: fordítsa a kormányt középre, majd nyomja meg a Középre állítás gombot.'
+Total rotation angle from lock to lock.: Teljes elfordulási szög ütközéstől ütközésig.
+Speed at which high-speed damping begins to apply.: Sebesség, amelytől a nagy sebességű csillapítás hatni kezd.
+Spring effect pulling the wheel to center.: A kormányt középre húzó rugóeffekt.
+Stiffness of the soft limit at the rotation boundary.: A puha ütköző merevsége a kormányzási határnál.
+Strength of the soft limit effect.: A puha ütköző effekt erőssége.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Először próbálja az 1. módot; váltson a 2. módra, ha az oszcilláció megmarad.
+Use sparingly; too much damping makes the wheel feel muddy.: Használja mértékkel; a túl sok csillapítás tompává teszi a kormányt.
+Leave at 0 % unless high-speed rotation feels unstable.: Hagyja 0 %-on, hacsak a nagy sebességű forgás nem tűnik instabilnak.
+Leave at 100 % unless you need to limit wheel spin.: Hagyja 100 %-on, hacsak nem kell korlátoznia a kormány pörgését.
+Start at 100 %.: Kezdje 100 %-on.
+Start at 100 %; cut rumble by lowering this band.: Kezdje 100 %-on; csökkentse ezt a sávot a dübörgés mérsékléséhez.
+Start at 100 %; raise slightly for more high-frequency detail.: Kezdje 100 %-on; emelje enyhén a több magas frekvenciás részletért.
+Start at 80 % and adjust per game.: Kezdje 80 %-on, és igazítsa játékonként.
+Keep on unless debugging or using an E-Stop.: Tartsa bekapcsolva, hacsak nem hibakeresést végez vagy vészleállítót használ.
+Keep off during normal use.: Normál használat mellett tartsa kikapcsolva.
+Off; enable only if a specific game inverts FFB.: Ki; csak akkor engedélyezze, ha egy játék megfordítja az FFB-t.
+Off for normal operation; enable only if the pedal input is inverted.: Normál működéshez ki; csak akkor engedélyezze, ha a pedál bemenete fordított.
+Off for normal operation; enable only if the input is inverted.: Normál működéshez ki; csak akkor engedélyezze, ha a bemenet fordított.
+Off for normal operation; enable only if upshift/downshift are swapped.: Normál működéshez ki; csak akkor engedélyezze, ha a fel-/leváltás fel van cserélve.
+Reverse the brake pedal direction.: A fékpedál irányának megfordítása.
+Reverse the clutch pedal direction.: A kuplungpedál irányának megfordítása.
+Reverse the throttle pedal direction.: A gázpedál irányának megfordítása.
+Reverse the handbrake input direction.: A kézifék bemeneti irányának megfordítása.
+Reverse the shift direction of the sequential shifter.: A szekvenciális váltó váltási irányának megfordítása.
+'On': Be
+Play a startup sound when the base powers on.: Indulási hang lejátszása a bázis bekapcsolásakor.
+Play the selected startup music track now.: A kiválasztott indulási zene lejátszása most.
+Select the startup music track.: Válassza ki az indulási zene számát.
+Startup music volume.: Indulási zene hangereje.
+Use to preview the selected track and volume.: A kiválasztott szám és hangerő előzetes meghallgatásához.
+Off if you prefer a silent startup.: Ki, ha a néma indulást részesíti előnyben.
+FFB equalizer band at 10 Hz.: FFB hangszínszabályzó sáv 10 Hz-en.
+FFB equalizer band at 15 Hz.: FFB hangszínszabályzó sáv 15 Hz-en.
+FFB equalizer band at 25 Hz.: FFB hangszínszabályzó sáv 25 Hz-en.
+FFB equalizer band at 40 Hz.: FFB hangszínszabályzó sáv 40 Hz-en.
+FFB equalizer band at 60 Hz.: FFB hangszínszabályzó sáv 60 Hz-en.
+FFB equalizer band at 100 Hz.: FFB hangszínszabályzó sáv 100 Hz-en.
+FFB curve output at 20 % game FFB input.: FFB görbe kimenet 20 % játék FFB bemenetnél.
+FFB curve output at 40 % game FFB input.: FFB görbe kimenet 40 % játék FFB bemenetnél.
+FFB curve output at 60 % game FFB input.: FFB görbe kimenet 60 % játék FFB bemenetnél.
+FFB curve output at 80 % game FFB input.: FFB görbe kimenet 80 % játék FFB bemenetnél.
+FFB curve output at 100 % game FFB input.: FFB görbe kimenet 100 % játék FFB bemenetnél.
+Brake curve output at 20 % raw input.: Fékgörbe kimenet 20 % nyers bemenetnél.
+Brake curve output at 40 % raw input.: Fékgörbe kimenet 40 % nyers bemenetnél.
+Brake curve output at 60 % raw input.: Fékgörbe kimenet 60 % nyers bemenetnél.
+Brake curve output at 80 % raw input.: Fékgörbe kimenet 80 % nyers bemenetnél.
+Brake curve output at 100 % raw input.: Fékgörbe kimenet 100 % nyers bemenetnél.
+Throttle curve output at 20 % raw input.: Gázgörbe kimenet 20 % nyers bemenetnél.
+Throttle curve output at 40 % raw input.: Gázgörbe kimenet 40 % nyers bemenetnél.
+Throttle curve output at 60 % raw input.: Gázgörbe kimenet 60 % nyers bemenetnél.
+Throttle curve output at 80 % raw input.: Gázgörbe kimenet 80 % nyers bemenetnél.
+Throttle curve output at 100 % raw input.: Gázgörbe kimenet 100 % nyers bemenetnél.
+Clutch curve output at 20 % raw input.: Kuplunggörbe kimenet 20 % nyers bemenetnél.
+Clutch curve output at 40 % raw input.: Kuplunggörbe kimenet 40 % nyers bemenetnél.
+Clutch curve output at 60 % raw input.: Kuplunggörbe kimenet 60 % nyers bemenetnél.
+Clutch curve output at 80 % raw input.: Kuplunggörbe kimenet 80 % nyers bemenetnél.
+Clutch curve output at 100 % raw input.: Kuplunggörbe kimenet 100 % nyers bemenetnél.
+Handbrake curve output at 20 % raw input.: Kézifékgörbe kimenet 20 % nyers bemenetnél.
+Handbrake curve output at 40 % raw input.: Kézifékgörbe kimenet 40 % nyers bemenetnél.
+Handbrake curve output at 60 % raw input.: Kézifékgörbe kimenet 60 % nyers bemenetnél.
+Handbrake curve output at 80 % raw input.: Kézifékgörbe kimenet 80 % nyers bemenetnél.
+Handbrake curve output at 100 % raw input.: Kézifékgörbe kimenet 100 % nyers bemenetnél.
+Throttle pedal minimum raw value.: Gázpedál nyers minimumértéke.
+Throttle pedal maximum raw value.: Gázpedál nyers maximumértéke.
+Brake pedal minimum raw value.: Fékpedál nyers minimumértéke.
+Brake pedal maximum raw value.: Fékpedál nyers maximumértéke.
+Clutch pedal minimum raw value.: Kuplungpedál nyers minimumértéke.
+Clutch pedal maximum raw value.: Kuplungpedál nyers maximumértéke.
+RPM at which the first (lowest) LED turns on.: Fordulatszám, amelynél az első (legalacsonyabb) LED bekapcsol.
+RPM at which the second LED turns on.: Fordulatszám, amelynél a második LED bekapcsol.
+RPM at which the third LED turns on.: Fordulatszám, amelynél a harmadik LED bekapcsol.
+RPM at which the fourth LED turns on.: Fordulatszám, amelynél a negyedik LED bekapcsol.
+RPM at which the fifth LED turns on.: Fordulatszám, amelynél az ötödik LED bekapcsol.
+RPM at which the sixth LED turns on.: Fordulatszám, amelynél a hatodik LED bekapcsol.
+RPM at which the seventh LED turns on.: Fordulatszám, amelynél a hetedik LED bekapcsol.
+RPM at which the eighth LED turns on.: Fordulatszám, amelynél a nyolcadik LED bekapcsol.
+RPM at which the ninth LED turns on.: Fordulatszám, amelynél a kilencedik LED bekapcsol.
+RPM at which the tenth (highest) LED turns on.: Fordulatszám, amelynél a tizedik (legmagasabb) LED bekapcsol.
+Brightness of the RGB buttons.: Az RGB gombok fényereje.
+Brightness of the RPM LEDs.: Az RPM LED-ek fényereje.
+Brightness of the dash RPM LEDs.: A kijelző RPM LED-jeinek fényereje.
+Brightness of the dash flag LEDs.: A kijelző zászló LED-jeinek fényereje.
+Brightness of the older wheel's RPM LEDs.: A régebbi kormány RPM LED-jeinek fényereje.
+Brightness of the sequential shifter LEDs.: A szekvenciális váltó LED-jeinek fényereje.
+Enable for cars without auto-blip if you heel-and-toe manually.: Engedélyezze az automatikus gázfröccs nélküli autókhoz, ha kézzel ad gázfröccsöt.
+Enable for games that have only a simple headlight on/off control.: Engedélyezze olyan játékokhoz, ahol csak egyszerű be/ki fényszóróvezérlés van.
+Enable for games that only support a single headlight toggle.: Engedélyezze olyan játékokhoz, amelyek csak egyetlen fényszóró-váltógombot támogatnak.
+Enable for games that only support a single wiper toggle.: Engedélyezze olyan játékokhoz, amelyek csak egyetlen ablaktörlő-váltógombot támogatnak.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Engedélyezze az élethűségért, ha a hátsó ablaktörlőt gyújtásként használja.
+Enable for powerful bases if the wheel oscillates when released.: Engedélyezze erős bázisoknál, ha a kormány elengedéskor oszcillál.
+Enable if the preset targets a car driven with a sequential shifter.: Engedélyezze, ha az előbeállítás szekvenciális váltós autóhoz készült.
+Enable if the preset targets a car driven with an H-pattern shifter.: Engedélyezze, ha az előbeállítás H-váltós autóhoz készült.
+Enable if the preset targets a car driven with multifunction stalks.: Engedélyezze, ha az előbeállítás bajuszkapcsolót használó autóhoz készült.
+Enable if the preset targets a car that uses the handbrake.: Engedélyezze, ha az előbeállítás kéziféket használó autóhoz készült.
+Enable if you want the sequential module and paddles to share bindings.: Engedélyezze, ha a szekvenciális váltó és a váltófülek ugyanazokat a gombokat használják.
+Enable if you want to retain road feel at the limit.: Engedélyezze, ha meg akarja tartani az útérzetet a határon.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Engedélyezze, ha az autó rövid törlést igényel a módváltás előtt.
+Enable if your game expects a held input for turn signals.: Engedélyezze, ha a játék nyomva tartott gombot vár az irányjelzőkhöz.
+Enable if your game expects a toggle input for turn signals.: Engedélyezze, ha a játék gombnyomásos váltást vár az irányjelzőkhöz.
+Enable only the combinations you use frequently to avoid accidental triggers.: Csak a gyakran használt kombinációkat engedélyezze a véletlen aktiválás elkerülésére.
+Enable or disable wheel button combinations for quick settings changes.: Kormány-gombkombinációk engedélyezése vagy letiltása a gyors beállításváltáshoz.
+Flags for game telemetry; On for a static display; Off to disable.: Zászlók a játék telemetriájához; Be a statikus kijelzéshez; Ki a letiltáshoz.
+Games usually provide their own centering spring; set this low.: A játékok általában saját központosító rugót használnak; állítsa alacsonyra.
+General simulated rotational inertia added to all wheel movement.: Általános szimulált forgási tehetetlenség minden kormánymozgáshoz.
+Handbrake range end (maximum value).: Kézifék tartomány vége (maximumérték).
+Handbrake range start (minimum value).: Kézifék tartomány kezdete (minimumérték).
+Hold the turn signal button for as long as the signal should stay active.: Tartsa nyomva az irányjelző gombot, amíg a jelzésnek aktívnak kell lennie.
+How long the throttle blip lasts.: Mennyi ideig tartson a gázfröccs.
+Include H-pattern shifter settings in this preset.: H-váltó beállításainak felvétele ebbe az előbeállításba.
+Include base (wheelbase) settings in this preset.: Bázis (kormánybázis) beállításainak felvétele ebbe az előbeállításba.
+Include dash LED colors in this preset.: Kijelző LED színeinek felvétele ebbe az előbeállításba.
+Include dash indicator settings in this preset.: Kijelző jelzőfény-beállításainak felvétele ebbe az előbeállításba.
+Include handbrake settings in this preset.: Kézifék beállításainak felvétele ebbe az előbeállításba.
+Include multifunction stalk settings in this preset.: Bajuszkapcsoló beállításainak felvétele ebbe az előbeállításba.
+Include pedal settings in this preset.: Pedál beállításainak felvétele ebbe az előbeállításba.
+Include sequential shifter settings in this preset.: Szekvenciális váltó beállításainak felvétele ebbe az előbeállításba.
+Include wheel LED colors in this preset.: Kormány LED színeinek felvétele ebbe az előbeállításba.
+Include wheel settings in this preset.: Kormány beállításainak felvétele ebbe az előbeállításba.
+Inertia applied by hands-off protection when you release the wheel.: A kézlevétel elleni védelem által alkalmazott tehetetlenség elengedéskor.
+LED animation played on the RGB buttons when telemetry shows idle.: Az RGB gombokon játszott LED animáció üresjáratban.
+LED animation played on the RPM LEDs when telemetry shows idle.: Az RPM LED-eken játszott LED animáció üresjáratban.
+LED animation played when the wheel is idle.: A kormány üresjáratakor játszott LED animáció.
+Low values add realism; high values can mask details.: Az alacsony értékek növelik a realizmust; a magasak elfedhetik a részleteket.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: A szekvenciális váltó ugyanazokat a gombokat használja, mint a kormány váltófülei.
+Make turn signals toggle on/off with each press instead of being held.: Az irányjelzők gombnyomásra kapcsoljanak ki/be nyomva tartás helyett.
+Middle for most users; Soft for quieter operation.: Közepes a legtöbb felhasználónak; Lágy a halkabb működésért.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Tétlenségi percek az üresjárati világítás indulásáig. A 0 letiltja az időkorlátot.
+Off by default; enable only if you want per-preset wheel colors.: Alapértelmezés szerint ki; csak akkor engedélyezze, ha előbeállításonként eltérő kormányszínt szeretne.
+Off to disable idle lighting; Breathing for a subtle effect.: Ki a letiltáshoz; Lélegző a finom effekthez.
+Off to disable; Color cycle for a rainbow effect.: Ki a letiltáshoz; Színváltás a szivárványhatáshoz.
+Off to disable; Color cycle to match the RPM LEDs.: Ki a letiltáshoz; Színváltás az RPM LED-ekhez igazítva.
+Offset the first curve point to the left or right.: Az első görbepont eltolása balra vagy jobbra.
+On for a complete car-specific setup.: Be a teljes, autóspecifikus beállításhoz.
+On if the preset should restore dash LED behavior.: Be, ha az előbeállításnak vissza kell állítania a kijelző LED működését.
+On if the preset should restore dash color settings.: Be, ha az előbeállításnak vissza kell állítania a kijelző színbeállításait.
+On if your base has the LED.: Be, ha a bázis rendelkezik ezzel a LED-del.
+Percent is easier to transfer between cars; RPM is more precise.: A százalék könnyebben átvihető autók között; az RPM pontosabb.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM a játékvezérelt fordulatszámhoz; Ki a letiltáshoz; Be a statikus kijelzéshez.
+Select the RPM LED display layout on older wheels.: Válassza ki az RPM LED-ek elrendezését régebbi kormányokon.
+Select the RPM LED display layout.: Válassza ki az RPM LED-ek elrendezését.
+Select the hands-off protection algorithm.: Válassza ki a kézlevétel elleni védelem algoritmusát.
+Set according to your car's power band.: Állítsa be az autója teljesítménytartománya szerint.
+Set the left analog stick to behave as buttons or as a D-pad.: A bal analóg kar működjön gombokként vagy iránygombként (D-Pad).
+Set the rotary encoder to behave as buttons or as a knob.: A forgójeladó működjön gombokként vagy tekerőgombként.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Először a játékban állítsa be; 540–900 ° a jellemző utcai autókhoz.
+Skip positional headlight states and use only on/off.: Pozíciófények átugrása és csak be/ki használata.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Osztott a független fogáspont-vezérléshez; Kombinált az egyetlen analóg kuplunghoz.
+Start around 50 % and adjust until downshifts are smooth.: Kezdje kb. 50 %-ról, és állítsa, amíg a visszaváltások simák nem lesznek.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria a játékvezérelt RPM-hez; Statikus az állandó színhez; Ki a letiltáshoz.
+Throttle output level used for the auto blip.: Az automatikus gázfröccshöz használt gázerősség.
+Try both modes to see which matches your dash hardware.: Próbálja ki mindkét módot, hogy lássa, melyik illik a kijelzőjéhez.
+Try both modes to see which matches your wheel hardware.: Próbálja ki mindkét módot, hogy lássa, melyik illik a kormányához.
+Try this alternative if the standard wiper compatibility does not work.: Próbálja ezt az alternatívát, ha a normál ablaktörlő-kompatibilitás nem működik.
+Use only when the in-game wheel does not match your physical wheel.: Csak akkor használja, ha a játékbeli kormány nem egyezik a fizikai kormánnyal.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Használja a max. RPM százalékát vagy pontos RPM értékeket a régebbi kormányokhoz.
+Use percentage of max RPM or exact RPM values for timing points.: Használja a max. RPM százalékát vagy pontos RPM értékeket az időzítési pontokhoz.
+Use the rear wiper stalk input as an ignition/start button.: A hátsó ablaktörlő kar használata gyújtás/indítógombként.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Fel/le billenőmozgás használata az ablaktörlőhöz külön gombok helyett.
+Key Combination Settings: Gombkombináció-beállítások
+Include Devices: Eszközök bevonása
+Limit = {limit}°: Korlát = {limit}°
+Fully depress throttle once: Nyomja le teljesen a gázpedált egyszer
+Fully depress brake once: Nyomja le teljesen a fékpedált egyszer
+Fully depress clutch once: Nyomja le teljesen a kuplungpedált egyszer
+Fully depress the pedal once, then press Calibrate.: Nyomja le teljesen a pedált egyszer, majd nyomja meg a Kalibrálás gombot.
+If you don't have ES wheel, please update it to the newest firmware: Ha nem ES kormánya van, kérjük frissítse a legújabb firmware-re
+These colors are not saved to the dash: Ezek a színek nem kerülnek mentésre a kijelzőre
+More to come...: Hamarosan még több...
+Doesn't overwrite unavailable devices: Nem írja felül a nem elérhető eszközöket
+These colors are not saved to the wheel: Ezek a színek nem kerülnek mentésre a kormányra
+'Default: {name}': 'Alapértelmezett: {name}'
+Rotary {n} mode: '{n}. forgójeladó mód'
+Device disconnected...: Eszköz leválasztva...
+'Device disconnected. Trying wheel id: {id}...': 'Eszköz leválasztva. Kormány-azonosító próbálása: {id}...'
+Preset settings: Előbeállítás beállításai
+Preset name: Előbeállítás neve
+Automatic activation: Automatikus aktiválás
+Apply automatically: Automatikus alkalmazás
+Apply when selected process is running: Alkalmazás, ha a kiválasztott folyamat fut
+Process name: Folyamat neve
+Select running process: Futó folyamat kiválasztása
+Default preset: Alapértelmezett előbeállítás
+Activate if no other automatic preset applies: Aktiválás, ha más automatikus előbeállítás nem érvényes
+Delete: Törlés
+Back: Vissza
+Process name filter: Folyamatnév szűrő
+Process list: Folyamatlista
+Enter at least three letters: Adjon meg legalább három betűt
+Map game force feedback strength to wheel base output strength at different input levels.: A játék Force Feedback erősségét rendeli a bázis kimeneti erejéhez különböző bemeneti szinteken.
+Reset all base settings to their default values.: Minden bázisbeállítás visszaállítása az alapértelmezett értékre.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Kezdje a Lineáris előbeállítással; másikat csak speciális nemlineáris válaszhoz válasszon.
+Use this if the wheel base behaves unexpectedly after tuning.: Használja ezt, ha a kormánybázis hangolás után váratlanul viselkedik.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: A kijelző RPM jelző LED-jeinek színei alacsonytól magas fordulatszámig.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: A kijelző jelzőfény-teszt villogási sorozatának színei. Nem kerülnek mentésre a kijelzőre.
+Default colors for the telemetry flag LEDs on the dash.: A kijelző telemetria zászló LED-jeinek alapértelmezett színei.
+Green (low), Red (mid), Magenta (high): Zöld (alacsony), Piros (közepes), Bíbor (magas)
+Only visible in RPM mode; tune per car and track.: Csak RPM módban látható; állítsa be autónként és pályánként.
+RPM LED activation points as exact RPM values.: RPM LED aktiválási pontok pontos fordulatszám-értékekkel.
+RPM LED activation points as percentages of max RPM.: RPM LED aktiválási pontok a maximális fordulatszám százalékában.
+Reset all dash indicator settings to their default values.: Minden kijelző jelzőfény-beállítás visszaállítása az alapértelmezett értékre.
+Run a preview of the dash RPM and flag indicator patterns.: A kijelző RPM és zászló jelzőfény-mintáinak előnézete.
+Set colors that match your preferred flag meanings.: Állítson be a kívánt zászlójelentésekhez illő színeket.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Használjon jól elkülönülő színeket az egyes RPM tartományokhoz a gyors leolvashatóságért.
+Use the Early/Normal/Late presets as a starting point.: Használja a Korai/Normál/Késői előbeállításokat kiindulópontként.
+Use this if LED timing or colors become inconsistent.: Használja ezt, ha a LED időzítés vagy a színek következetlenné válnak.
+Use to verify LED placement and colors without launching a game.: Használja a LED-ek elhelyezkedésének és színeinek ellenőrzéséhez játék indítása nélkül.
+Used only for the Test button preview.: Csak a Teszt gomb előnézetéhez használatos.
+No generic devices have been added to the detection fix list yet.: Még nem adott hozzá általános eszközöket a felismerés-javítási listához.
+No suitable generic joysticks were found to add to the detection fix list.: Nem található megfelelő általános joystick a felismerés-javítási listához.
+Return to the list of configured generic devices.: Visszatérés a beállított általános eszközök listájához.
+Use after reviewing available joysticks to add to the detection fix list.: Használja az elérhető joystickok áttekintése után a listához adáshoz.
+Calibrate the H-pattern shifter gate positions.: A H-váltó fokozatpozícióinak kalibrálása.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Kövesse a sorban látható sorrendet: R, 7., R, Üres.'
+Reset the H-pattern auto-blip settings to their default values.: A H-váltó automatikus gázfröccs beállításainak visszaállítása alapértelmezettre.
+Use this if throttle blip behavior becomes inconsistent.: Használja ezt, ha a gázfröccs működése következetlenné válik.
+Calibrate the handbrake input range.: A kézifék bemeneti tartományának kalibrálása.
+Handbrake response curve from raw input to game output.: Kézifék válaszgörbe a nyers bemenettől a játék kimenetéig.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineáris az 1:1 arányú válaszhoz; más előbeállításokat csak egyedi érzetért használjon.
+Pull the handbrake fully once when prompted.: Húzza be teljesen a kéziféket egyszer, amikor a program kéri.
+Reset the handbrake settings to their default values.: A kézifék beállításainak visszaállítása alapértelmezettre.
+Use this if the handbrake response feels wrong after tuning.: Használja ezt, ha a kézifék válasza hangolás után rossznak tűnik.
+Show information about the Boxflat application and version.: Információk megjelenítése a Boxflat alkalmazásról és verziójáról.
+Use to check the installed version and project links.: Használja a telepített verzió és a projekt hivatkozásainak ellenőrzésére.
+Apply workarounds so some games detect MOZA devices correctly.: Kerülőmegoldások alkalmazása, hogy egyes játékok megfelelően felismerjék a MOZA eszközöket.
+Automatically load the default preset when Boxflat starts.: Az alapértelmezett előbeállítás automatikus betöltése a Boxflat indulásakor.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ vagy Wine 10+ esetén tiltsa le; csak akkor engedélyezze, ha egy játék mégsem ismeri fel a kormányt.
+Enable if you want Boxflat available without manually launching it.: Engedélyezze, ha azt szeretné, hogy a Boxflat kézi indítás nélkül is elérhető legyen.
+Enable if you want your default preset applied at startup.: Engedélyezze, ha az alapértelmezett előbeállítást indításkor alkalmazni szeretné.
+Enable only when running on startup with background mode active.: Csak akkor engedélyezze, ha a rendszerrel indul és a háttérben futás aktív.
+Enable to keep presets and device handling active.: Engedélyezze az előbeállítások és eszközkezelés aktívan tartásához.
+Enter a number; click Read first to see the current value.: Adjon meg egy számot; kattintson előbb az Olvasás gombra a jelenlegi értékhez.
+Expose brake calibration controls in the Pedals panel.: Fékkalibrálási vezérlők megjelenítése a Pedálok panelen.
+Keep Boxflat running in the background after the window is closed.: A Boxflat futtatása a háttérben az ablak bezárása után is.
+Only enable if you need to recalibrate brake limits; use with care.: Csak akkor engedélyezze, ha újra kell kalibrálnia a fékhatárokat; használja óvatosan.
+Read the current value, write a new value, or open the command database.: Olvassa ki a jelenlegi értéket, írjon új értéket, vagy nyissa meg a parancsadatbázist.
+Serial command name to read or write.: Az olvasandó vagy írandó soros parancs neve.
+Start Boxflat automatically when you log in.: A Boxflat automatikus indítása bejelentkezéskor.
+Start Boxflat without showing the main window.: A Boxflat indítása a főablak megjelenítése nélkül.
+Use names from the serial command database.: Használja a soros parancsadatbázisban szereplő neveket.
+Use only if you know what the command does.: Csak akkor használja, ha tudja, mit csinál a parancs.
+Value to send with the write command.: Az írási paranccsal küldendő érték.
+Use this if the pedal response feels wrong after tuning.: Használja ezt, ha a pedál válasza hangolás után rossznak tűnik.
+Choose which device settings are included when saving or loading this preset.: Válassza ki, mely eszközök beállításai kerüljenek mentésre vagy betöltésre ebben az előbeállításban.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importáljon egy Boxflat .yml előbeállítási fájlt bárhonnan a számítógépről, vagy nyissa meg a mappát.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importáljon egy megosztott .yml előbeállítási fájlt, majd kattintson a Betöltés gombra az alkalmazáshoz.
+Include only the devices you want the preset to control.: Csak azokat az eszközöket vonja be, amelyeket ezzel az előbeállítással vezérelni kíván.
+Make sure the desired devices are included before saving.: Mentés előtt ellenőrizze, hogy a kívánt eszközök be vannak-e vonva.
+Name for the preset being saved.: A menteni kívánt előbeállítás neve.
+Save the current device settings as a preset with the given name.: A jelenlegi eszközbeállítások mentése előbeállításként a megadott néven.
+Use a descriptive name that identifies the car or game.: Használjon beszédes nevet, amely azonosítja az autót vagy a játékot.
+Color of the first sequential shifter LED.: A szekvenciális váltó első LED-jének színe.
+Color of the second sequential shifter LED.: A szekvenciális váltó második LED-jének színe.
+Reset the sequential shifter settings to their default values.: A szekvenciális váltó beállításainak visszaállítása alapértelmezettre.
+Use this if shift direction or LED behavior becomes inconsistent.: Használja ezt, ha a váltás iránya vagy a LED-ek működése következetlenné válik.
+Reset all multifunction stalk compatibility settings to their default values.: A bajuszkapcsolók összes kompatibilitási beállításának visszaállítása alapértelmezettre.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Használja ezt, ha az irányjelzők, lámpák vagy ablaktörlők váratlanul működnek.
+Calibrate the analog clutch paddle range.: Az analóg kuplungfülek tartományának kalibrálása.
+Color of the idle LED effect on the wheel.: A kormány üresjárati LED effektjének színe.
+Colors of the RGB buttons on the wheel.: A kormány RGB gombjainak színei.
+Colors of the RPM indicator LEDs from low to high engine speed.: Az RPM jelző LED-ek színei alacsonytól magas fordulatszámig.
+Colors of the additional TSW/Racing-style button cluster.: A kiegészítő TSW/Racing típusú gombcsoport színei.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: A telemetria teszt villogási sorozatának színei. Nem kerülnek mentésre a kormányra.
+Copy the current telemetry idle effect and interval to the button idle settings.: A jelenlegi telemetria üresjárati effekt és intervallum másolása a gombok üresjárati beállításaihoz.
+Follow the on-screen instructions and fully depress both paddles.: Kövesse a képernyőn megjelenő utasításokat, és nyomja le teljesen mindkét fület.
+Green (low), Red (mid), Blue (high): Zöld (alacsony), Piros (közepes), Kék (magas)
+Only visible on wheels that have the extra TSW buttons.: Csak az extra TSW gombokkal rendelkező kormányokon látható.
+Reset all wheel settings to their default values.: Minden kormánybeállítás visszaállítása az alapértelmezett értékre.
+Run a preview of the RPM and button LED telemetry patterns.: Az RPM és a gomb LED telemetria minták előnézetének futtatása.
+Set per-button colors to help identify controls in the dark.: Állítson be gombonkénti színeket a sötétben való könnyebb felismeréshez.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Használja ezt, ha a LED-ek, a váltófülek vagy a gombok működése következetlenné válik.
+Use this to keep button and RPM idle animations consistent.: Használja ezt a gomb és RPM üresjárati animációk összehangolásához.
+White: Fehér
+White or any dim color to avoid distraction.: Fehér vagy bármilyen halvány szín, hogy ne vonja el a figyelmet.
+Calibrate the analog clutch paddle range for older wheel firmware.: Az analóg kuplungfülek tartományának kalibrálása régebbi kormány firmware-hez.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: A régebbi kormány RPM jelző LED-jeinek színei alacsonytól magas fordulatszámig.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: A kormány jelzőfény-teszt villogási sorozatának színei. Nem kerülnek mentésre a kormányra.
+Reset all old-wheel settings to their default values.: A régebbi kormány összes beállításának visszaállítása alapértelmezettre.
+Run a preview of the older wheel's RPM LED patterns.: A régebbi kormány RPM LED mintáinak előnézete.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Használja ezt, ha a LED-ek, váltófülek vagy gombok működése következetlen egy régebbi kormányon.
+Language changed: Nyelv megváltoztatva
+Restart qBoxflat now to apply the selected language?: Újraindítja most a qBoxflat alkalmazást a kiválasztott nyelv alkalmazásához?
+You can keep using qBoxflat and restart later.: Folytathatja a qBoxflat használatát, és később is újraindíthatja.
+Restart now: Újraindítás most
+Later: Később
+Restart failed: Az újraindítás sikertelen
+qBoxflat could not be restarted. Please start it again manually.: A qBoxflat újraindítása nem sikerült. Kérjük, indítsa el újra manuálisan.
+Apply the selected language now?: Alkalmazza most a kiválasztott nyelvet?
+Apply now: Alkalmazás most

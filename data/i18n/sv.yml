@@ -1,0 +1,703 @@
+Home: Hem
+Base: Bas
+Dash: Display
+Wheel: Ratt
+Wheel Old: Ratt (äldre)
+Pedals: Pedaler
+H-Pattern Shifter: H-växelspak
+Sequential Shifter: Sekventiell växelspak
+Handbrake: Handbroms
+Multifunction Stalks: Multifunktionsspakar
+Universal Hub: Universalhubb
+Presets: Förinställningar
+Generic Devices: Allmänna enheter
+Other: Övrigt
+About: Om
+Effects: Effekter
+EQ: EQ
+Curve: Kurva
+Misc: Diverse
+Colors: Färger
+General: Allmänt
+RPM: Varvtal
+Buttons: Knappar
+Throttle: Gas
+Brake: Broms
+Clutch: Koppling
+Info: Info
+Settings: Inställningar
+Center: Centrera
+Calibration: Kalibrering
+Calibrate: Kalibrera
+Reset: Återställ
+Save: Spara
+Load: Ladda
+Import: Importera
+Open Folder: Öppna mapp
+Remove: Ta bort
+Go back: Gå tillbaka
+Test: Test
+Play: Spela
+Read: Läs
+Write: Skriv
+Database: Databas
+Close: Stäng
+Connected: Ansluten
+Connecting...: Ansluter...
+Disconnected: Frånkopplad
+Enabled: Aktiverad
+Disabled: Inaktiverad
+Device disconnected: Enhet frånkopplad
+Show Window: Visa fönster
+Hide Window: Dölj fönster
+Quit: Avsluta
+Preset loaded: Förinställning laddad
+'Active preset: {preset}': 'Aktiv förinställning: {preset}'
+Running in the background: Körs i bakgrunden
+You can disable this behavior in Other settings: Du kan inaktivera detta under Övriga inställningar
+Moza Racing software suite — Qt6/KDE edition: Moza Racing-programsvit — Qt6/KDE-utgåva
+'Qt/KDE port: {author}': 'Qt/KDE-portering: {author}'
+'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
+'License: {license}': 'Licens: {license}'
+Links: Länkar
+'{app} repository': '{app}-förråd'
+Report a Qt/KDE issue: Rapportera ett Qt/KDE-problem
+Upstream Boxflat: Upstream Boxflat
+FFB Driver (universal-pidff): FFB-drivrutin (universal-pidff)
+udev rules guide: Guide för udev-regler
+Request a feature: Begär en funktion
+Range: Omfång
+Default: Standard
+Recommended: Rekommenderad
+Wheelbase: Rattbas
+Steering position: Styrposition
+Adjust center point: Justera mittpunkt
+E-Stop status: Nödstoppsstatus
+Throttle input: Gasinmatning
+Brake input: Bromsinmatning
+Clutch input: Kopplingsinmatning
+Input: Inmatning
+Core settings: Grundinställningar
+Basic settings: Basinställningar
+Protection: Skydd
+High Speed Damping: Höghastighetsdämpning
+Steering input: Styrinmatning
+Wheel Rotation Angle: Rattutslagsvinkel
+Round and round: Runt och runt
+Standby mode: Standby-läge
+Force Feedback: Force Feedback
+E-Stop override: Nödstoppsförbikoppling
+Base torque output: Basens vridmoment
+Game FFB strength: Spelets FFB-styrka
+Maximum Wheel Speed: Maximal ratthastighet
+Hands-Off Protection: Hands-off-skydd
+Protection Mode: Skyddsläge
+Mode 1: Läge 1
+Mode 2: Läge 2
+Steering Wheel Inertia: Ratttröghet
+Damping Level: Dämpningsnivå
+Trigger Speed: Utlösningshastighet
+Wheelbase Effects: Rattbaseffekter
+Natural Inertia: Naturlig tröghet
+Wheel Friction: Rattfriktion
+Wheel Damper: Rattdämpning
+Wheel Spring: Rattfjäder
+Game Effects: Speleffekter
+Game Spring: Spelfjäder
+Game Damper: Speldämpning
+Game Friction: Spelfriktion
+Game Inertia: Speltröghet
+Soft limit: Mjukt stopp
+Soft Limit Stiffness: Styvhet för mjukt stopp
+Soft Limit Strength: Styrka för mjukt stopp
+Soft Limit Retain Game FFB: Behåll spelets FFB vid mjukt stopp
+Temperature Control Strategy: Temperaturregleringsstrategi
+Conservative: Konservativ
+Radical: Radikal
+Conservative = 50°C, Radical = 60°C: Konservativ = 50°C, Radikal = 60°C
+Force Feedback Reversal: Omvänd Force Feedback
+FFB interpolation: FFB-interpolering
+Road Sensitivity: Vägkänslighet
+Base Status Indicator: Basens statusindikator
+Temperatures: Temperaturer
+Motor Temperature: Motortemperatur
+MOSFET Temperature: MOSFET-temperatur
+MCU Temperature: MCU-temperatur
+Compatibility modes: Kompatibilitetslägen
+Restore default settings: Återställ standardinställningar
+Other settings: Övriga inställningar
+Application settings: Programinställningar
+Background settings: Bakgrundsinställningar
+Base Bluetooth: Basens Bluetooth
+For the mobile app: För mobilappen
+Base FH5 compatibility mode: FH5-kompatibilitetsläge för bas
+Pedals FH5 compatibility mode: FH5-kompatibilitetsläge för pedaler
+Please, disable this on Linux: Inaktivera detta på Linux
+Load default preset on application startup: Ladda standardförinställning vid programstart
+Enable Brake Calibration: Aktivera bromskalibrering
+Do it at your own risk: Görs på egen risk
+Enable Moza detection fixes: Aktivera korrigeringar för Moza-identifiering
+Not needed with Proton 10+: Behövs inte med Proton 10+
+Run in the background: Kör i bakgrunden
+Run on startup: Kör vid systemstart
+Start hidden: Starta minimerad
+Language: Språk
+Restart qBoxflat to apply language changes: Starta om qBoxflat för att tillämpa språkändringar
+Automatic (system): Automatiskt (system)
+Select the interface language.: Välj gränssnittsspråk.
+Use Automatic to follow your system locale, or choose a specific language.: Använd Automatiskt för att följa systemets språk eller välj ett specifikt språk.
+Tray icon: Systemfältsikon
+Match system theme or pick a specific icon: Anpassa till systemtema eller välj en specifik ikon
+Automatic (follow theme): Automatiskt (följ tema)
+Monochrome light: Monokrom ljus
+Monochrome dark: Monokrom mörk
+Full color (app icon): Fullfärg (appikon)
+Select the system tray icon style.: Välj stil för systemfältsikonen.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Använd Automatiskt för att matcha ljusa och mörka paneler, eller välj en fast ikon.
+Custom command: Anpassat kommando
+Command name: Kommandonamn
+Value: Värde
+Execute command: Kör kommando
+Linear: Linjär
+S Curve: S-kurva
+Exponential: Exponentiell
+Parabolic: Parabolisk
+Inverted S: Omvänd S-kurva
+Range Start: Omfångsstart
+Range End: Omfångsslut
+Reverse Direction: Omvänd riktning
+Sensor ratio: Sensorförhållande
+Handbrake settings: Handbromsinställningar
+Handbrake Mode: Handbromsläge
+Handbrake Range: Handbromsomfång
+Handbrake Curve: Handbromskurva
+Handbrake Calibration: Handbromskalibrering
+Axis: Axel
+Button: Knapp
+Button threshold: Knapptröskel
+Pull handbrake fully once: Dra i handbromsen fullt ut en gång
+Save preset: Spara förinställning
+Preset Name: Namn på förinställning
+Preset files: Förinställningsfiler
+Preset list: Lista över förinställningar
+No presets saved yet: Inga förinställningar sparade ännu
+Import a .yml preset from disk or open the presets folder: Importera en .yml-förinställning från disk eller öppna förinställningsmappen
+Save your current settings above or import a .yml preset: Spara dina nuvarande inställningar ovan eller importera en .yml-förinställning
+Indicator modes: Indikatorlägen
+RPM settings: Varvtalsinställningar
+Timings: Tidsinställningar
+Dash Colors: Displayfärger
+RPM Colors: Varvtalsfärger
+Wheel Colors: Rattfärger
+Brightness: Ljusstyrka
+RPM Brightness: Ljusstyrka för varvtal
+Buttons Brightness: Ljusstyrka för knappar
+Flag Brightness: Ljusstyrka för flaggor
+'Off': Av
+'On ': 'På '
+Early: Tidig
+Normal: Normal
+Late: Sen
+Soft: Mjuk
+Middle: Mellan
+Hard: Hård
+Left: Vänster
+Right: Höger
+None: Ingen
+Static: Statisk
+Breathing: Andning
+Combined: Kombinerad
+Split: Delad
+Shift Settings: Växlingsinställningar
+Reverse Shift Direction: Omvänd växlingsriktning
+Auto Downshift Throttle Blip: Automatisk mellangas vid nerväxling
+Auto Blip Output: Mellangasens styrka
+Auto Blip Duration: Mellangasens varaktighet
+Device Calibration: Enhetskalibrering
+Connected joysticks: Anslutna joysticks
+No configured devices: Inga konfigurerade enheter
+Fix Detection: Korrigera identifiering
+Ignore Axes: Ignorera axlar
+Ignore Buttons: Ignorera knappar
+Headlights: Strålkastare
+Wipers: Vindrutetorkare
+Lights: Belysning
+Turn Signals toggle: Blinkers (växla)
+Turn Signals hold: Blinkers (håll)
+Base Port: Basport
+Pedals Port: Pedalport
+Telemetry: Telemetri
+Telemetry Mode: Telemetriläge
+Startup music: Startmusik
+Volume: Volym
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0 % = Endast vinkelsensor
+
+  100 % = Endast lastcell'
+Accessories: Tillbehör
+Blink interval (ms): Blinkintervall (ms)
+Blinking Interval: Blinkintervall
+Calibrate Paddles: Kalibrera paddlar
+Clutch Paddles: Kopplingspaddlar
+Clutch Split Point: Kopplingens delningspunkt
+Current Gear: Aktuell växel
+Cycling instead of discrete buttons: Växla lägen istället för separata knappar
+D-Pad: Styrkors
+Dash indicator test: Displayindikatortest
+Default = 100%: Standard = 100 %
+Default = 50%: Standard = 50 %
+Devices with detection fix: Enheter med identifieringskorrigering
+Does nothing if your base doesn't have it: Gör inget om din bas saknar detta
+Dual Clutch Paddles Mode: Läge för dubbla kopplingspaddlar
+Easy rev match: Enkel varvtalsmatchning
+FFB Curve: FFB-kurva
+FFB Equalizer: FFB-equalizer
+Flag Default Colors: Standardfärger för flaggor
+Flags: Flaggor
+Flags Indicator: Flaggindikator
+Follow instructions here: Följ instruktionerna här
+For games that only have on/off headlights: För spel som bara har på/av för strålkastare
+Game FFB to Output FFB ratio: Förhållande mellan spelets FFB och utgående FFB
+General mode: Allmänt läge
+Hold button as long as signal is active: Håll knappen intryckt så länge signalen är aktiv
+Idle: Viloläge
+Idle effect: Vilolägeseffekt
+Indicator settings: Indikatorinställningar
+Is it my turn now?: Är det min tur nu?
+Knob (+/-): Vred (+/-)
+Left Stick Mode: Läge för vänster spak
+Match: Matcha
+Match with telemetry: Matcha med telemetri
+Miliseconds: Millisekunder
+Mode: Läge
+Mostly causes issues: Orsakar oftast problem
+No promising devices: Inga lämpliga enheter
+Offsets first curve point to the left: Förskjuter första kurvpunkten åt vänster
+One and done: En gång och klart
+Paddle Shifter Synchronization: Synkronisering av växelpaddlar
+Percent: Procent
+Perfectly balanced, as all things should be: Perfekt balanserad, som allt borde vara
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Tryck på knappen igen vid avbrytning
+Pretty immersive: Ganska uppslukande
+Preview: Förhandsgranskning
+Quick wipe emulation: Emulering av snabb torkning
+RPM Blinking: Varvtalsblinkning
+RPM Indicator Display Mode: Visningsläge för varvtalsindikator
+RPM Indicator Mode: Läge för varvtalsindikator
+RPM Indicator Timing: Timing för varvtalsindikator
+RPM Mode: Varvtalsläge
+Rear wiper as ignition: Bakre torkare som tändning
+Repaired non-monotonic handbrake response curve: Reparerade icke-monoton responskurva för handbroms
+Rotary Encoder Mode: Läge för vridreglage
+S1 Color: S1-färg
+S2 Color: S2-färg
+Saving: Sparar
+Select music: Välj musik
+Shift into R > 7th > R > Neutral: Växla till R > 7:an > R > Friläge
+Skip positional: Hoppa över lägesval
+Startup music enabled: Startmusik aktiverad
+Stick D-Pad Mode: Styrkorsläge för spak
+Stronger around center: Starkare runt mitten
+Telemetry test: Telemetritest
+Throttle blip: Mellangas
+Timeout minutes: Tidsgräns (minuter)
+Unsupported in firmware: Stöds inte i fast programvara
+Up/Down instead of discrete buttons: Upp/Ner istället för separata knappar
+Use the same buttons as paddle shifters. Works with USB now!: Använd samma knappar som växelpaddlarna. Fungerar nu via USB!
+Very loud over 20: Mycket högt över 20
+We are so in sync!: Vi är helt i synk!
+Wheel indicator test: Rattindikatortest
+Wipers alternative: Alternativ för vindrutetorkare
+'"Improves" FFB by interpolating between values.': '"Förbättrar" FFB genom att interpolera mellan värden.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = endast vinkelsensor; 100 % = endast lastcell. Ställ in på 100 % om du har ett lastcellskit.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 för en centrerad kurva.
+10 for daytime; lower in a dark room.: 10 för dagsljus; sänk i ett mörkt rum.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, eller 0 för att alltid ha vilolägesbelysningen avstängd.
+100 % for a linear brake curve.: 100 % för en linjär bromskurva.
+100 % for a linear clutch curve.: 100 % för en linjär kopplingskurva.
+100 % for a linear curve.: 100 % för en linjär kurva.
+100 % for a linear throttle curve.: 100 % för en linjär gaskurva.
+100 % for daytime; lower at night.: 100 % för dagsljus; sänk på natten.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % för de flesta; sänk bara om ratten känns för stark. Testa 95 % om FFB inte fungerar.
+100 % if the game uses a centering spring; lower otherwise.: 100 % om spelet använder en centreringsfjäder; annars lägre.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms är vanligt; kortare för snabba växellådor.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 för KS/GS-rattar; matcha det rekommenderade värdet för din ratt.
+120 kph is a safe starting point.: 120 km/h är en säker utgångspunkt.
+15 for daytime; lower at night.: 15 för dagsljus; sänk på natten.
+20 % for a linear brake curve.: 20 % för en linjär bromskurva.
+20 % for a linear clutch curve.: 20 % för en linjär kopplingskurva.
+20 % for a linear curve.: 20 % för en linjär kurva.
+20 % for a linear throttle curve.: 20 % för en linjär gaskurva.
+20 or lower; the base speaker can be very loud above 20.: 20 eller lägre; basens högtalare kan vara mycket hög över 20.
+250 is a balanced starting point.: 250 är en balanserad utgångspunkt.
+250 ms for a clear but not distracting blink.: 250 ms för en tydlig men inte störande blinkning.
+2500 ms for a gentle effect.: 2500 ms för en mjuk effekt.
+2500 ms for a gentle pulse.: 2500 ms för en mjuk puls.
+40 % for a linear brake curve.: 40 % för en linjär bromskurva.
+40 % for a linear clutch curve.: 40 % för en linjär kopplingskurva.
+40 % for a linear curve.: 40 % för en linjär kurva.
+40 % for a linear throttle curve.: 40 % för en linjär gaskurva.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 är balanserat; lägre för mjukare känsla, högre för mer detaljer.
+50 % is a balanced starting point.: 50 % är en balanserad utgångspunkt.
+50 %; adjust to taste.: 50 %; justera efter smak.
+50 %; increase for more tire scrub feel.: 50 %; öka för mer känsla av däckfriktion.
+50 %; reduce if effects feel exaggerated.: 50 %; minska om effekterna känns överdrivna.
+6 provides a clear but not harsh limit.: 6 ger ett tydligt men inte hårt stopp.
+60 % for a linear brake curve.: 60 % för en linjär bromskurva.
+60 % for a linear clutch curve.: 60 % för en linjär kopplingskurva.
+60 % for a linear curve.: 60 % för en linjär kurva.
+60 % for a linear throttle curve.: 60 % för en linjär gaskurva.
+80 % for a linear brake curve.: 80 % för en linjär bromskurva.
+80 % for a linear clutch curve.: 80 % för en linjär kopplingskurva.
+80 % for a linear curve.: 80 % för en linjär kurva.
+80 % for a linear throttle curve.: 80 % för en linjär gaskurva.
+Activation threshold when the handbrake is in Button mode.: Aktiveringströskel när handbromsen är i knappläge.
+Adjust the strength of each force feedback frequency band.: Justera styrkan för varje frekvensband i Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Använd reglaget Vägkänslighet för en förinställning och finjustera sedan enskilda band.
+Adjust to match your car's clutch engagement point.: Justera för att matcha bilens dragläge.
+All off: Alla av
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Ge automatiskt mellangas vid nerväxling med H-växelspak.
+Axis for analog control; Button if your game only supports digital handbrake input.: Axel för analog styrning; Knapp om spelet bara stöder digital handbroms.
+Bite point for the split clutch paddles.: Dragläge för delade kopplingspaddlar.
+Blend between angle sensor and load cell for brake input.: Blandning mellan vinkelsensor och lastcell för bromsinmatning.
+Blink interval for the RPM indicator in milliseconds.: Blinkintervall för varvtalsindikatorn i millisekunden.
+Blink interval for the button idle LED effect.: Blinkintervall för knapparnas viloläges-LED-effekt.
+Blink interval for the idle LED effect.: Blinkintervall för viloläges-LED-effekten.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Blinkintervall för den äldre rattens varvtalsindikator i millisekunder.
+Blink interval for the telemetry idle LED effect.: Blinkintervall för telemetrins viloläges-LED-effekt.
+Calibrate automatically using the Calibration button.: Kalibrera automatiskt med knappen Kalibrera.
+Choose by ear; preview with the Play button.: Välj på gehör; förhandslyssna med knappen Spela.
+Choose how the RPM LEDs are controlled.: Välj hur varvtals-LED:erna styrs.
+Choose how the clutch paddles behave.: Välj hur kopplingspaddlarna beter sig.
+Choose how the dash RPM LEDs are controlled.: Välj hur displayens varvtals-LED:er styrs.
+Choose how the dash flag LEDs are controlled.: Välj hur displayens flagg-LED:er styrs.
+Choose how the older wheel's RPM LEDs are controlled.: Välj hur den äldre rattens varvtals-LED:er styrs.
+Choose whether the handbrake is read as an analog axis or a digital button.: Välj om handbromsen läses av som en analog axel eller en digital knapp.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservativ (50 °C mål) för tystare drift; Radikal (60 °C) för ihållande prestanda.
+Constant: Konstant
+Buttons for most sims; Knob if the game supports encoder input.: Knappar för de flesta simulatorer; Vred om spelet stöder vridreglage.
+Cycle through headlight modes instead of using discrete buttons.: Växla mellan strålkastarlägen istället för att använda separata knappar.
+Cycle through wiper modes instead of using discrete buttons.: Växla mellan torkarlägen istället för att använda separata knappar.
+D-Pad for menu navigation; Buttons for extra inputs.: Styrkors för menynavigering; Knappar för extra inmatningar.
+Damping applied at high wheel speeds.: Dämpning som appliceras vid höga ratthastigheter.
+Damping effect generated by the wheel base.: Dämpningseffekt genererad av rattbasen.
+Disable if you do not use the MOZA mobile app.: Inaktivera om du inte använder MOZA-mobilappen.
+Disable on Linux; only enable if FH5 fails to detect the base.: Inaktivera på Linux; aktivera endast om FH5 inte hittar basen.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Inaktivera på Linux; aktivera endast om FH5 inte hittar pedalerna.
+Emulate a single quick wipe when a wiper mode is activated.: Emulera en snabb torkning när ett torkarläge aktiveras.
+Enable Bluetooth on the wheel base for the mobile app.: Aktivera Bluetooth på rattbasen för mobilappen.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Aktivera Forza Horizon 5-kompatibilitetsläge på pedalerna.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Aktivera Forza Horizon 5-kompatibilitetsläge på rattbasen.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Aktivera Force Feedback-utmatning. (PÅ betyder att FFB är aktivt.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Aktivera hands-off-skydd för att minska oönskade rattrörelser när du släpper ratten.
+Enable the base status LED.: Aktivera basens status-LED.
+Fan and thermal control strategy.: Fläkt- och temperaturregleringsstrategi.
+Friction effect generated by the wheel base.: Friktionseffekt genererad av rattbasen.
+Gain for game-generated damper effects.: Förstärkning för spelgenererade dämpningseffekter.
+Gain for game-generated friction effects.: Förstärkning för spelgenererade friktionseffekter.
+Gain for game-generated inertia effects.: Förstärkning för spelgenererade tröghetseffekter.
+Gain for game-generated spring effects.: Förstärkning för spelgenererade fjädereffekter.
+Global road texture and detail sensitivity.: Global känslighet för vägtextur och detaljer.
+Keep game FFB active when the soft limit is engaged.: Håll spelets FFB aktivt när det mjuka stoppet är inkopplat.
+Maximum rotational speed of the wheel.: Maximal rotationshastighet för ratten.
+Maximum torque output delivered by the wheel base.: Maximalt vridmoment som rattbasen levererar.
+NEVER use it. It actually breaks FFB in a lot of games: Använd den ALDRIG. Den förstör FFB i många spel
+Overall strength of game force feedback.: Övergripande styrka för spelets Force Feedback.
+Put the wheel base into standby mode.: Sätt rattbasen i standby-läge.
+Reverse the direction of force feedback.: Vänd riktningen på Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Ställ in rattens mittpunkt. Vrid ratten till önskat mittläge och tryck på Centrera.
+Total rotation angle from lock to lock.: Total rotationsvinkel från fullt rattutslag till fullt rattutslag.
+Speed at which high-speed damping begins to apply.: Hastighet vid vilken höghastighetsdämpning börjar verka.
+Spring effect pulling the wheel to center.: Fjädereffekt som drar ratten mot mitten.
+Stiffness of the soft limit at the rotation boundary.: Styvhet för det mjuka stoppet vid gränsen för rattutslaget.
+Strength of the soft limit effect.: Styrka för effekten av det mjuka stoppet.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Testa Läge 1 först; byt till Läge 2 om självsvängning kvarstår.
+Use sparingly; too much damping makes the wheel feel muddy.: Använd sparsamt; för mycket dämpning gör att ratten känns trög.
+Leave at 0 % unless high-speed rotation feels unstable.: Lämna på 0 % om inte snabba rattrörelser känns instabila.
+Leave at 100 % unless you need to limit wheel spin.: Lämna på 100 % om du inte behöver begränsa rattens rotationshastighet.
+Start at 100 %.: Börja på 100 %.
+Start at 100 %; cut rumble by lowering this band.: Börja på 100 %; minska muller genom att sänka detta band.
+Start at 100 %; raise slightly for more high-frequency detail.: Börja på 100 %; höj något för mer högfrekventa detaljer.
+Start at 80 % and adjust per game.: Börja på 80 % och justera per spel.
+Keep on unless debugging or using an E-Stop.: Låt vara på om du inte felsöker eller använder nödstopp.
+Keep off during normal use.: Låt vara av vid normal användning.
+Off; enable only if a specific game inverts FFB.: Av; aktivera bara om ett specifikt spel inverterar FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Av vid normal användning; aktivera bara om pedalinmatningen är inverterad.
+Off for normal operation; enable only if the input is inverted.: Av vid normal användning; aktivera bara om inmatningen är inverterad.
+Off for normal operation; enable only if upshift/downshift are swapped.: Av vid normal användning; aktivera bara om upp-/nerväxling är ombytta.
+Reverse the brake pedal direction.: Vänd riktningen på bromspedalen.
+Reverse the clutch pedal direction.: Vänd riktningen på kopplingspedalen.
+Reverse the throttle pedal direction.: Vänd riktningen på gaspedalen.
+Reverse the handbrake input direction.: Vänd riktningen på handbromsinmatningen.
+Reverse the shift direction of the sequential shifter.: Vänd växlingsriktningen på den sekventiella växelspaken.
+'On': På
+Play a startup sound when the base powers on.: Spela ett startljud när basen slås på.
+Play the selected startup music track now.: Spela det valda startmusikspåret nu.
+Select the startup music track.: Välj startmusikspår.
+Startup music volume.: Volym för startmusik.
+Use to preview the selected track and volume.: Använd för att förhandslyssna på valt spår och volym.
+Off if you prefer a silent startup.: Av om du föredrar en tyst start.
+FFB equalizer band at 10 Hz.: FFB-equalizerband vid 10 Hz.
+FFB equalizer band at 15 Hz.: FFB-equalizerband vid 15 Hz.
+FFB equalizer band at 25 Hz.: FFB-equalizerband vid 25 Hz.
+FFB equalizer band at 40 Hz.: FFB-equalizerband vid 40 Hz.
+FFB equalizer band at 60 Hz.: FFB-equalizerband vid 60 Hz.
+FFB equalizer band at 100 Hz.: FFB-equalizerband vid 100 Hz.
+FFB curve output at 20 % game FFB input.: FFB-kurvans utdata vid 20 % FFB från spelet.
+FFB curve output at 40 % game FFB input.: FFB-kurvans utdata vid 40 % FFB från spelet.
+FFB curve output at 60 % game FFB input.: FFB-kurvans utdata vid 60 % FFB från spelet.
+FFB curve output at 80 % game FFB input.: FFB-kurvans utdata vid 80 % FFB från spelet.
+FFB curve output at 100 % game FFB input.: FFB-kurvans utdata vid 100 % FFB från spelet.
+Brake curve output at 20 % raw input.: Bromskurvans utdata vid 20 % råinmatning.
+Brake curve output at 40 % raw input.: Bromskurvans utdata vid 40 % råinmatning.
+Brake curve output at 60 % raw input.: Bromskurvans utdata vid 60 % råinmatning.
+Brake curve output at 80 % raw input.: Bromskurvans utdata vid 80 % råinmatning.
+Brake curve output at 100 % raw input.: Bromskurvans utdata vid 100 % råinmatning.
+Throttle curve output at 20 % raw input.: Gaskurvans utdata vid 20 % råinmatning.
+Throttle curve output at 40 % raw input.: Gaskurvans utdata vid 40 % råinmatning.
+Throttle curve output at 60 % raw input.: Gaskurvans utdata vid 60 % råinmatning.
+Throttle curve output at 80 % raw input.: Gaskurvans utdata vid 80 % råinmatning.
+Throttle curve output at 100 % raw input.: Gaskurvans utdata vid 100 % råinmatning.
+Clutch curve output at 20 % raw input.: Kopplingskurvans utdata vid 20 % råinmatning.
+Clutch curve output at 40 % raw input.: Kopplingskurvans utdata vid 40 % råinmatning.
+Clutch curve output at 60 % raw input.: Kopplingskurvans utdata vid 60 % råinmatning.
+Clutch curve output at 80 % raw input.: Kopplingskurvans utdata vid 80 % råinmatning.
+Clutch curve output at 100 % raw input.: Kopplingskurvans utdata vid 100 % råinmatning.
+Handbrake curve output at 20 % raw input.: Handbromskurvans utdata vid 20 % råinmatning.
+Handbrake curve output at 40 % raw input.: Handbromskurvans utdata vid 40 % råinmatning.
+Handbrake curve output at 60 % raw input.: Handbromskurvans utdata vid 60 % råinmatning.
+Handbrake curve output at 80 % raw input.: Handbromskurvans utdata vid 80 % råinmatning.
+Handbrake curve output at 100 % raw input.: Handbromskurvans utdata vid 100 % råinmatning.
+Throttle pedal minimum raw value.: Minsta råvärde för gaspedal.
+Throttle pedal maximum raw value.: Högsta råvärde för gaspedal.
+Brake pedal minimum raw value.: Minsta råvärde för bromspedal.
+Brake pedal maximum raw value.: Högsta råvärde för bromspedal.
+Clutch pedal minimum raw value.: Minsta råvärde för kopplingspedal.
+Clutch pedal maximum raw value.: Högsta råvärde för kopplingspedal.
+RPM at which the first (lowest) LED turns on.: Varvtal då den första (lägsta) LED:en tänds.
+RPM at which the second LED turns on.: Varvtal då den andra LED:en tänds.
+RPM at which the third LED turns on.: Varvtal då den tredje LED:en tänds.
+RPM at which the fourth LED turns on.: Varvtal då den fjärde LED:en tänds.
+RPM at which the fifth LED turns on.: Varvtal då den femte LED:en tänds.
+RPM at which the sixth LED turns on.: Varvtal då den sjätte LED:en tänds.
+RPM at which the seventh LED turns on.: Varvtal då den sjunde LED:en tänds.
+RPM at which the eighth LED turns on.: Varvtal då den åttonde LED:en tänds.
+RPM at which the ninth LED turns on.: Varvtal då den nionde LED:en tänds.
+RPM at which the tenth (highest) LED turns on.: Varvtal då den tionde (högsta) LED:en tänds.
+Brightness of the RGB buttons.: Ljusstyrka för RGB-knapparna.
+Brightness of the RPM LEDs.: Ljusstyrka för varvtals-LED:erna.
+Brightness of the dash RPM LEDs.: Ljusstyrka för displayens varvtals-LED:er.
+Brightness of the dash flag LEDs.: Ljusstyrka för displayens flagg-LED:er.
+Brightness of the older wheel's RPM LEDs.: Ljusstyrka för den äldre rattens varvtals-LED:er.
+Brightness of the sequential shifter LEDs.: Ljusstyrka för den sekventiella växelspakens LED:er.
+Enable for cars without auto-blip if you heel-and-toe manually.: Aktivera för bilar utan automatisk mellangas om du kör häl-och-tå manuellt.
+Enable for games that have only a simple headlight on/off control.: Aktivera för spel som bara har enkel på/av-styrning av strålkastare.
+Enable for games that only support a single headlight toggle.: Aktivera för spel som bara stöder en enda strålkastarknapp.
+Enable for games that only support a single wiper toggle.: Aktivera för spel som bara stöder en enda torkarknapp.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Aktivera för ökad realism om din ratt/spak mappar bakre torkare till tändning.
+Enable for powerful bases if the wheel oscillates when released.: Aktivera för starka baser om ratten självsvänger när du släpper den.
+Enable if the preset targets a car driven with a sequential shifter.: Aktivera om förinställningen är avsedd för en bil med sekventiell växelspak.
+Enable if the preset targets a car driven with an H-pattern shifter.: Aktivera om förinställningen är avsedd för en bil med H-växelspak.
+Enable if the preset targets a car driven with multifunction stalks.: Aktivera om förinställningen är avsedd för en bil med multifunktionsspakar.
+Enable if the preset targets a car that uses the handbrake.: Aktivera om förinställningen är avsedd för en bil som använder handbroms.
+Enable if you want the sequential module and paddles to share bindings.: Aktivera om den sekventiella växelspaken och paddlarna ska dela knappbindningar.
+Enable if you want to retain road feel at the limit.: Aktivera om du vill behålla vägkänslan vid maxutslag.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Aktivera om bilen kräver en kort torkning innan valt läge tar över.
+Enable if your game expects a held input for turn signals.: Aktivera om spelet förväntar sig att blinkersknappen hålls intryckt.
+Enable if your game expects a toggle input for turn signals.: Aktivera om spelet förväntar sig en växlingsknapp för blinkers.
+Enable only the combinations you use frequently to avoid accidental triggers.: Aktivera bara kombinationer du använder ofta för att undvika oavsiktliga tryck.
+Enable or disable wheel button combinations for quick settings changes.: Aktivera eller inaktivera knappkombinationer på ratten för snabba ändringar.
+Flags for game telemetry; On for a static display; Off to disable.: Flaggor för speltelemetri; På för statisk visning; Av för att inaktivera.
+Games usually provide their own centering spring; set this low.: Spel har oftast en egen centreringsfjäder; håll denna låg.
+General simulated rotational inertia added to all wheel movement.: Allmän simulerad rotationströghet som läggs till alla rattrörelser.
+Handbrake range end (maximum value).: Handbromsomfångets slut (maxvärde).
+Handbrake range start (minimum value).: Handbromsomfångets start (minvärde).
+Hold the turn signal button for as long as the signal should stay active.: Håll blinkersknappen intryckt så länge signalen ska vara aktiv.
+How long the throttle blip lasts.: Hur länge mellangasen varar.
+Include H-pattern shifter settings in this preset.: Inkludera inställningar för H-växelspak i denna förinställning.
+Include base (wheelbase) settings in this preset.: Inkludera inställningar för rattbas i denna förinställning.
+Include dash LED colors in this preset.: Inkludera displayens LED-färger i denna förinställning.
+Include dash indicator settings in this preset.: Inkludera displayens indikatorinställningar i denna förinställning.
+Include handbrake settings in this preset.: Inkludera handbromsinställningar i denna förinställning.
+Include multifunction stalk settings in this preset.: Inkludera inställningar för multifunktionsspakar i denna förinställning.
+Include pedal settings in this preset.: Inkludera pedalinställningar i denna förinställning.
+Include sequential shifter settings in this preset.: Inkludera inställningar för sekventiell växelspak i denna förinställning.
+Include wheel LED colors in this preset.: Inkludera rattens LED-färger i denna förinställning.
+Include wheel settings in this preset.: Inkludera rattinställningar i denna förinställning.
+Inertia applied by hands-off protection when you release the wheel.: Tröghet som appliceras av hands-off-skyddet när du släpper ratten.
+LED animation played on the RGB buttons when telemetry shows idle.: LED-animering som spelas på RGB-knapparna vid viloläge enligt telemetri.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED-animering som spelas på varvtals-LED:erna vid viloläge enligt telemetri.
+LED animation played when the wheel is idle.: LED-animering som spelas när ratten är i viloläge.
+Low values add realism; high values can mask details.: Låga värden ger mer realism; höga värden kan dölja detaljer.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Låt den sekventiella växelspaken använda samma knappinmatning som rattens växelpaddlar.
+Make turn signals toggle on/off with each press instead of being held.: Växla blinkers på/av vid varje tryck istället för att hålla knappen intryckt.
+Middle for most users; Soft for quieter operation.: Mellan för de flesta; Mjuk för tystare drift.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuter av inaktivitet innan vilolägesbelysning startar. 0 inaktiverar tidsgränsen.
+Off by default; enable only if you want per-preset wheel colors.: Av som standard; aktivera bara om du vill ha rattfärger per förinställning.
+Off to disable idle lighting; Breathing for a subtle effect.: Av för att inaktivera vilolägesbelysning; Andning för en diskret effekt.
+Off to disable; Color cycle for a rainbow effect.: Av för att inaktivera; Färgcykel för regnbågseffekt.
+Off to disable; Color cycle to match the RPM LEDs.: Av för att inaktivera; Färgcykel för att matcha varvtals-LED:erna.
+Offset the first curve point to the left or right.: Förskjut den första kurvpunkten åt vänster eller höger.
+On for a complete car-specific setup.: På för en komplett bilspecifik konfiguration.
+On if the preset should restore dash LED behavior.: På om förinställningen ska återställa displayens LED-beteende.
+On if the preset should restore dash color settings.: På om förinställningen ska återställa displayens färginställningar.
+On if your base has the LED.: På om din bas har denna LED.
+Percent is easier to transfer between cars; RPM is more precise.: Procent är lättare att föra över mellan bilar; Varvtal (RPM) är mer exakt.
+RPM for game-driven RPM; Off to disable; On for a static display.: Varvtal för spelstyrt varvtal; Av för att inaktivera; På för statisk visning.
+Select the RPM LED display layout on older wheels.: Välj visningslayout för varvtals-LED:er på äldre rattar.
+Select the RPM LED display layout.: Välj visningslayout för varvtals-LED:er.
+Select the hands-off protection algorithm.: Välj algoritm för hands-off-skydd.
+Set according to your car's power band.: Ställ in efter bilens effektband.
+Set the left analog stick to behave as buttons or as a D-pad.: Ställ in den vänstra analoga spaken att fungera som knappar eller styrkors.
+Set the rotary encoder to behave as buttons or as a knob.: Ställ in vridreglaget att fungera som knappar eller vred.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Ställ in styrutväxling i spelet först; 540–900 ° är vanligt för gatbilar.
+Skip positional headlight states and use only on/off.: Hoppa över lägesbaserade strålkastarlägen och använd bara på/av.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Delad för oberoende koppling/dragläge; Kombinerad för en enkel analog koppling.
+Start around 50 % and adjust until downshifts are smooth.: Börja runt 50 % och justera tills nerväxlingar blir mjuka.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetri för spelstyrt varvtal; Statisk för fast färg; Av för att inaktivera.
+Throttle output level used for the auto blip.: Gasnivå som används för automatisk mellangas.
+Try both modes to see which matches your dash hardware.: Testa båda lägena för att se vilket som passar din display.
+Try both modes to see which matches your wheel hardware.: Testa båda lägena för att se vilket som passar din ratt.
+Try this alternative if the standard wiper compatibility does not work.: Testa detta alternativ om standardläget för vindrutetorkare inte fungerar.
+Use only when the in-game wheel does not match your physical wheel.: Använd bara när ratten i spelet inte stämmer överens med din fysiska ratt.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Använd procent av maxvarvtal eller exakta RPM-värden för äldre rattar.
+Use percentage of max RPM or exact RPM values for timing points.: Använd procent av maxvarvtal eller exakta RPM-värden för växlingspunkter.
+Use the rear wiper stalk input as an ignition/start button.: Använd bakre torkarens spakinmatning som tändnings-/startknapp.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Använd upp/ner-rörelse för torkarstyrning istället för separata knappar.
+Key Combination Settings: Inställningar för knappkombinationer
+Include Devices: Inkludera enheter
+Limit = {limit}°: Gräns = {limit}°
+Fully depress throttle once: Tryck ner gaspedalen helt en gång
+Fully depress brake once: Tryck ner bromspedalen helt en gång
+Fully depress clutch once: Tryck ner kopplingspedalen helt en gång
+Fully depress the pedal once, then press Calibrate.: Tryck ner pedalen helt en gång och tryck sedan på Kalibrera.
+If you don't have ES wheel, please update it to the newest firmware: Om du inte har en ES-ratt, uppdatera den till den senaste fasta programvaran
+These colors are not saved to the dash: Dessa färger sparas inte på displayen
+More to come...: Mer kommer...
+Doesn't overwrite unavailable devices: Skriver inte över otillgängliga enheter
+These colors are not saved to the wheel: Dessa färger sparas inte på ratten
+'Default: {name}': 'Standard: {name}'
+Rotary {n} mode: Vridreglage {n}-läge
+Device disconnected...: Enhet frånkopplad...
+'Device disconnected. Trying wheel id: {id}...': 'Enhet frånkopplad. Försöker med ratt-ID: {id}...'
+Preset settings: Inställningar för förinställning
+Preset name: Namn på förinställning
+Automatic activation: Automatisk aktivering
+Apply automatically: Tillämpa automatiskt
+Apply when selected process is running: Tillämpa när vald process körs
+Process name: Processnamn
+Select running process: Välj pågående process
+Default preset: Standardförinställning
+Activate if no other automatic preset applies: Aktivera om ingen annan automatisk förinställning gäller
+Delete: Radera
+Back: Tillbaka
+Process name filter: Filter för processnamn
+Process list: Processlista
+Enter at least three letters: Ange minst tre bokstäver
+Map game force feedback strength to wheel base output strength at different input levels.: Mappar spelets Force Feedback-styrka till rattbasens utstyrka vid olika inmatningsnivåer.
+Reset all base settings to their default values.: Återställ alla basinställningar till standardvärden.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Börja med förinställningen Linjär; använd andra bara om du vill ha en specifik olinjär respons.
+Use this if the wheel base behaves unexpectedly after tuning.: Använd detta om rattbasen beter sig oväntat efter justering.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Färger på displayens varvtals-LED:er från lågt till högt motorvarvtal.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Färger som används under displayens testsekvens. Dessa sparas inte på displayen.
+Default colors for the telemetry flag LEDs on the dash.: Standardfärger för telemetrins flagg-LED:er på displayen.
+Green (low), Red (mid), Magenta (high): Grön (låg), Röd (mellan), Magenta (hög)
+Only visible in RPM mode; tune per car and track.: Endast synlig i varvtalsläge; justera per bil och bana.
+RPM LED activation points as exact RPM values.: Aktiveringspunkter för varvtals-LED:er som exakta RPM-värden.
+RPM LED activation points as percentages of max RPM.: Aktiveringspunkter för varvtals-LED:er i procent av maxvarvtal.
+Reset all dash indicator settings to their default values.: Återställ alla indikatorinställningar för displayen till standardvärden.
+Run a preview of the dash RPM and flag indicator patterns.: Kör en förhandsgranskning av displayens varvtals- och flaggmönster.
+Set colors that match your preferred flag meanings.: Välj färger som motsvarar dina föredragna flaggbetydelser.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Använd tydliga färger för varje varvtalsområde så att de är lätta att avläsa snabbt.
+Use the Early/Normal/Late presets as a starting point.: Använd förinställningarna Tidig/Normal/Sen som utgångspunkt.
+Use this if LED timing or colors become inconsistent.: Använd detta om LED-timing eller färger blir inkonsekventa.
+Use to verify LED placement and colors without launching a game.: Använd för att kontrollera LED-placering och färger utan att starta ett spel.
+Used only for the Test button preview.: Används endast för förhandsgranskning med Test-knappen.
+No generic devices have been added to the detection fix list yet.: Inga allmänna enheter har lagts till i korrigeringslistan ännu.
+No suitable generic joysticks were found to add to the detection fix list.: Inga lämpliga allmänna joysticks hittades att lägga till i korrigeringslistan.
+Return to the list of configured generic devices.: Återgå till listan över konfigurerade allmänna enheter.
+Use after reviewing available joysticks to add to the detection fix list.: Använd efter att ha granskat tillgängliga joysticks för att lägga till dem i korrigeringslistan.
+Calibrate the H-pattern shifter gate positions.: Kalibrera växellägena för H-växelspaken.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Följ sekvensen som visas på raden: R, 7:an, R, Friläge.'
+Reset the H-pattern auto-blip settings to their default values.: Återställ H-växelspakens inställningar för automatisk mellangas till standardvärden.
+Use this if throttle blip behavior becomes inconsistent.: Använd detta om mellangasen beter sig inkonsekvent.
+Calibrate the handbrake input range.: Kalibrera handbromsens inmatningsomfång.
+Handbrake response curve from raw input to game output.: Handbromsens responskurva från råinmatning till spelutdata.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linjär för 1:1-respons; använd andra förinställningar bara om du vill ha en specifik känsla.
+Pull the handbrake fully once when prompted.: Dra i handbromsen fullt ut en gång när du uppmanas.
+Reset the handbrake settings to their default values.: Återställ handbromsinställningarna till standardvärden.
+Use this if the handbrake response feels wrong after tuning.: Använd detta om handbromsens respons känns fel efter justering.
+Show information about the Boxflat application and version.: Visa information om applikationen Boxflat och dess version.
+Use to check the installed version and project links.: Använd för att kontrollera installerad version och projektlänkar.
+Apply workarounds so some games detect MOZA devices correctly.: Tillämpa lösningar så att vissa spel identifierar MOZA-enheter korrekt.
+Automatically load the default preset when Boxflat starts.: Ladda standardförinställningen automatiskt när Boxflat startar.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Inaktivera med Proton 10+ eller Wine 10+; aktivera bara om ett spel fortfarande inte hittar ratten.
+Enable if you want Boxflat available without manually launching it.: Aktivera om du vill ha Boxflat tillgängligt utan att starta det manuellt.
+Enable if you want your default preset applied at startup.: Aktivera om du vill att din standardförinställning ska laddas vid start.
+Enable only when running on startup with background mode active.: Aktivera bara när programmet körs vid start med bakgrundsläget aktivt.
+Enable to keep presets and device handling active.: Aktivera för att hålla förinställningar och enhetshantering aktiva.
+Enter a number; click Read first to see the current value.: Ange ett tal; klicka på Läs först för att se aktuellt värde.
+Expose brake calibration controls in the Pedals panel.: Visa kontroller för bromskalibrering i panelen Pedaler.
+Keep Boxflat running in the background after the window is closed.: Låt Boxflat fortsätta köra i bakgrunden efter att fönstret stängts.
+Only enable if you need to recalibrate brake limits; use with care.: Aktivera bara om du behöver omkalibrera bromsgränserna; använd med försiktighet.
+Read the current value, write a new value, or open the command database.: Läs aktuellt värde, skriv ett nytt värde eller öppna kommandodatabasen.
+Serial command name to read or write.: Namn på seriekommandot att läsa eller skriva.
+Start Boxflat automatically when you log in.: Starta Boxflat automatiskt när du loggar in.
+Start Boxflat without showing the main window.: Starta Boxflat utan att visa huvudfönstret.
+Use names from the serial command database.: Använd namn från databasen över seriekommandon.
+Use only if you know what the command does.: Använd bara om du vet vad kommandot gör.
+Value to send with the write command.: Värde som ska skickas med skrivkommandot.
+Use this if the pedal response feels wrong after tuning.: Använd detta om pedalresponsen känns fel efter justering.
+Choose which device settings are included when saving or loading this preset.: Välj vilka enhetsinställningar som inkluderas när denna förinställning sparas eller laddas.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importera en .yml-förinställningsfil för Boxflat från din dator eller öppna förinställningsmappen.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importera en delad .yml-fil och klicka sedan på Ladda för att tillämpa den på din Moza-hårdvara.
+Include only the devices you want the preset to control.: Inkludera bara de enheter som du vill att förinställningen ska styra.
+Make sure the desired devices are included before saving.: Kontrollera att önskade enheter är inkluderade innan du sparar.
+Name for the preset being saved.: Namn på förinställningen som sparas.
+Save the current device settings as a preset with the given name.: Spara aktuella enhetsinställningar som en förinställning med angivet namn.
+Use a descriptive name that identifies the car or game.: Använd ett beskrivande namn som identifierar bilen eller spelet.
+Color of the first sequential shifter LED.: Färg på den första LED:en på den sekventiella växelspaken.
+Color of the second sequential shifter LED.: Färg på den andra LED:en på den sekventiella växelspaken.
+Reset the sequential shifter settings to their default values.: Återställ inställningarna för den sekventiella växelspaken till standardvärden.
+Use this if shift direction or LED behavior becomes inconsistent.: Använd detta om växlingsriktning eller LED-beteende blir inkonsekvent.
+Reset all multifunction stalk compatibility settings to their default values.: Återställ alla kompatibilitetsinställningar för multifunktionsspakar till standardvärden.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Använd detta om blinkers, strålkastare eller vindrutetorkare beter sig oväntat.
+Calibrate the analog clutch paddle range.: Kalibrera omfånget för de analoga kopplingspaddlarna.
+Color of the idle LED effect on the wheel.: Färg på vilolägets LED-effekt på ratten.
+Colors of the RGB buttons on the wheel.: Färger på RGB-knapparna på ratten.
+Colors of the RPM indicator LEDs from low to high engine speed.: Färger på varvtalsindikatorns LED:er från lågt till högt motorvarvtal.
+Colors of the additional TSW/Racing-style button cluster.: Färger på den extra TSW-/Racing-knappgruppen.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Färger som används under telemetritestets blinksekvens. Dessa sparas inte på ratten.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopiera nuvarande vilolägeseffekt och intervall för telemetri till knapparnas vilolägesinställningar.
+Follow the on-screen instructions and fully depress both paddles.: Följ instruktionerna på skärmen och tryck ner båda paddlarna helt.
+Green (low), Red (mid), Blue (high): Grön (låg), Röd (mellan), Blå (hög)
+Only visible on wheels that have the extra TSW buttons.: Endast synlig på rattar som har extra TSW-knappar.
+Reset all wheel settings to their default values.: Återställ alla rattinställningar till standardvärden.
+Run a preview of the RPM and button LED telemetry patterns.: Kör en förhandsgranskning av varvtals- och knapp-LED:ernas telemetrimönster.
+Set per-button colors to help identify controls in the dark.: Ange färger per knapp för att lättare hitta kontroller i mörker.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Använd detta om LED-, paddel- eller knappbeteende blir inkonsekvent.
+Use this to keep button and RPM idle animations consistent.: Använd detta för att hålla knapparnas och varvtalets vilolägesanimeringar enhetliga.
+White: Vit
+White or any dim color to avoid distraction.: Vit eller en dämpad färg för att undvika distraktion.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibrera omfånget för de analoga kopplingspaddlarna för äldre fast programvara.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Färger på den äldre rattens varvtals-LED:er från lågt till högt motorvarvtal.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Färger som används under rattindikatorns testsekvens. Dessa sparas inte på ratten.
+Reset all old-wheel settings to their default values.: Återställ alla inställningar för den äldre ratten till standardvärden.
+Run a preview of the older wheel's RPM LED patterns.: Kör en förhandsgranskning av den äldre rattens varvtals-LED-mönster.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Använd detta om LED-, paddel- eller knappbeteende blir inkonsekvent på en äldre ratt.
+Language changed: Språk ändrat
+Restart qBoxflat now to apply the selected language?: Starta om qBoxflat nu för att tillämpa valt språk?
+You can keep using qBoxflat and restart later.: Du kan fortsätta använda qBoxflat och starta om senare.
+Restart now: Starta om nu
+Later: Senare
+Restart failed: Omstart misslyckades
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat kunde inte startas om. Starta programmet igen manuellt.
+Apply the selected language now?: Tillämpa valt språk nu?
+Apply now: Tillämpa nu

@@ -1,0 +1,703 @@
+Home: Sākums
+Base: Bāze
+Dash: Displejs
+Wheel: Stūre
+Wheel Old: Stūre (vecā)
+Pedals: Pedāļi
+H-Pattern Shifter: H-veida pārslēgs
+Sequential Shifter: Sekvenciālais pārslēgs
+Handbrake: Rokas bremze
+Multifunction Stalks: Stūres statņa sviras
+Universal Hub: Universālais centrmezgls
+Presets: Sagataves
+Generic Devices: Vispārīgās ierīces
+Other: Citi
+About: Par programmu
+Effects: Efekti
+EQ: EQ
+Curve: Līkne
+Misc: Dažādi
+Colors: Krāsas
+General: Vispārīgi
+RPM: RPM
+Buttons: Pogas
+Throttle: Gāze
+Brake: Bremze
+Clutch: Sajūgs
+Info: Informācija
+Settings: Iestatījumi
+Center: Centrēt
+Calibration: Kalibrēšana
+Calibrate: Kalibrēt
+Reset: Atiestatīt
+Save: Saglabāt
+Load: Ielādēt
+Import: Importēt
+Open Folder: Atvērt mapi
+Remove: Noņemt
+Go back: Atpakaļ
+Test: Tests
+Play: Atskaņot
+Read: Lasīt
+Write: Rakstīt
+Database: Datubāze
+Close: Aizvērt
+Connected: Savienots
+Connecting...: Savienojas...
+Disconnected: Atvienots
+Enabled: Iespējots
+Disabled: Atspējots
+Device disconnected: Ierīce atvienota
+Show Window: Rādīt logu
+Hide Window: Paslēpt logu
+Quit: Iziet
+Preset loaded: Sagatave ielādēta
+'Active preset: {preset}': 'Aktīvā sagatave: {preset}'
+Running in the background: Darbojas fonā
+You can disable this behavior in Other settings: Šo uzvedību var atspējot sadaļā Citi
+Moza Racing software suite — Qt6/KDE edition: Moza Racing programmatūras komplekts — Qt6/KDE izdevums
+'Qt/KDE port: {author}': 'Qt/KDE ports: {author}'
+'Upstream Boxflat: {author}': 'Sākotnējais Boxflat: {author}'
+'License: {license}': 'Licence: {license}'
+Links: Saites
+'{app} repository': '{app} krātuve'
+Report a Qt/KDE issue: Ziņot par Qt/KDE kļūdu
+Upstream Boxflat: Sākotnējais Boxflat
+FFB Driver (universal-pidff): FFB draiveris (universal-pidff)
+udev rules guide: udev noteikumu ceļvedis
+Request a feature: Pieprasīt funkciju
+Range: Diapazons
+Default: Noklusējums
+Recommended: Ieteicams
+Wheelbase: Stūres bāze
+Steering position: Stūres pozīcija
+Adjust center point: Pielāgot centra punktu
+E-Stop status: Avārijas apturēšanas (E-Stop) statuss
+Throttle input: Gāzes ievade
+Brake input: Bremzes ievade
+Clutch input: Sajūga ievade
+Input: Ievade
+Core settings: Pamata iestatījumi
+Basic settings: Bāzes iestatījumi
+Protection: Aizsardzība
+High Speed Damping: Liela ātruma slāpēšana
+Steering input: Stūres ievade
+Wheel Rotation Angle: Stūres griešanās leņķis
+Round and round: Bez ierobežojuma
+Standby mode: Gaidstāves režīms
+Force Feedback: Spēka atgriezeniskā saite (FFB)
+E-Stop override: E-Stop ignorēšana
+Base torque output: Bāzes griezes moments
+Game FFB strength: Spēles FFB stiprums
+Maximum Wheel Speed: Maksimālais stūres ātrums
+Hands-Off Protection: Aizsardzība pret atlaišanu
+Protection Mode: Aizsardzības režīms
+Mode 1: 1. režīms
+Mode 2: 2. režīms
+Steering Wheel Inertia: Stūres inerce
+Damping Level: Slāpēšanas līmenis
+Trigger Speed: Aktivizēšanas ātrums
+Wheelbase Effects: Stūres bāzes efekti
+Natural Inertia: Dabiskā inerce
+Wheel Friction: Stūres berze
+Wheel Damper: Stūres slāpētājs
+Wheel Spring: Stūres atspere
+Game Effects: Spēles efekti
+Game Spring: Spēles atspere
+Game Damper: Spēles slāpētājs
+Game Friction: Spēles berze
+Game Inertia: Spēles inerce
+Soft limit: Mīkstais ierobežotājs
+Soft Limit Stiffness: Mīkstā ierobežotāja stingrība
+Soft Limit Strength: Mīkstā ierobežotāja stiprums
+Soft Limit Retain Game FFB: Saglabāt spēles FFB pie ierobežotāja
+Temperature Control Strategy: Temperatūras kontroles stratēģija
+Conservative: Konservatīva
+Radical: Radikāla
+Conservative = 50°C, Radical = 60°C: Konservatīva = 50°C, Radikāla = 60°C
+Force Feedback Reversal: FFB virziena apvēršana
+FFB interpolation: FFB interpolācija
+Road Sensitivity: Ceļa jutība
+Base Status Indicator: Bāzes statusa indikators
+Temperatures: Temperatūras
+Motor Temperature: Motora temperatūra
+MOSFET Temperature: MOSFET temperatūra
+MCU Temperature: MCU temperatūra
+Compatibility modes: Saderības režīmi
+Restore default settings: Atjaunot noklusējuma iestatījumus
+Other settings: Citi iestatījumi
+Application settings: Lietotnes iestatījumi
+Background settings: Fona darbības iestatījumi
+Base Bluetooth: Bāzes Bluetooth
+For the mobile app: Mobilajai lietotnei
+Base FH5 compatibility mode: Bāzes FH5 saderības režīms
+Pedals FH5 compatibility mode: Pedāļu FH5 saderības režīms
+Please, disable this on Linux: Lūdzu, atspējojiet šo sistēmā Linux
+Load default preset on application startup: Ielādēt noklusējuma sagatavi lietotnes palaišanā
+Enable Brake Calibration: Iespējot bremzes kalibrēšanu
+Do it at your own risk: Dariet to uz savu atbildību
+Enable Moza detection fixes: Iespējot Moza noteikšanas labojumus
+Not needed with Proton 10+: Nav nepieciešams ar Proton 10+
+Run in the background: Darboties fonā
+Run on startup: Palaist, ieslēdzot sistēmu
+Start hidden: Palaist paslēptu
+Language: Valoda
+Restart qBoxflat to apply language changes: Pārstartējiet qBoxflat, lai lietotu valodas izmaiņas
+Automatic (system): Automātiska (sistēmas)
+Select the interface language.: Izvēlieties saskarnes valodu.
+Use Automatic to follow your system locale, or choose a specific language.: Izvēlieties Automātiska, lai sekotu sistēmas lokalizācijai, vai norādiet konkrētu valodu.
+Tray icon: Sistēmas teknes ikona
+Match system theme or pick a specific icon: Pielāgot sistēmas motīvam vai izvēlēties konkrētu ikonu
+Automatic (follow theme): Automātiska (sekot motīvam)
+Monochrome light: Monohroma gaiša
+Monochrome dark: Monohroma tumša
+Full color (app icon): Krāsaina (lietotnes ikona)
+Select the system tray icon style.: Izvēlieties sistēmas teknes ikonas stilu.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automātiska pielāgojas gaišiem un tumšiem paneļiem, vai izvēlēlieties fiksētu ikonu.
+Custom command: Pielāgota komanda
+Command name: Komandas nosaukums
+Value: Vērtība
+Execute command: Izpildīt komandu
+Linear: Lineāra
+S Curve: S-veida līkne
+Exponential: Eksponenciāla
+Parabolic: Paraboliska
+Inverted S: Apgriezta S-veida
+Range Start: Diapazona sākums
+Range End: Diapazona beigas
+Reverse Direction: Apgriezt virzienu
+Sensor ratio: Sensoru attiecība
+Handbrake settings: Rokas bremzes iestatījumi
+Handbrake Mode: Rokas bremzes režīms
+Handbrake Range: Rokas bremzes diapazons
+Handbrake Curve: Rokas bremzes līkne
+Handbrake Calibration: Rokas bremzes kalibrēšana
+Axis: Ass
+Button: Poga
+Button threshold: Pogas slieksnis
+Pull handbrake fully once: Vienreiz pilnībā pavelciet rokas bremzi
+Save preset: Saglabāt sagatavi
+Preset Name: Sagataves nosaukums
+Preset files: Sagatavju faili
+Preset list: Sagatavju saraksts
+No presets saved yet: Vēl nav saglabātu sagatavju
+Import a .yml preset from disk or open the presets folder: Importējiet .yml sagatavi no diska vai atveriet sagatavju mapi
+Save your current settings above or import a .yml preset: Saglabājiet pašreizējos iestatījumus augstāk vai importējiet .yml sagatavi
+Indicator modes: Indikatoru režīmi
+RPM settings: RPM iestatījumi
+Timings: Laika punkti
+Dash Colors: Displeja krāsas
+RPM Colors: RPM krāsas
+Wheel Colors: Stūres krāsas
+Brightness: Spilgtums
+RPM Brightness: RPM spilgtums
+Buttons Brightness: Pogu spilgtums
+Flag Brightness: Karogu spilgtums
+'Off': Izslēgts
+'On ': 'Ieslēgts '
+Early: Agri
+Normal: Normāli
+Late: Vēlu
+Soft: Mīksts
+Middle: Vidējs
+Hard: Ciets
+Left: Pa kreisi
+Right: Pa labi
+None: Nav
+Static: Statisks
+Breathing: Elpošana
+Combined: Kombinēts
+Split: Dalīts
+Shift Settings: Pārslēgšanas iestatījumi
+Reverse Shift Direction: Apgriezt pārslēgšanas virzienu
+Auto Downshift Throttle Blip: Automātisks gāzes pārsitiens, pārslēdzot uz leju
+Auto Blip Output: Pārsitiena gāzes līmenis
+Auto Blip Duration: Pārsitiena ilgums
+Device Calibration: Ierīces kalibrēšana
+Connected joysticks: Savienotie kursorsviru kontrolieri
+No configured devices: Nav konfigurētu ierīču
+Fix Detection: Labot noteikšanu
+Ignore Axes: Ignorēt asis
+Ignore Buttons: Ignorēt pogas
+Headlights: Priekšējie lukturi
+Wipers: Logu tīrītāji
+Lights: Gaismas
+Turn Signals toggle: Pagriezienu rādītāji (pārslēgt)
+Turn Signals hold: Pagriezienu rādītāji (turēt)
+Base Port: Bāzes ports
+Pedals Port: Pedāļu ports
+Telemetry: Telemetrija
+Telemetry Mode: Telemetrijas režīms
+Startup music: Palaišanas mūzika
+Volume: Skaļums
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Tikai leņķa sensors
+
+  100% = Tikai slodzes šūna'
+Accessories: Piederumi
+Blink interval (ms): Mirgošanas intervāls (ms)
+Blinking Interval: Mirgošanas intervāls
+Calibrate Paddles: Kalibrēt lāpstiņas
+Clutch Paddles: Sajūga lāpstiņas
+Clutch Split Point: Sajūga dalīšanas punkts
+Current Gear: Pašreizējais pārnesums
+Cycling instead of discrete buttons: Pārslēgšana pa apli atsevišķu pogu vietā
+D-Pad: Krusttaustiņš (D-Pad)
+Dash indicator test: Displeja indikatoru tests
+Default = 100%: Noklusējums = 100%
+Default = 50%: Noklusējums = 50%
+Devices with detection fix: Ierīces ar noteikšanas labojumu
+Does nothing if your base doesn't have it: Nedarbojas, ja jūsu bāzei tā nav
+Dual Clutch Paddles Mode: Dubulto sajūga lāpstiņu režīms
+Easy rev match: Viegla apgriezienu saskaņošana
+FFB Curve: FFB līkne
+FFB Equalizer: FFB ekvalaizers
+Flag Default Colors: Karogu noklusējuma krāsas
+Flags: Karogi
+Flags Indicator: Karogu indikators
+Follow instructions here: Sekojiet norādījumiem šeit
+For games that only have on/off headlights: Spēlēm, kurām ir tikai iesl./izsl. lukturi
+Game FFB to Output FFB ratio: Spēles FFB un izejas FFB attiecība
+General mode: Vispārīgais režīms
+Hold button as long as signal is active: Turēt pogu tik ilgi, kamēr signāls ir aktīvs
+Idle: Dīkstāve
+Idle effect: Dīkstāves efekts
+Indicator settings: Indikatoru iestatījumi
+Is it my turn now?: Vai tagad ir mana kārta?
+Knob (+/-): Grožamais regulators (+/-)
+Left Stick Mode: Kreisās sviras režīms
+Match: Saskaņot
+Match with telemetry: Saskaņot ar telemetriju
+Miliseconds: Milisekundes
+Mode: Režīms
+Mostly causes issues: Parasti rada problēmas
+No promising devices: Nav piemērotu ierīču
+Offsets first curve point to the left: Nobīda pirmo līknes punktu pa kreisi
+One and done: Vienreiz un gatavs
+Paddle Shifter Synchronization: Pārnesumu lāpstiņu sinhronizācija
+Percent: Procenti
+Perfectly balanced, as all things should be: Ideāli līdzsvarots, kā visam jābūt
+Port 1: 1. ports
+Port 2: 2. ports
+Port 3: 3. ports
+Press button again when canceling: Atceļot vēlreiz nospiediet pogu
+Pretty immersive: Diezgan reālistiski
+Preview: Priekšskatījums
+Quick wipe emulation: Ātrā tīrīšanas cikla emulācija
+RPM Blinking: RPM mirgošana
+RPM Indicator Display Mode: RPM indikatora attēlošanas režīms
+RPM Indicator Mode: RPM indikatora režīms
+RPM Indicator Timing: RPM indikatora laika punkti
+RPM Mode: RPM režīms
+Rear wiper as ignition: Aizmugurējais tīrītājs kā aizdedze
+Repaired non-monotonic handbrake response curve: Salabota nemonotonā rokas bremzes reakcijas līkne
+Rotary Encoder Mode: Rotācijas kodētāja režīms
+S1 Color: S1 krāsa
+S2 Color: S2 krāsa
+Saving: Saglabāšana
+Select music: Izvēlēties mūziku
+Shift into R > 7th > R > Neutral: 'Pārslēdziet: R > 7. > R > Neitrālais'
+Skip positional: Izlaist pozicionālos
+Startup music enabled: Palaišanas mūzika iespējota
+Stick D-Pad Mode: Sviras D-Pad režīms
+Stronger around center: Stiprāks ap centru
+Telemetry test: Telemetrijas tests
+Throttle blip: Gāzes pārsitiens
+Timeout minutes: Noildze (minūtes)
+Unsupported in firmware: Nav atbalstīts programmaparatūrā
+Up/Down instead of discrete buttons: Uz augšu/uz leju atsevišķu pogu vietā
+Use the same buttons as paddle shifters. Works with USB now!: Izmantot tās pašas pogas kā pārnesumu lāpstiņām. Tagad darbojas arī caur USB!
+Very loud over 20: Ļoti skaļi virs 20
+We are so in sync!: Pilnībā sinhronizēts!
+Wheel indicator test: Stūres indikatoru tests
+Wipers alternative: Alternatīvie logu tīrītāji
+'"Improves" FFB by interpolating between values.': '"Uzlabo" FFB, interpolējot starp vērtībām.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = tikai leņķis; 100 % = tikai slodzes šūna. Iestatiet 100 %, ja ir slodzes šūnas komplekts.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 centrētai līknei.
+10 for daytime; lower in a dark room.: 10 dienasgaismai; samaziniet tumšā telpā.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, vai 0, lai dīkstāves apgaismojums vienmēr būtu izslēgts.
+100 % for a linear brake curve.: 100 % lineārai bremzes līknei.
+100 % for a linear clutch curve.: 100 % lineārai sajūga līknei.
+100 % for a linear curve.: 100 % lineārai līknei.
+100 % for a linear throttle curve.: 100 % lineārai gāzes līknei.
+100 % for daytime; lower at night.: 100 % dienasgaismai; samaziniet naktī.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % vairumam lietotāju; samaziniet tikai tad, ja stūre šķiet par stipru. Pamēģiniet 95 %, ja FFB nedarbojas.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, ja spēle izmanto centrēšanas atsperi; citādi samaziniet.
+100–300 ms is typical; shorter for fast gearboxes.: Parasti 100–300 ms; īsāks ātrām pārnesumkārbām.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS stūrēm; izvēlieties savai stūrei ieteikto atzīmi.
+120 kph is a safe starting point.: 120 km/h ir drošs sākumpunkts.
+15 for daytime; lower at night.: 15 dienasgaismai; samaziniet naktī.
+20 % for a linear brake curve.: 20 % lineārai bremzes līknei.
+20 % for a linear clutch curve.: 20 % lineārai sajūga līknei.
+20 % for a linear curve.: 20 % lineārai līknei.
+20 % for a linear throttle curve.: 20 % lineārai gāzes līknei.
+20 or lower; the base speaker can be very loud above 20.: 20 vai mazāk; virs 20 bāzes skaļrunis var būt ļoti skaļš.
+250 is a balanced starting point.: 250 ir līdzsvarots sākumpunkts.
+250 ms for a clear but not distracting blink.: 250 ms skaidrai, bet netraucējošai mirgošanai.
+2500 ms for a gentle effect.: 2500 ms maigam efektam.
+2500 ms for a gentle pulse.: 2500 ms maigai pulsācijai.
+40 % for a linear brake curve.: 40 % lineārai bremzes līknei.
+40 % for a linear clutch curve.: 40 % lineārai sajūga līknei.
+40 % for a linear curve.: 40 % lineārai līknei.
+40 % for a linear throttle curve.: 40 % lineārai gāzes līknei.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 ir līdzsvarots; mazāk — plūdenākai sajūtai, vairāk — detalizētākai.
+50 % is a balanced starting point.: 50 % ir līdzsvarots sākumpunkts.
+50 %; adjust to taste.: 50 %; pielāgojiet pēc gaumes.
+50 %; increase for more tire scrub feel.: 50 %; palieliniet izteiktākai riepu slīdes sajūtai.
+50 %; reduce if effects feel exaggerated.: 50 %; samaziniet, ja efekti šķiet pārspīlēti.
+6 provides a clear but not harsh limit.: 6 nodrošina skaidru, bet ne asu ierobežojumu.
+60 % for a linear brake curve.: 60 % lineārai bremzes līknei.
+60 % for a linear clutch curve.: 60 % lineārai sajūga līknei.
+60 % for a linear curve.: 60 % lineārai līknei.
+60 % for a linear throttle curve.: 60 % lineārai gāzes līknei.
+80 % for a linear brake curve.: 80 % lineārai bremzes līknei.
+80 % for a linear clutch curve.: 80 % lineārai sajūga līknei.
+80 % for a linear curve.: 80 % lineārai līknei.
+80 % for a linear throttle curve.: 80 % lineārai gāzes līknei.
+Activation threshold when the handbrake is in Button mode.: Aktivizēšanas slieksnis, kad rokas bremze ir pogas režīmā.
+Adjust the strength of each force feedback frequency band.: Pielāgojiet katras FFB frekvenču joslas stiprumu.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Izmantojiet Ceļa jutības slīdni sagatavei, pēc tam pielāgojiet atsevišķas joslas.
+Adjust to match your car's clutch engagement point.: Pielāgojiet atbilstoši jūsu auto sajūga satvēriena punktam.
+All off: Visas izslēgtas
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Automātiski uzdot gāzi, pārslēdzoties uz leju ar H-veida pārslēgu.
+Axis for analog control; Button if your game only supports digital handbrake input.: Ass analogajai vadībai; Poga, ja spēle atbalsta tikai digitālu rokas bremzes ievadi.
+Bite point for the split clutch paddles.: Satvēriena punkts dalītajām sajūga lāpstiņām.
+Blend between angle sensor and load cell for brake input.: Sajaukums starp leņķa sensoru un slodzes šūnu bremzes signālam.
+Blink interval for the RPM indicator in milliseconds.: RPM indikatora mirgošanas intervāls milisekundēs.
+Blink interval for the button idle LED effect.: Pogu dīkstāves LED efekta mirgošanas intervāls.
+Blink interval for the idle LED effect.: Dīkstāves LED efekta mirgošanas intervāls.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Vecākās stūres RPM indikatora mirgošanas intervāls milisekundēs.
+Blink interval for the telemetry idle LED effect.: Telemetrijas dīkstāves LED efekta mirgošanas intervāls.
+Calibrate automatically using the Calibration button.: Kalibrējiet automātiski, izmantojot pogu Kalibrēt.
+Choose by ear; preview with the Play button.: Izvēlieties pēc dzirdes; noklausieties ar pogu Atskaņot.
+Choose how the RPM LEDs are controlled.: Izvēlieties, kā tiek vadītas RPM gaismas diodes.
+Choose how the clutch paddles behave.: Izvēlieties sajūga lāpstiņu darbības veidu.
+Choose how the dash RPM LEDs are controlled.: Izvēlieties, kā tiek vadītas displeja RPM gaismas diodes.
+Choose how the dash flag LEDs are controlled.: Izvēlieties, kā tiek vadītas displeja karogu gaismas diodes.
+Choose how the older wheel's RPM LEDs are controlled.: Izvēlieties, kā tiek vadītas vecākās stūres RPM gaismas diodes.
+Choose whether the handbrake is read as an analog axis or a digital button.: Izvēlieties, vai rokas bremze tiek lasīta kā analoga ass vai digitāla poga.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatīva (50 °C mērķis) klusākai darbībai; Radikāla (60 °C) ilgstošai veiktspējai.
+Constant: Pastāvīgs
+Buttons for most sims; Knob if the game supports encoder input.: Pogas vairumam simulatoru; Regulators, ja spēle atbalsta kodētāja ievadi.
+Cycle through headlight modes instead of using discrete buttons.: Pārslēgt priekšējo lukturu režīmus pa apli atsevišķu pogu vietā.
+Cycle through wiper modes instead of using discrete buttons.: Pārslēgt tīrītāju režīmus pa apli atsevišķu pogu vietā.
+D-Pad for menu navigation; Buttons for extra inputs.: Krusttaustiņš izvēlnes navigācijai; Pogas papildu funkcijām.
+Damping applied at high wheel speeds.: Slāpēšana, kas tiek piemērota pie liela stūres griešanas ātruma.
+Damping effect generated by the wheel base.: Stūres bāzes radītais slāpēšanas efekts.
+Disable if you do not use the MOZA mobile app.: Atspējojiet, ja neizmantojat MOZA mobilo lietotni.
+Disable on Linux; only enable if FH5 fails to detect the base.: Atspējojiet sistēmā Linux; iespējojiet tikai tad, ja FH5 neatpazīst bāzi.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Atspējojiet sistēmā Linux; iespējojiet tikai tad, ja FH5 neatpazīst pedāļus.
+Emulate a single quick wipe when a wiper mode is activated.: Emulēt vienu ātru tīrīšanas ciklu, aktivizējot tīrītāja režīmu.
+Enable Bluetooth on the wheel base for the mobile app.: Iespējot Bluetooth stūres bāzē mobilajai lietotnei.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Iespējot Forza Horizon 5 saderības režīmu pedāļiem.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Iespējot Forza Horizon 5 saderības režīmu stūres bāzei.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Iespējot spēka atgriezeniskās saites izvadi. (Ieslēgts nozīmē, ka FFB ir aktīvs.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Iespējot aizsardzību pret atlaišanu, lai mazinātu nevēlamas stūres kustības, to atlaižot.
+Enable the base status LED.: Iespējot bāzes statusa gaismas diodi.
+Fan and thermal control strategy.: Ventilatora un siltuma kontroles stratēģija.
+Friction effect generated by the wheel base.: Stūres bāzes radītais berzes efekts.
+Gain for game-generated damper effects.: Pastiprinājums spēles radītajiem slāpēšanas efektiem.
+Gain for game-generated friction effects.: Pastiprinājums spēles radītajiem berzes efektiem.
+Gain for game-generated inertia effects.: Pastiprinājums spēles radītajiem inerces efektiem.
+Gain for game-generated spring effects.: Pastiprinājums spēles radītajiem atsperes efektiem.
+Global road texture and detail sensitivity.: Vispārējā ceļa tekstūras un detaļu jutība.
+Keep game FFB active when the soft limit is engaged.: Saglabāt spēles FFB aktīvu, kad nostrādā mīkstais ierobežotājs.
+Maximum rotational speed of the wheel.: Maksimālais stūres griešanās ātrums.
+Maximum torque output delivered by the wheel base.: Maksimālais griezes moments, ko nodrošina stūres bāze.
+NEVER use it. It actually breaks FFB in a lot of games: NEKAD neizmantojiet šo. Tas sabojā FFB daudzās spēlēs
+Overall strength of game force feedback.: Kopējais spēles spēka atgriezeniskās saites stiprums.
+Put the wheel base into standby mode.: Pārslēgt stūres bāzi gaidstāves režīmā.
+Reverse the direction of force feedback.: Apgriezt spēka atgriezeniskās saites virzienu.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Iestatīt stūres centra punktu. Pagrieziet stūri vēlamajā centrā un nospiediet Centrēt.
+Total rotation angle from lock to lock.: Kopējais griešanās leņķis no atdures līdz atdurei.
+Speed at which high-speed damping begins to apply.: Ātrums, pie kura sāk darboties liela ātruma slāpēšana.
+Spring effect pulling the wheel to center.: Atsperes efekts, kas velk stūri atpakaļ uz centru.
+Stiffness of the soft limit at the rotation boundary.: Mīkstā ierobežotāja stingrība griešanās robežā.
+Strength of the soft limit effect.: Mīkstā ierobežotāja efekta stiprums.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Vispirms izmēģiniet 1. režīmu; pārslēdzieties uz 2. režīmu, ja svārstības turpinās.
+Use sparingly; too much damping makes the wheel feel muddy.: Lietojiet mēreni; pārāk liela slāpēšana padara stūri smagnēju.
+Leave at 0 % unless high-speed rotation feels unstable.: Atstājiet 0 %, ja vien ātra griešana nešķiet nestabila.
+Leave at 100 % unless you need to limit wheel spin.: Atstājiet 100 %, ja vien nav jāierobežo stūres griešanās ātrums.
+Start at 100 %.: Sāciet ar 100 %.
+Start at 100 %; cut rumble by lowering this band.: Sāciet ar 100 %; samaziniet dūkoņu, pazeminot šo joslu.
+Start at 100 %; raise slightly for more high-frequency detail.: Sāciet ar 100 %; nedaudz paaugstiniet augstfrekvences detaļām.
+Start at 80 % and adjust per game.: Sāciet ar 80 % un pielāgojiet katrai spēlei.
+Keep on unless debugging or using an E-Stop.: Atstājiet ieslēgtu, izņemot atkļūdošanu vai E-Stop lietošanu.
+Keep off during normal use.: Parastas lietošanas laikā atstājiet izslēgtu.
+Off; enable only if a specific game inverts FFB.: Izslēgts; iespējojiet tikai tad, ja konkrēta spēle apvērš FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Normālai darbībai izslēgts; iespējojiet tikai tad, ja pedāļa signāls ir apgriezts.
+Off for normal operation; enable only if the input is inverted.: Normālai darbībai izslēgts; iespējojiet tikai tad, ja ievade ir apgriezta.
+Off for normal operation; enable only if upshift/downshift are swapped.: Normālai darbībai izslēgts; iespējojiet tikai tad, ja pārslēgšana uz augšu/leju ir samainīta.
+Reverse the brake pedal direction.: Apgriezt bremzes pedāļa virzienu.
+Reverse the clutch pedal direction.: Apgriezt sajūga pedāļa virzienu.
+Reverse the throttle pedal direction.: Apgriezt gāzes pedāļa virzienu.
+Reverse the handbrake input direction.: Apgriezt rokas bremzes ievades virzienu.
+Reverse the shift direction of the sequential shifter.: Apgriezt sekvenciālā pārslēga virzienu.
+'On': Ieslēgts
+Play a startup sound when the base powers on.: Atskaņot palaišanas skaņu, kad bāze tiek ieslēgta.
+Play the selected startup music track now.: Atskaņot izvēlēto palaišanas mūzikas celiņu tagad.
+Select the startup music track.: Izvēlēties palaišanas mūzikas celiņu.
+Startup music volume.: Palaišanas mūzikas skaļums.
+Use to preview the selected track and volume.: Izmantojiet izvēlētā celiņa un skaļuma noklausīšanai.
+Off if you prefer a silent startup.: Izslēgts, ja dodat priekšroku klusai palaišanai.
+FFB equalizer band at 10 Hz.: FFB ekvalaizera josla pie 10 Hz.
+FFB equalizer band at 15 Hz.: FFB ekvalaizera josla pie 15 Hz.
+FFB equalizer band at 25 Hz.: FFB ekvalaizera josla pie 25 Hz.
+FFB equalizer band at 40 Hz.: FFB ekvalaizera josla pie 40 Hz.
+FFB equalizer band at 60 Hz.: FFB ekvalaizera josla pie 60 Hz.
+FFB equalizer band at 100 Hz.: FFB ekvalaizera josla pie 100 Hz.
+FFB curve output at 20 % game FFB input.: FFB līknes izvade pie 20 % spēles FFB ievades.
+FFB curve output at 40 % game FFB input.: FFB līknes izvade pie 40 % spēles FFB ievades.
+FFB curve output at 60 % game FFB input.: FFB līknes izvade pie 60 % spēles FFB ievades.
+FFB curve output at 80 % game FFB input.: FFB līknes izvade pie 80 % spēles FFB ievades.
+FFB curve output at 100 % game FFB input.: FFB līknes izvade pie 100 % spēles FFB ievades.
+Brake curve output at 20 % raw input.: Bremzes līknes izvade pie 20 % neapstrādātās ievades.
+Brake curve output at 40 % raw input.: Bremzes līknes izvade pie 40 % neapstrādātās ievades.
+Brake curve output at 60 % raw input.: Bremzes līknes izvade pie 60 % neapstrādātās ievades.
+Brake curve output at 80 % raw input.: Bremzes līknes izvade pie 80 % neapstrādātās ievades.
+Brake curve output at 100 % raw input.: Bremzes līknes izvade pie 100 % neapstrādātās ievades.
+Throttle curve output at 20 % raw input.: Gāzes līknes izvade pie 20 % neapstrādātās ievades.
+Throttle curve output at 40 % raw input.: Gāzes līknes izvade pie 40 % neapstrādātās ievades.
+Throttle curve output at 60 % raw input.: Gāzes līknes izvade pie 60 % neapstrādātās ievades.
+Throttle curve output at 80 % raw input.: Gāzes līknes izvade pie 80 % neapstrādātās ievades.
+Throttle curve output at 100 % raw input.: Gāzes līknes izvade pie 100 % neapstrādātās ievades.
+Clutch curve output at 20 % raw input.: Sajūga līknes izvade pie 20 % neapstrādātās ievades.
+Clutch curve output at 40 % raw input.: Sajūga līknes izvade pie 40 % neapstrādātās ievades.
+Clutch curve output at 60 % raw input.: Sajūga līknes izvade pie 60 % neapstrādātās ievades.
+Clutch curve output at 80 % raw input.: Sajūga līknes izvade pie 80 % neapstrādātās ievades.
+Clutch curve output at 100 % raw input.: Sajūga līknes izvade pie 100 % neapstrādātās ievades.
+Handbrake curve output at 20 % raw input.: Rokas bremzes līknes izvade pie 20 % neapstrādātās ievades.
+Handbrake curve output at 40 % raw input.: Rokas bremzes līknes izvade pie 40 % neapstrādātās ievades.
+Handbrake curve output at 60 % raw input.: Rokas bremzes līknes izvade pie 60 % neapstrādātās ievades.
+Handbrake curve output at 80 % raw input.: Rokas bremzes līknes izvade pie 80 % neapstrādātās ievades.
+Handbrake curve output at 100 % raw input.: Rokas bremzes līknes izvade pie 100 % neapstrādātās ievades.
+Throttle pedal minimum raw value.: Gāzes pedāļa minimālā neapstrādātā vērtība.
+Throttle pedal maximum raw value.: Gāzes pedāļa maksimālā neapstrādātā vērtība.
+Brake pedal minimum raw value.: Bremzes pedāļa minimālā neapstrādātā vērtība.
+Brake pedal maximum raw value.: Bremzes pedāļa maksimālā neapstrādātā vērtība.
+Clutch pedal minimum raw value.: Sajūga pedāļa minimālā neapstrādātā vērtība.
+Clutch pedal maximum raw value.: Sajūga pedāļa maksimālā neapstrādātā vērtība.
+RPM at which the first (lowest) LED turns on.: Apgriezieni, pie kuriem iedegas pirmā (zemākā) LED.
+RPM at which the second LED turns on.: Apgriezieni, pie kuriem iedegas otrā LED.
+RPM at which the third LED turns on.: Apgriezieni, pie kuriem iedegas trešā LED.
+RPM at which the fourth LED turns on.: Apgriezieni, pie kuriem iedegas ceturtā LED.
+RPM at which the fifth LED turns on.: Apgriezieni, pie kuriem iedegas piektā LED.
+RPM at which the sixth LED turns on.: Apgriezieni, pie kuriem iedegas sestā LED.
+RPM at which the seventh LED turns on.: Apgriezieni, pie kuriem iedegas septītā LED.
+RPM at which the eighth LED turns on.: Apgriezieni, pie kuriem iedegas astotā LED.
+RPM at which the ninth LED turns on.: Apgriezieni, pie kuriem iedegas devītā LED.
+RPM at which the tenth (highest) LED turns on.: Apgriezieni, pie kuriem iedegas desmitā (augstākā) LED.
+Brightness of the RGB buttons.: RGB pogu spilgtums.
+Brightness of the RPM LEDs.: RPM gaismas diožu spilgtums.
+Brightness of the dash RPM LEDs.: Displeja RPM gaismas diožu spilgtums.
+Brightness of the dash flag LEDs.: Displeja karogu gaismas diožu spilgtums.
+Brightness of the older wheel's RPM LEDs.: Vecākās stūres RPM gaismas diožu spilgtums.
+Brightness of the sequential shifter LEDs.: Sekvenciālā pārslēga gaismas diožu spilgtums.
+Enable for cars without auto-blip if you heel-and-toe manually.: Iespējojiet automašīnām bez automātiskā gāzes pārsitiena.
+Enable for games that have only a simple headlight on/off control.: Iespējojiet spēlēm ar vienkāršu lukturu iesl./izsl. vadību.
+Enable for games that only support a single headlight toggle.: Iespējojiet spēlēm, kas atbalsta tikai vienu lukturu pārslēgšanas pogu.
+Enable for games that only support a single wiper toggle.: Iespējojiet spēlēm, kas atbalsta tikai vienu tīrītāju pārslēgšanas pogu.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Iespējojiet reālismam, ja aizmugurējā tīrītāja ievade tiek izmantota aizdedzei.
+Enable for powerful bases if the wheel oscillates when released.: Iespējojiet jaudīgām bāzēm, ja stūre svārstās pēc atlaišanas.
+Enable if the preset targets a car driven with a sequential shifter.: Iespējojiet, ja sagatave paredzēta auto ar sekvenciālo pārslēgu.
+Enable if the preset targets a car driven with an H-pattern shifter.: Iespējojiet, ja sagatave paredzēta auto ar H-veida pārslēgu.
+Enable if the preset targets a car driven with multifunction stalks.: Iespējojiet, ja sagatave paredzēta auto ar stūres statņa svirām.
+Enable if the preset targets a car that uses the handbrake.: Iespējojiet, ja sagatave paredzēta auto, kas izmanto rokas bremzi.
+Enable if you want the sequential module and paddles to share bindings.: Iespējojiet, lai sekvenciālais pārslēgs un lāpstiņas izmantotu tās pašas pogas.
+Enable if you want to retain road feel at the limit.: Iespējojiet, lai saglabātu ceļa sajūtu pie ierobežotāja.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Iespējojiet, ja pirms režīma maiņas nepieciešams īss tīrīšanas impulss.
+Enable if your game expects a held input for turn signals.: Iespējojiet, ja spēle sagaida turētu pogu pagriezienu rādītājiem.
+Enable if your game expects a toggle input for turn signals.: Iespējojiet, ja spēle sagaida pārslēgšanas pogu pagriezienu rādītājiem.
+Enable only the combinations you use frequently to avoid accidental triggers.: Iespējojiet tikai bieži izmantotās kombinācijas, lai izvairītos no nejaušas aktivizēšanas.
+Enable or disable wheel button combinations for quick settings changes.: Iespējot vai atspējot stūres pogu kombinācijas ātrai iestatījumu maiņai.
+Flags for game telemetry; On for a static display; Off to disable.: Karogi spēles telemetrijai; Ieslēgts statiskam attēlojumam; Izslēgts atspējošanai.
+Games usually provide their own centering spring; set this low.: Spēles parasti nodrošina savu centrēšanas atsperi; iestatiet zemu vērtību.
+General simulated rotational inertia added to all wheel movement.: Vispārējā simulētā rotācijas inerce, kas pievienota visām stūres kustībām.
+Handbrake range end (maximum value).: Rokas bremzes diapazona beigas (maksimālā vērtība).
+Handbrake range start (minimum value).: Rokas bremzes diapazona sākums (minimālā vērtība).
+Hold the turn signal button for as long as the signal should stay active.: Turiet pagrieziena rādītāja pogu tik ilgi, kamēr signālam jābūt aktīvam.
+How long the throttle blip lasts.: Gāzes pārsitiena ilgums.
+Include H-pattern shifter settings in this preset.: Iekļaut H-veida pārslēga iestatījumus šajā sagatavē.
+Include base (wheelbase) settings in this preset.: Iekļaut bāzes iestatījumus šajā sagatavē.
+Include dash LED colors in this preset.: Iekļaut displeja LED krāsas šajā sagatavē.
+Include dash indicator settings in this preset.: Iekļaut displeja indikatoru iestatījumus šajā sagatavē.
+Include handbrake settings in this preset.: Iekļaut rokas bremzes iestatījumus šajā sagatavē.
+Include multifunction stalk settings in this preset.: Iekļaut stūres statņa sviru iestatījumus šajā sagatavē.
+Include pedal settings in this preset.: Iekļaut pedāļu iestatījumus šajā sagatavē.
+Include sequential shifter settings in this preset.: Iekļaut sekvenciālā pārslēga iestatījumus šajā sagatavē.
+Include wheel LED colors in this preset.: Iekļaut stūres LED krāsas šajā sagatavē.
+Include wheel settings in this preset.: Iekļaut stūres iestatījumus šajā sagatavē.
+Inertia applied by hands-off protection when you release the wheel.: Inerce, ko pielieto aizsardzība pret atlaišanu, kad atlaižat stūri.
+LED animation played on the RGB buttons when telemetry shows idle.: LED animācija uz RGB pogām, kad telemetrija rāda dīkstāvi.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED animācija uz RPM diodēm, kad telemetrija rāda dīkstāvi.
+LED animation played when the wheel is idle.: LED animācija, kad stūre ir dīkstāvē.
+Low values add realism; high values can mask details.: Zemas vērtības piešķir reālismu; augstas var nomākt detaļas.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Likt sekvenciālajam pārslēgam izmantot tās pašas pogas kā stūres lāpstiņām.
+Make turn signals toggle on/off with each press instead of being held.: Pārslēgt pagriezienu rādītājus ar katru nospiešanu turēšanas vietā.
+Middle for most users; Soft for quieter operation.: Vidējs vairumam lietotāju; Mīksts klusākai darbībai.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Neaktivitātes minūtes līdz dīkstāves apgaismojumam. 0 atspējo noildzi.
+Off by default; enable only if you want per-preset wheel colors.: Pēc noklusējuma izslēgts; iespējojiet tikai tad, ja vēlaties stūres krāsas katrai sagatavei.
+Off to disable idle lighting; Breathing for a subtle effect.: Izslēgts, lai atspējotu dīkstāves apgaismojumu; Elpošana nemanāmam efektam.
+Off to disable; Color cycle for a rainbow effect.: Izslēgts atspējošanai; Krāsu cikls varavīksnes efektam.
+Off to disable; Color cycle to match the RPM LEDs.: Izslēgts atspējošanai; Krāsu cikls saskaņošanai ar RPM diodēm.
+Offset the first curve point to the left or right.: Nobīdīt pirmo līknes punktu pa kreisi vai pa labi.
+On for a complete car-specific setup.: Ieslēgts pilnīgai konkrēta auto konfigurācijai.
+On if the preset should restore dash LED behavior.: Ieslēgts, ja sagatavei jāatjauno displeja LED uzvedība.
+On if the preset should restore dash color settings.: Ieslēgts, ja sagatavei jāatjauno displeja krāsu iestatījumi.
+On if your base has the LED.: Ieslēgts, ja jūsu bāzei ir šī gaismas diode.
+Percent is easier to transfer between cars; RPM is more precise.: Procentus ir vieglāk pārnest starp auto; RPM ir precīzāks.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM spēles apgriezieniem; Izslēgts atspējošanai; Ieslēgts statiskam attēlojumam.
+Select the RPM LED display layout on older wheels.: Izvēlieties RPM LED attēlošanas izkārtojumu vecākām stūrēm.
+Select the RPM LED display layout.: Izvēlieties RPM LED attēlošanas izkārtojumu.
+Select the hands-off protection algorithm.: Izvēlieties aizsardzības pret atlaišanu algoritmu.
+Set according to your car's power band.: Iestatiet atbilstoši jūsu auto jaudas diapazonam.
+Set the left analog stick to behave as buttons or as a D-pad.: Iestatīt kreiso analogo sviru darboties kā pogām vai krusttaustiņam.
+Set the rotary encoder to behave as buttons or as a knob.: Iestatīt rotācijas kodētāju darboties kā pogām vai grozāmam regulatoram.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Vispirms iestatiet spēles stūres attiecību; 540–900 ° ir tipiski ielas automašīnām.
+Skip positional headlight states and use only on/off.: Izlaist pozicionālos lukturu stāvokļus un izmantot tikai iesl./izsl.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Dalīts neatkarīgai sajūga/satvēriena punkta kontrolei; Kombinēts vienam analogam sajūgam.
+Start around 50 % and adjust until downshifts are smooth.: Sāciet ap 50 % un pielāgojiet, līdz pārslēgšanās uz leju ir plūdena.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrija spēles apgriezieniem; Statisks fiksētai krāsai; Izslēgts atspējošanai.
+Throttle output level used for the auto blip.: Gāzes līmenis, ko izmanto automātiskajam pārsitienam.
+Try both modes to see which matches your dash hardware.: Izmēģiniet abus režīmus, lai redzētu, kurš atbilst jūsu displejam.
+Try both modes to see which matches your wheel hardware.: Izmēģiniet abus režīmus, lai redzētu, kurš atbilst jūsu stūrei.
+Try this alternative if the standard wiper compatibility does not work.: Izmēģiniet šo alternatīvu, ja standarta tīrītāju saderība nedarbojas.
+Use only when the in-game wheel does not match your physical wheel.: Izmantojiet tikai tad, ja stūre spēlē nesakrīt ar jūsu fizisko stūri.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Izmantojiet procentus no maks. RPM vai precīzas RPM vērtības vecāku stūru laika punktiem.
+Use percentage of max RPM or exact RPM values for timing points.: Izmantojiet procentus no maks. RPM vai precīzas RPM vērtības laika punktiem.
+Use the rear wiper stalk input as an ignition/start button.: Izmantot aizmugurējā tīrītāja sviras ievadi kā aizdedzes/starta pogu.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Izmantot augšup/lejup kustību tīrītāju vadībai atsevišķu pogu vietā.
+Key Combination Settings: Taustiņu kombināciju iestatījumi
+Include Devices: Iekļaut ierīces
+Limit = {limit}°: Ierobežojums = {limit}°
+Fully depress throttle once: Vienreiz pilnībā nospiediet gāzes pedāli
+Fully depress brake once: Vienreiz pilnībā nospiediet bremzes pedāli
+Fully depress clutch once: Vienreiz pilnībā nospiediet sajūga pedāli
+Fully depress the pedal once, then press Calibrate.: Vienreiz pilnībā nospiediet pedāli un tad nospiediet Kalibrēt.
+If you don't have ES wheel, please update it to the newest firmware: Ja jums nav ES stūres, lūdzu, atjauniniet to uz jaunāko programmaparatūru
+These colors are not saved to the dash: Šīs krāsas netiek saglabātas displejā
+More to come...: Vēl būs...
+Doesn't overwrite unavailable devices: Nepārraksta nepieejamās ierīces
+These colors are not saved to the wheel: Šīs krāsas netiek saglabātas stūrē
+'Default: {name}': 'Noklusējums: {name}'
+Rotary {n} mode: Rotācijas regulatora {n} režīms
+Device disconnected...: Ierīce atvienota...
+'Device disconnected. Trying wheel id: {id}...': 'Ierīce atvienota. Mēģina stūres ID: {id}...'
+Preset settings: Sagataves iestatījumi
+Preset name: Sagataves nosaukums
+Automatic activation: Automātiskā aktivizēšana
+Apply automatically: Piemērot automātiski
+Apply when selected process is running: Piemērot, kad darbojas izvēlētais process
+Process name: Procesa nosaukums
+Select running process: Izvēlēties darbojošos procesu
+Default preset: Noklusējuma sagatave
+Activate if no other automatic preset applies: Aktivizēt, ja nepiemērojas neviena cita automātiskā sagatave
+Delete: Dzēst
+Back: Atpakaļ
+Process name filter: Procesa nosaukuma filtrs
+Process list: Procesu saraksts
+Enter at least three letters: Ievadiet vismaz trīs burtus
+Map game force feedback strength to wheel base output strength at different input levels.: Sasaista spēles FFB stiprumu ar bāzes izvades stiprumu dažādos ievades līmeņos.
+Reset all base settings to their default values.: Atiestatīt visus bāzes iestatījumus uz noklusējuma vērtībām.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Sāciet ar Lineāro sagatavi; citas izmantojiet tikai īpašai nelineārai reakcijai.
+Use this if the wheel base behaves unexpectedly after tuning.: Izmantojiet, ja stūres bāze pēc regulēšanas uzvedas neparedzēti.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Displeja RPM indikatora gaismas diožu krāsas no zemiem līdz augstiem apgriezieniem.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Krāsas displeja indikatoru testa mirgošanas secībai. Netiek saglabātas displejā.
+Default colors for the telemetry flag LEDs on the dash.: Noklusējuma krāsas telemetrijas karogu gaismas diodēm uz displeja.
+Green (low), Red (mid), Magenta (high): Zaļa (zemi), Sarkana (vidēji), Fuksīna (augsti)
+Only visible in RPM mode; tune per car and track.: Redzams tikai RPM režīmā; pielāgojiet katram auto un trasei.
+RPM LED activation points as exact RPM values.: RPM gaismas diožu ieslēgšanās punkti kā precīzas RPM vērtības.
+RPM LED activation points as percentages of max RPM.: RPM gaismas diožu ieslēgšanās punkti procentos no maks. RPM.
+Reset all dash indicator settings to their default values.: Atiestatīt visus displeja indikatoru iestatījumus uz noklusējuma vērtībām.
+Run a preview of the dash RPM and flag indicator patterns.: Palaist displeja RPM un karogu indikatoru rakstu priekšskatījumu.
+Set colors that match your preferred flag meanings.: Iestatiet krāsas atbilstoši vēlamajai karogu nozīmei.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Izmantojiet atšķirīgas krāsas katram RPM diapazonam, lai tās būtu viegli nolasāmas.
+Use the Early/Normal/Late presets as a starting point.: Izmantojiet Agri/Normāli/Vēlu sagataves kā sākumpunktu.
+Use this if LED timing or colors become inconsistent.: Izmantojiet, ja LED laika punkti vai krāsas kļūst nekonsekventas.
+Use to verify LED placement and colors without launching a game.: Izmantojiet, lai pārbaudītu LED izvietojumu un krāsas bez spēles palaišanas.
+Used only for the Test button preview.: Tiek izmantots tikai pogas Tests priekšskatījumam.
+No generic devices have been added to the detection fix list yet.: Noteikšanas labojumu sarakstam vēl nav pievienota neviena vispārīgā ierīce.
+No suitable generic joysticks were found to add to the detection fix list.: Netika atrasts neviens piemērots vispārīgais kursorsviras kontrolieris pievienošanai labojumu sarakstam.
+Return to the list of configured generic devices.: Atgriezties pie konfigurēto vispārīgo ierīču saraksta.
+Use after reviewing available joysticks to add to the detection fix list.: Izmantojiet pēc pieejamo kontrolieru apskates, lai pievienotu tos labojumu sarakstam.
+Calibrate the H-pattern shifter gate positions.: Kalibrēt H-veida pārslēga pārnesumu pozīcijas.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Sekojiet rindā norādītajai secībai: R, 7., R, Neitrālais.'
+Reset the H-pattern auto-blip settings to their default values.: Atiestatīt H-veida pārslēga automātiskā gāzes pārsitiena iestatījumus uz noklusējumu.
+Use this if throttle blip behavior becomes inconsistent.: Izmantojiet, ja gāzes pārsitiens darbojas nestabili.
+Calibrate the handbrake input range.: Kalibrēt rokas bremzes ievades diapazonu.
+Handbrake response curve from raw input to game output.: Rokas bremzes reakcijas līkne no neapstrādātās ievades līdz spēles izvadei.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineāra 1:1 reakcijai; citas sagataves izmantojiet tikai īpašai sajūtai.
+Pull the handbrake fully once when prompted.: Kad tiek prasīts, vienreiz pilnībā pavelciet rokas bremzi.
+Reset the handbrake settings to their default values.: Atiestatīt rokas bremzes iestatījumus uz noklusējuma vērtībām.
+Use this if the handbrake response feels wrong after tuning.: Izmantojiet, ja rokas bremzes reakcija pēc regulēšanas šķiet nepareiza.
+Show information about the Boxflat application and version.: Rādīt informāciju par Boxflat lietotni un tās versiju.
+Use to check the installed version and project links.: Izmantojiet, lai pārbaudītu instalēto versiju un projekta saites.
+Apply workarounds so some games detect MOZA devices correctly.: Piemērot labojumus, lai atsevišķas spēles pareizi atpazītu MOZA ierīces.
+Automatically load the default preset when Boxflat starts.: Automātiski ielādēt noklusējuma sagatavi, palaižot Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Atspējojiet ar Proton 10+ vai Wine 10+; iespējojiet tikai tad, ja spēle joprojām neatpazīst stūri.
+Enable if you want Boxflat available without manually launching it.: Iespējojiet, ja vēlaties, lai Boxflat būtu pieejams bez manuālas palaišanas.
+Enable if you want your default preset applied at startup.: Iespējojiet, ja vēlaties, lai noklusējuma sagatave tiktu lietota palaišanā.
+Enable only when running on startup with background mode active.: Iespējojiet tikai tad, ja lietotne tiek palaista ieslēdzot sistēmu ar aktīvu fona režīmu.
+Enable to keep presets and device handling active.: Iespējojiet, lai saglabātu sagatavju un ierīču pārvaldību aktīvu.
+Enter a number; click Read first to see the current value.: Ievadiet skaitli; vispirms noklikšķiniet uz Lasīt, lai redzētu pašreizējo vērtību.
+Expose brake calibration controls in the Pedals panel.: Parādīt bremzes kalibrēšanas vadīklas sadaļā Pedāļi.
+Keep Boxflat running in the background after the window is closed.: Turpināt darbināt Boxflat fonā pēc loga aizvēršanas.
+Only enable if you need to recalibrate brake limits; use with care.: Iespējojiet tikai tad, ja nepieciešams atkārtoti kalibrēt bremzes robežas; lietojiet piesardzīgi.
+Read the current value, write a new value, or open the command database.: Nolasīt pašreizējo vērtību, ierakstīt jaunu vai atvērt komandu datubāzi.
+Serial command name to read or write.: Seriālās komandas nosaukums lasīšanai vai rakstīšanai.
+Start Boxflat automatically when you log in.: Automātiski palaist Boxflat, piesakoties sistēmā.
+Start Boxflat without showing the main window.: Palaist Boxflat, nerādot galveno logu.
+Use names from the serial command database.: Izmantojiet nosaukumus no seriālo komandu datubāzes.
+Use only if you know what the command does.: Izmantojiet tikai tad, ja zināt, ko šī komanda dara.
+Value to send with the write command.: Vērtība, ko nosūtīt ar rakstīšanas komandu.
+Use this if the pedal response feels wrong after tuning.: Izmantojiet, ja pedāļu reakcija pēc regulēšanas šķiet nepareiza.
+Choose which device settings are included when saving or loading this preset.: Izvēlieties, kuru ierīču iestatījumi tiek iekļauti, saglabājot vai ielādējot šo sagatavi.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importējiet Boxflat .yml sagataves failu no jebkuras vietas datorā vai atveriet sagatavju mapi.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importējiet koplietotu .yml sagataves failu un pēc tam noklikšķiniet uz Ielādēt, lai to piemērotu Moza aparatūrai.
+Include only the devices you want the preset to control.: Iekļaujiet tikai tās ierīces, kuras šai sagatavei jāvada.
+Make sure the desired devices are included before saving.: Pirms saglabāšanas pārliecinieties, ka ir iekļautas vēlamās ierīces.
+Name for the preset being saved.: Saglabājamās sagataves nosaukums.
+Save the current device settings as a preset with the given name.: Saglabāt pašreizējos ierīču iestatījumus kā sagatavi ar norādīto nosaukumu.
+Use a descriptive name that identifies the car or game.: Izmantojiet aprakstošu nosaukumu, kas identificē automašīnu vai spēli.
+Color of the first sequential shifter LED.: Sekvenciālā pārslēga pirmās gaismas diodes krāsa.
+Color of the second sequential shifter LED.: Sekvenciālā pārslēga otrās gaismas diodes krāsa.
+Reset the sequential shifter settings to their default values.: Atiestatīt sekvenciālā pārslēga iestatījumus uz noklusējuma vērtībām.
+Use this if shift direction or LED behavior becomes inconsistent.: Izmantojiet, ja pārslēgšanas virziens vai LED darbība kļūst nekonsekventa.
+Reset all multifunction stalk compatibility settings to their default values.: Atiestatīt visus stūres statņa sviru saderības iestatījumus uz noklusējuma vērtībām.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Izmantojiet, ja pagriezienu rādītāji, lukturi vai tīrītāji darbojas neparedzēti.
+Calibrate the analog clutch paddle range.: Kalibrēt analogo sajūga lāpstiņu diapazonu.
+Color of the idle LED effect on the wheel.: Stūres dīkstāves LED efekta krāsa.
+Colors of the RGB buttons on the wheel.: Stūres RGB pogu krāsas.
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM indikatora gaismas diožu krāsas no zemiem līdz augstiem apgriezieniem.
+Colors of the additional TSW/Racing-style button cluster.: Papildu TSW/Racing stila pogu bloka krāsas.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Krāsas telemetrijas testa mirgošanas secībai. Netiek saglabātas stūrē.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopēt pašreizējo telemetrijas dīkstāves efektu un intervālu uz pogu dīkstāves iestatījumiem.
+Follow the on-screen instructions and fully depress both paddles.: Sekojiet ekrānā redzamajiem norādījumiem un pilnībā nospiediet abas lāpstiņas.
+Green (low), Red (mid), Blue (high): Zaļa (zemi), Sarkana (vidēji), Zila (augsti)
+Only visible on wheels that have the extra TSW buttons.: Redzams tikai stūrēm ar papildu TSW pogām.
+Reset all wheel settings to their default values.: Atiestatīt visus stūres iestatījumus uz noklusējuma vērtībām.
+Run a preview of the RPM and button LED telemetry patterns.: Palaist RPM un pogu LED telemetrijas rakstu priekšskatījumu.
+Set per-button colors to help identify controls in the dark.: Iestatiet krāsas katrai pogai, lai tumsā būtu vieglāk atšķirt vadības elementus.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Izmantojiet, ja LED, lāpstiņu vai pogu darbība kļūst nekonsekventa.
+Use this to keep button and RPM idle animations consistent.: Izmantojiet, lai pogu un RPM dīkstāves animācijas būtu vienādas.
+White: Balta
+White or any dim color to avoid distraction.: Balta vai jebkura pieklusināta krāsa, lai nenovērstu uzmanību.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibrēt analogo sajūga lāpstiņu diapazonu vecākai stūres programmaparatūrai.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Vecākās stūres RPM indikatora gaismas diožu krāsas no zemiem līdz augstiem apgriezieniem.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Krāsas stūres indikatoru testa mirgošanas secībai. Netiek saglabātas stūrē.
+Reset all old-wheel settings to their default values.: Atiestatīt visus vecās stūres iestatījumus uz noklusējuma vērtībām.
+Run a preview of the older wheel's RPM LED patterns.: Palaist vecākās stūres RPM LED rakstu priekšskatījumu.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Izmantojiet, ja LED, lāpstiņu vai pogu darbība vecākajā stūrē kļūst nekonsekventa.
+Language changed: Valoda mainīta
+Restart qBoxflat now to apply the selected language?: Vai pārstartēt qBoxflat tagad, lai lietotu izvēlēto valodu?
+You can keep using qBoxflat and restart later.: Varat turpināt lietot qBoxflat un pārstartēt vēlāk.
+Restart now: Pārstartēt tagad
+Later: Vēlāk
+Restart failed: Pārstartēšana neizdevās
+qBoxflat could not be restarted. Please start it again manually.: Neizdevās pārstartēt qBoxflat. Lūdzu, palaidiet to vēlreiz manuāli.
+Apply the selected language now?: Vai lietot izvēlēto valodu tagad?
+Apply now: Lietot tagad

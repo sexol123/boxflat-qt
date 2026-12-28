@@ -1,0 +1,703 @@
+Home: მთავარი
+Base: ბაზა
+Dash: ეკრანი
+Wheel: საჭე
+Wheel Old: საჭე (ძველი)
+Pedals: პედლები
+H-Pattern Shifter: H-ტიპის გადაცემათა კოლოფი
+Sequential Shifter: სეკვენტალური გადაცემათა კოლოფი
+Handbrake: ხელის მუხრუჭი
+Multifunction Stalks: მულტიფუნქციური ბერკეტები
+Universal Hub: უნივერსალური ჰაბი
+Presets: პროფილები
+Generic Devices: ზოგადი მოწყობილობები
+Other: სხვა
+About: პროგრამის შესახებ
+Effects: ეფექტები
+EQ: ეკვალაიზერი
+Curve: მრუდი
+Misc: სხვადასხვა
+Colors: ფერები
+General: ზოგადი
+RPM: ბრუნი (RPM)
+Buttons: ღილაკები
+Throttle: გაზი
+Brake: მუხრუჭი
+Clutch: სცეპლენია
+Info: ინფორმაცია
+Settings: პარამეტრები
+Center: ცენტრირება
+Calibration: კალიბრაცია
+Calibrate: კალიბრაცია
+Reset: განულება
+Save: შენახვა
+Load: ჩატვირთვა
+Import: იმპორტი
+Open Folder: საქაღალდის გახსნა
+Remove: წაშლა
+Go back: უკან დაბრუნება
+Test: ტესტი
+Play: დაკვრა
+Read: წაკითხვა
+Write: ჩაწერა
+Database: მონაცემთა ბაზა
+Close: დახურვა
+Connected: დაკავშირებულია
+Connecting...: დაკავშირება...
+Disconnected: გათიშულია
+Enabled: ჩართულია
+Disabled: გამორთულია
+Device disconnected: მოწყობილობა გათიშულია
+Show Window: ფანჯრის ჩვენება
+Hide Window: ფანჯრის დამალვა
+Quit: გასვლა
+Preset loaded: პროფილი ჩაიტვირთა
+'Active preset: {preset}': 'აქტიური პროფილი: {preset}'
+Running in the background: მუშაობს ფონურ რეჟიმში
+You can disable this behavior in Other settings: ამის გამორთვა შეგიძლიათ „სხვა“ პარამეტრებში
+Moza Racing software suite — Qt6/KDE edition: Moza Racing პროგრამული უზრუნველყოფა — Qt6/KDE გამოცემა
+'Qt/KDE port: {author}': 'Qt/KDE პორტი: {author}'
+'Upstream Boxflat: {author}': 'ორიგინალი Boxflat: {author}'
+'License: {license}': 'ლიცენზია: {license}'
+Links: ბმულები
+'{app} repository': '{app} რეპოზიტორია'
+Report a Qt/KDE issue: Qt/KDE პრობლემის შეტყობინება
+Upstream Boxflat: ორიგინალი Boxflat
+FFB Driver (universal-pidff): FFB დრაივერი (universal-pidff)
+udev rules guide: udev წესების სახელმძღვანელო
+Request a feature: ფუნქციის მოთხოვნა
+Range: დიაპაზონი
+Default: ნაგულისხმევი
+Recommended: რეკომენდებული
+Wheelbase: საჭის ბაზა
+Steering position: საჭის პოზიცია
+Adjust center point: ცენტრის წერტილის გასწორება
+E-Stop status: ავარიული გაჩერების (E-Stop) სტატუსი
+Throttle input: გაზის სიგნალი
+Brake input: მუხრუჭის სიგნალი
+Clutch input: სცეპლენიის სიგნალი
+Input: შემავალი სიგნალი
+Core settings: ძირითადი პარამეტრები
+Basic settings: საბაზისო პარამეტრები
+Protection: დაცვა
+High Speed Damping: მაღალი სიჩქარის დემპფირება
+Steering input: საჭის სიგნალი
+Wheel Rotation Angle: საჭის ბრუნვის კუთხე
+Round and round: ბრუნვა შეუზღუდავად
+Standby mode: ლოდინის რეჟიმი
+Force Feedback: უკუკავშირი (FFB)
+E-Stop override: ავარიული გაჩერების უგულებელყოფა
+Base torque output: ბაზის ბრუნვის მომენტი
+Game FFB strength: თამაშის FFB სიძლიერე
+Maximum Wheel Speed: საჭის მაქსიმალური სიჩქარე
+Hands-Off Protection: ხელის გაშვებისგან დაცვა
+Protection Mode: დაცვის რეჟიმი
+Mode 1: რეჟიმი 1
+Mode 2: რეჟიმი 2
+Steering Wheel Inertia: საჭის ინერცია
+Damping Level: დემპფირების დონე
+Trigger Speed: ამოქმედების სიჩქარე
+Wheelbase Effects: საჭის ბაზის ეფექტები
+Natural Inertia: ბუნებრივი ინერცია
+Wheel Friction: საჭის ხახუნი
+Wheel Damper: საჭის დემპფერი
+Wheel Spring: საჭის ზამბარა
+Game Effects: თამაშის ეფექტები
+Game Spring: თამაშის ზამბარა
+Game Damper: თამაშის დემპფერი
+Game Friction: თამაშის ხახუნი
+Game Inertia: თამაშის ინერცია
+Soft limit: რბილი შეზღუდვა
+Soft Limit Stiffness: რბილი შეზღუდვის სიმტკიცე
+Soft Limit Strength: რბილი შეზღუდვის ძალა
+Soft Limit Retain Game FFB: თამაშის FFB-ის შენარჩუნება შეზღუდვისას
+Temperature Control Strategy: ტემპერატურის კონტროლის სტრატეგია
+Conservative: კონსერვატიული
+Radical: რადიკალური
+Conservative = 50°C, Radical = 60°C: კონსერვატიული = 50°C, რადიკალური = 60°C
+Force Feedback Reversal: უკუკავშირის (FFB) ინვერსია
+FFB interpolation: FFB ინტერპოლაცია
+Road Sensitivity: გზის მგრძნობელობა
+Base Status Indicator: ბაზის სტატუსის ინდიკატორი
+Temperatures: ტემპერატურები
+Motor Temperature: ძრავის ტემპერატურა
+MOSFET Temperature: MOSFET-ის ტემპერატურა
+MCU Temperature: MCU-ს ტემპერატურა
+Compatibility modes: თავსებადობის რეჟიმები
+Restore default settings: ნაგულისხმევი პარამეტრების აღდგენა
+Other settings: სხვა პარამეტრები
+Application settings: აპლიკაციის პარამეტრები
+Background settings: ფონური რეჟიმის პარამეტრები
+Base Bluetooth: ბაზის Bluetooth
+For the mobile app: მობილური აპლიკაციისთვის
+Base FH5 compatibility mode: ბაზის FH5 თავსებადობის რეჟიმი
+Pedals FH5 compatibility mode: პედლების FH5 თავსებადობის რეჟიმი
+Please, disable this on Linux: გთხოვთ, გამორთოთ Linux-ზე
+Load default preset on application startup: ნაგულისხმევი პროფილის ჩატვირთვა გაშვებისას
+Enable Brake Calibration: მუხრუჭის კალიბრაციის ჩართვა
+Do it at your own risk: გამოიყენეთ საკუთარი რისკით
+Enable Moza detection fixes: Moza-ს აღმოჩენის შესწორებების ჩართვა
+Not needed with Proton 10+: Proton 10+-ზე საჭირო არ არის
+Run in the background: ფონურ რეჟიმში მუშაობა
+Run on startup: სისტემის ჩართვისას გაშვება
+Start hidden: დამალულ რეჟიმში გაშვება
+Language: ენა
+Restart qBoxflat to apply language changes: ენის შესაცვლელად გადატვირთეთ qBoxflat
+Automatic (system): ავტომატური (სისტემური)
+Select the interface language.: აირჩიეთ ინტერფეისის ენა.
+Use Automatic to follow your system locale, or choose a specific language.: სისტემური ენის გამოსაყენებლად აირჩიეთ ავტომატური, ან მიუთითეთ კონკრეტული ენა.
+Tray icon: ტრეის ხატულა
+Match system theme or pick a specific icon: სისტემურ თემასთან შეხამება ან კონკრეტული ხატულის არჩევა
+Automatic (follow theme): ავტომატური (თემის მიხედვით)
+Monochrome light: მონოქრომული ღია
+Monochrome dark: მონოქრომული მუქი
+Full color (app icon): ფერადი (აპლიკაციის ხატულა)
+Select the system tray icon style.: აირჩიეთ სისტემური ტრეის ხატულის სტილი.
+Use Automatic to match light and dark panels, or pick a fixed icon.: ღია და მუქ პანელებთან შესახამებლად გამოიყენეთ ავტომატური, ან აირჩიეთ ფიქსირებული ხატულა.
+Custom command: მომხმარებლის ბრძანება
+Command name: ბრძანების სახელი
+Value: მნიშვნელობა
+Execute command: ბრძანების შესრულება
+Linear: წრფივი
+S Curve: S-მრუდი
+Exponential: ექსპონენციალური
+Parabolic: პარაბოლური
+Inverted S: შებრუნებული S
+Range Start: დიაპაზონის დასაწყისი
+Range End: დიაპაზონის დასასრული
+Reverse Direction: მიმართულების შებრუნება
+Sensor ratio: სენსორების თანაფარდობა
+Handbrake settings: ხელის მუხრუჭის პარამეტრები
+Handbrake Mode: ხელის მუხრუჭის რეჟიმი
+Handbrake Range: ხელის მუხრუჭის დიაპაზონი
+Handbrake Curve: ხელის მუხრუჭის მრუდი
+Handbrake Calibration: ხელის მუხრუჭის კალიბრაცია
+Axis: ღერძი
+Button: ღილაკი
+Button threshold: ღილაკის ზღურბლი
+Pull handbrake fully once: ერთხელ ბოლომდე ამოსწიეთ ხელის მუხრუჭი
+Save preset: პროფილის შენახვა
+Preset Name: პროფილის სახელი
+Preset files: პროფილის ფაილები
+Preset list: პროფილების სია
+No presets saved yet: შენახული პროფილები ჯერ არ არის
+Import a .yml preset from disk or open the presets folder: შემოიტანეთ .yml პროფილი დისკიდან ან გახსენით პროფილების საქაღალდე
+Save your current settings above or import a .yml preset: შეინახეთ მიმდინარე პარამეტრები ზემოთ ან შემოიტანეთ .yml პროფილი
+Indicator modes: ინდიკატორის რეჟიმები
+RPM settings: RPM პარამეტრები
+Timings: ტაიმინგები
+Dash Colors: ეკრანის ფერები
+RPM Colors: RPM ფერები
+Wheel Colors: საჭის ფერები
+Brightness: სიკაშკაშე
+RPM Brightness: RPM-ის სიკაშკაშე
+Buttons Brightness: ღილაკების სიკაშკაშე
+Flag Brightness: დროშების სიკაშკაშე
+'Off': გამორთ.
+'On ': 'ჩართ. '
+Early: ადრეული
+Normal: ნორმალური
+Late: გვიანი
+Soft: რბილი
+Middle: საშუალო
+Hard: ხისტი
+Left: მარცხნივ
+Right: მარჯვნივ
+None: არცერთი
+Static: სტატიკური
+Breathing: სუნთქვა
+Combined: კომბინირებული
+Split: გაყოფილი
+Shift Settings: გადართვის პარამეტრები
+Reverse Shift Direction: გადართვის მიმართულების შებრუნება
+Auto Downshift Throttle Blip: ავტომატური გაზის მიცემა ჩამორთვისას
+Auto Blip Output: ავტო-გაზის სიძლიერე
+Auto Blip Duration: ავტო-გაზის ხანგრძლივობა
+Device Calibration: მოწყობილობის კალიბრაცია
+Connected joysticks: დაკავშირებული ჯოისტიკები
+No configured devices: კონფიგურირებული მოწყობილობები არ არის
+Fix Detection: აღმოჩენის გასწორება
+Ignore Axes: ღერძების იგნორირება
+Ignore Buttons: ღილაკების იგნორირება
+Headlights: ფარები
+Wipers: მინასაწმენდები
+Lights: განათება
+Turn Signals toggle: მობრუნების მაჩვენებლები (გადართვა)
+Turn Signals hold: მობრუნების მაჩვენებლები (დაჭერა)
+Base Port: ბაზის პორტი
+Pedals Port: პედლების პორტი
+Telemetry: ტელემეტრია
+Telemetry Mode: ტელემეტრიის რეჟიმი
+Startup music: ჩართვის მუსიკა
+Volume: ხმის სიმაღლე
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = მხოლოდ კუთხის სენსორი
+
+  100% = მხოლოდ ძალის სენსორი (Load Cell)'
+Accessories: აქსესუარები
+Blink interval (ms): ციმციმის ინტერვალი (მწმ)
+Blinking Interval: ციმციმის ინტერვალი
+Calibrate Paddles: ფრთების კალიბრაცია
+Clutch Paddles: სცეპლენიის ფრთები
+Clutch Split Point: სცეპლენიის მოჭიდების წერტილი
+Current Gear: მიმდინარე გადაცემა
+Cycling instead of discrete buttons: ციკლური გადართვა ცალკეული ღილაკების ნაცვლად
+D-Pad: D-Pad (ჯვარი)
+Dash indicator test: ეკრანის ინდიკატორის ტესტი
+Default = 100%: ნაგულისხმევი = 100%
+Default = 50%: ნაგულისხმევი = 50%
+Devices with detection fix: აღმოჩენის შესწორების მქონე მოწყობილობები
+Does nothing if your base doesn't have it: არაფერს აკეთებს, თუ თქვენს ბაზას არ აქვს
+Dual Clutch Paddles Mode: ორმაგი სცეპლენიის ფრთების რეჟიმი
+Easy rev match: მარტივი ბრუნების სინქრონიზაცია
+FFB Curve: FFB მრუდი
+FFB Equalizer: FFB ეკვალაიზერი
+Flag Default Colors: დროშების ნაგულისხმევი ფერები
+Flags: დროშები
+Flags Indicator: დროშების ინდიკატორი
+Follow instructions here: მიჰყევით ინსტრუქციას აქ
+For games that only have on/off headlights: თამაშებისთვის, სადაც ფარები მხოლოდ ჩართვა/გამორთვითაა
+Game FFB to Output FFB ratio: თამაშის FFB-ის გამომავალ FFB-თან თანაფარდობა
+General mode: ზოგადი რეჟიმი
+Hold button as long as signal is active: ღილაკის დაჭერა სიგნალის აქტიურობის განმავლობაში
+Idle: უმოქმედობა
+Idle effect: უმოქმედობის ეფექტი
+Indicator settings: ინდიკატორის პარამეტრები
+Is it my turn now?: ახლა ჩემი ჯერია?
+Knob (+/-): მბრუნავი გადამრთველი (+/-)
+Left Stick Mode: მარცხენა სტიკის რეჟიმი
+Match: შეთავსება
+Match with telemetry: ტელემეტრიასთან შეთავსება
+Miliseconds: მილიწამები
+Mode: რეჟიმი
+Mostly causes issues: უმეტესად იწვევს პრობლემებს
+No promising devices: შესაფერისი მოწყობილობები არ მოიძებნა
+Offsets first curve point to the left: მრუდის პირველ წერტილს მარცხნივ სწევს
+One and done: ერთხელ და მორჩა
+Paddle Shifter Synchronization: გადართვის ფრთების სინქრონიზაცია
+Percent: პროცენტი
+Perfectly balanced, as all things should be: იდეალურად დაბალანსებული, როგორც ყველაფერი უნდა იყოს
+Port 1: პორტი 1
+Port 2: პორტი 2
+Port 3: პორტი 3
+Press button again when canceling: გაუქმებისას ხელახლა დააჭირეთ ღილაკს
+Pretty immersive: საკმაოდ რეალისტურია
+Preview: წინასწარი ნახვა
+Quick wipe emulation: სწრაფი გაწმენდის ემულაცია
+RPM Blinking: RPM-ის ციმციმი
+RPM Indicator Display Mode: RPM ინდიკატორის ჩვენების რეჟიმი
+RPM Indicator Mode: RPM ინდიკატორის რეჟიმი
+RPM Indicator Timing: RPM ინდიკატორის ტაიმინგი
+RPM Mode: RPM რეჟიმი
+Rear wiper as ignition: უკანა მინასაწმენდი როგორც ანთება
+Repaired non-monotonic handbrake response curve: გასწორდა ხელის მუხრუჭის არამონოტონური მრუდი
+Rotary Encoder Mode: მბრუნავი ენკოდერის რეჟიმი
+S1 Color: S1 ფერი
+S2 Color: S2 ფერი
+Saving: შენახვა
+Select music: მუსიკის არჩევა
+Shift into R > 7th > R > Neutral: 'გადართეთ: R > მე-7 > R > ნეიტრალური'
+Skip positional: პოზიციურის გამოტოვება
+Startup music enabled: ჩართვის მუსიკა ჩართულია
+Stick D-Pad Mode: სტიკის D-Pad რეჟიმი
+Stronger around center: უფრო ძლიერი ცენტრის გარშემო
+Telemetry test: ტელემეტრიის ტესტი
+Throttle blip: გაზის მიცემა (Blip)
+Timeout minutes: ტაიმაუტი (წუთი)
+Unsupported in firmware: Firmware-ში არ არის მხარდაჭერილი
+Up/Down instead of discrete buttons: ზემოთ/ქვემოთ ცალკეული ღილაკების ნაცვლად
+Use the same buttons as paddle shifters. Works with USB now!: იგივე ღილაკების გამოყენება, რაც გადართვის ფრთებს აქვს. უკვე მუშაობს USB-ით!
+Very loud over 20: 20-ზე ზემოთ ძალიან ხმამაღალია
+We are so in sync!: სრულ სინქრონში ვართ!
+Wheel indicator test: საჭის ინდიკატორის ტესტი
+Wipers alternative: ალტერნატიული მინასაწმენდები
+'"Improves" FFB by interpolating between values.': „აუმჯობესებს“ FFB-ს მნიშვნელობებს შორის ინტერპოლაციით.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = მხოლოდ კუთხე; 100 % = მხოლოდ Load Cell. დააყენეთ 100 %, თუ გაქვთ Load Cell კომპლექტი.
+0 – 30 min: 0 – 30 წთ
+10 for a centered curve.: 10 ცენტრირებული მრუდისთვის.
+10 for daytime; lower in a dark room.: 10 დღისით; ბნელ ოთახში შეამცირეთ.
+10 min: 10 წთ
+10 min, or 0 to keep idle lighting always off.: 10 წთ, ან 0 უმოქმედობის განათების მუდმივად გამოსართავად.
+100 % for a linear brake curve.: 100 % წრფივი მუხრუჭის მრუდისთვის.
+100 % for a linear clutch curve.: 100 % წრფივი სცეპლენიის მრუდისთვის.
+100 % for a linear curve.: 100 % წრფივი მრუდისთვის.
+100 % for a linear throttle curve.: 100 % წრფივი გაზის მრუდისთვის.
+100 % for daytime; lower at night.: 100 % დღისით; ღამით შეამცირეთ.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % უმეტესობისთვის; შეამცირეთ მხოლოდ თუ საჭე ზედმეტად მძიმეა. სცადეთ 95 %, თუ FFB არ მუშაობს.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, თუ თამაში იყენებს ცენტრირების ზამბარას; სხვა შემთხვევაში შეამცირეთ.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 მწმ სტანდარტულია; უფრო მოკლე სწრაფი კოლოფებისთვის.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS საჭეებისთვის; შეუსაბამეთ თქვენი საჭის რეკომენდებულ ნიშნულს.
+120 kph is a safe starting point.: 120 კმ/სთ უსაფრთხო საწყისი წერტილია.
+15 for daytime; lower at night.: 15 დღისით; ღამით შეამცირეთ.
+20 % for a linear brake curve.: 20 % წრფივი მუხრუჭის მრუდისთვის.
+20 % for a linear clutch curve.: 20 % წრფივი სცეპლენიის მრუდისთვის.
+20 % for a linear curve.: 20 % წრფივი მრუდისთვის.
+20 % for a linear throttle curve.: 20 % წრფივი გაზის მრუდისთვის.
+20 or lower; the base speaker can be very loud above 20.: 20 ან ნაკლები; 20-ზე ზემოთ ბაზის დინამიკი შეიძლება ძალიან ხმამაღალი იყოს.
+250 is a balanced starting point.: 250 დაბალანსებული საწყისი წერტილია.
+250 ms for a clear but not distracting blink.: 250 მწმ მკაფიო, მაგრამ არა გამაღიზიანებელი ციმციმისთვის.
+2500 ms for a gentle effect.: 2500 მწმ რბილი ეფექტისთვის.
+2500 ms for a gentle pulse.: 2500 მწმ რბილი პულსაციისთვის.
+40 % for a linear brake curve.: 40 % წრფივი მუხრუჭის მრუდისთვის.
+40 % for a linear clutch curve.: 40 % წრფივი სცეპლენიის მრუდისთვის.
+40 % for a linear curve.: 40 % წრფივი მრუდისთვის.
+40 % for a linear throttle curve.: 40 % წრფივი გაზის მრუდისთვის.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 დაბალანსებულია; ნაკლები უფრო რბილი შეგრძნებისთვის, მეტი — მეტი დეტალისთვის.
+50 % is a balanced starting point.: 50 % დაბალანსებული საწყისი წერტილია.
+50 %; adjust to taste.: 50 %; მოირგეთ გემოვნებით.
+50 %; increase for more tire scrub feel.: 50 %; გაზარდეთ საბურავების მოჭიდების მეტი შეგრძნებისთვის.
+50 %; reduce if effects feel exaggerated.: 50 %; შეამცირეთ, თუ ეფექტები გადაჭარბებულია.
+6 provides a clear but not harsh limit.: 6 იძლევა მკაფიო, მაგრამ არა უხეშ შეზღუდვას.
+60 % for a linear brake curve.: 60 % წრფივი მუხრუჭის მრუდისთვის.
+60 % for a linear clutch curve.: 60 % წრფივი სცეპლენიის მრუდისთვის.
+60 % for a linear curve.: 60 % წრფივი მრუდისთვის.
+60 % for a linear throttle curve.: 60 % წრფივი გაზის მრუდისთვის.
+80 % for a linear brake curve.: 80 % წრფივი მუხრუჭის მრუდისთვის.
+80 % for a linear clutch curve.: 80 % წრფივი სცეპლენიის მრუდისთვის.
+80 % for a linear curve.: 80 % წრფივი მრუდისთვის.
+80 % for a linear throttle curve.: 80 % წრფივი გაზის მრუდისთვის.
+Activation threshold when the handbrake is in Button mode.: ამოქმედების ზღურბლი, როცა ხელის მუხრუჭი ღილაკის რეჟიმშია.
+Adjust the strength of each force feedback frequency band.: თითოეული FFB სიხშირის დიაპაზონის სიძლიერის რეგულირება.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: პროფილის ასარჩევად გამოიყენეთ გზის მგრძნობელობის სლაიდერი, შემდეგ დააზუსტეთ ცალკეული ზოლები.
+Adjust to match your car's clutch engagement point.: მოარგეთ თქვენი ავტომობილის სცეპლენიის მოჭიდების წერტილს.
+All off: ყველა გამორთულია
+Automatically blip the throttle on downshifts with an H-pattern shifter.: ავტომატური გაზის მიცემა H-ტიპის კოლოფით ჩამორთვისას.
+Axis for analog control; Button if your game only supports digital handbrake input.: ღერძი ანალოგური მართვისთვის; ღილაკი, თუ თამაშს მხოლოდ ციფრული ხელის მუხრუჭი აქვს.
+Bite point for the split clutch paddles.: მოჭიდების წერტილი გაყოფილი სცეპლენიის ფრთებისთვის.
+Blend between angle sensor and load cell for brake input.: კუთხის სენსორისა და Load Cell-ის შერევა მუხრუჭის სიგნალისთვის.
+Blink interval for the RPM indicator in milliseconds.: RPM ინდიკატორის ციმციმის ინტერვალი მილიწამებში.
+Blink interval for the button idle LED effect.: ღილაკების უმოქმედობის LED ეფექტის ციმციმის ინტერვალი.
+Blink interval for the idle LED effect.: უმოქმედობის LED ეფექტის ციმციმის ინტერვალი.
+Blink interval for the older wheel's RPM indicator in milliseconds.: ძველი საჭის RPM ინდიკატორის ციმციმის ინტერვალი მილიწამებში.
+Blink interval for the telemetry idle LED effect.: ტელემეტრიის უმოქმედობის LED ეფექტის ციმციმის ინტერვალი.
+Calibrate automatically using the Calibration button.: ავტომატური კალიბრაცია „კალიბრაცია“ ღილაკით.
+Choose by ear; preview with the Play button.: აირჩიეთ სმენით; მოუსმინეთ „დაკვრა“ ღილაკით.
+Choose how the RPM LEDs are controlled.: აირჩიეთ, როგორ იმართება RPM LED-ები.
+Choose how the clutch paddles behave.: აირჩიეთ სცეპლენიის ფრთების მუშაობის რეჟიმი.
+Choose how the dash RPM LEDs are controlled.: აირჩიეთ, როგორ იმართება ეკრანის RPM LED-ები.
+Choose how the dash flag LEDs are controlled.: აირჩიეთ, როგორ იმართება ეკრანის დროშების LED-ები.
+Choose how the older wheel's RPM LEDs are controlled.: აირჩიეთ, როგორ იმართება ძველი საჭის RPM LED-ები.
+Choose whether the handbrake is read as an analog axis or a digital button.: აირჩიეთ, ხელის მუხრუჭი იმუშავებს როგორც ანალოგური ღერძი თუ ციფრული ღილაკი.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: კონსერვატიული (50 °C) უფრო ჩუმი მუშაობისთვის; რადიკალური (60 °C) სტაბილური სიმძლავრისთვის.
+Constant: მუდმივი
+Buttons for most sims; Knob if the game supports encoder input.: ღილაკები უმეტესი სიმულატორისთვის; მბრუნავი, თუ თამაშს ენკოდერის მხარდაჭერა აქვს.
+Cycle through headlight modes instead of using discrete buttons.: ფარების რეჟიმების ციკლური გადართვა ცალკეული ღილაკების ნაცვლად.
+Cycle through wiper modes instead of using discrete buttons.: მინასაწმენდების რეჟიმების ციკლური გადართვა ცალკეული ღილაკების ნაცვლად.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad მენიუში ნავიგაციისთვის; ღილაკები დამატებითი ფუნქციებისთვის.
+Damping applied at high wheel speeds.: დემპფირება საჭის მაღალი ბრუნვის სიჩქარისას.
+Damping effect generated by the wheel base.: საჭის ბაზის მიერ გენერირებული დემპფირების ეფექტი.
+Disable if you do not use the MOZA mobile app.: გამორთეთ, თუ არ იყენებთ MOZA მობილურ აპლიკაციას.
+Disable on Linux; only enable if FH5 fails to detect the base.: გამორთეთ Linux-ზე; ჩართეთ მხოლოდ თუ FH5 ვერ პოულობს ბაზას.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: გამორთეთ Linux-ზე; ჩართეთ მხოლოდ თუ FH5 ვერ პოულობს პედლებს.
+Emulate a single quick wipe when a wiper mode is activated.: ერთჯერადი სწრაფი გაწმენდის ემულაცია რეჟიმის ჩართვისას.
+Enable Bluetooth on the wheel base for the mobile app.: Bluetooth-ის ჩართვა საჭის ბაზაზე მობილური აპლიკაციისთვის.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Forza Horizon 5-ის თავსებადობის რეჟიმის ჩართვა პედლებზე.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Forza Horizon 5-ის თავსებადობის რეჟიმის ჩართვა საჭის ბაზაზე.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': უკუკავშირის (FFB) გამოტანის ჩართვა. (ჩართული ნიშნავს, რომ FFB აქტიურია.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: ხელის გაშვებისგან დაცვის ჩართვა საჭის უკონტროლო მოძრაობის შესამცირებლად.
+Enable the base status LED.: ბაზის სტატუსის LED ინდიკატორის ჩართვა.
+Fan and thermal control strategy.: ვენტილატორისა და გაგრილების მართვის სტრატეგია.
+Friction effect generated by the wheel base.: საჭის ბაზის მიერ გენერირებული ხახუნის ეფექტი.
+Gain for game-generated damper effects.: თამაშის მიერ გენერირებული დემპფერის ეფექტების სიძლიერე.
+Gain for game-generated friction effects.: თამაშის მიერ გენერირებული ხახუნის ეფექტების სიძლიერე.
+Gain for game-generated inertia effects.: თამაშის მიერ გენერირებული ინერციის ეფექტების სიძლიერე.
+Gain for game-generated spring effects.: თამაშის მიერ გენერირებული ზამბარის ეფექტების სიძლიერე.
+Global road texture and detail sensitivity.: გზის საფარის ტექსტურისა და დეტალების საერთო მგრძნობელობა.
+Keep game FFB active when the soft limit is engaged.: თამაშის FFB-ის შენარჩუნება რბილი შეზღუდვის ამოქმედებისას.
+Maximum rotational speed of the wheel.: საჭის ბრუნვის მაქსიმალური სიჩქარე.
+Maximum torque output delivered by the wheel base.: საჭის ბაზის მიერ მოწოდებული მაქსიმალური ბრუნვის მომენტი.
+NEVER use it. It actually breaks FFB in a lot of games: არასდროს გამოიყენოთ. ბევრ თამაშში აზიანებს FFB-ს
+Overall strength of game force feedback.: თამაშის უკუკავშირის (FFB) საერთო სიძლიერე.
+Put the wheel base into standby mode.: საჭის ბაზის ლოდინის რეჟიმში გადაყვანა.
+Reverse the direction of force feedback.: უკუკავშირის (FFB) მიმართულების შებრუნება.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: დააყენეთ საჭის ცენტრი. გაასწორეთ საჭე სასურველ ცენტრში და დააჭირეთ „ცენტრირება“.
+Total rotation angle from lock to lock.: სრული ბრუნვის კუთხე ბოლოდან ბოლომდე.
+Speed at which high-speed damping begins to apply.: სიჩქარე, რომლის ზემოთაც ირთვება მაღალი სიჩქარის დემპფირება.
+Spring effect pulling the wheel to center.: ზამბარის ეფექტი, რომელიც საჭეს ცენტრისკენ აბრუნებს.
+Stiffness of the soft limit at the rotation boundary.: რბილი შეზღუდვის სიმტკიცე ბრუნვის კუთხის საზღვარზე.
+Strength of the soft limit effect.: რბილი შეზღუდვის ეფექტის ძალა.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: ჯერ სცადეთ რეჟიმი 1; თუ რხევა გაგრძელდა, გადართეთ რეჟიმ 2-ზე.
+Use sparingly; too much damping makes the wheel feel muddy.: გამოიყენეთ ზომიერად; ზედმეტი დემპფირება საჭეს მძიმესა და ბუნდოვანს ხდის.
+Leave at 0 % unless high-speed rotation feels unstable.: დატოვეთ 0 %, თუ მაღალ სიჩქარეზე ბრუნვა არასტაბილური არ არის.
+Leave at 100 % unless you need to limit wheel spin.: დატოვეთ 100 %, თუ არ გჭირდებათ საჭის ბრუნვის შეზღუდვა.
+Start at 100 %.: დაიწყეთ 100 %-ით.
+Start at 100 %; cut rumble by lowering this band.: დაიწყეთ 100 %-ით; გუგუნის შესამცირებლად დაწიეთ ეს ზოლი.
+Start at 100 %; raise slightly for more high-frequency detail.: დაიწყეთ 100 %-ით; ოდნავ ასწიეთ მაღალი სიხშირის მეტი დეტალისთვის.
+Start at 80 % and adjust per game.: დაიწყეთ 80 %-ით და მოარგეთ თითოეულ თამაშს.
+Keep on unless debugging or using an E-Stop.: დატოვეთ ჩართული, გარდა დიაგნოსტიკისა ან E-Stop-ის გამოყენებისა.
+Keep off during normal use.: ჩვეულებრივ რეჟიმში დატოვეთ გამორთული.
+Off; enable only if a specific game inverts FFB.: გამორთულია; ჩართეთ მხოლოდ თუ თამაში აბრუნებს FFB-ს.
+Off for normal operation; enable only if the pedal input is inverted.: ჩვეულებრივ გამორთულია; ჩართეთ მხოლოდ თუ პედლის სიგნალი შებრუნებულია.
+Off for normal operation; enable only if the input is inverted.: ჩვეულებრივ გამორთულია; ჩართეთ მხოლოდ თუ სიგნალი შებრუნებულია.
+Off for normal operation; enable only if upshift/downshift are swapped.: ჩვეულებრივ გამორთულია; ჩართეთ მხოლოდ თუ აწევა/ჩამოწევა არეულია.
+Reverse the brake pedal direction.: მუხრუჭის პედლის მიმართულების შებრუნება.
+Reverse the clutch pedal direction.: სცეპლენიის პედლის მიმართულების შებრუნება.
+Reverse the throttle pedal direction.: გაზის პედლის მიმართულების შებრუნება.
+Reverse the handbrake input direction.: ხელის მუხრუჭის სიგნალის მიმართულების შებრუნება.
+Reverse the shift direction of the sequential shifter.: სეკვენტალური კოლოფის გადართვის მიმართულების შებრუნება.
+'On': ჩართ.
+Play a startup sound when the base powers on.: ჩართვის ხმის დაკვრა ბაზის კვების ჩართვისას.
+Play the selected startup music track now.: არჩეული ჩართვის მუსიკის ახლავე დაკვრა.
+Select the startup music track.: აირჩიეთ ჩართვის მუსიკალური კომპოზიცია.
+Startup music volume.: ჩართვის მუსიკის ხმის სიმაღლე.
+Use to preview the selected track and volume.: არჩეული მელოდიისა და ხმის სიმაღლის წინასწარი მოსმენა.
+Off if you prefer a silent startup.: გამორთეთ, თუ უხმო ჩართვა გირჩევნიათ.
+FFB equalizer band at 10 Hz.: FFB ეკვალაიზერის ზოლი 10 ჰც-ზე.
+FFB equalizer band at 15 Hz.: FFB ეკვალაიზერის ზოლი 15 ჰც-ზე.
+FFB equalizer band at 25 Hz.: FFB ეკვალაიზერის ზოლი 25 ჰც-ზე.
+FFB equalizer band at 40 Hz.: FFB ეკვალაიზერის ზოლი 40 ჰც-ზე.
+FFB equalizer band at 60 Hz.: FFB ეკვალაიზერის ზოლი 60 ჰც-ზე.
+FFB equalizer band at 100 Hz.: FFB ეკვალაიზერის ზოლი 100 ჰც-ზე.
+FFB curve output at 20 % game FFB input.: FFB მრუდის გამომავალი 20 % თამაშის FFB-ზე.
+FFB curve output at 40 % game FFB input.: FFB მრუდის გამომავალი 40 % თამაშის FFB-ზე.
+FFB curve output at 60 % game FFB input.: FFB მრუდის გამომავალი 60 % თამაშის FFB-ზე.
+FFB curve output at 80 % game FFB input.: FFB მრუდის გამომავალი 80 % თამაშის FFB-ზე.
+FFB curve output at 100 % game FFB input.: FFB მრუდის გამომავალი 100 % თამაშის FFB-ზე.
+Brake curve output at 20 % raw input.: მუხრუჭის მრუდის გამომავალი 20 % სიგნალზე.
+Brake curve output at 40 % raw input.: მუხრუჭის მრუდის გამომავალი 40 % სიგნალზე.
+Brake curve output at 60 % raw input.: მუხრუჭის მრუდის გამომავალი 60 % სიგნალზე.
+Brake curve output at 80 % raw input.: მუხრუჭის მრუდის გამომავალი 80 % სიგნალზე.
+Brake curve output at 100 % raw input.: მუხრუჭის მრუდის გამომავალი 100 % სიგნალზე.
+Throttle curve output at 20 % raw input.: გაზის მრუდის გამომავალი 20 % სიგნალზე.
+Throttle curve output at 40 % raw input.: გაზის მრუდის გამომავალი 40 % სიგნალზე.
+Throttle curve output at 60 % raw input.: გაზის მრუდის გამომავალი 60 % სიგნალზე.
+Throttle curve output at 80 % raw input.: გაზის მრუდის გამომავალი 80 % სიგნალზე.
+Throttle curve output at 100 % raw input.: გაზის მრუდის გამომავალი 100 % სიგნალზე.
+Clutch curve output at 20 % raw input.: სცეპლენიის მრუდის გამომავალი 20 % სიგნალზე.
+Clutch curve output at 40 % raw input.: სცეპლენიის მრუდის გამომავალი 40 % სიგნალზე.
+Clutch curve output at 60 % raw input.: სცეპლენიის მრუდის გამომავალი 60 % სიგნალზე.
+Clutch curve output at 80 % raw input.: სცეპლენიის მრუდის გამომავალი 80 % სიგნალზე.
+Clutch curve output at 100 % raw input.: სცეპლენიის მრუდის გამომავალი 100 % სიგნალზე.
+Handbrake curve output at 20 % raw input.: ხელის მუხრუჭის მრუდის გამომავალი 20 % სიგნალზე.
+Handbrake curve output at 40 % raw input.: ხელის მუხრუჭის მრუდის გამომავალი 40 % სიგნალზე.
+Handbrake curve output at 60 % raw input.: ხელის მუხრუჭის მრუდის გამომავალი 60 % სიგნალზე.
+Handbrake curve output at 80 % raw input.: ხელის მუხრუჭის მრუდის გამომავალი 80 % სიგნალზე.
+Handbrake curve output at 100 % raw input.: ხელის მუხრუჭის მრუდის გამომავალი 100 % სიგნალზე.
+Throttle pedal minimum raw value.: გაზის პედლის მინიმალური ნედლი მნიშვნელობა.
+Throttle pedal maximum raw value.: გაზის პედლის მაქსიმალური ნედლი მნიშვნელობა.
+Brake pedal minimum raw value.: მუხრუჭის პედლის მინიმალური ნედლი მნიშვნელობა.
+Brake pedal maximum raw value.: მუხრუჭის პედლის მაქსიმალური ნედლი მნიშვნელობა.
+Clutch pedal minimum raw value.: სცეპლენიის პედლის მინიმალური ნედლი მნიშვნელობა.
+Clutch pedal maximum raw value.: სცეპლენიის პედლის მაქსიმალური ნედლი მნიშვნელობა.
+RPM at which the first (lowest) LED turns on.: ბრუნი (RPM), რომელზეც ინთება პირველი (უმცირესი) LED.
+RPM at which the second LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეორე LED.
+RPM at which the third LED turns on.: ბრუნი (RPM), რომელზეც ინთება მესამე LED.
+RPM at which the fourth LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეოთხე LED.
+RPM at which the fifth LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეხუთე LED.
+RPM at which the sixth LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეექვსე LED.
+RPM at which the seventh LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეშვიდე LED.
+RPM at which the eighth LED turns on.: ბრუნი (RPM), რომელზეც ინთება მერვე LED.
+RPM at which the ninth LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეცხრე LED.
+RPM at which the tenth (highest) LED turns on.: ბრუნი (RPM), რომელზეც ინთება მეათე (უმაღლესი) LED.
+Brightness of the RGB buttons.: RGB ღილაკების სიკაშკაშე.
+Brightness of the RPM LEDs.: RPM LED-ების სიკაშკაშე.
+Brightness of the dash RPM LEDs.: ეკრანის RPM LED-ების სიკაშკაშე.
+Brightness of the dash flag LEDs.: ეკრანის დროშების LED-ების სიკაშკაშე.
+Brightness of the older wheel's RPM LEDs.: ძველი საჭის RPM LED-ების სიკაშკაშე.
+Brightness of the sequential shifter LEDs.: სეკვენტალური კოლოფის LED-ების სიკაშკაშე.
+Enable for cars without auto-blip if you heel-and-toe manually.: ჩართეთ ავტო-გაზის არმქონე მანქანებისთვის, თუ Heel-and-Toe-ს არ იყენებთ.
+Enable for games that have only a simple headlight on/off control.: ჩართეთ თამაშებისთვის, სადაც ფარების მხოლოდ მარტივი ჩართვა/გამორთვაა.
+Enable for games that only support a single headlight toggle.: ჩართეთ თამაშებისთვის, სადაც ფარების მხოლოდ ერთი გადამრთველი ღილაკია.
+Enable for games that only support a single wiper toggle.: ჩართეთ თამაშებისთვის, სადაც მინასაწმენდის მხოლოდ ერთი გადამრთველი ღილაკია.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: ჩართეთ რეალიზმისთვის, თუ უკანა მინასაწმენდი ანთებაზეა მიბმული.
+Enable for powerful bases if the wheel oscillates when released.: ჩართეთ მძლავრი ბაზებისთვის, თუ ხელის გაშვებისას საჭე ირხევა.
+Enable if the preset targets a car driven with a sequential shifter.: ჩართეთ, თუ პროფილი განკუთვნილია სეკვენტალური კოლოფის მქონე მანქანისთვის.
+Enable if the preset targets a car driven with an H-pattern shifter.: ჩართეთ, თუ პროფილი განკუთვნილია H-ტიპის კოლოფის მქონე მანქანისთვის.
+Enable if the preset targets a car driven with multifunction stalks.: ჩართეთ, თუ პროფილი განკუთვნილია მულტიფუნქციური ბერკეტების მქონე მანქანისთვის.
+Enable if the preset targets a car that uses the handbrake.: ჩართეთ, თუ პროფილი განკუთვნილია ხელის მუხრუჭის მქონე მანქანისთვის.
+Enable if you want the sequential module and paddles to share bindings.: ჩართეთ, თუ გსურთ სეკვენტალურმა კოლოფმა და ფრთებმა ერთი ღილაკები გაიზიარონ.
+Enable if you want to retain road feel at the limit.: ჩართეთ, თუ გსურთ გზის შეგრძნების შენარჩუნება ზღვარზე.
+Enable if your car requires a brief wipe input before the selected mode takes over.: ჩართეთ, თუ რეჟიმის შეცვლამდე საჭიროა მოკლე გაწმენდის სიგნალი.
+Enable if your game expects a held input for turn signals.: ჩართეთ, თუ თამაში მოითხოვს მობრუნების მაჩვენებლის ღილაკზე დაჭერას.
+Enable if your game expects a toggle input for turn signals.: ჩართეთ, თუ თამაში მოითხოვს მობრუნების მაჩვენებლის გადართვას.
+Enable only the combinations you use frequently to avoid accidental triggers.: შემთხვევითი ამოქმედების თავიდან ასაცილებლად ჩართეთ მხოლოდ ხშირად გამოყენებული კომბინაციები.
+Enable or disable wheel button combinations for quick settings changes.: საჭის ღილაკების კომბინაციების ჩართვა/გამორთვა სწრაფი პარამეტრებისთვის.
+Flags for game telemetry; On for a static display; Off to disable.: დროშები თამაშის ტელემეტრიისთვის; ჩართ. სტატიკურისთვის; გამორთ. გასათიშად.
+Games usually provide their own centering spring; set this low.: თამაშები ჩვეულებრივ თავად უზრუნველყოფენ ცენტრირებას; დააყენეთ დაბალზე.
+General simulated rotational inertia added to all wheel movement.: საჭის ყველა მოძრაობაზე დამატებული საერთო სიმულირებული ბრუნვითი ინერცია.
+Handbrake range end (maximum value).: ხელის მუხრუჭის დიაპაზონის დასასრული (მაქსიმალური მნიშვნელობა).
+Handbrake range start (minimum value).: ხელის მუხრუჭის დიაპაზონის დასაწყისი (მინიმალური მნიშვნელობა).
+Hold the turn signal button for as long as the signal should stay active.: დააჭირეთ მობრუნების მაჩვენებლის ღილაკს, სანამ სიგნალი აქტიური უნდა იყოს.
+How long the throttle blip lasts.: რამდენ ხანს გრძელდება ავტომატური გაზის მიცემა.
+Include H-pattern shifter settings in this preset.: H-ტიპის კოლოფის პარამეტრების ჩართვა ამ პროფილში.
+Include base (wheelbase) settings in this preset.: საჭის ბაზის პარამეტრების ჩართვა ამ პროფილში.
+Include dash LED colors in this preset.: ეკრანის LED ფერების ჩართვა ამ პროფილში.
+Include dash indicator settings in this preset.: ეკრანის ინდიკატორის პარამეტრების ჩართვა ამ პროფილში.
+Include handbrake settings in this preset.: ხელის მუხრუჭის პარამეტრების ჩართვა ამ პროფილში.
+Include multifunction stalk settings in this preset.: მულტიფუნქციური ბერკეტების პარამეტრების ჩართვა ამ პროფილში.
+Include pedal settings in this preset.: პედლების პარამეტრების ჩართვა ამ პროფილში.
+Include sequential shifter settings in this preset.: სეკვენტალური კოლოფის პარამეტრების ჩართვა ამ პროფილში.
+Include wheel LED colors in this preset.: საჭის LED ფერების ჩართვა ამ პროფილში.
+Include wheel settings in this preset.: საჭის პარამეტრების ჩართვა ამ პროფილში.
+Inertia applied by hands-off protection when you release the wheel.: ინერცია, რომელსაც ხელის გაშვებისგან დაცვა იყენებს საჭის გაშვებისას.
+LED animation played on the RGB buttons when telemetry shows idle.: RGB ღილაკების LED ანიმაცია ტელემეტრიის უმოქმედობისას.
+LED animation played on the RPM LEDs when telemetry shows idle.: RPM LED-ების ანიმაცია ტელემეტრიის უმოქმედობისას.
+LED animation played when the wheel is idle.: LED ანიმაცია საჭის უმოქმედობისას.
+Low values add realism; high values can mask details.: დაბალი მნიშვნელობები მატებს რეალიზმს; მაღალი ფარავს დეტალებს.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: სეკვენტალური კოლოფის მიერ საჭის გადართვის ფრთების ღილაკების გამოყენება.
+Make turn signals toggle on/off with each press instead of being held.: მობრუნების მაჩვენებლების ჩართვა/გამორთვა ყოველ დაჭერაზე, დაჭერილად ყოფნის ნაცვლად.
+Middle for most users; Soft for quieter operation.: საშუალო უმეტესობისთვის; რბილი უფრო ჩუმი მუშაობისთვის.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: უმოქმედობის წუთები განათების ჩართვამდე. 0 თიშავს ტაიმაუტს.
+Off by default; enable only if you want per-preset wheel colors.: ნაგულისხმევად გამორთულია; ჩართეთ მხოლოდ თუ გსურთ საჭის ფერები პროფილის მიხედვით.
+Off to disable idle lighting; Breathing for a subtle effect.: გამორთ. გასათიშად; სუნთქვა რბილი ეფექტისთვის.
+Off to disable; Color cycle for a rainbow effect.: გამორთ. გასათიშად; ფერების ციკლი ცისარტყელას ეფექტისთვის.
+Off to disable; Color cycle to match the RPM LEDs.: გამორთ. გასათიშად; ფერების ციკლი RPM LED-ებთან შესახამებლად.
+Offset the first curve point to the left or right.: მრუდის პირველი წერტილის გაწევა მარცხნივ ან მარჯვნივ.
+On for a complete car-specific setup.: ჩართ. კონკრეტული მანქანის სრული კონფიგურაციისთვის.
+On if the preset should restore dash LED behavior.: ჩართ., თუ პროფილმა უნდა აღადგინოს ეკრანის LED-ების ქცევა.
+On if the preset should restore dash color settings.: ჩართ., თუ პროფილმა უნდა აღადგინოს ეკრანის ფერები.
+On if your base has the LED.: ჩართ., თუ თქვენს ბაზას აქვს ეს LED.
+Percent is easier to transfer between cars; RPM is more precise.: პროცენტი უფრო მოსახერხებელია სხვადასხვა მანქანისთვის; RPM უფრო ზუსტია.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM თამაშის ბრუნებისთვის; გამორთ. გასათიშად; ჩართ. სტატიკურისთვის.
+Select the RPM LED display layout on older wheels.: აირჩიეთ RPM LED-ების ჩვენების სტილი ძველ საჭეებზე.
+Select the RPM LED display layout.: აირჩიეთ RPM LED-ების ჩვენების სტილი.
+Select the hands-off protection algorithm.: აირჩიეთ ხელის გაშვებისგან დაცვის ალგორითმი.
+Set according to your car's power band.: დააყენეთ თქვენი მანქანის ძრავის ბრუნების დიაპაზონის მიხედვით.
+Set the left analog stick to behave as buttons or as a D-pad.: 'მარცხენა ანალოგური სტიკის რეჟიმი: ღილაკები ან D-Pad.'
+Set the rotary encoder to behave as buttons or as a knob.: 'მბრუნავი ენკოდერის რეჟიმი: ღილაკები ან მბრუნავი გადამრთველი.'
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: ჯერ დააყენეთ თამაშში; 540–900 ° სტანდარტულია სამგზავრო მანქანებისთვის.
+Skip positional headlight states and use only on/off.: ფარების პოზიციური რეჟიმების გამოტოვება და მხოლოდ ჩართვა/გამორთვის გამოყენება.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: გაყოფილი მოჭიდების წერტილის კონტროლისთვის; კომბინირებული ერთი ანალოგური სცეპლენიისთვის.
+Start around 50 % and adjust until downshifts are smooth.: დაიწყეთ დაახლოებით 50 %-დან და დააზუსტეთ რბილ ჩამორთვამდე.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: ტელემეტრია თამაშის RPM-ისთვის; სტატიკური ფიქსირებული ფერისთვის; გამორთ. გასათიშად.
+Throttle output level used for the auto blip.: გაზის დონე, რომელიც გამოიყენება ავტომატური გაზის მიცემისას.
+Try both modes to see which matches your dash hardware.: სცადეთ ორივე რეჟიმი, რათა იპოვოთ შესაფერისი თქვენი ეკრანისთვის.
+Try both modes to see which matches your wheel hardware.: სცადეთ ორივე რეჟიმი, რათა იპოვოთ შესაფერისი თქვენი საჭისთვის.
+Try this alternative if the standard wiper compatibility does not work.: სცადეთ ეს ალტერნატივა, თუ სტანდარტული მინასაწმენდების რეჟიმი არ მუშაობს.
+Use only when the in-game wheel does not match your physical wheel.: გამოიყენეთ მხოლოდ მაშინ, როცა თამაშის საჭე არ ემთხვევა ფიზიკურ საჭეს.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: მაქსიმალური RPM-ის პროცენტის ან ზუსტი მნიშვნელობების გამოყენება ძველი საჭისთვის.
+Use percentage of max RPM or exact RPM values for timing points.: მაქსიმალური RPM-ის პროცენტის ან ზუსტი მნიშვნელობების გამოყენება.
+Use the rear wiper stalk input as an ignition/start button.: უკანა მინასაწმენდის ბერკეტის გამოყენება ანთების/სტარტის ღილაკად.
+Use up/down rocker motion for wiper control instead of discrete buttons.: ზემოთ/ქვემოთ მოძრაობის გამოყენება მინასაწმენდებისთვის ცალკეული ღილაკების ნაცვლად.
+Key Combination Settings: ღილაკების კომბინაციების პარამეტრები
+Include Devices: მოწყობილობების ჩართვა
+Limit = {limit}°: ლიმიტი = {limit}°
+Fully depress throttle once: ერთხელ ბოლომდე დააჭირეთ გაზის პედალს
+Fully depress brake once: ერთხელ ბოლომდე დააჭირეთ მუხრუჭის პედალს
+Fully depress clutch once: ერთხელ ბოლომდე დააჭირეთ სცეპლენიის პედალს
+Fully depress the pedal once, then press Calibrate.: ერთხელ ბოლომდე დააჭირეთ პედალს, შემდეგ დააჭირეთ „კალიბრაცია“.
+If you don't have ES wheel, please update it to the newest firmware: თუ არ გაქვთ ES საჭე, გთხოვთ განაახლოთ უახლეს Firmware-ზე
+These colors are not saved to the dash: ეს ფერები არ ინახება ეკრანში
+More to come...: მალე დაემატება...
+Doesn't overwrite unavailable devices: არ გადააწერს მიუწვდომელ მოწყობილობებს
+These colors are not saved to the wheel: ეს ფერები არ ინახება საჭეში
+'Default: {name}': 'ნაგულისხმევი: {name}'
+Rotary {n} mode: მბრუნავი {n} რეჟიმი
+Device disconnected...: მოწყობილობა გათიშულია...
+'Device disconnected. Trying wheel id: {id}...': 'მოწყობილობა გათიშულია. საჭის ID-ის შემოწმება: {id}...'
+Preset settings: პროფილის პარამეტრები
+Preset name: პროფილის სახელი
+Automatic activation: ავტომატური გააქტიურება
+Apply automatically: ავტომატური გამოყენება
+Apply when selected process is running: გამოყენება არჩეული პროცესის მუშაობისას
+Process name: პროცესის სახელი
+Select running process: გაშვებული პროცესის არჩევა
+Default preset: ნაგულისხმევი პროფილი
+Activate if no other automatic preset applies: გააქტიურება, თუ სხვა ავტომატური პროფილი არ მოქმედებს
+Delete: წაშლა
+Back: უკან
+Process name filter: პროცესის სახელის ფილტრი
+Process list: პროცესების სია
+Enter at least three letters: შეიყვანეთ მინიმუმ სამი ასო
+Map game force feedback strength to wheel base output strength at different input levels.: თამაშის FFB სიძლიერის შესაბამისობა საჭის ბაზის გამომავალ ძალასთან სხვადასხვა დონეზე.
+Reset all base settings to their default values.: ბაზის ყველა პარამეტრის ნაგულისხმევ მნიშვნელობებზე დაბრუნება.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: დაიწყეთ წრფივი პროფილით; სხვები გამოიყენეთ მხოლოდ არაწრფივი რეაგირებისთვის.
+Use this if the wheel base behaves unexpectedly after tuning.: გამოიყენეთ, თუ საჭის ბაზა პარამეტრების შეცვლის შემდეგ უცნაურად იქცევა.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: ეკრანის RPM LED-ების ფერები დაბალი ბრუნიდან მაღალამდე.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: ეკრანის ინდიკატორის ტესტის ფერები. არ ინახება ეკრანში.
+Default colors for the telemetry flag LEDs on the dash.: ეკრანზე ტელემეტრიის დროშების LED-ების ნაგულისხმევი ფერები.
+Green (low), Red (mid), Magenta (high): მწვანე (დაბალი), წითელი (საშუალო), იასამნისფერი (მაღალი)
+Only visible in RPM mode; tune per car and track.: ჩანს მხოლოდ RPM რეჟიმში; მოარგეთ მანქანასა და ტრასას.
+RPM LED activation points as exact RPM values.: RPM LED-ების ანთების წერტილები ზუსტ ბრუნებში.
+RPM LED activation points as percentages of max RPM.: RPM LED-ების ანთების წერტილები მაქსიმალური ბრუნის პროცენტებში.
+Reset all dash indicator settings to their default values.: ეკრანის ინდიკატორის ყველა პარამეტრის განულება.
+Run a preview of the dash RPM and flag indicator patterns.: ეკრანის RPM და დროშების ინდიკატორის ტესტის გაშვება.
+Set colors that match your preferred flag meanings.: დააყენეთ ფერები სასურველი დროშების მნიშვნელობების მიხედვით.
+Use distinct colors for each RPM range so they are easy to read at a glance.: გამოიყენეთ მკვეთრად განსხვავებული ფერები თითოეული RPM დიაპაზონისთვის.
+Use the Early/Normal/Late presets as a starting point.: საწყის წერტილად გამოიყენეთ ადრეული/ნორმალური/გვიანი პროფილები.
+Use this if LED timing or colors become inconsistent.: გამოიყენეთ, თუ LED ტაიმინგი ან ფერები აირია.
+Use to verify LED placement and colors without launching a game.: LED-ების განლაგებისა და ფერების შესამოწმებლად თამაშის გაშვების გარეშე.
+Used only for the Test button preview.: გამოიყენება მხოლოდ „ტესტი“ ღილაკით წინასწარი ნახვისთვის.
+No generic devices have been added to the detection fix list yet.: აღმოჩენის შესწორების სიაში ზოგადი მოწყობილობები ჯერ არ დამატებულა.
+No suitable generic joysticks were found to add to the detection fix list.: სიაში დასამატებელი შესაფერისი ჯოისტიკები ვერ მოიძებნა.
+Return to the list of configured generic devices.: კონფიგურირებული ზოგადი მოწყობილობების სიაში დაბრუნება.
+Use after reviewing available joysticks to add to the detection fix list.: გამოიყენეთ ხელმისაწვდომი ჯოისტიკების არჩევის შემდეგ სიაში დასამატებლად.
+Calibrate the H-pattern shifter gate positions.: H-ტიპის კოლოფის გადაცემების პოზიციების კალიბრაცია.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'მიჰყევით ნაჩვენებ თანმიმდევრობას: R, მე-7, R, ნეიტრალური.'
+Reset the H-pattern auto-blip settings to their default values.: H-ტიპის კოლოფის ავტო-გაზის პარამეტრების განულება.
+Use this if throttle blip behavior becomes inconsistent.: გამოიყენეთ, თუ გაზის მიცემა არასტაბილურად მუშაობს.
+Calibrate the handbrake input range.: ხელის მუხრუჭის დიაპაზონის კალიბრაცია.
+Handbrake response curve from raw input to game output.: ხელის მუხრუჭის რეაგირების მრუდი სიგნალიდან თამაშში გამოტანამდე.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: წრფივი 1:1 რეაგირებისთვის; სხვები გამოიყენეთ მხოლოდ განსაკუთრებული შეგრძნებისთვის.
+Pull the handbrake fully once when prompted.: მოთხოვნისას ერთხელ ბოლომდე ამოსწიეთ ხელის მუხრუჭი.
+Reset the handbrake settings to their default values.: ხელის მუხრუჭის პარამეტრების განულება.
+Use this if the handbrake response feels wrong after tuning.: გამოიყენეთ, თუ ხელის მუხრუჭი დარეგულირების შემდეგ არასწორად რეაგირებს.
+Show information about the Boxflat application and version.: ინფორმაციის ჩვენება Boxflat აპლიკაციისა და ვერსიის შესახებ.
+Use to check the installed version and project links.: დაინსტალირებული ვერსიისა და პროექტის ბმულების შესამოწმებლად.
+Apply workarounds so some games detect MOZA devices correctly.: შესწორებების გამოყენება, რათა ზოგმა თამაშმა სწორად ამოიცნოს MOZA მოწყობილობები.
+Automatically load the default preset when Boxflat starts.: ნაგულისხმევი პროფილის ავტომატური ჩატვირთვა გაშვებისას.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: გამორთეთ Proton 10+/Wine 10+-ზე; ჩართეთ მხოლოდ თუ თამაში მაინც ვერ ხედავს საჭეს.
+Enable if you want Boxflat available without manually launching it.: ჩართეთ, თუ გსურთ აპლიკაცია ავტომატურად იყოს ხელმისაწვდომი.
+Enable if you want your default preset applied at startup.: ჩართეთ, თუ გსურთ ნაგულისხმევი პროფილი გაშვებისას ჩაიტვირთოს.
+Enable only when running on startup with background mode active.: ჩართეთ მხოლოდ ავტოგაშვებისას ფონური რეჟიმით.
+Enable to keep presets and device handling active.: ჩართეთ პროფილებისა და მოწყობილობების მართვის აქტიურად შესანარჩუნებლად.
+Enter a number; click Read first to see the current value.: შეიყვანეთ რიცხვი; მიმდინარე მნიშვნელობის სანახავად ჯერ დააჭირეთ „წაკითხვა“.
+Expose brake calibration controls in the Pedals panel.: მუხრუჭის კალიბრაციის პარამეტრების ჩვენება პედლების პანელში.
+Keep Boxflat running in the background after the window is closed.: აპლიკაციის ფონურ რეჟიმში დატოვება ფანჯრის დახურვის შემდეგ.
+Only enable if you need to recalibrate brake limits; use with care.: ჩართეთ მხოლოდ მუხრუჭის ლიმიტების ხელახალი კალიბრაციისთვის; გამოიყენეთ ფრთხილად.
+Read the current value, write a new value, or open the command database.: მიმდინარე მნიშვნელობის წაკითხვა, ახლის ჩაწერა ან ბრძანებების ბაზის გახსნა.
+Serial command name to read or write.: სერიული ბრძანების სახელი წასაკითხად ან ჩასაწერად.
+Start Boxflat automatically when you log in.: აპლიკაციის ავტომატური გაშვება სისტემაში შესვლისას.
+Start Boxflat without showing the main window.: აპლიკაციის გაშვება მთავარი ფანჯრის ჩვენების გარეშე.
+Use names from the serial command database.: გამოიყენეთ სახელები სერიული ბრძანებების ბაზიდან.
+Use only if you know what the command does.: გამოიყენეთ მხოლოდ თუ იცით, რას აკეთებს ეს ბრძანება.
+Value to send with the write command.: ჩაწერის ბრძანებით გასაგზავნი მნიშვნელობა.
+Use this if the pedal response feels wrong after tuning.: გამოიყენეთ, თუ პედლები დარეგულირების შემდეგ არასწორად რეაგირებენ.
+Choose which device settings are included when saving or loading this preset.: აირჩიეთ, რომელი მოწყობილობების პარამეტრები შეინახოს ან ჩაიტვირთოს ამ პროფილით.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: შემოიტანეთ .yml პროფილი კომპიუტერიდან ან გახსენით პროფილების საქაღალდე.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: შემოიტანეთ გაზიარებული .yml პროფილი და დააჭირეთ „ჩატვირთვა“ გამოსაყენებლად.
+Include only the devices you want the preset to control.: ჩართეთ მხოლოდ ის მოწყობილობები, რომელთა მართვაც გსურთ პროფილით.
+Make sure the desired devices are included before saving.: შენახვამდე დარწმუნდით, რომ სასურველი მოწყობილობები მონიშნულია.
+Name for the preset being saved.: შესანახი პროფილის სახელი.
+Save the current device settings as a preset with the given name.: მიმდინარე პარამეტრების შენახვა მითითებული სახელით.
+Use a descriptive name that identifies the car or game.: გამოიყენეთ მანქანის ან თამაშის აღმწერი სახელი.
+Color of the first sequential shifter LED.: სეკვენტალური კოლოფის პირველი LED-ის ფერი.
+Color of the second sequential shifter LED.: სეკვენტალური კოლოფის მეორე LED-ის ფერი.
+Reset the sequential shifter settings to their default values.: სეკვენტალური კოლოფის პარამეტრების განულება.
+Use this if shift direction or LED behavior becomes inconsistent.: გამოიყენეთ, თუ გადართვის მიმართულება ან LED-ები აირია.
+Reset all multifunction stalk compatibility settings to their default values.: მულტიფუნქციური ბერკეტების ყველა პარამეტრის განულება.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: გამოიყენეთ, თუ მობრუნების მაჩვენებლები, ფარები ან მინასაწმენდები უცნაურად მუშაობს.
+Calibrate the analog clutch paddle range.: ანალოგური სცეპლენიის ფრთების დიაპაზონის კალიბრაცია.
+Color of the idle LED effect on the wheel.: საჭის უმოქმედობის LED ეფექტის ფერი.
+Colors of the RGB buttons on the wheel.: საჭის RGB ღილაკების ფერები.
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM LED-ების ფერები დაბალი ბრუნიდან მაღალამდე.
+Colors of the additional TSW/Racing-style button cluster.: დამატებითი TSW/Racing ღილაკების ჯგუფის ფერები.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: ტელემეტრიის ტესტის ფერები. არ ინახება საჭეში.
+Copy the current telemetry idle effect and interval to the button idle settings.: ტელემეტრიის უმოქმედობის ეფექტისა და ინტერვალის კოპირება ღილაკებზე.
+Follow the on-screen instructions and fully depress both paddles.: მიჰყევით ეკრანის ინსტრუქციას და ბოლომდე დააჭირეთ ორივე ფრთას.
+Green (low), Red (mid), Blue (high): მწვანე (დაბალი), წითელი (საშუალო), ლურჯი (მაღალი)
+Only visible on wheels that have the extra TSW buttons.: ჩანს მხოლოდ იმ საჭეებზე, რომლებსაც აქვთ დამატებითი TSW ღილაკები.
+Reset all wheel settings to their default values.: საჭის ყველა პარამეტრის განულება.
+Run a preview of the RPM and button LED telemetry patterns.: RPM და ღილაკების LED ტელემეტრიის ტესტის გაშვება.
+Set per-button colors to help identify controls in the dark.: დააყენეთ ღილაკების ფერები სიბნელეში ადვილად გასარჩევად.
+Use this if LED, paddle, or button behavior becomes inconsistent.: გამოიყენეთ, თუ LED-ები, ფრთები ან ღილაკები არასტაბილურად მუშაობს.
+Use this to keep button and RPM idle animations consistent.: გამოიყენეთ ღილაკებისა და RPM-ის უმოქმედობის ანიმაციების შესახამებლად.
+White: თეთრი
+White or any dim color to avoid distraction.: თეთრი ან ნებისმიერი რბილი ფერი, რომ ყურადღება არ გაფანტოს.
+Calibrate the analog clutch paddle range for older wheel firmware.: ანალოგური სცეპლენიის ფრთების კალიბრაცია ძველი საჭის Firmware-ისთვის.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: ძველი საჭის RPM LED-ების ფერები დაბალი ბრუნიდან მაღალამდე.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: საჭის ინდიკატორის ტესტის ფერები. არ ინახება საჭეში.
+Reset all old-wheel settings to their default values.: ძველი საჭის ყველა პარამეტრის განულება.
+Run a preview of the older wheel's RPM LED patterns.: ძველი საჭის RPM LED ტესტის გაშვება.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: გამოიყენეთ, თუ ძველ საჭეზე LED-ები, ფრთები ან ღილაკები არასტაბილურად მუშაობს.
+Language changed: ენა შეიცვალა
+Restart qBoxflat now to apply the selected language?: გადავტვირთოთ qBoxflat ახლა არჩეული ენის გამოსაყენებლად?
+You can keep using qBoxflat and restart later.: შეგიძლიათ გააგრძელოთ qBoxflat-ის გამოყენება და მოგვიანებით გადატვირთოთ.
+Restart now: ახლავე გადატვირთვა
+Later: მოგვიანებით
+Restart failed: გადატვირთვა ვერ მოხერხდა
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat-ის გადატვირთვა ვერ მოხერხდა. გთხოვთ გაუშვათ ხელით.
+Apply the selected language now?: გამოვიყენოთ არჩეული ენა ახლავე?
+Apply now: ახლავე გამოყენება

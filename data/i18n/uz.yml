@@ -1,0 +1,703 @@
+Home: Bosh sahifa
+Base: Baza
+Dash: Displey
+Wheel: Rul
+Wheel Old: Rul (eski)
+Pedals: Pedallar
+H-Pattern Shifter: H-sxemali uzatmalar qutisi
+Sequential Shifter: Sekvensial uzatmalar qutisi
+Handbrake: Qoʻl tormozi
+Multifunction Stalks: Koʻp funksiyali dastaklar
+Universal Hub: Universal xab
+Presets: Sozlamalar toʻplami
+Generic Devices: Umumiy qurilmalar
+Other: Boshqa
+About: Dastur haqida
+Effects: Effektlar
+EQ: Ekvalayzer
+Curve: Egri chiziq
+Misc: Turli xil
+Colors: Ranglar
+General: Umumiy
+RPM: RPM (aylanish)
+Buttons: Tugmalar
+Throttle: Gaz
+Brake: Tormoz
+Clutch: Mufta
+Info: Maʼlumot
+Settings: Sozlamalar
+Center: Markazlash
+Calibration: Kalibrlash
+Calibrate: Kalibrlash
+Reset: Tiklash
+Save: Saqlash
+Load: Yuklash
+Import: Import qilish
+Open Folder: Jildni ochish
+Remove: Olib tashlash
+Go back: Orqaga
+Test: Sinov
+Play: Ijro etish
+Read: Oʻqish
+Write: Yozish
+Database: Maʼlumotlar bazasi
+Close: Yopish
+Connected: Ulangan
+Connecting...: Ulanmoqda...
+Disconnected: Uzilgan
+Enabled: Yoqilgan
+Disabled: Oʻchirilgan
+Device disconnected: Qurilma uzildi
+Show Window: Oynani koʻrsatish
+Hide Window: Oynani yashirish
+Quit: Chiqish
+Preset loaded: Sozlamalar toʻplami yuklandi
+'Active preset: {preset}': 'Faol toʻplam: {preset}'
+Running in the background: Fon rejimida ishlamoqda
+You can disable this behavior in Other settings: Buni Boshqa sozlamalarda oʻchirib qoʻyishingiz mumkin
+Moza Racing software suite — Qt6/KDE edition: Moza Racing dasturiy taʼminot majmuasi — Qt6/KDE nashri
+'Qt/KDE port: {author}': 'Qt/KDE porti: {author}'
+'Upstream Boxflat: {author}': 'Asl Boxflat: {author}'
+'License: {license}': 'Litsenziya: {license}'
+Links: Havolalar
+'{app} repository': '{app} ombori'
+Report a Qt/KDE issue: Qt/KDE muammosi haqida xabar berish
+Upstream Boxflat: Asl Boxflat
+FFB Driver (universal-pidff): FFB drayveri (universal-pidff)
+udev rules guide: udev qoidalari boʻyicha qoʻllanma
+Request a feature: Yangi funksiya soʻrash
+Range: Diapazon
+Default: Standart
+Recommended: Tavsiya etiladi
+Wheelbase: Rul bazasi
+Steering position: Rul holati
+Adjust center point: Markaziy nuqtani sozlash
+E-Stop status: Favqulodda toʻxtatish holati
+Throttle input: Gaz signali
+Brake input: Tormoz signali
+Clutch input: Mufta signali
+Input: Kirish
+Core settings: Asosiy sozlamalar
+Basic settings: Oddiy sozlamalar
+Protection: Himoya
+High Speed Damping: Yuqori tezlikda dempfirlash
+Steering input: Rul kirishi
+Wheel Rotation Angle: Rul burilish burchagi
+Round and round: Cheksiz aylanish
+Standby mode: Kutish rejimi
+Force Feedback: Force Feedback (FFB)
+E-Stop override: Favqulodda toʻxtatishni chetlab oʻtish
+Base torque output: Baza aylanish momenti
+Game FFB strength: Oʻyin FFB kuchi
+Maximum Wheel Speed: Maksimal rul tezligi
+Hands-Off Protection: Qoʻlsiz boshqaruvdan himoya
+Protection Mode: Himoya rejimi
+Mode 1: 1-rejim
+Mode 2: 2-rejim
+Steering Wheel Inertia: Rul inertsiyasi
+Damping Level: Dempfirlash darajasi
+Trigger Speed: Ishga tushish tezligi
+Wheelbase Effects: Rul bazasi effektlari
+Natural Inertia: Tabiiy inertsiya
+Wheel Friction: Rul ishqalanishi
+Wheel Damper: Rul dempferi
+Wheel Spring: Rul prujinasi
+Game Effects: Oʻyin effektlari
+Game Spring: Oʻyin prujinasi
+Game Damper: Oʻyin dempferi
+Game Friction: Oʻyin ishqalanishi
+Game Inertia: Oʻyin inertsiyasi
+Soft limit: Yumshoq cheklov
+Soft Limit Stiffness: Yumshoq cheklov qattiqligi
+Soft Limit Strength: Yumshoq cheklov kuchi
+Soft Limit Retain Game FFB: Cheklovda oʻyin FFBsini saqlash
+Temperature Control Strategy: Haroratni boshqarish strategiyasi
+Conservative: Konservativ
+Radical: Radikal
+Conservative = 50°C, Radical = 60°C: Konservativ = 50°C, Radikal = 60°C
+Force Feedback Reversal: Force Feedbackni teskari qilish
+FFB interpolation: FFB interpolyatsiyasi
+Road Sensitivity: Yoʻl sezgirligi
+Base Status Indicator: Baza holat indikatori
+Temperatures: Haroratlar
+Motor Temperature: Dvigatel harorati
+MOSFET Temperature: MOSFET harorati
+MCU Temperature: MCU harorati
+Compatibility modes: Moslik rejimlari
+Restore default settings: Standart sozlamalarni tiklash
+Other settings: Boshqa sozlamalar
+Application settings: Dastur sozlamalari
+Background settings: Fon rejimi sozlamalari
+Base Bluetooth: Baza Bluetooth
+For the mobile app: Mobil ilova uchun
+Base FH5 compatibility mode: Baza FH5 moslik rejimi
+Pedals FH5 compatibility mode: Pedallar FH5 moslik rejimi
+Please, disable this on Linux: Iltimos, Linuxda buni oʻchiring
+Load default preset on application startup: Dastur ishga tushganda standart toʻplamni yuklash
+Enable Brake Calibration: Tormoz kalibrlashni yoqish
+Do it at your own risk: Oʻz xavf-xataringiz ostida bajaring
+Enable Moza detection fixes: Moza aniqlash tuzatishlarini yoqish
+Not needed with Proton 10+: Proton 10+ bilan kerak emas
+Run in the background: Fonda ishlash
+Run on startup: Tizim bilan birga ishga tushirish
+Start hidden: Yashirin holda ishga tushirish
+Language: Til
+Restart qBoxflat to apply language changes: Til oʻzgarishlarini qoʻllash uchun qBoxflatni qayta ishga tushiring
+Automatic (system): Avtomatik (tizim)
+Select the interface language.: Interfeys tilini tanlang.
+Use Automatic to follow your system locale, or choose a specific language.: Tizim tiliga moslashish uchun Avtomatikni tanlang yoki kerakli tilni belgilang.
+Tray icon: Trey belgisi
+Match system theme or pick a specific icon: Tizim mavzusiga moslash yoki aniq belgi tanlash
+Automatic (follow theme): Avtomatik (mavzuga mos)
+Monochrome light: Monoxrom yorugʻ
+Monochrome dark: Monoxrom qorongʻi
+Full color (app icon): Toʻliq rangli (ilova belgisi)
+Select the system tray icon style.: Tizim treyi belgisining uslubini tanlang.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Yorugʻ va qorongʻi panellarga moslashish uchun Avtomatikni tanlang yoki doimiy belgi qoʻying.
+Custom command: Maxsus buyruq
+Command name: Buyruq nomi
+Value: Qiymat
+Execute command: Buyruqni bajarish
+Linear: Chiziqli
+S Curve: S-egri chiziq
+Exponential: Eksponensial
+Parabolic: Parabolik
+Inverted S: Teskari S
+Range Start: Diapazon boshi
+Range End: Diapazon oxiri
+Reverse Direction: Yoʻnalishni teskari qilish
+Sensor ratio: Sensor nisbati
+Handbrake settings: Qoʻl tormozi sozlamalari
+Handbrake Mode: Qoʻl tormozi rejimi
+Handbrake Range: Qoʻl tormozi diapazoni
+Handbrake Curve: Qoʻl tormozi egri chizigʻi
+Handbrake Calibration: Qoʻl tormozini kalibrlash
+Axis: Oʻq
+Button: Tugma
+Button threshold: Tugma chegarasi
+Pull handbrake fully once: Qoʻl tormozini bir marta oxirigacha torting
+Save preset: Toʻplamni saqlash
+Preset Name: Toʻplam nomi
+Preset files: Toʻplam fayllari
+Preset list: Toʻplamlar roʻyxati
+No presets saved yet: Hali hech qanday toʻplam saqlanmagan
+Import a .yml preset from disk or open the presets folder: Diskdan .yml toʻplamini import qiling yoki toʻplamlar jildini oching
+Save your current settings above or import a .yml preset: Yuqorida joriy sozlamalarni saqlang yoki .yml toʻplamini import qiling
+Indicator modes: Indikator rejimlari
+RPM settings: RPM sozlamalari
+Timings: Vaqt nuqtalari
+Dash Colors: Displey ranglari
+RPM Colors: RPM ranglari
+Wheel Colors: Rul ranglari
+Brightness: Yorqinlik
+RPM Brightness: RPM yorqinligi
+Buttons Brightness: Tugmalar yorqinligi
+Flag Brightness: Bayroqlar yorqinligi
+'Off': Oʻchiq
+'On ': 'Yoniq '
+Early: Erta
+Normal: Oddiy
+Late: Kech
+Soft: Yumshoq
+Middle: Oʻrta
+Hard: Qattiq
+Left: Chap
+Right: Oʻng
+None: Yoʻq
+Static: Statik
+Breathing: Nafas olish
+Combined: Birlashtirilgan
+Split: Boʻlingan
+Shift Settings: Uzatma almashish sozlamalari
+Reverse Shift Direction: Almashish yoʻnalishini teskari qilish
+Auto Downshift Throttle Blip: Pastga tushganda avtomatik gaz berish
+Auto Blip Output: Avto-gaz chiqishi
+Auto Blip Duration: Avto-gaz davomiyligi
+Device Calibration: Qurilmani kalibrlash
+Connected joysticks: Ulangan joystiklar
+No configured devices: Sozlangan qurilmalar yoʻq
+Fix Detection: Aniqlashni tuzatish
+Ignore Axes: Oʻqlarni eʼtiborsiz qoldirish
+Ignore Buttons: Tugmalarni eʼtiborsiz qoldirish
+Headlights: Faralar
+Wipers: Oyna tozalagichlar
+Lights: Chiroqlar
+Turn Signals toggle: Burilish chiroqlari (yoqish/oʻchirish)
+Turn Signals hold: Burilish chiroqlari (ushlab turish)
+Base Port: Baza porti
+Pedals Port: Pedallar porti
+Telemetry: Telemetriya
+Telemetry Mode: Telemetriya rejimi
+Startup music: Ishga tushish musiqasi
+Volume: Ovoz balandligi
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Faqat burchak sensori
+
+  100% = Faqat yuklama datchigi'
+Accessories: Aksessuarlar
+Blink interval (ms): Miltillash oraligʻi (ms)
+Blinking Interval: Miltillash oraligʻi
+Calibrate Paddles: Yaprogʻlarni kalibrlash
+Clutch Paddles: Mufta yaproqlari
+Clutch Split Point: Mufta ajralish nuqtasi
+Current Gear: Joriy uzatma
+Cycling instead of discrete buttons: Alohida tugmalar oʻrniga navbat bilan almashtirish
+D-Pad: Krestovina (D-Pad)
+Dash indicator test: Displey indikatori testi
+Default = 100%: Standart = 100%
+Default = 50%: Standart = 50%
+Devices with detection fix: Aniqlash tuzatilgan qurilmalar
+Does nothing if your base doesn't have it: Bazangizda boʻlmasa hech narsa qilmaydi
+Dual Clutch Paddles Mode: Qoʻsh mufta yaproqlari rejimi
+Easy rev match: Oson aylanish moslashtirish
+FFB Curve: FFB egri chizigʻi
+FFB Equalizer: FFB ekvalayzeri
+Flag Default Colors: Standart bayroq ranglari
+Flags: Bayroqlar
+Flags Indicator: Bayroqlar indikatori
+Follow instructions here: Bu yerdagi koʻrsatmalarga amal qiling
+For games that only have on/off headlights: Faqat yoqish/oʻchirish faralariga ega oʻyinlar uchun
+Game FFB to Output FFB ratio: Oʻyin FFBsining chiqish FFBsiga nisbati
+General mode: Umumiy rejim
+Hold button as long as signal is active: Signal faol boʻlganda tugmani bosib turing
+Idle: Boʻsh holat
+Idle effect: Boʻsh holat effekti
+Indicator settings: Indikator sozlamalari
+Is it my turn now?: Endi mening navbatimmi?
+Knob (+/-): Regulyator (+/-)
+Left Stick Mode: Chap stik rejimi
+Match: Moslashtirish
+Match with telemetry: Telemetriya bilan moslashtirish
+Miliseconds: Millisekundlar
+Mode: Rejim
+Mostly causes issues: Koʻpincha muammolarga sabab boʻladi
+No promising devices: Mos keladigan qurilmalar yoʻq
+Offsets first curve point to the left: Birinchi egri chiziq nuqtasini chapga siljitadi
+One and done: Bir marta va tayyor
+Paddle Shifter Synchronization: Uzatma yaproqlarini sinxronlash
+Percent: Foiz
+Perfectly balanced, as all things should be: Hammasi boʻlishi kerakdek mukammal muvozanatda
+Port 1: 1-port
+Port 2: 2-port
+Port 3: 3-port
+Press button again when canceling: Bekor qilishda tugmani qayta bosing
+Pretty immersive: Juda taʼsirli
+Preview: Oldindan koʻrish
+Quick wipe emulation: Tez artish emulyatsiyasi
+RPM Blinking: RPM miltillashi
+RPM Indicator Display Mode: RPM indikatori koʻrsatish rejimi
+RPM Indicator Mode: RPM indikatori rejimi
+RPM Indicator Timing: RPM indikatori vaqti
+RPM Mode: RPM rejimi
+Rear wiper as ignition: Orqa tozalagich oʻt oldirish sifatida
+Repaired non-monotonic handbrake response curve: Monoton boʻlmagan qoʻl tormozi egri chizigʻi tuzatildi
+Rotary Encoder Mode: Aylanuvchi enkoder rejimi
+S1 Color: S1 rangi
+S2 Color: S2 rangi
+Saving: Saqlash
+Select music: Musiqani tanlash
+Shift into R > 7th > R > Neutral: 'Uzatmaga qoʻying: R > 7 > R > Neytral'
+Skip positional: Pozitsiyali holatlarni oʻtkazib yuborish
+Startup music enabled: Ishga tushish musiqasi yoqilgan
+Stick D-Pad Mode: Stik D-Pad rejimi
+Stronger around center: Markaz atrofida kuchliroq
+Telemetry test: Telemetriya testi
+Throttle blip: Qisqa gaz berish
+Timeout minutes: Kutish vaqti (daqiqa)
+Unsupported in firmware: Proshivkada qoʻllab-quvvatlanmaydi
+Up/Down instead of discrete buttons: Alohida tugmalar oʻrniga Yuqoriga/Pastga
+Use the same buttons as paddle shifters. Works with USB now!: Uzatma yaproqlari bilan bir xil tugmalardan foydalaning. Endi USB orqali ishlaydi!
+Very loud over 20: 20 dan yuqorisi juda baland
+We are so in sync!: Biz toʻliq sinxronmiz!
+Wheel indicator test: Rul indikatori testi
+Wipers alternative: Muqobil oyna tozalagichlar
+'"Improves" FFB by interpolating between values.': Qiymatlar orasida interpolyatsiya qilib FFBni "yaxshilaydi".
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = faqat burchak sensori; 100 % = faqat yuklama datchigi. Load cell toʻplami boʻlsa 100 % qoʻying.
+0 – 30 min: 0 – 30 daq
+10 for a centered curve.: Markazlashtirilgan egri chiziq uchun 10.
+10 for daytime; lower in a dark room.: Kunduzi uchun 10; qorongʻi xonada kamaytiring.
+10 min: 10 daq
+10 min, or 0 to keep idle lighting always off.: 10 daq yoki boʻsh holat yoritishini doim oʻchiq saqlash uchun 0.
+100 % for a linear brake curve.: Chiziqli tormoz egri chizigʻi uchun 100 %.
+100 % for a linear clutch curve.: Chiziqli mufta egri chizigʻi uchun 100 %.
+100 % for a linear curve.: Chiziqli egri chiziq uchun 100 %.
+100 % for a linear throttle curve.: Chiziqli gaz egri chizigʻi uchun 100 %.
+100 % for daytime; lower at night.: Kunduzi uchun 100 %; kechasi kamaytiring.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Koʻpchilik uchun 100 %; rul juda ogʻir tuyulsa kamaytiring. FFB ishlamasa 95 % ni sinab koʻring.
+100 % if the game uses a centering spring; lower otherwise.: Oʻyin markazlash prujinasidan foydalansa 100 %; aks holda kamaytiring.
+100–300 ms is typical; shorter for fast gearboxes.: Odatda 100–300 ms; tez uzatmalar qutisi uchun qisqaroq.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS rullari uchun 1100; rulingiz uchun tavsiya etilgan belgini tanlang.
+120 kph is a safe starting point.: 120 km/soat — xavfsiz boshlangʻich nuqta.
+15 for daytime; lower at night.: Kunduzi uchun 15; kechasi kamaytiring.
+20 % for a linear brake curve.: Chiziqli tormoz egri chizigʻi uchun 20 %.
+20 % for a linear clutch curve.: Chiziqli mufta egri chizigʻi uchun 20 %.
+20 % for a linear curve.: Chiziqli egri chiziq uchun 20 %.
+20 % for a linear throttle curve.: Chiziqli gaz egri chizigʻi uchun 20 %.
+20 or lower; the base speaker can be very loud above 20.: 20 yoki undan past; 20 dan yuqorida baza karnayi juda baland boʻlishi mumkin.
+250 is a balanced starting point.: 250 — muvozanatli boshlangʻich nuqta.
+250 ms for a clear but not distracting blink.: Aniq, lekin chalgʻitmaydigan miltillash uchun 250 ms.
+2500 ms for a gentle effect.: Yumshoq effekt uchun 2500 ms.
+2500 ms for a gentle pulse.: Yumshoq pulsatsiya uchun 2500 ms.
+40 % for a linear brake curve.: Chiziqli tormoz egri chizigʻi uchun 40 %.
+40 % for a linear clutch curve.: Chiziqli mufta egri chizigʻi uchun 40 %.
+40 % for a linear curve.: Chiziqli egri chiziq uchun 40 %.
+40 % for a linear throttle curve.: Chiziqli gaz egri chizigʻi uchun 40 %.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 — muvozanatli; silliqroq his uchun pasaytiring, koʻproq tafsilot uchun oshiring.
+50 % is a balanced starting point.: 50 % — muvozanatli boshlangʻich nuqta.
+50 %; adjust to taste.: 50 %; didingizga qarab sozlang.
+50 %; increase for more tire scrub feel.: 50 %; shina sirpanishini koʻproq his qilish uchun oshiring.
+50 %; reduce if effects feel exaggerated.: 50 %; effektlar haddan tashqari kuchli tuyulsa kamaytiring.
+6 provides a clear but not harsh limit.: 6 aniq, lekin keskin boʻlmagan cheklov beradi.
+60 % for a linear brake curve.: Chiziqli tormoz egri chizigʻi uchun 60 %.
+60 % for a linear clutch curve.: Chiziqli mufta egri chizigʻi uchun 60 %.
+60 % for a linear curve.: Chiziqli egri chiziq uchun 60 %.
+60 % for a linear throttle curve.: Chiziqli gaz egri chizigʻi uchun 60 %.
+80 % for a linear brake curve.: Chiziqli tormoz egri chizigʻi uchun 80 %.
+80 % for a linear clutch curve.: Chiziqli mufta egri chizigʻi uchun 80 %.
+80 % for a linear curve.: Chiziqli egri chiziq uchun 80 %.
+80 % for a linear throttle curve.: Chiziqli gaz egri chizigʻi uchun 80 %.
+Activation threshold when the handbrake is in Button mode.: Qoʻl tormozi Tugma rejimida boʻlganda ishga tushish chegarasi.
+Adjust the strength of each force feedback frequency band.: Har bir Force Feedback chastota diapazoni kuchini sozlang.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Tayyor sozlamani qoʻllash uchun Yoʻl sezgirligi slayderidan foydalaning, soʻng alohida diapazonlarni nozik sozlang.
+Adjust to match your car's clutch engagement point.: Avtomobilingiz muftasining ulanish nuqtasiga moslab sozlang.
+All off: Hammasi oʻchiq
+Automatically blip the throttle on downshifts with an H-pattern shifter.: H-sxemali uzatmalar qutisida pastga tushganda avtomatik ravishda gaz bering.
+Axis for analog control; Button if your game only supports digital handbrake input.: Analog boshqaruv uchun Oʻq; oʻyin faqat raqamli qoʻl tormozi signalini qoʻllasa Tugma.
+Bite point for the split clutch paddles.: Boʻlingan mufta yaproqlari uchun ilashish nuqtasi.
+Blend between angle sensor and load cell for brake input.: Tormoz signali uchun burchak sensori va yuklama datchigi orasidagi aralashma.
+Blink interval for the RPM indicator in milliseconds.: RPM indikatorining miltillash oraligʻi (millisekundlarda).
+Blink interval for the button idle LED effect.: Tugmalarning boʻsh holat LED effekti miltillash oraligʻi.
+Blink interval for the idle LED effect.: Boʻsh holat LED effekti miltillash oraligʻi.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Eski rul RPM indikatorining miltillash oraligʻi (millisekundlarda).
+Blink interval for the telemetry idle LED effect.: Telemetriya boʻsh holat LED effekti miltillash oraligʻi.
+Calibrate automatically using the Calibration button.: Kalibrlash tugmasi yordamida avtomatik kalibrlang.
+Choose by ear; preview with the Play button.: Eshitib koʻrib tanlang; Ijro etish tugmasi bilan tinglab koʻring.
+Choose how the RPM LEDs are controlled.: RPM LEDlari qanday boshqarilishini tanlang.
+Choose how the clutch paddles behave.: Mufta yaproqlari qanday ishlashini tanlang.
+Choose how the dash RPM LEDs are controlled.: Displey RPM LEDlari qanday boshqarilishini tanlang.
+Choose how the dash flag LEDs are controlled.: Displey bayroq LEDlari qanday boshqarilishini tanlang.
+Choose how the older wheel's RPM LEDs are controlled.: Eski rul RPM LEDlari qanday boshqarilishini tanlang.
+Choose whether the handbrake is read as an analog axis or a digital button.: Qoʻl tormozi analog oʻq yoki raqamli tugma sifatida oʻqilishini tanlang.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Sokindek ishlash uchun Konservativ (50 °C maqsad); barqaror quvvat uchun Radikal (60 °C).
+Constant: Doimiy
+Buttons for most sims; Knob if the game supports encoder input.: Koʻpchilik simulyatorlar uchun Tugmalar; oʻyin enkoder signalini qoʻllasa Regulyator.
+Cycle through headlight modes instead of using discrete buttons.: Alohida tugmalar oʻrniga fara rejimlarini navbat bilan almashtiring.
+Cycle through wiper modes instead of using discrete buttons.: Alohida tugmalar oʻrniga oyna tozalagich rejimlarini navbat bilan almashtiring.
+D-Pad for menu navigation; Buttons for extra inputs.: Menyuda harakatlanish uchun D-Pad; qoʻshimcha signallar uchun Tugmalar.
+Damping applied at high wheel speeds.: Yuqori rul tezliklarida qoʻllaniladigan dempfirlash.
+Damping effect generated by the wheel base.: Rul bazasi tomonidan yaratiladigan dempfirlash effekti.
+Disable if you do not use the MOZA mobile app.: MOZA mobil ilovasidan foydalanmasangiz oʻchirib qoʻying.
+Disable on Linux; only enable if FH5 fails to detect the base.: Linuxda oʻchiring; faqat FH5 bazani aniqlay olmasa yoqing.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linuxda oʻchiring; faqat FH5 pedallarni aniqlay olmasa yoqing.
+Emulate a single quick wipe when a wiper mode is activated.: Oyna tozalagich rejimi yoqilganda bir marta tez artishni emulyatsiya qiling.
+Enable Bluetooth on the wheel base for the mobile app.: Mobil ilova uchun rul bazasida Bluetoothni yoqing.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Pedallarda Forza Horizon 5 moslik rejimini yoqing.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Rul bazasida Forza Horizon 5 moslik rejimini yoqing.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Force Feedback chiqishini yoqing. (Yoniq holat FFB faol ekanligini bildiradi.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Rulni qoʻyib yuborganda keraksiz harakatlarni kamaytirish uchun qoʻlsiz himoyani yoqing.
+Enable the base status LED.: Baza holat LEDini yoqing.
+Fan and thermal control strategy.: Ventilyator va haroratni boshqarish strategiyasi.
+Friction effect generated by the wheel base.: Rul bazasi tomonidan yaratiladigan ishqalanish effekti.
+Gain for game-generated damper effects.: Oʻyin yaratgan dempfer effektlari kuchaytirgichi.
+Gain for game-generated friction effects.: Oʻyin yaratgan ishqalanish effektlari kuchaytirgichi.
+Gain for game-generated inertia effects.: Oʻyin yaratgan inertsiya effektlari kuchaytirgichi.
+Gain for game-generated spring effects.: Oʻyin yaratgan prujina effektlari kuchaytirgichi.
+Global road texture and detail sensitivity.: Umumiy yoʻl yuzasi va tafsilotlar sezgirligi.
+Keep game FFB active when the soft limit is engaged.: Yumshoq cheklov ishlaganda oʻyin FFBsini faol saqlang.
+Maximum rotational speed of the wheel.: Rulning maksimal aylanish tezligi.
+Maximum torque output delivered by the wheel base.: Rul bazasi beradigan maksimal aylanish momenti.
+NEVER use it. It actually breaks FFB in a lot of games: HECH QACHON ishlatmang. Bu koʻplab oʻyinlarda FFBni buzadi
+Overall strength of game force feedback.: Oʻyin Force Feedbackining umumiy kuchi.
+Put the wheel base into standby mode.: Rul bazasini kutish rejimiga oʻtkazing.
+Reverse the direction of force feedback.: Force Feedback yoʻnalishini teskari qiling.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Rul markazini belgilang. Rulni kerakli markazga burib, Markazlash tugmasini bosing.
+Total rotation angle from lock to lock.: Bir chekkadan ikkinchi chekkagacha umumiy burilish burchagi.
+Speed at which high-speed damping begins to apply.: Yuqori tezlikdagi dempfirlash qoʻllanila boshlaydigan tezlik.
+Spring effect pulling the wheel to center.: Rulni markazga tortadigan prujina effekti.
+Stiffness of the soft limit at the rotation boundary.: Burilish chegarasidagi yumshoq cheklov qattiqligi.
+Strength of the soft limit effect.: Yumshoq cheklov effektining kuchi.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Avval 1-rejimni sinab koʻring; tebranish davom etsa 2-rejimga oʻting.
+Use sparingly; too much damping makes the wheel feel muddy.: Meʼyorida ishlating; haddan tashqari dempfirlash rulni ogʻir va noaniq qiladi.
+Leave at 0 % unless high-speed rotation feels unstable.: Yuqori tezlikda burilish beqaror tuyulmasa, 0 % da qoldiring.
+Leave at 100 % unless you need to limit wheel spin.: Rul aylanishini cheklash zarur boʻlmasa, 100 % da qoldiring.
+Start at 100 %.: 100 % dan boshlang.
+Start at 100 %; cut rumble by lowering this band.: 100 % dan boshlang; gumburlashni kamaytirish uchun bu diapazonni pasaytiring.
+Start at 100 %; raise slightly for more high-frequency detail.: 100 % dan boshlang; yuqori chastotali tafsilotlar uchun biroz oshiring.
+Start at 80 % and adjust per game.: 80 % dan boshlang va har bir oʻyin uchun moslang.
+Keep on unless debugging or using an E-Stop.: Nosozlikni tuzatish yoki favqulodda toʻxtatishdan foydalanmasangiz, yoqiq qoldiring.
+Keep off during normal use.: Oddiy foydalanishda oʻchiq qoldiring.
+Off; enable only if a specific game inverts FFB.: Oʻchiq; faqat biror oʻyin FFBni teskari qilsa yoqing.
+Off for normal operation; enable only if the pedal input is inverted.: Oddiy ishlashda oʻchiq; faqat pedal signali teskari boʻlsa yoqing.
+Off for normal operation; enable only if the input is inverted.: Oddiy ishlashda oʻchiq; faqat kirish signali teskari boʻlsa yoqing.
+Off for normal operation; enable only if upshift/downshift are swapped.: Oddiy ishlashda oʻchiq; faqat yuqoriga/pastga uzatma almashish joyi almashgan boʻlsa yoqing.
+Reverse the brake pedal direction.: Tormoz pedali yoʻnalishini teskari qilish.
+Reverse the clutch pedal direction.: Mufta pedali yoʻnalishini teskari qilish.
+Reverse the throttle pedal direction.: Gaz pedali yoʻnalishini teskari qilish.
+Reverse the handbrake input direction.: Qoʻl tormozi kirish yoʻnalishini teskari qilish.
+Reverse the shift direction of the sequential shifter.: Sekvensial uzatmalar qutisining almashish yoʻnalishini teskari qilish.
+'On': Yoniq
+Play a startup sound when the base powers on.: Baza yoqilganda ishga tushish tovushini ijro etish.
+Play the selected startup music track now.: Tanlangan ishga tushish musiqasini hozir ijro etish.
+Select the startup music track.: Ishga tushish musiqasi trekini tanlash.
+Startup music volume.: Ishga tushish musiqasi ovoz balandligi.
+Use to preview the selected track and volume.: Tanlangan trek va ovoz balandligini tinglab koʻrish uchun.
+Off if you prefer a silent startup.: Sokin ishga tushishni afzal koʻrsangiz oʻchiring.
+FFB equalizer band at 10 Hz.: 10 Gts dagi FFB ekvalayzer diapazoni.
+FFB equalizer band at 15 Hz.: 15 Gts dagi FFB ekvalayzer diapazoni.
+FFB equalizer band at 25 Hz.: 25 Gts dagi FFB ekvalayzer diapazoni.
+FFB equalizer band at 40 Hz.: 40 Gts dagi FFB ekvalayzer diapazoni.
+FFB equalizer band at 60 Hz.: 60 Gts dagi FFB ekvalayzer diapazoni.
+FFB equalizer band at 100 Hz.: 100 Gts dagi FFB ekvalayzer diapazoni.
+FFB curve output at 20 % game FFB input.: 20 % oʻyin FFB kirishida FFB egri chizigʻi chiqishi.
+FFB curve output at 40 % game FFB input.: 40 % oʻyin FFB kirishida FFB egri chizigʻi chiqishi.
+FFB curve output at 60 % game FFB input.: 60 % oʻyin FFB kirishida FFB egri chizigʻi chiqishi.
+FFB curve output at 80 % game FFB input.: 80 % oʻyin FFB kirishida FFB egri chizigʻi chiqishi.
+FFB curve output at 100 % game FFB input.: 100 % oʻyin FFB kirishida FFB egri chizigʻi chiqishi.
+Brake curve output at 20 % raw input.: 20 % xom kirishda tormoz egri chizigʻi chiqishi.
+Brake curve output at 40 % raw input.: 40 % xom kirishda tormoz egri chizigʻi chiqishi.
+Brake curve output at 60 % raw input.: 60 % xom kirishda tormoz egri chizigʻi chiqishi.
+Brake curve output at 80 % raw input.: 80 % xom kirishda tormoz egri chizigʻi chiqishi.
+Brake curve output at 100 % raw input.: 100 % xom kirishda tormoz egri chizigʻi chiqishi.
+Throttle curve output at 20 % raw input.: 20 % xom kirishda gaz egri chizigʻi chiqishi.
+Throttle curve output at 40 % raw input.: 40 % xom kirishda gaz egri chizigʻi chiqishi.
+Throttle curve output at 60 % raw input.: 60 % xom kirishda gaz egri chizigʻi chiqishi.
+Throttle curve output at 80 % raw input.: 80 % xom kirishda gaz egri chizigʻi chiqishi.
+Throttle curve output at 100 % raw input.: 100 % xom kirishda gaz egri chizigʻi chiqishi.
+Clutch curve output at 20 % raw input.: 20 % xom kirishda mufta egri chizigʻi chiqishi.
+Clutch curve output at 40 % raw input.: 40 % xom kirishda mufta egri chizigʻi chiqishi.
+Clutch curve output at 60 % raw input.: 60 % xom kirishda mufta egri chizigʻi chiqishi.
+Clutch curve output at 80 % raw input.: 80 % xom kirishda mufta egri chizigʻi chiqishi.
+Clutch curve output at 100 % raw input.: 100 % xom kirishda mufta egri chizigʻi chiqishi.
+Handbrake curve output at 20 % raw input.: 20 % xom kirishda qoʻl tormozi egri chizigʻi chiqishi.
+Handbrake curve output at 40 % raw input.: 40 % xom kirishda qoʻl tormozi egri chizigʻi chiqishi.
+Handbrake curve output at 60 % raw input.: 60 % xom kirishda qoʻl tormozi egri chizigʻi chiqishi.
+Handbrake curve output at 80 % raw input.: 80 % xom kirishda qoʻl tormozi egri chizigʻi chiqishi.
+Handbrake curve output at 100 % raw input.: 100 % xom kirishda qoʻl tormozi egri chizigʻi chiqishi.
+Throttle pedal minimum raw value.: Gaz pedalining minimal xom qiymati.
+Throttle pedal maximum raw value.: Gaz pedalining maksimal xom qiymati.
+Brake pedal minimum raw value.: Tormoz pedalining minimal xom qiymati.
+Brake pedal maximum raw value.: Tormoz pedalining maksimal xom qiymati.
+Clutch pedal minimum raw value.: Mufta pedalining minimal xom qiymati.
+Clutch pedal maximum raw value.: Mufta pedalining maksimal xom qiymati.
+RPM at which the first (lowest) LED turns on.: Birinchi (eng past) LED yonadigan RPM.
+RPM at which the second LED turns on.: Ikkinchi LED yonadigan RPM.
+RPM at which the third LED turns on.: Uchinchi LED yonadigan RPM.
+RPM at which the fourth LED turns on.: Toʻrtinchi LED yonadigan RPM.
+RPM at which the fifth LED turns on.: Beshinchi LED yonadigan RPM.
+RPM at which the sixth LED turns on.: Oltinchi LED yonadigan RPM.
+RPM at which the seventh LED turns on.: Yettinchi LED yonadigan RPM.
+RPM at which the eighth LED turns on.: Sakkizinchi LED yonadigan RPM.
+RPM at which the ninth LED turns on.: Toʻqqizinchi LED yonadigan RPM.
+RPM at which the tenth (highest) LED turns on.: Oʻninchi (eng yuqori) LED yonadigan RPM.
+Brightness of the RGB buttons.: RGB tugmalar yorqinligi.
+Brightness of the RPM LEDs.: RPM LEDlari yorqinligi.
+Brightness of the dash RPM LEDs.: Displey RPM LEDlari yorqinligi.
+Brightness of the dash flag LEDs.: Displey bayroq LEDlari yorqinligi.
+Brightness of the older wheel's RPM LEDs.: Eski rul RPM LEDlari yorqinligi.
+Brightness of the sequential shifter LEDs.: Sekvensial uzatmalar qutisi LEDlari yorqinligi.
+Enable for cars without auto-blip if you heel-and-toe manually.: Avto-gazsiz mashinalarda qoʻlda «tovon-uch» usulini ishlatmasangiz yoqing.
+Enable for games that have only a simple headlight on/off control.: Faqat oddiy fara yoqish/oʻchirish boshqaruviga ega oʻyinlar uchun yoqing.
+Enable for games that only support a single headlight toggle.: Faqat bitta fara almashtirish tugmasini qoʻllaydigan oʻyinlar uchun yoqing.
+Enable for games that only support a single wiper toggle.: Faqat bitta tozalagich almashtirish tugmasini qoʻllaydigan oʻyinlar uchun yoqing.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Orqa tozalagich kirishi oʻt oldirishga bogʻlangan boʻlsa, reallik uchun yoqing.
+Enable for powerful bases if the wheel oscillates when released.: Kuchli bazalarda rul qoʻyib yuborilganda tebransa yoqing.
+Enable if the preset targets a car driven with a sequential shifter.: Toʻplam sekvensial uzatmalar qutisili mashina uchun boʻlsa yoqing.
+Enable if the preset targets a car driven with an H-pattern shifter.: Toʻplam H-sxemali uzatmalar qutisili mashina uchun boʻlsa yoqing.
+Enable if the preset targets a car driven with multifunction stalks.: Toʻplam koʻp funksiyali dastakli mashina uchun boʻlsa yoqing.
+Enable if the preset targets a car that uses the handbrake.: Toʻplam qoʻl tormozidan foydalanadigan mashina uchun boʻlsa yoqing.
+Enable if you want the sequential module and paddles to share bindings.: Sekvensial modul va yaproqlar bir xil tugmalarni boʻlishishini istasangiz yoqing.
+Enable if you want to retain road feel at the limit.: Chegarada yoʻlni his qilishni saqlab qolmoqchi boʻlsangiz yoqing.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Rejim kuchga kirishidan oldin qisqa artish signali kerak boʻlsa yoqing.
+Enable if your game expects a held input for turn signals.: Oʻyin burilish chiroqlari uchun tugmani bosib turishni kutsa yoqing.
+Enable if your game expects a toggle input for turn signals.: Oʻyin burilish chiroqlari uchun bir marta bosishni kutsa yoqing.
+Enable only the combinations you use frequently to avoid accidental triggers.: Tasodifiy ishga tushishni oldini olish uchun faqat tez-tez ishlatadigan kombinatsiyalarni yoqing.
+Enable or disable wheel button combinations for quick settings changes.: Tezkor sozlash uchun rul tugmalari kombinatsiyasini yoqing yoki oʻchiring.
+Flags for game telemetry; On for a static display; Off to disable.: Oʻyin telemetriyasi uchun Bayroqlar; statik koʻrinish uchun Yoniq; oʻchirish uchun Oʻchiq.
+Games usually provide their own centering spring; set this low.: Oʻyinlar odatda oʻz markazlash prujinasini beradi; buni past qoʻying.
+General simulated rotational inertia added to all wheel movement.: Barcha rul harakatlariga qoʻshiladigan umumiy simulyatsiya qilingan aylanish inertsiyasi.
+Handbrake range end (maximum value).: Qoʻl tormozi diapazoni oxiri (maksimal qiymat).
+Handbrake range start (minimum value).: Qoʻl tormozi diapazoni boshi (minimal qiymat).
+Hold the turn signal button for as long as the signal should stay active.: Signal faol boʻlishi kerak boʻlgan vaqt davomida burilish tugmasini bosib turing.
+How long the throttle blip lasts.: Qisqa gaz berish qancha davom etishi.
+Include H-pattern shifter settings in this preset.: H-sxemali uzatmalar qutisi sozlamalarini ushbu toʻplamga kiritish.
+Include base (wheelbase) settings in this preset.: Baza (rul bazasi) sozlamalarini ushbu toʻplamga kiritish.
+Include dash LED colors in this preset.: Displey LED ranglarini ushbu toʻplamga kiritish.
+Include dash indicator settings in this preset.: Displey indikatori sozlamalarini ushbu toʻplamga kiritish.
+Include handbrake settings in this preset.: Qoʻl tormozi sozlamalarini ushbu toʻplamga kiritish.
+Include multifunction stalk settings in this preset.: Koʻp funksiyali dastaklar sozlamalarini ushbu toʻplamga kiritish.
+Include pedal settings in this preset.: Pedal sozlamalarini ushbu toʻplamga kiritish.
+Include sequential shifter settings in this preset.: Sekvensial uzatmalar qutisi sozlamalarini ushbu toʻplamga kiritish.
+Include wheel LED colors in this preset.: Rul LED ranglarini ushbu toʻplamga kiritish.
+Include wheel settings in this preset.: Rul sozlamalarini ushbu toʻplamga kiritish.
+Inertia applied by hands-off protection when you release the wheel.: Rulni qoʻyib yuborganda qoʻlsiz himoya qoʻllaydigan inertsiya.
+LED animation played on the RGB buttons when telemetry shows idle.: Telemetriya boʻsh holatni koʻrsatganda RGB tugmalarda ijro etiladigan LED animatsiyasi.
+LED animation played on the RPM LEDs when telemetry shows idle.: Telemetriya boʻsh holatni koʻrsatganda RPM LEDlarda ijro etiladigan LED animatsiyasi.
+LED animation played when the wheel is idle.: Rul boʻsh holatda boʻlganda ijro etiladigan LED animatsiyasi.
+Low values add realism; high values can mask details.: Past qiymatlar reallik qoʻshadi; yuqori qiymatlar tafsilotlarni berkitishi mumkin.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sekvensial uzatmalar qutisiga rul yaproqlari bilan bir xil tugma kirishlaridan foydalanishni tayinlash.
+Make turn signals toggle on/off with each press instead of being held.: Burilish chiroqlarini ushlab turish oʻrniga har bosishda yoqib/oʻchirish.
+Middle for most users; Soft for quieter operation.: Koʻpchilik uchun Oʻrta; sokinroq ishlash uchun Yumshoq.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Boʻsh holat yoritishi boshlanishidan oldingi harakatsizlik daqiqalari. 0 vaqt chegarasini oʻchiradi.
+Off by default; enable only if you want per-preset wheel colors.: Standart boʻyicha oʻchiq; faqat toʻplamga xos rul ranglarini istasangiz yoqing.
+Off to disable idle lighting; Breathing for a subtle effect.: Boʻsh holat yoritishini oʻchirish uchun Oʻchiq; yengil effekt uchun Nafas olish.
+Off to disable; Color cycle for a rainbow effect.: Oʻchirish uchun Oʻchiq; kamalak effekti uchun Ranglar aylanishi.
+Off to disable; Color cycle to match the RPM LEDs.: Oʻchirish uchun Oʻchiq; RPM LEDlariga moslash uchun Ranglar aylanishi.
+Offset the first curve point to the left or right.: Birinchi egri chiziq nuqtasini chapga yoki oʻngga siljiting.
+On for a complete car-specific setup.: Mashinaga xos toʻliq sozlama uchun Yoniq.
+On if the preset should restore dash LED behavior.: Toʻplam displey LED ishlashini tiklashi kerak boʻlsa Yoniq.
+On if the preset should restore dash color settings.: Toʻplam displey rang sozlamalarini tiklashi kerak boʻlsa Yoniq.
+On if your base has the LED.: Bazangizda ushbu LED boʻlsa Yoniq.
+Percent is easier to transfer between cars; RPM is more precise.: Foizni mashinalar orasida koʻchirish osonroq; RPM esa aniqroq.
+RPM for game-driven RPM; Off to disable; On for a static display.: Oʻyin boshqaradigan RPM uchun RPM; oʻchirish uchun Oʻchiq; statik koʻrinish uchun Yoniq.
+Select the RPM LED display layout on older wheels.: Eski rullarda RPM LED koʻrsatish tartibini tanlang.
+Select the RPM LED display layout.: RPM LED koʻrsatish tartibini tanlang.
+Select the hands-off protection algorithm.: Qoʻlsiz himoya algoritmini tanlang.
+Set according to your car's power band.: Avtomobilingiz quvvat diapazoniga qarab sozlang.
+Set the left analog stick to behave as buttons or as a D-pad.: Chap analog stikni tugmalar yoki D-Pad sifatida ishlashga sozlang.
+Set the rotary encoder to behave as buttons or as a knob.: Aylanuvchi enkoderni tugmalar yoki regulyator sifatida ishlashga sozlang.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Avval oʻyindagi rul nisbatini sozlang; yoʻl mashinalari uchun odatda 540–900 °.
+Skip positional headlight states and use only on/off.: Pozitsiyali fara holatlarini oʻtkazib yuborib, faqat yoqish/oʻchirishdan foydalaning.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Mustaqil mufta/ilashish nuqtasi boshqaruvi uchun Boʻlingan; bitta analog mufta uchun Birlashtirilgan.
+Start around 50 % and adjust until downshifts are smooth.: Taxminan 50 % dan boshlang va pastga almashish silliq boʻlguncha sozlang.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Oʻyin boshqaradigan RPM uchun Telemetriya; doimiy rang uchun Statik; oʻchirish uchun Oʻchiq.
+Throttle output level used for the auto blip.: Avto-gaz uchun ishlatiladigan gaz chiqish darajasi.
+Try both modes to see which matches your dash hardware.: Displey uskunangizga qaysi biri mos kelishini koʻrish uchun ikkala rejimni sinab koʻring.
+Try both modes to see which matches your wheel hardware.: Rul uskunangizga qaysi biri mos kelishini koʻrish uchun ikkala rejimni sinab koʻring.
+Try this alternative if the standard wiper compatibility does not work.: Standart oyna tozalagich mosligi ishlamasa, ushbu muqobilni sinab koʻring.
+Use only when the in-game wheel does not match your physical wheel.: Faqat oʻyindagi rul jismoniy rulingizga mos kelmaganda foydalaning.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Eski rul vaqt nuqtalari uchun maksimal RPM foizidan yoki aniq RPM qiymatlaridan foydalaning.
+Use percentage of max RPM or exact RPM values for timing points.: Vaqt nuqtalari uchun maksimal RPM foizidan yoki aniq RPM qiymatlaridan foydalaning.
+Use the rear wiper stalk input as an ignition/start button.: Orqa tozalagich dastagi signalini oʻt oldirish/ishga tushirish tugmasi sifatida ishlating.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Tozalagichlarni boshqarish uchun alohida tugmalar oʻrniga yuqoriga/pastga harakatidan foydalaning.
+Key Combination Settings: Tugma kombinatsiyalari sozlamalari
+Include Devices: Qurilmalarni kiritish
+Limit = {limit}°: Cheklov = {limit}°
+Fully depress throttle once: Gaz pedalini bir marta oxirigacha bosing
+Fully depress brake once: Tormoz pedalini bir marta oxirigacha bosing
+Fully depress clutch once: Mufta pedalini bir marta oxirigacha bosing
+Fully depress the pedal once, then press Calibrate.: Pedalni bir marta oxirigacha bosing, soʻng Kalibrlash tugmasini bosing.
+If you don't have ES wheel, please update it to the newest firmware: Agar sizda ES ruli boʻlmasa, iltimos, eng yangi proshivkaga yangilang
+These colors are not saved to the dash: Bu ranglar displeyda saqlanmaydi
+More to come...: Tez orada yana koʻproq...
+Doesn't overwrite unavailable devices: Mavjud boʻlmagan qurilmalar ustiga yozmaydi
+These colors are not saved to the wheel: Bu ranglar rulda saqlanmaydi
+'Default: {name}': 'Standart: {name}'
+Rotary {n} mode: Aylanuvchi {n} rejimi
+Device disconnected...: Qurilma uzildi...
+'Device disconnected. Trying wheel id: {id}...': 'Qurilma uzildi. Rul ID si sinab koʻrilmoqda: {id}...'
+Preset settings: Toʻplam sozlamalari
+Preset name: Toʻplam nomi
+Automatic activation: Avtomatik faollashtirish
+Apply automatically: Avtomatik qoʻllash
+Apply when selected process is running: Tanlangan jarayon ishlayotganda qoʻllash
+Process name: Jarayon nomi
+Select running process: Ishlayotgan jarayonni tanlash
+Default preset: Standart toʻplam
+Activate if no other automatic preset applies: Boshqa avtomatik toʻplam mos kelmasa faollashtirish
+Delete: Oʻchirish
+Back: Orqaga
+Process name filter: Jarayon nomi filtri
+Process list: Jarayonlar roʻyxati
+Enter at least three letters: Kamida uchta harf kiriting
+Map game force feedback strength to wheel base output strength at different input levels.: Turli kirish darajalarida oʻyin Force Feedback kuchini baza chiqish kuchiga moslashtiradi.
+Reset all base settings to their default values.: Barcha baza sozlamalarini standart qiymatlarga tiklash.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Chiziqli toʻplamdan boshlang; boshqalarini faqat maxsus nochiziqli reaksiya kerak boʻlganda ishlating.
+Use this if the wheel base behaves unexpectedly after tuning.: Sozlashdan keyin rul bazasi kutilmagan tarzda ishlasa foydalaning.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Pastdan yuqori aylanishgacha displey RPM indikatori LEDlarining ranglari.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Displey indikatori testi miltillashida ishlatiladigan ranglar. Bular displeyda saqlanmaydi.
+Default colors for the telemetry flag LEDs on the dash.: Displeydagi telemetriya bayroq LEDlari uchun standart ranglar.
+Green (low), Red (mid), Magenta (high): Yashil (past), Qizil (oʻrta), Binafsha (yuqori)
+Only visible in RPM mode; tune per car and track.: Faqat RPM rejimida koʻrinadi; har bir mashina va trassa uchun sozlang.
+RPM LED activation points as exact RPM values.: RPM LEDlarining aniq RPM qiymatlari boʻyicha yonish nuqtalari.
+RPM LED activation points as percentages of max RPM.: RPM LEDlarining maksimal RPM foizi boʻyicha yonish nuqtalari.
+Reset all dash indicator settings to their default values.: Barcha displey indikatori sozlamalarini standart qiymatlarga tiklash.
+Run a preview of the dash RPM and flag indicator patterns.: Displey RPM va bayroq indikatori naqshlarini oldindan koʻrishni ishga tushiring.
+Set colors that match your preferred flag meanings.: Oʻzingizga maʼqul bayroq maʼnolariga mos ranglarni belgilang.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Bir qarashda oson oʻqish uchun har bir RPM diapazoniga aniq farqlanuvchi ranglar bering.
+Use the Early/Normal/Late presets as a starting point.: Boshlangʻich nuqta sifatida Erta/Oddiy/Kech toʻplamlaridan foydalaning.
+Use this if LED timing or colors become inconsistent.: LED vaqti yoki ranglari nomuvofiq boʻlib qolsa foydalaning.
+Use to verify LED placement and colors without launching a game.: Oʻyinni ishga tushirmasdan LED joylashuvi va ranglarini tekshirish uchun foydalaning.
+Used only for the Test button preview.: Faqat Sinov tugmasi orqali oldindan koʻrish uchun ishlatiladi.
+No generic devices have been added to the detection fix list yet.: Aniqlashni tuzatish roʻyxatiga hali hech qanday umumiy qurilma qoʻshilmagan.
+No suitable generic joysticks were found to add to the detection fix list.: Aniqlashni tuzatish roʻyxatiga qoʻshish uchun mos umumiy joystiklar topilmadi.
+Return to the list of configured generic devices.: Sozlangan umumiy qurilmalar roʻyxatiga qaytish.
+Use after reviewing available joysticks to add to the detection fix list.: Aniqlashni tuzatish roʻyxatiga qoʻshish uchun mavjud joystiklarni koʻrib chiqqandan keyin foydalaning.
+Calibrate the H-pattern shifter gate positions.: H-sxemali uzatmalar qutisining uzatma yoʻllarini kalibrlang.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Qatorda koʻrsatilgan ketma-ketlikka amal qiling: R, 7, R, Neytral.'
+Reset the H-pattern auto-blip settings to their default values.: H-sxema avto-gaz sozlamalarini standart qiymatlarga tiklash.
+Use this if throttle blip behavior becomes inconsistent.: Qisqa gaz berish beqaror ishlasa foydalaning.
+Calibrate the handbrake input range.: Qoʻl tormozi kirish diapazonini kalibrlang.
+Handbrake response curve from raw input to game output.: Xom kirishdan oʻyin chiqishigacha qoʻl tormozi reaksiya egri chizigʻi.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 reaksiya uchun Chiziqli; boshqalarini faqat maxsus his kerak boʻlganda ishlating.
+Pull the handbrake fully once when prompted.: Soʻralganda qoʻl tormozini bir marta oxirigacha torting.
+Reset the handbrake settings to their default values.: Qoʻl tormozi sozlamalarini standart qiymatlarga tiklash.
+Use this if the handbrake response feels wrong after tuning.: Sozlashdan keyin qoʻl tormozi notoʻgʻri ishlasa foydalaning.
+Show information about the Boxflat application and version.: Boxflat dasturi va versiyasi haqida maʼlumotni koʻrsatish.
+Use to check the installed version and project links.: Oʻrnatilgan versiya va loyiha havolalarini tekshirish uchun foydalaning.
+Apply workarounds so some games detect MOZA devices correctly.: Ayrim oʻyinlar MOZA qurilmalarini toʻgʻri aniqlashi uchun tuzatishlarni qoʻllang.
+Automatically load the default preset when Boxflat starts.: Boxflat ishga tushganda standart toʻplamni avtomatik yuklash.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ yoki Wine 10+ da oʻchiring; faqat oʻyin rulni aniqlay olmasa yoqing.
+Enable if you want Boxflat available without manually launching it.: Boxflatni qoʻlda ochmasdan tayyor turishini istasangiz yoqing.
+Enable if you want your default preset applied at startup.: Ishga tushganda standart toʻplamingiz qoʻllanilishini istasangiz yoqing.
+Enable only when running on startup with background mode active.: Faqat fon rejimi faol holda tizim bilan ishga tushganda yoqing.
+Enable to keep presets and device handling active.: Toʻplamlar va qurilmalarni boshqarishni faol saqlash uchun yoqing.
+Enter a number; click Read first to see the current value.: Son kiriting; joriy qiymatni koʻrish uchun avval Oʻqish tugmasini bosing.
+Expose brake calibration controls in the Pedals panel.: Pedallar panelida tormoz kalibrlash boshqaruvlarini koʻrsatish.
+Keep Boxflat running in the background after the window is closed.: Oyna yopilgandan keyin Boxflatni fonda ishlashda davom ettirish.
+Only enable if you need to recalibrate brake limits; use with care.: Faqat tormoz chegaralarini qayta kalibrlash kerak boʻlsa yoqing; ehtiyotkorlik bilan foydalaning.
+Read the current value, write a new value, or open the command database.: Joriy qiymatni oʻqing, yangi qiymat yozing yoki buyruqlar bazasini oching.
+Serial command name to read or write.: Oʻqish yoki yozish uchun ketma-ket buyruq nomi.
+Start Boxflat automatically when you log in.: Tizimga kirganingizda Boxflatni avtomatik ishga tushirish.
+Start Boxflat without showing the main window.: Boxflatni asosiy oynani koʻrsatmasdan ishga tushirish.
+Use names from the serial command database.: Ketma-ket buyruqlar maʼlumotlar bazasidagi nomlardan foydalaning.
+Use only if you know what the command does.: Faqat buyruq nima qilishini aniq bilsangiz foydalaning.
+Value to send with the write command.: Yozish buyrugʻi bilan yuboriladigan qiymat.
+Use this if the pedal response feels wrong after tuning.: Sozlashdan keyin pedal reaksiyasi notoʻgʻri tuyulsa foydalaning.
+Choose which device settings are included when saving or loading this preset.: Ushbu toʻplamni saqlash yoki yuklashda qaysi qurilma sozlamalari kiritilishini tanlang.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Kompyuteringizning istalgan joyidan Boxflat .yml toʻplam faylini import qiling yoki toʻplamlar jildini oching.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Ulashilgan .yml toʻplam faylini import qiling va Moza uskunangizga qoʻllash uchun Yuklash tugmasini bosing.
+Include only the devices you want the preset to control.: Faqat ushbu toʻplam boshqarishini xohlagan qurilmalarni kiriting.
+Make sure the desired devices are included before saving.: Saqlashdan oldin kerakli qurilmalar kiritilganiga ishonch hosil qiling.
+Name for the preset being saved.: Saqlanayotgan toʻplam nomi.
+Save the current device settings as a preset with the given name.: Joriy qurilma sozlamalarini koʻrsatilgan nom bilan toʻplam sifatida saqlash.
+Use a descriptive name that identifies the car or game.: Mashina yoki oʻyinni bildiruvchi tushunarli nom tanlang.
+Color of the first sequential shifter LED.: Sekvensial uzatmalar qutisining birinchi LED rangi.
+Color of the second sequential shifter LED.: Sekvensial uzatmalar qutisining ikkinchi LED rangi.
+Reset the sequential shifter settings to their default values.: Sekvensial uzatmalar qutisi sozlamalarini standart qiymatlarga tiklash.
+Use this if shift direction or LED behavior becomes inconsistent.: Almashish yoʻnalishi yoki LED ishlashi nomuvofiq boʻlib qolsa foydalaning.
+Reset all multifunction stalk compatibility settings to their default values.: Koʻp funksiyali dastaklarning barcha moslik sozlamalarini standart qiymatlarga tiklash.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Burilish chiroqlari, faralar yoki oyna tozalagichlar kutilmagan tarzda ishlasa foydalaning.
+Calibrate the analog clutch paddle range.: Analog mufta yaproqlari diapazonini kalibrlang.
+Color of the idle LED effect on the wheel.: Ruldagi boʻsh holat LED effektining rangi.
+Colors of the RGB buttons on the wheel.: Ruldagi RGB tugmalarning ranglari.
+Colors of the RPM indicator LEDs from low to high engine speed.: Pastdan yuqori aylanishgacha RPM indikatori LEDlarining ranglari.
+Colors of the additional TSW/Racing-style button cluster.: Qoʻshimcha TSW/Racing uslubidagi tugmalar guruhi ranglari.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemetriya testi miltillashida ishlatiladigan ranglar. Bular rulda saqlanmaydi.
+Copy the current telemetry idle effect and interval to the button idle settings.: Joriy telemetriya boʻsh holat effekti va oraligʻini tugmalar boʻsh holat sozlamalariga nusxalash.
+Follow the on-screen instructions and fully depress both paddles.: Ekrandagi koʻrsatmalarga amal qiling va ikkala yaproqni ham oxirigacha bosing.
+Green (low), Red (mid), Blue (high): Yashil (past), Qizil (oʻrta), Koʻk (yuqori)
+Only visible on wheels that have the extra TSW buttons.: Faqat qoʻshimcha TSW tugmalariga ega rullarda koʻrinadi.
+Reset all wheel settings to their default values.: Barcha rul sozlamalarini standart qiymatlarga tiklash.
+Run a preview of the RPM and button LED telemetry patterns.: RPM va tugma LED telemetriya naqshlarini oldindan koʻrishni ishga tushiring.
+Set per-button colors to help identify controls in the dark.: Qorongʻida boshqaruv elementlarini oson topish uchun har bir tugmaga rang belgilang.
+Use this if LED, paddle, or button behavior becomes inconsistent.: LED, yaproq yoki tugmalar ishlashi nomuvofiq boʻlib qolsa foydalaning.
+Use this to keep button and RPM idle animations consistent.: Tugma va RPM boʻsh holat animatsiyalarini bir xil saqlash uchun foydalaning.
+White: Oq
+White or any dim color to avoid distraction.: Chalgʻimaslik uchun oq yoki istalgan xira rang.
+Calibrate the analog clutch paddle range for older wheel firmware.: Eski rul proshivkasi uchun analog mufta yaproqlari diapazonini kalibrlang.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Pastdan yuqori aylanishgacha eski rul RPM indikatori LEDlarining ranglari.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Rul indikatori testi miltillashida ishlatiladigan ranglar. Bular rulda saqlanmaydi.
+Reset all old-wheel settings to their default values.: Eski rulning barcha sozlamalarini standart qiymatlarga tiklash.
+Run a preview of the older wheel's RPM LED patterns.: Eski rulning RPM LED naqshlarini oldindan koʻrishni ishga tushiring.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Eski rulda LED, yaproq yoki tugmalar ishlashi nomuvofiq boʻlib qolsa foydalaning.
+Language changed: Til oʻzgartirildi
+Restart qBoxflat now to apply the selected language?: Tanlangan tilni qoʻllash uchun qBoxflatni hozir qayta ishga tushiraylikmi?
+You can keep using qBoxflat and restart later.: qBoxflatdan foydalanishda davom etib, keyinroq qayta ishga tushirishingiz mumkin.
+Restart now: Hozir qayta ishga tushirish
+Later: Keyinroq
+Restart failed: Qayta ishga tushirib boʻlmadi
+qBoxflat could not be restarted. Please start it again manually.: qBoxflatni qayta ishga tushirib boʻlmadi. Iltimos, uni qoʻlda qayta oching.
+Apply the selected language now?: Tanlangan tilni hozir qoʻllaylikmi?
+Apply now: Hozir qoʻllash

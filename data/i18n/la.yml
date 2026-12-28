@@ -1,0 +1,703 @@
+Home: Domus
+Base: Basis
+Dash: Tabula
+Wheel: Rota
+Wheel Old: Rota (Vetus)
+Pedals: Pedalia
+H-Pattern Shifter: Mutator H-Formis
+Sequential Shifter: Mutator Sequens
+Handbrake: Frenum Manus
+Multifunction Stalks: Vectes Multifuncti
+Universal Hub: Axis Universalis
+Presets: Praeformata
+Generic Devices: Instrumenta Communia
+Other: Alia
+About: De programmate
+Effects: Effectus
+EQ: EQ
+Curve: Curva
+Misc: Varia
+Colors: Colores
+General: Generalia
+RPM: RPM
+Buttons: Globuli
+Throttle: Acceleratio
+Brake: Frenum
+Clutch: Copula
+Info: Notitia
+Settings: Optiones
+Center: Centrare
+Calibration: Calibratio
+Calibrate: Calibrare
+Reset: Restituere
+Save: Servare
+Load: Onerare
+Import: Importare
+Open Folder: Aperire Thecam
+Remove: Removere
+Go back: Regredi
+Test: Probatio
+Play: Sonare
+Read: Legere
+Write: Scribere
+Database: Repositorium
+Close: Claudere
+Connected: Coniunctum
+Connecting...: Coniungitur...
+Disconnected: Disiunctum
+Enabled: Activatum
+Disabled: Inactivum
+Device disconnected: Instrumentum disiunctum
+Show Window: Ostendere Fenestram
+Hide Window: Celare Fenestram
+Quit: Exire
+Preset loaded: Praeformatum oneratum
+'Active preset: {preset}': 'Praeformatum activum: {preset}'
+Running in the background: In recessu currit
+You can disable this behavior in Other settings: Hoc in optionibus Aliis inhibere potes
+Moza Racing software suite — Qt6/KDE edition: Series programmatum Moza Racing — editio Qt6/KDE
+'Qt/KDE port: {author}': 'Translatio Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat originale: {author}'
+'License: {license}': 'Licentia: {license}'
+Links: Nexus
+'{app} repository': Repositorium {app}
+Report a Qt/KDE issue: Vitium Qt/KDE nuntiare
+Upstream Boxflat: Boxflat originale
+FFB Driver (universal-pidff): Gubernator FFB (universal-pidff)
+udev rules guide: Dux regularum udev
+Request a feature: Munus petere
+Range: Ambitus
+Default: Solitum
+Recommended: Commendatum
+Wheelbase: Basis Rotae
+Steering position: Positio gubernationis
+Adjust center point: Punctum medium aptare
+E-Stop status: Status E-Stop
+Throttle input: Ingressus accelerationis
+Brake input: Ingressus freni
+Clutch input: Ingressus copulae
+Input: Ingressus
+Core settings: Optiones principales
+Basic settings: Optiones fundamentales
+Protection: Tutela
+High Speed Damping: Moderatio Magnae Velocitatis
+Steering input: Ingressus gubernationis
+Wheel Rotation Angle: Angulus Rotationis Rotae
+Round and round: Circum et circum
+Standby mode: Modus expectandi
+Force Feedback: Vis Retroactiva (FFB)
+E-Stop override: Transgressio E-Stop
+Base torque output: Vis torsionis basis
+Game FFB strength: Vis FFB ludi
+Maximum Wheel Speed: Maxima Velocitas Rotae
+Hands-Off Protection: Tutela Sine Manibus
+Protection Mode: Modus Tutelae
+Mode 1: Modus 1
+Mode 2: Modus 2
+Steering Wheel Inertia: Inertia Rotae Gubernatricis
+Damping Level: Gradus Moderationis
+Trigger Speed: Velocitas Excitationis
+Wheelbase Effects: Effectus Basis Rotae
+Natural Inertia: Inertia Naturalis
+Wheel Friction: Frictio Rotae
+Wheel Damper: Moderator Rotae
+Wheel Spring: Elater Rotae
+Game Effects: Effectus Ludi
+Game Spring: Elater Ludi
+Game Damper: Moderator Ludi
+Game Friction: Frictio Ludi
+Game Inertia: Inertia Ludi
+Soft limit: Limes mollis
+Soft Limit Stiffness: Rigiditas Limitis Mollis
+Soft Limit Strength: Vis Limitis Mollis
+Soft Limit Retain Game FFB: Retinere FFB Ludi ad Limitem Mollem
+Temperature Control Strategy: Ratio Temperandae Caloris
+Conservative: Cauta
+Radical: Audax
+Conservative = 50°C, Radical = 60°C: Cauta = 50°C, Audax = 60°C
+Force Feedback Reversal: Inversio Vis Retroactivae
+FFB interpolation: Interpolatio FFB
+Road Sensitivity: Sensibilitas Viae
+Base Status Indicator: Index Status Basis
+Temperatures: Temperaturae
+Motor Temperature: Temperatura Motoris
+MOSFET Temperature: Temperatura MOSFET
+MCU Temperature: Temperatura MCU
+Compatibility modes: Modi compatibilitatis
+Restore default settings: Optiones solitas restituere
+Other settings: Aliae optiones
+Application settings: Optiones programmatis
+Background settings: Optiones recessus
+Base Bluetooth: Bluetooth Basis
+For the mobile app: Pro applicatione mobili
+Base FH5 compatibility mode: Modus compatibilitatis FH5 pro Basi
+Pedals FH5 compatibility mode: Modus compatibilitatis FH5 pro Pedalibus
+Please, disable this on Linux: Quaeso, hoc in Linux inhibe
+Load default preset on application startup: Praeformatum solitum in initio onerare
+Enable Brake Calibration: Calibrationem Freni activare
+Do it at your own risk: Tuo periculo fac
+Enable Moza detection fixes: Emendationes detectionis Moza activare
+Not needed with Proton 10+: Cum Proton 10+ non necessarium
+Run in the background: In recessu currere
+Run on startup: In initio systematis currere
+Start hidden: Celate incipere
+Language: Lingua
+Restart qBoxflat to apply language changes: qBoxflat renasce ut mutatio linguae valeat
+Automatic (system): Automatica (systema)
+Select the interface language.: Linguam interfaciei elige.
+Use Automatic to follow your system locale, or choose a specific language.: Utere Automatica ad sequendam linguam systematis, aut certam linguam elige.
+Tray icon: Icon areae notificationum
+Match system theme or pick a specific icon: Themati systematis accommoda aut certum iconem elige
+Automatic (follow theme): Automaticum (thema sequitur)
+Monochrome light: Monochroma clara
+Monochrome dark: Monochroma obscura
+Full color (app icon): Plenus color (icon programmatis)
+Select the system tray icon style.: Stylum iconis in area notificationum elige.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Utere Automatico pro tabulis claris obscurisque, aut certum iconem elige.
+Custom command: Mandatum proprium
+Command name: Nomen mandati
+Value: Valor
+Execute command: Mandatum exsequi
+Linear: Linearis
+S Curve: Curva S
+Exponential: Exponentialis
+Parabolic: Parabolica
+Inverted S: Curva S inversa
+Range Start: Initium Ambitus
+Range End: Finis Ambitus
+Reverse Direction: Directionem Invertere
+Sensor ratio: Proportio sensoris
+Handbrake settings: Optiones freni manus
+Handbrake Mode: Modus Freni Manus
+Handbrake Range: Ambitus Freni Manus
+Handbrake Curve: Curva Freni Manus
+Handbrake Calibration: Calibratio Freni Manus
+Axis: Axis
+Button: Globulus
+Button threshold: Limen globuli
+Pull handbrake fully once: Frenum manus semel plene trahe
+Save preset: Praeformatum servare
+Preset Name: Nomen Praeformati
+Preset files: Fasciculi praeformatorum
+Preset list: Index praeformatorum
+No presets saved yet: Nulla praeformata adhuc servata
+Import a .yml preset from disk or open the presets folder: Praeformatum .yml e disco importa aut thecam praeformatorum aperi
+Save your current settings above or import a .yml preset: Optiones praesentes supra serva aut praeformatum .yml importa
+Indicator modes: Modi indicum
+RPM settings: Optiones RPM
+Timings: Tempora
+Dash Colors: Colores Tabulae
+RPM Colors: Colores RPM
+Wheel Colors: Colores Rotae
+Brightness: Claritas
+RPM Brightness: Claritas RPM
+Buttons Brightness: Claritas Globulorum
+Flag Brightness: Claritas Vexillorum
+'Off': Exstinctum
+'On ': 'Accensum '
+Early: Praemature
+Normal: Normale
+Late: Sero
+Soft: Molle
+Middle: Medium
+Hard: Durum
+Left: Sinistra
+Right: Dextra
+None: Nullum
+Static: Staticum
+Breathing: Respiratio
+Combined: Coniunctum
+Split: Divisum
+Shift Settings: Optiones Mutationis
+Reverse Shift Direction: Directionem Mutationis Invertere
+Auto Downshift Throttle Blip: Ictus Accelerationis Automaticus in Descensu
+Auto Blip Output: Vis Ictus Automatici
+Auto Blip Duration: Duratio Ictus Automatici
+Device Calibration: Calibratio Instrumenti
+Connected joysticks: Manubria coniuncta
+No configured devices: Nulla instrumenta configurata
+Fix Detection: Detectionem Emendare
+Ignore Axes: Axes Ignorare
+Ignore Buttons: Globulos Ignorare
+Headlights: Lumina anteriora
+Wipers: Tersoria
+Lights: Lumina
+Turn Signals toggle: Signa flexionis (commutatio)
+Turn Signals hold: Signa flexionis (retentio)
+Base Port: Portus Basis
+Pedals Port: Portus Pedalium
+Telemetry: Telemetria
+Telemetry Mode: Modus Telemetriae
+Startup music: Musica initialis
+Volume: Sonus
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Solus Sensor Anguli
+
+  100% = Sola Cella Ponderis'
+Accessories: Accessoria
+Blink interval (ms): Intervallum micationis (ms)
+Blinking Interval: Intervallum Micationis
+Calibrate Paddles: Pinnas Calibrare
+Clutch Paddles: Pinnae Copulae
+Clutch Split Point: Punctum Divisionis Copulae
+Current Gear: Gradus Praesens
+Cycling instead of discrete buttons: Percurrere loco globulorum singulorum
+D-Pad: Crux Directionalis
+Dash indicator test: Probatio indicis tabulae
+Default = 100%: Solitum = 100%
+Default = 50%: Solitum = 50%
+Devices with detection fix: Instrumenta cum emendatione detectionis
+Does nothing if your base doesn't have it: Nihil agit si basis tua hoc caret
+Dual Clutch Paddles Mode: Modus Duplicis Pinnae Copulae
+Easy rev match: Facilis aequatio gyrorum
+FFB Curve: Curva FFB
+FFB Equalizer: Aequator FFB
+Flag Default Colors: Colores Soliti Vexillorum
+Flags: Vexilla
+Flags Indicator: Index Vexillorum
+Follow instructions here: Praecepta hic sequere
+For games that only have on/off headlights: Pro ludis qui tantum lumina accensa/exstincta habent
+Game FFB to Output FFB ratio: Proportio FFB ludi ad FFB exitus
+General mode: Modus generalis
+Hold button as long as signal is active: Globulum preme quamdiu signum viget
+Idle: Otium
+Idle effect: Effectus otii
+Indicator settings: Optiones indicum
+Is it my turn now?: Meane nunc est vice?
+Knob (+/-): Rotula (+/-)
+Left Stick Mode: Modus Virgae Sinistrae
+Match: Adaequare
+Match with telemetry: Cum telemetria adaequare
+Miliseconds: Millisecunda
+Mode: Modus
+Mostly causes issues: Plerumque molestias parit
+No promising devices: Nulla instrumenta idonea
+Offsets first curve point to the left: Primum punctum curvae ad sinistram movet
+One and done: Semel et satis
+Paddle Shifter Synchronization: Synchronizatio Pinnarum Mutatoriarum
+Percent: Centena
+Perfectly balanced, as all things should be: Perfecte libratum, ut omnia esse debent
+Port 1: Portus 1
+Port 2: Portus 2
+Port 3: Portus 3
+Press button again when canceling: Globulum iterum preme cum abrogas
+Pretty immersive: Valde immersivum
+Preview: Praevisio
+Quick wipe emulation: Imitatio celeris tersus
+RPM Blinking: Micatio RPM
+RPM Indicator Display Mode: Modus Ostensionis Indicis RPM
+RPM Indicator Mode: Modus Indicis RPM
+RPM Indicator Timing: Tempus Indicis RPM
+RPM Mode: Modus RPM
+Rear wiper as ignition: Tersorium posterius pro accensione
+Repaired non-monotonic handbrake response curve: Curva responsi freni manus non monotonica reparata
+Rotary Encoder Mode: Modus Codificatoris Rotatorii
+S1 Color: Color S1
+S2 Color: Color S2
+Saving: Servatur
+Select music: Musicam elige
+Shift into R > 7th > R > Neutral: Muta in R > 7am > R > Neutrum
+Skip positional: Positionalem omittere
+Startup music enabled: Musica initialis activata
+Stick D-Pad Mode: Modus Crucis Virgae
+Stronger around center: Fortius circa medium
+Telemetry test: Probatio telemetriae
+Throttle blip: Ictus accelerationis
+Timeout minutes: Minuta exspirationis
+Unsupported in firmware: In firmware non sustinetur
+Up/Down instead of discrete buttons: Sursum/Deorsum loco globulorum singulorum
+Use the same buttons as paddle shifters. Works with USB now!: Eisdem globulis ac pinnis mutatoriis utere. Nunc per USB operatur!
+Very loud over 20: Valde sonorum supra 20
+We are so in sync!: Tam concordes sumus!
+Wheel indicator test: Probatio indicis rotae
+Wipers alternative: Tersoria alternativa
+'"Improves" FFB by interpolating between values.': '"Meliorat" FFB per interpolationem inter valores.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = solus angulus; 100 % = sola cella ponderis. Pone ad 100 % si cellam ponderis habes.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 pro curva centrata.
+10 for daytime; lower in a dark room.: 10 interdiu; minue in cubiculo obscuro.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, aut 0 ut lumina otii semper exstincta maneant.
+100 % for a linear brake curve.: 100 % pro curva freni lineari.
+100 % for a linear clutch curve.: 100 % pro curva copulae lineari.
+100 % for a linear curve.: 100 % pro curva lineari.
+100 % for a linear throttle curve.: 100 % pro curva accelerationis lineari.
+100 % for daytime; lower at night.: 100 % interdiu; noctu minue.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % plerisque; minue tantum si rota nimis fortis videtur. 95 % tempta si FFB non operatur.
+100 % if the game uses a centering spring; lower otherwise.: 100 % si ludus elatere centrante utitur; aliter minue.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms usitatum est; brevius pro celeribus capsulis.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 pro rotis KS/GS; signum commendatum rotae tuae sequere.
+120 kph is a safe starting point.: 120 kph tutum initium est.
+15 for daytime; lower at night.: 15 interdiu; noctu minue.
+20 % for a linear brake curve.: 20 % pro curva freni lineari.
+20 % for a linear clutch curve.: 20 % pro curva copulae lineari.
+20 % for a linear curve.: 20 % pro curva lineari.
+20 % for a linear throttle curve.: 20 % pro curva accelerationis lineari.
+20 or lower; the base speaker can be very loud above 20.: 20 aut minus; megaphonum basis supra 20 valde sonorum esse potest.
+250 is a balanced starting point.: 250 aequum initium est.
+250 ms for a clear but not distracting blink.: 250 ms pro micatione clara nec molesta.
+2500 ms for a gentle effect.: 2500 ms pro effectu leni.
+2500 ms for a gentle pulse.: 2500 ms pro pulsu leni.
+40 % for a linear brake curve.: 40 % pro curva freni lineari.
+40 % for a linear clutch curve.: 40 % pro curva copulae lineari.
+40 % for a linear curve.: 40 % pro curva lineari.
+40 % for a linear throttle curve.: 40 % pro curva accelerationis lineari.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 aequatum est; minus pro leniore sensu, maius pro pluribus singularibus.
+50 % is a balanced starting point.: 50 % aequum initium est.
+50 %; adjust to taste.: 50 %; ad gustum apta.
+50 %; increase for more tire scrub feel.: 50 %; auge pro maiore sensu attritionis rotarum.
+50 %; reduce if effects feel exaggerated.: 50 %; minue si effectus nimii videntur.
+6 provides a clear but not harsh limit.: 6 limitem clarum sed non asperum praebet.
+60 % for a linear brake curve.: 60 % pro curva freni lineari.
+60 % for a linear clutch curve.: 60 % pro curva copulae lineari.
+60 % for a linear curve.: 60 % pro curva lineari.
+60 % for a linear throttle curve.: 60 % pro curva accelerationis lineari.
+80 % for a linear brake curve.: 80 % pro curva freni lineari.
+80 % for a linear clutch curve.: 80 % pro curva copulae lineari.
+80 % for a linear curve.: 80 % pro curva lineari.
+80 % for a linear throttle curve.: 80 % pro curva accelerationis lineari.
+Activation threshold when the handbrake is in Button mode.: Limen activationis cum frenum manus in modo Globuli est.
+Adjust the strength of each force feedback frequency band.: Vim cuiusque fasciae frequentiae vis retroactivae apta.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Cursore Sensibilitatis Viae utere ad praeformatum adhibendum, deinde singulas fascias subtilius apta.
+Adjust to match your car's clutch engagement point.: Apta ut puncto coniunctionis copulae currus tui respondeat.
+All off: Omnia exstincta
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Accelerationem automatice tange cum mutatore H-formi in gradum inferiorem descensum est.
+Axis for analog control; Button if your game only supports digital handbrake input.: Axis pro moderatione analogica; Globulus si ludus tuus tantum ingressum digitalem sustinet.
+Bite point for the split clutch paddles.: Punctum morsus pro pinnis copulae divisis.
+Blend between angle sensor and load cell for brake input.: Mixtura inter sensorem anguli et cellam ponderis pro ingressu freni.
+Blink interval for the RPM indicator in milliseconds.: Intervallum micationis indicis RPM in millisecondis.
+Blink interval for the button idle LED effect.: Intervallum micationis effectus LED otii globulorum.
+Blink interval for the idle LED effect.: Intervallum micationis effectus LED otii.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Intervallum micationis indicis RPM rotae veteris in millisecondis.
+Blink interval for the telemetry idle LED effect.: Intervallum micationis effectus LED otii telemetriae.
+Calibrate automatically using the Calibration button.: Automatice calibra globulo Calibrationis utendo.
+Choose by ear; preview with the Play button.: Auribus elige; globulo Sonandi praeaudi.
+Choose how the RPM LEDs are controlled.: Elige quomodo lumina LED RPM gubernentur.
+Choose how the clutch paddles behave.: Elige quomodo pinnae copulae se gerant.
+Choose how the dash RPM LEDs are controlled.: Elige quomodo lumina LED RPM tabulae gubernentur.
+Choose how the dash flag LEDs are controlled.: Elige quomodo lumina LED vexillorum tabulae gubernentur.
+Choose how the older wheel's RPM LEDs are controlled.: Elige quomodo lumina LED RPM rotae veteris gubernentur.
+Choose whether the handbrake is read as an analog axis or a digital button.: Elige utrum frenum manus ut axis analogica an ut globulus digitalis legatur.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Cauta (scopus 50 °C) pro opere tranquilliore; Audax (60 °C) pro virtute continua.
+Constant: Constans
+Buttons for most sims; Knob if the game supports encoder input.: Globuli pro plerisque simulationibus; Rotula si ludus codificatorem sustinet.
+Cycle through headlight modes instead of using discrete buttons.: Modos luminum anteriorum percurre loco globulorum singulorum.
+Cycle through wiper modes instead of using discrete buttons.: Modos tersoriorum percurre loco globulorum singulorum.
+D-Pad for menu navigation; Buttons for extra inputs.: Crux directionalis pro navigatione indicum; Globuli pro ingressibus additis.
+Damping applied at high wheel speeds.: Moderatio ad altas rotae velocitates adhibita.
+Damping effect generated by the wheel base.: Effectus moderationis a basi rotae generatus.
+Disable if you do not use the MOZA mobile app.: Inhibe si applicatione mobili MOZA non uteris.
+Disable on Linux; only enable if FH5 fails to detect the base.: In Linux inhibe; tantum activa si FH5 basim non detegit.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: In Linux inhibe; tantum activa si FH5 pedalia non detegit.
+Emulate a single quick wipe when a wiper mode is activated.: Unum celerem tersum imitare cum modus tersorii activatur.
+Enable Bluetooth on the wheel base for the mobile app.: Bluetooth in basi rotae pro applicatione mobili activa.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Modum compatibilitatis Forza Horizon 5 in pedalibus activa.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Modum compatibilitatis Forza Horizon 5 in basi rotae activa.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Exitum vis retroactivae activa. (ACCENSUM significat FFB activum esse.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Tutelam sine manibus activa ad motum rotae non optatum minuendum cum manum dimittis.
+Enable the base status LED.: Lumen status basis activa.
+Fan and thermal control strategy.: Ratio ventilationis et moderationis caloris.
+Friction effect generated by the wheel base.: Effectus frictionis a basi rotae generatus.
+Gain for game-generated damper effects.: Amplificatio pro effectibus moderatoris a ludo generatis.
+Gain for game-generated friction effects.: Amplificatio pro effectibus frictionis a ludo generatis.
+Gain for game-generated inertia effects.: Amplificatio pro effectibus inertiae a ludo generatis.
+Gain for game-generated spring effects.: Amplificatio pro effectibus elateris a ludo generatis.
+Global road texture and detail sensitivity.: Sensibilitas universalis texturae viae et singularum.
+Keep game FFB active when the soft limit is engaged.: FFB ludi activum serva cum limes mollis intervenit.
+Maximum rotational speed of the wheel.: Maxima velocitas rotationis rotae.
+Maximum torque output delivered by the wheel base.: Maxima vis torsionis a basi rotae praebita.
+NEVER use it. It actually breaks FFB in a lot of games: NUMQUAM eo utere. Re vera FFB in multis ludis corrumpit
+Overall strength of game force feedback.: Summa vis retroactivae ludi.
+Put the wheel base into standby mode.: Basim rotae in modum expectandi pone.
+Reverse the direction of force feedback.: Directionem vis retroactivae inverte.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Punctum medium rotae statue. Rotam ad medium optatum verte, deinde Centrare preme.
+Total rotation angle from lock to lock.: Totus angulus rotationis ab extremo ad extremum.
+Speed at which high-speed damping begins to apply.: Velocitas ex qua moderatio magnae velocitatis incipit.
+Spring effect pulling the wheel to center.: Effectus elateris rotam ad medium trahens.
+Stiffness of the soft limit at the rotation boundary.: Rigiditas limitis mollis ad finem rotationis.
+Strength of the soft limit effect.: Vis effectus limitis mollis.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Primum Modum 1 tempta; ad Modum 2 transi si oscillationes permanent.
+Use sparingly; too much damping makes the wheel feel muddy.: Parce utere; nimia moderatio rotam gravem reddit.
+Leave at 0 % unless high-speed rotation feels unstable.: Ad 0 % relinque nisi rotatio celeris instabilis videtur.
+Leave at 100 % unless you need to limit wheel spin.: Ad 100 % relinque nisi celeritas rotae coercenda est.
+Start at 100 %.: Ab 100 % incipe.
+Start at 100 %; cut rumble by lowering this band.: Ab 100 % incipe; fremitum minue hanc fasciam demittendo.
+Start at 100 %; raise slightly for more high-frequency detail.: Ab 100 % incipe; paululum auge pro pluribus minutis altae frequentiae.
+Start at 80 % and adjust per game.: Ab 80 % incipe et pro quoque ludo apta.
+Keep on unless debugging or using an E-Stop.: Accensum serva nisi vitia quaeris aut E-Stop uteris.
+Keep off during normal use.: In usu solite exstinctum serva.
+Off; enable only if a specific game inverts FFB.: Exstinctum; tantum activa si certus ludus FFB invertit.
+Off for normal operation; enable only if the pedal input is inverted.: Exstinctum in usu solite; tantum activa si ingressus pedalis inversus est.
+Off for normal operation; enable only if the input is inverted.: Exstinctum in usu solite; tantum activa si ingressus inversus est.
+Off for normal operation; enable only if upshift/downshift are swapped.: Exstinctum in usu solite; tantum activa si ascensus/descensus permutati sunt.
+Reverse the brake pedal direction.: Directionem pedalis freni inverte.
+Reverse the clutch pedal direction.: Directionem pedalis copulae inverte.
+Reverse the throttle pedal direction.: Directionem pedalis accelerationis inverte.
+Reverse the handbrake input direction.: Directionem ingressus freni manus inverte.
+Reverse the shift direction of the sequential shifter.: Directionem mutationis mutatoris sequentis inverte.
+'On': Accensum
+Play a startup sound when the base powers on.: Sonum initialem ede cum basis accenditur.
+Play the selected startup music track now.: Carmen initiale electum nunc sona.
+Select the startup music track.: Carmen initiale elige.
+Startup music volume.: Sonoritas musicae initialis.
+Use to preview the selected track and volume.: Ad carmen electum et sonoritatem praeaudienda.
+Off if you prefer a silent startup.: Exstinctum si initium silentiosum mavis.
+FFB equalizer band at 10 Hz.: Fascia aequatoris FFB ad 10 Hz.
+FFB equalizer band at 15 Hz.: Fascia aequatoris FFB ad 15 Hz.
+FFB equalizer band at 25 Hz.: Fascia aequatoris FFB ad 25 Hz.
+FFB equalizer band at 40 Hz.: Fascia aequatoris FFB ad 40 Hz.
+FFB equalizer band at 60 Hz.: Fascia aequatoris FFB ad 60 Hz.
+FFB equalizer band at 100 Hz.: Fascia aequatoris FFB ad 100 Hz.
+FFB curve output at 20 % game FFB input.: Exitus curvae FFB ad 20 % ingressus FFB ludi.
+FFB curve output at 40 % game FFB input.: Exitus curvae FFB ad 40 % ingressus FFB ludi.
+FFB curve output at 60 % game FFB input.: Exitus curvae FFB ad 60 % ingressus FFB ludi.
+FFB curve output at 80 % game FFB input.: Exitus curvae FFB ad 80 % ingressus FFB ludi.
+FFB curve output at 100 % game FFB input.: Exitus curvae FFB ad 100 % ingressus FFB ludi.
+Brake curve output at 20 % raw input.: Exitus curvae freni ad 20 % ingressus crudi.
+Brake curve output at 40 % raw input.: Exitus curvae freni ad 40 % ingressus crudi.
+Brake curve output at 60 % raw input.: Exitus curvae freni ad 60 % ingressus crudi.
+Brake curve output at 80 % raw input.: Exitus curvae freni ad 80 % ingressus crudi.
+Brake curve output at 100 % raw input.: Exitus curvae freni ad 100 % ingressus crudi.
+Throttle curve output at 20 % raw input.: Exitus curvae accelerationis ad 20 % ingressus crudi.
+Throttle curve output at 40 % raw input.: Exitus curvae accelerationis ad 40 % ingressus crudi.
+Throttle curve output at 60 % raw input.: Exitus curvae accelerationis ad 60 % ingressus crudi.
+Throttle curve output at 80 % raw input.: Exitus curvae accelerationis ad 80 % ingressus crudi.
+Throttle curve output at 100 % raw input.: Exitus curvae accelerationis ad 100 % ingressus crudi.
+Clutch curve output at 20 % raw input.: Exitus curvae copulae ad 20 % ingressus crudi.
+Clutch curve output at 40 % raw input.: Exitus curvae copulae ad 40 % ingressus crudi.
+Clutch curve output at 60 % raw input.: Exitus curvae copulae ad 60 % ingressus crudi.
+Clutch curve output at 80 % raw input.: Exitus curvae copulae ad 80 % ingressus crudi.
+Clutch curve output at 100 % raw input.: Exitus curvae copulae ad 100 % ingressus crudi.
+Handbrake curve output at 20 % raw input.: Exitus curvae freni manus ad 20 % ingressus crudi.
+Handbrake curve output at 40 % raw input.: Exitus curvae freni manus ad 40 % ingressus crudi.
+Handbrake curve output at 60 % raw input.: Exitus curvae freni manus ad 60 % ingressus crudi.
+Handbrake curve output at 80 % raw input.: Exitus curvae freni manus ad 80 % ingressus crudi.
+Handbrake curve output at 100 % raw input.: Exitus curvae freni manus ad 100 % ingressus crudi.
+Throttle pedal minimum raw value.: Minimus valor crudus pedalis accelerationis.
+Throttle pedal maximum raw value.: Maximus valor crudus pedalis accelerationis.
+Brake pedal minimum raw value.: Minimus valor crudus pedalis freni.
+Brake pedal maximum raw value.: Maximus valor crudus pedalis freni.
+Clutch pedal minimum raw value.: Minimus valor crudus pedalis copulae.
+Clutch pedal maximum raw value.: Maximus valor crudus pedalis copulae.
+RPM at which the first (lowest) LED turns on.: RPM ad quae primum (infimum) lumen LED accenditur.
+RPM at which the second LED turns on.: RPM ad quae secundum lumen LED accenditur.
+RPM at which the third LED turns on.: RPM ad quae tertium lumen LED accenditur.
+RPM at which the fourth LED turns on.: RPM ad quae quartum lumen LED accenditur.
+RPM at which the fifth LED turns on.: RPM ad quae quintum lumen LED accenditur.
+RPM at which the sixth LED turns on.: RPM ad quae sextum lumen LED accenditur.
+RPM at which the seventh LED turns on.: RPM ad quae septimum lumen LED accenditur.
+RPM at which the eighth LED turns on.: RPM ad quae octavum lumen LED accenditur.
+RPM at which the ninth LED turns on.: RPM ad quae nonum lumen LED accenditur.
+RPM at which the tenth (highest) LED turns on.: RPM ad quae decimum (summum) lumen LED accenditur.
+Brightness of the RGB buttons.: Claritas globulorum RGB.
+Brightness of the RPM LEDs.: Claritas luminum LED RPM.
+Brightness of the dash RPM LEDs.: Claritas luminum LED RPM tabulae.
+Brightness of the dash flag LEDs.: Claritas luminum LED vexillorum tabulae.
+Brightness of the older wheel's RPM LEDs.: Claritas luminum LED RPM rotae veteris.
+Brightness of the sequential shifter LEDs.: Claritas luminum LED mutatoris sequentis.
+Enable for cars without auto-blip if you heel-and-toe manually.: Activa pro curribus sine ictu automatico si calce et digito ipse ludis.
+Enable for games that have only a simple headlight on/off control.: Activa pro ludis qui tantum simplicem moderationem luminum accensorum/exstinctorum habent.
+Enable for games that only support a single headlight toggle.: Activa pro ludis qui tantum unam commutationem luminum anteriorum sustinent.
+Enable for games that only support a single wiper toggle.: Activa pro ludis qui tantum unam commutationem tersoriorum sustinent.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Activa ad immersionem si apparatus tuus tersorium posterius ad accensionem iungit.
+Enable for powerful bases if the wheel oscillates when released.: Activa pro basibus potentibus si rota dimissa oscillat.
+Enable if the preset targets a car driven with a sequential shifter.: Activa si praeformatum currui cum mutatore sequenti destinatur.
+Enable if the preset targets a car driven with an H-pattern shifter.: Activa si praeformatum currui cum mutatore H-formi destinatur.
+Enable if the preset targets a car driven with multifunction stalks.: Activa si praeformatum currui cum vectibus multifunctis destinatur.
+Enable if the preset targets a car that uses the handbrake.: Activa si praeformatum currui freno manus utenti destinatur.
+Enable if you want the sequential module and paddles to share bindings.: Activa si vis mutatorium sequens et pinnas eosdem globulos communicare.
+Enable if you want to retain road feel at the limit.: Activa si sensum viae ad limitem retinere vis.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Activa si currus tuus brevem tersum ante modum electum requirit.
+Enable if your game expects a held input for turn signals.: Activa si ludus tuus globulum retentum pro signis flexionis exspectat.
+Enable if your game expects a toggle input for turn signals.: Activa si ludus tuus commutationem pro signis flexionis exspectat.
+Enable only the combinations you use frequently to avoid accidental triggers.: Tantum coniunctiones quibus saepe uteris activa ne fortuito excitentur.
+Enable or disable wheel button combinations for quick settings changes.: Coniunctiones globulorum rotae pro celeri mutatione optionum activa vel inhibe.
+Flags for game telemetry; On for a static display; Off to disable.: Vexilla pro telemetria ludi; Accensum pro ostensione statica; Exstinctum ad inhibendum.
+Games usually provide their own centering spring; set this low.: Ludi plerumque suum elaterem centrantem praebent; hoc humile pone.
+General simulated rotational inertia added to all wheel movement.: Inertia rotatoria simulata generalis omni motui rotae addita.
+Handbrake range end (maximum value).: Finis ambitus freni manus (valor maximus).
+Handbrake range start (minimum value).: Initium ambitus freni manus (valor minimus).
+Hold the turn signal button for as long as the signal should stay active.: Globulum signi flexionis preme quamdiu signum activum manere debet.
+How long the throttle blip lasts.: Quamdiu ictus accelerationis duret.
+Include H-pattern shifter settings in this preset.: Optiones mutatoris H-formis in hoc praeformatum include.
+Include base (wheelbase) settings in this preset.: Optiones basis rotae in hoc praeformatum include.
+Include dash LED colors in this preset.: Colores LED tabulae in hoc praeformatum include.
+Include dash indicator settings in this preset.: Optiones indicum tabulae in hoc praeformatum include.
+Include handbrake settings in this preset.: Optiones freni manus in hoc praeformatum include.
+Include multifunction stalk settings in this preset.: Optiones vectium multifunctorum in hoc praeformatum include.
+Include pedal settings in this preset.: Optiones pedalium in hoc praeformatum include.
+Include sequential shifter settings in this preset.: Optiones mutatoris sequentis in hoc praeformatum include.
+Include wheel LED colors in this preset.: Colores LED rotae in hoc praeformatum include.
+Include wheel settings in this preset.: Optiones rotae in hoc praeformatum include.
+Inertia applied by hands-off protection when you release the wheel.: Inertia a tutela sine manibus adhibita cum rotam dimittis.
+LED animation played on the RGB buttons when telemetry shows idle.: Animatio LED in globulis RGB cum telemetria otium ostendit.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animatio LED in luminibus RPM cum telemetria otium ostendit.
+LED animation played when the wheel is idle.: Animatio LED cum rota otiosa est.
+Low values add realism; high values can mask details.: Humiles valores veritatem augent; alti minuta tegere possunt.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Fac ut mutator sequens eisdem globulis ac pinnae mutatoriae rotae utatur.
+Make turn signals toggle on/off with each press instead of being held.: Fac ut signa flexionis quoque pressu accendantur/exstinguantur loco retentionis.
+Middle for most users; Soft for quieter operation.: Medium plerisque; Molle pro opere tranquilliore.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuta otii antequam lumina otii incipiant. 0 exspirationem inhibet.
+Off by default; enable only if you want per-preset wheel colors.: Exstinctum ex more; tantum activa si colores rotae pro quoque praeformato vis.
+Off to disable idle lighting; Breathing for a subtle effect.: Exstinctum ad lumina otii inhibenda; Respiratio pro effectu leni.
+Off to disable; Color cycle for a rainbow effect.: Exstinctum ad inhibendum; Cyclus colorum pro effectu arcus caelestis.
+Off to disable; Color cycle to match the RPM LEDs.: Exstinctum ad inhibendum; Cyclus colorum ad luminibus RPM adaequandum.
+Offset the first curve point to the left or right.: Primum punctum curvae ad sinistram vel dextram move.
+On for a complete car-specific setup.: Accensum pro integra ordinatione cuique currui propria.
+On if the preset should restore dash LED behavior.: Accensum si praeformatum mores LED tabulae restituere debet.
+On if the preset should restore dash color settings.: Accensum si praeformatum colores tabulae restituere debet.
+On if your base has the LED.: Accensum si basis tua hoc lumen LED habet.
+Percent is easier to transfer between cars; RPM is more precise.: Centena facilius inter currus transferuntur; RPM accuratius est.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM pro RPM a ludo ducto; Exstinctum ad inhibendum; Accensum pro ostensione statica.
+Select the RPM LED display layout on older wheels.: Dispositionem ostensionis LED RPM in rotis veteribus elige.
+Select the RPM LED display layout.: Dispositionem ostensionis LED RPM elige.
+Select the hands-off protection algorithm.: Algoritmum tutelae sine manibus elige.
+Set according to your car's power band.: Secundum fasciam potentiae currus tui statue.
+Set the left analog stick to behave as buttons or as a D-pad.: Virgam analogicam sinistram ut globulos aut ut crucem directionalem age.
+Set the rotary encoder to behave as buttons or as a knob.: Codificatorem rotatorium ut globulos aut ut rotulam age.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Primum per proportionem gubernationis in ludo statue; 540–900 ° usitatum est pro curribus viariis.
+Skip positional headlight states and use only on/off.: Status positionales luminum omitte et tantum accensum/exstinctum adhibe.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Divisum pro moderatione separata copulae/puncti morsus; Coniunctum pro una copula analogica.
+Start around 50 % and adjust until downshifts are smooth.: Circa 50 % incipe et apta donec descensus lenes sint.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria pro RPM a ludo ducto; Staticum pro colore fixo; Exstinctum ad inhibendum.
+Throttle output level used for the auto blip.: Gradus accelerationis pro ictu automatico adhibitus.
+Try both modes to see which matches your dash hardware.: Utrumque modum tempta ut videas quis tabulae tuae conveniat.
+Try both modes to see which matches your wheel hardware.: Utrumque modum tempta ut videas quis rotae tuae conveniat.
+Try this alternative if the standard wiper compatibility does not work.: Hanc alternativam tempta si compatibilitas tersorii solita non operatur.
+Use only when the in-game wheel does not match your physical wheel.: Tantum utere cum rota in ludo rotae tuae physicae non respondet.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Centena maximi RPM aut valores exactos RPM pro punctis temporis rotae veteris adhibe.
+Use percentage of max RPM or exact RPM values for timing points.: Centena maximi RPM aut valores exactos RPM pro punctis temporis adhibe.
+Use the rear wiper stalk input as an ignition/start button.: Ingressu tersorii posterioris ut globulo accensionis/initii utere.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Motu sursum/deorsum pro tersoriis utere loco globulorum singulorum.
+Key Combination Settings: Optiones Coniunctionum Globulorum
+Include Devices: Instrumenta Includere
+Limit = {limit}°: Limes = {limit}°
+Fully depress throttle once: Pedale accelerationis semel plene preme
+Fully depress brake once: Pedale freni semel plene preme
+Fully depress clutch once: Pedale copulae semel plene preme
+Fully depress the pedal once, then press Calibrate.: Pedale semel plene preme, deinde Calibrare preme.
+If you don't have ES wheel, please update it to the newest firmware: Si rotam ES non habes, quaeso ad novissimum firmware renova
+These colors are not saved to the dash: Hi colores in tabula non servantur
+More to come...: Plura mox venient...
+Doesn't overwrite unavailable devices: Instrumenta non praesto non suprascribit
+These colors are not saved to the wheel: Hi colores in rota non servantur
+'Default: {name}': 'Solitum: {name}'
+Rotary {n} mode: Modus rotatorii {n}
+Device disconnected...: Instrumentum disiunctum...
+'Device disconnected. Trying wheel id: {id}...': 'Instrumentum disiunctum. ID rotae temptatur: {id}...'
+Preset settings: Optiones praeformati
+Preset name: Nomen praeformati
+Automatic activation: Activatio automatica
+Apply automatically: Automatice adhibere
+Apply when selected process is running: Adhibere cum processus electus currit
+Process name: Nomen processus
+Select running process: Processum currentem elige
+Default preset: Praeformatum solitum
+Activate if no other automatic preset applies: Activa si nullum aliud praeformatum automaticum convenit
+Delete: Delere
+Back: Retro
+Process name filter: Cribrum nominis processus
+Process list: Index processuum
+Enter at least three letters: Saltem tres litteras inscribe
+Map game force feedback strength to wheel base output strength at different input levels.: Vim retroactivam ludi ad vim exitus basis rotae per varios gradus ingressus refer.
+Reset all base settings to their default values.: Omnes optiones basis ad valores solitos restitue.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: A praeformato Lineari incipe; aliis tantum utere si responsum non lineare proprium vis.
+Use this if the wheel base behaves unexpectedly after tuning.: Hoc utere si basis rotae post aptationem praeter exspectationem se gerit.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Colores luminum LED indicis RPM tabulae ab humili ad altam celeritatem motoris.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Colores in probatione micationis tabulae adhibiti. In tabula non servantur.
+Default colors for the telemetry flag LEDs on the dash.: Colores soliti pro luminibus LED vexillorum telemetriae in tabula.
+Green (low), Red (mid), Magenta (high): Viride (humile), Rubrum (medium), Purpureum (altum)
+Only visible in RPM mode; tune per car and track.: Tantum in modo RPM visibile; pro curru et stadio apta.
+RPM LED activation points as exact RPM values.: Puncta activationis LED RPM ut valores exacti RPM.
+RPM LED activation points as percentages of max RPM.: Puncta activationis LED RPM ut centena maximi RPM.
+Reset all dash indicator settings to their default values.: Omnes optiones indicum tabulae ad valores solitos restitue.
+Run a preview of the dash RPM and flag indicator patterns.: Praevisio exemplarium RPM et vexillorum tabulae age.
+Set colors that match your preferred flag meanings.: Colores statue qui significationibus vexillorum tibi gratis respondent.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Coloribus distinctis pro quoque ambitu RPM utere ut uno obtutu legantur.
+Use the Early/Normal/Late presets as a starting point.: Praeformatis Praemature/Normale/Sero ut initio utere.
+Use this if LED timing or colors become inconsistent.: Hoc utere si tempora aut colores LED inconstantia fiunt.
+Use to verify LED placement and colors without launching a game.: Ad situm et colores LED sine ludo incipiendo probandos.
+Used only for the Test button preview.: Tantum pro praevisio globuli Probationis adhibetur.
+No generic devices have been added to the detection fix list yet.: Nulla instrumenta communia ad indicem emendationis detectionis adhuc addita sunt.
+No suitable generic joysticks were found to add to the detection fix list.: Nulla manubria communia idonea inventa sunt quae adderentur.
+Return to the list of configured generic devices.: Ad indicem instrumentorum communium configuratorum redi.
+Use after reviewing available joysticks to add to the detection fix list.: Utere postquam manubria praesto inspexisti ut indici emendationis addas.
+Calibrate the H-pattern shifter gate positions.: Positiones portarum mutatoris H-formis calibra.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Ordinem in versu monstratum sequere: R, 7a, R, Neutrum.'
+Reset the H-pattern auto-blip settings to their default values.: Optiones ictus automatici mutatoris H-formis ad valores solitos restitue.
+Use this if throttle blip behavior becomes inconsistent.: Hoc utere si ictus accelerationis inconstans fit.
+Calibrate the handbrake input range.: Ambitum ingressus freni manus calibra.
+Handbrake response curve from raw input to game output.: Curva responsi freni manus ab ingressu crudo ad exitum ludi.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linearis pro responso 1:1; aliis tantum utere si sensum proprium desideras.
+Pull the handbrake fully once when prompted.: Frenum manus semel plene trahe cum iussus eris.
+Reset the handbrake settings to their default values.: Optiones freni manus ad valores solitos restitue.
+Use this if the handbrake response feels wrong after tuning.: Hoc utere si responsum freni manus post aptationem pravum videtur.
+Show information about the Boxflat application and version.: Notitias de programmate Boxflat et versione ostende.
+Use to check the installed version and project links.: Ad versionem institutam et nexus propositi inspiciendos.
+Apply workarounds so some games detect MOZA devices correctly.: Remedia adhibe ut quidam ludi instrumenta MOZA recte detegant.
+Automatically load the default preset when Boxflat starts.: Praeformatum solitum automatice onera cum Boxflat incipit.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Cum Proton 10+ aut Wine 10+ inhibe; tantum activa si ludus rotam adhuc non detegit.
+Enable if you want Boxflat available without manually launching it.: Activa si Boxflat paratum esse vis sine manu incipiendo.
+Enable if you want your default preset applied at startup.: Activa si vis praeformatum solitum in initio adhiberi.
+Enable only when running on startup with background mode active.: Tantum activa cum in initio currit et modus recessus viget.
+Enable to keep presets and device handling active.: Activa ut praeformata et administratio instrumentorum vigeant.
+Enter a number; click Read first to see the current value.: Numerum inscribe; primum Legere preme ut valorem praesentem videas.
+Expose brake calibration controls in the Pedals panel.: Moderationes calibrationis freni in tabula Pedalium ostende.
+Keep Boxflat running in the background after the window is closed.: Boxflat in recessu currens serva postquam fenestra clausa est.
+Only enable if you need to recalibrate brake limits; use with care.: Tantum activa si limites freni recalibrandi sunt; caute utere.
+Read the current value, write a new value, or open the command database.: Valorem praesentem lege, novum scribe, aut repositorium mandatorum aperi.
+Serial command name to read or write.: Nomen mandati serialis legendi vel scribendi.
+Start Boxflat automatically when you log in.: Boxflat automatice incipe cum intraveris.
+Start Boxflat without showing the main window.: Boxflat sine fenestra principali ostensa incipe.
+Use names from the serial command database.: Nominibus ex repositorio mandatorum serialium utere.
+Use only if you know what the command does.: Tantum utere si scis quid mandatum agat.
+Value to send with the write command.: Valor cum mandato scribendi mittendus.
+Use this if the pedal response feels wrong after tuning.: Hoc utere si responsum pedalis post aptationem pravum videtur.
+Choose which device settings are included when saving or loading this preset.: Elige quae optiones instrumentorum in hoc praeformato servando vel onerando includantur.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Fasciculum praeformati Boxflat .yml undecumque e computatro importa aut thecam praeformatorum aperi.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Fasciculum .yml communicatum importa et deinde Onerare preme ut apparatui tuo Moza adhibeatur.
+Include only the devices you want the preset to control.: Tantum instrumenta quae praeformatum regere vis include.
+Make sure the desired devices are included before saving.: Fac ut instrumenta optata ante servandum inclusa sint.
+Name for the preset being saved.: Nomen praeformati servandi.
+Save the current device settings as a preset with the given name.: Optiones instrumentorum praesentes ut praeformatum hoc nomine serva.
+Use a descriptive name that identifies the car or game.: Nomine descriptivo utere quod currum aut ludum indicet.
+Color of the first sequential shifter LED.: Color primi luminis LED mutatoris sequentis.
+Color of the second sequential shifter LED.: Color secundi luminis LED mutatoris sequentis.
+Reset the sequential shifter settings to their default values.: Optiones mutatoris sequentis ad valores solitos restitue.
+Use this if shift direction or LED behavior becomes inconsistent.: Hoc utere si directio mutationis aut mores LED inconstantes fiunt.
+Reset all multifunction stalk compatibility settings to their default values.: Omnes optiones compatibilitatis vectium multifunctorum ad valores solitos restitue.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Hoc utere si signa flexionis, lumina anteriora, aut tersoria praeter exspectationem se gerunt.
+Calibrate the analog clutch paddle range.: Ambitum pinnarum copulae analogicarum calibra.
+Color of the idle LED effect on the wheel.: Color effectus LED otii in rota.
+Colors of the RGB buttons on the wheel.: Colores globulorum RGB in rota.
+Colors of the RPM indicator LEDs from low to high engine speed.: Colores luminum LED indicis RPM ab humili ad altam celeritatem motoris.
+Colors of the additional TSW/Racing-style button cluster.: Colores gregis additi globulorum styli TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Colores in probatione micationis telemetriae adhibiti. In rota non servantur.
+Copy the current telemetry idle effect and interval to the button idle settings.: Effectum otii telemetriae praesentem et intervallum ad optiones otii globulorum exscribe.
+Follow the on-screen instructions and fully depress both paddles.: Praecepta in scrinio sequere et ambas pinnas plene preme.
+Green (low), Red (mid), Blue (high): Viride (humile), Rubrum (medium), Caeruleum (altum)
+Only visible on wheels that have the extra TSW buttons.: Tantum visibile in rotis quae globulos TSW additos habent.
+Reset all wheel settings to their default values.: Omnes optiones rotae ad valores solitos restitue.
+Run a preview of the RPM and button LED telemetry patterns.: Praevisionem exemplarium telemetriae LED RPM et globulorum age.
+Set per-button colors to help identify controls in the dark.: Colores pro quoque globulo statue ad moderationes in tenebris dignoscendas.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Hoc utere si mores LED, pinnarum, aut globulorum inconstantes fiunt.
+Use this to keep button and RPM idle animations consistent.: Hoc utere ut animationes otii globulorum et RPM concordes maneant.
+White: Album
+White or any dim color to avoid distraction.: Album aut quislibet color lenis ne animus avocetur.
+Calibrate the analog clutch paddle range for older wheel firmware.: Ambitum pinnarum copulae analogicarum pro firmware rotae veteris calibra.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Colores luminum LED indicis RPM rotae veteris ab humili ad altam celeritatem motoris.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Colores in probatione micationis indicis rotae adhibiti. In rota non servantur.
+Reset all old-wheel settings to their default values.: Omnes optiones rotae veteris ad valores solitos restitue.
+Run a preview of the older wheel's RPM LED patterns.: Praevisionem exemplarium LED RPM rotae veteris age.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Hoc utere si mores LED, pinnarum, aut globulorum in rota vetere inconstantes fiunt.
+Language changed: Lingua mutata
+Restart qBoxflat now to apply the selected language?: qBoxflat nunc renasce ut lingua electa adhibeatur?
+You can keep using qBoxflat and restart later.: qBoxflat pergere uti potes et postea renasci.
+Restart now: Nunc renasci
+Later: Postea
+Restart failed: Renatus defecit
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat renasci non potuit. Quaeso manu iterum incipe.
+Apply the selected language now?: Linguam electam nunc adhibere?
+Apply now: Nunc adhibere

@@ -1,0 +1,703 @@
+Home: Beranda
+Base: Basis
+Dash: Dasbor
+Wheel: Setir
+Wheel Old: Setir (Lama)
+Pedals: Pedal
+H-Pattern Shifter: Shifter H-Pattern
+Sequential Shifter: Shifter Sekuensial
+Handbrake: Rem Tangan
+Multifunction Stalks: Tuas Multifungsi
+Universal Hub: Hub Universal
+Presets: Preset
+Generic Devices: Perangkat Umum
+Other: Lainnya
+About: Tentang
+Effects: Efek
+EQ: EQ
+Curve: Kurva
+Misc: Lain-lain
+Colors: Warna
+General: Umum
+RPM: RPM
+Buttons: Tombol
+Throttle: Gas
+Brake: Rem
+Clutch: Kopling
+Info: Info
+Settings: Pengaturan
+Center: Pusatkan
+Calibration: Kalibrasi
+Calibrate: Kalibrasi
+Reset: Reset
+Save: Simpan
+Load: Muat
+Import: Impor
+Open Folder: Buka Folder
+Remove: Hapus
+Go back: Kembali
+Test: Uji
+Play: Putar
+Read: Baca
+Write: Tulis
+Database: Basis Data
+Close: Tutup
+Connected: Terhubung
+Connecting...: Menghubungkan...
+Disconnected: Terputus
+Enabled: Diaktifkan
+Disabled: Dinonaktifkan
+Device disconnected: Perangkat terputus
+Show Window: Tampilkan Jendela
+Hide Window: Sembunyikan Jendela
+Quit: Keluar
+Preset loaded: Preset dimuat
+'Active preset: {preset}': 'Preset aktif: {preset}'
+Running in the background: Berjalan di latar belakang
+You can disable this behavior in Other settings: Anda dapat menonaktifkan perilaku ini di pengaturan Lainnya
+Moza Racing software suite — Qt6/KDE edition: Paket perangkat lunak Moza Racing — edisi Qt6/KDE
+'Qt/KDE port: {author}': 'Port Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat Upstream: {author}'
+'License: {license}': 'Lisensi: {license}'
+Links: Tautan
+'{app} repository': Repositori {app}
+Report a Qt/KDE issue: Laporkan masalah Qt/KDE
+Upstream Boxflat: Boxflat Upstream
+FFB Driver (universal-pidff): Driver FFB (universal-pidff)
+udev rules guide: Panduan aturan udev
+Request a feature: Minta fitur
+Range: Rentang
+Default: Default
+Recommended: Direkomendasikan
+Wheelbase: Basis Setir
+Steering position: Posisi kemudi
+Adjust center point: Sesuaikan titik tengah
+E-Stop status: Status E-Stop
+Throttle input: Input gas
+Brake input: Input rem
+Clutch input: Input kopling
+Input: Input
+Core settings: Pengaturan inti
+Basic settings: Pengaturan dasar
+Protection: Perlindungan
+High Speed Damping: Redaman Kecepatan Tinggi
+Steering input: Input kemudi
+Wheel Rotation Angle: Sudut Rotasi Setir
+Round and round: Berputar terus-menerus
+Standby mode: Mode siaga
+Force Feedback: Force Feedback
+E-Stop override: Override E-Stop
+Base torque output: Output torsi basis
+Game FFB strength: Kekuatan FFB game
+Maximum Wheel Speed: Kecepatan Setir Maksimum
+Hands-Off Protection: Perlindungan Lepas Tangan
+Protection Mode: Mode Perlindungan
+Mode 1: Mode 1
+Mode 2: Mode 2
+Steering Wheel Inertia: Inersia Setir
+Damping Level: Tingkat Redaman
+Trigger Speed: Kecepatan Pemicu
+Wheelbase Effects: Efek Basis Setir
+Natural Inertia: Inersia Alami
+Wheel Friction: Gesekan Setir
+Wheel Damper: Peredam Setir
+Wheel Spring: Pegas Setir
+Game Effects: Efek Game
+Game Spring: Pegas Game
+Game Damper: Peredam Game
+Game Friction: Gesekan Game
+Game Inertia: Inersia Game
+Soft limit: Batas lunak
+Soft Limit Stiffness: Kekakuan Batas Lunak
+Soft Limit Strength: Kekuatan Batas Lunak
+Soft Limit Retain Game FFB: Pertahankan FFB Game di Batas Lunak
+Temperature Control Strategy: Strategi Kontrol Suhu
+Conservative: Konservatif
+Radical: Radikal
+Conservative = 50°C, Radical = 60°C: Konservatif = 50°C, Radikal = 60°C
+Force Feedback Reversal: Pembalikan Force Feedback
+FFB interpolation: Interpolasi FFB
+Road Sensitivity: Sensitivitas Jalan
+Base Status Indicator: Indikator Status Basis
+Temperatures: Suhu
+Motor Temperature: Suhu Motor
+MOSFET Temperature: Suhu MOSFET
+MCU Temperature: Suhu MCU
+Compatibility modes: Mode kompatibilitas
+Restore default settings: Pulihkan pengaturan default
+Other settings: Pengaturan lainnya
+Application settings: Pengaturan aplikasi
+Background settings: Pengaturan latar belakang
+Base Bluetooth: Bluetooth Basis
+For the mobile app: Untuk aplikasi seluler
+Base FH5 compatibility mode: Mode kompatibilitas FH5 Basis
+Pedals FH5 compatibility mode: Mode kompatibilitas FH5 Pedal
+Please, disable this on Linux: Harap nonaktifkan ini di Linux
+Load default preset on application startup: Muat preset default saat aplikasi dimulai
+Enable Brake Calibration: Aktifkan Kalibrasi Rem
+Do it at your own risk: Lakukan dengan risiko sendiri
+Enable Moza detection fixes: Aktifkan perbaikan deteksi Moza
+Not needed with Proton 10+: Tidak diperlukan dengan Proton 10+
+Run in the background: Jalankan di latar belakang
+Run on startup: Jalankan saat startup
+Start hidden: Mulai tersembunyi
+Language: Bahasa
+Restart qBoxflat to apply language changes: Mulai ulang qBoxflat untuk menerapkan perubahan bahasa
+Automatic (system): Otomatis (sistem)
+Select the interface language.: Pilih bahasa antarmuka.
+Use Automatic to follow your system locale, or choose a specific language.: Gunakan Otomatis untuk mengikuti lokal sistem Anda, atau pilih bahasa tertentu.
+Tray icon: Ikon baki sistem
+Match system theme or pick a specific icon: Sesuaikan tema sistem atau pilih ikon tertentu
+Automatic (follow theme): Otomatis (ikuti tema)
+Monochrome light: Monokrom terang
+Monochrome dark: Monokrom gelap
+Full color (app icon): Warna penuh (ikon aplikasi)
+Select the system tray icon style.: Pilih gaya ikon baki sistem.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Gunakan Otomatis untuk menyesuaikan panel terang dan gelap, atau pilih ikon tetap.
+Custom command: Perintah kustom
+Command name: Nama perintah
+Value: Nilai
+Execute command: Jalankan perintah
+Linear: Linear
+S Curve: Kurva S
+Exponential: Eksponensial
+Parabolic: Parabolik
+Inverted S: S Terbalik
+Range Start: Awal Rentang
+Range End: Akhir Rentang
+Reverse Direction: Balikkan Arah
+Sensor ratio: Rasio sensor
+Handbrake settings: Pengaturan rem tangan
+Handbrake Mode: Mode Rem Tangan
+Handbrake Range: Rentang Rem Tangan
+Handbrake Curve: Kurva Rem Tangan
+Handbrake Calibration: Kalibrasi Rem Tangan
+Axis: Sumbu
+Button: Tombol
+Button threshold: Ambang batas tombol
+Pull handbrake fully once: Tarik rem tangan penuh satu kali
+Save preset: Simpan preset
+Preset Name: Nama Preset
+Preset files: File preset
+Preset list: Daftar preset
+No presets saved yet: Belum ada preset yang disimpan
+Import a .yml preset from disk or open the presets folder: Impor preset .yml dari disk atau buka folder preset
+Save your current settings above or import a .yml preset: Simpan pengaturan Anda saat ini di atas atau impor preset .yml
+Indicator modes: Mode indikator
+RPM settings: Pengaturan RPM
+Timings: Waktu
+Dash Colors: Warna Dasbor
+RPM Colors: Warna RPM
+Wheel Colors: Warna Setir
+Brightness: Kecerahan
+RPM Brightness: Kecerahan RPM
+Buttons Brightness: Kecerahan Tombol
+Flag Brightness: Kecerahan Bendera
+'Off': Nonaktif
+'On ': 'Aktif '
+Early: Awal
+Normal: Normal
+Late: Akhir
+Soft: Lembut
+Middle: Sedang
+Hard: Keras
+Left: Kiri
+Right: Kanan
+None: Tidak ada
+Static: Statis
+Breathing: Bernapas
+Combined: Gabungan
+Split: Terpisah
+Shift Settings: Pengaturan Gigi
+Reverse Shift Direction: Balikkan Arah Gigi
+Auto Downshift Throttle Blip: Blip Gas Turun Gigi Otomatis
+Auto Blip Output: Output Blip Otomatis
+Auto Blip Duration: Durasi Blip Otomatis
+Device Calibration: Kalibrasi Perangkat
+Connected joysticks: Joystick terhubung
+No configured devices: Tidak ada perangkat terkonfigurasi
+Fix Detection: Perbaiki Deteksi
+Ignore Axes: Abaikan Sumbu
+Ignore Buttons: Abaikan Tombol
+Headlights: Lampu Utama
+Wipers: Wiper
+Lights: Lampu
+Turn Signals toggle: Lampu Sein (toggle)
+Turn Signals hold: Lampu Sein (tahan)
+Base Port: Port Basis
+Pedals Port: Port Pedal
+Telemetry: Telemetri
+Telemetry Mode: Mode Telemetri
+Startup music: Musik startup
+Volume: Volume
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Hanya Sensor Sudut
+
+  100% = Hanya Load Cell'
+Accessories: Aksesori
+Blink interval (ms): Interval kedip (ms)
+Blinking Interval: Interval Kedip
+Calibrate Paddles: Kalibrasi Paddle
+Clutch Paddles: Paddle Kopling
+Clutch Split Point: Titik Pisah Kopling
+Current Gear: Gigi Saat Ini
+Cycling instead of discrete buttons: Bergantian alih-alih tombol terpisah
+D-Pad: D-Pad
+Dash indicator test: Uji indikator dasbor
+Default = 100%: Default = 100%
+Default = 50%: Default = 50%
+Devices with detection fix: Perangkat dengan perbaikan deteksi
+Does nothing if your base doesn't have it: Tidak berpengaruh jika basis Anda tidak memilikinya
+Dual Clutch Paddles Mode: Mode Paddle Kopling Ganda
+Easy rev match: Rev match mudah
+FFB Curve: Kurva FFB
+FFB Equalizer: Equalizer FFB
+Flag Default Colors: Warna Default Bendera
+Flags: Bendera
+Flags Indicator: Indikator Bendera
+Follow instructions here: Ikuti instruksi di sini
+For games that only have on/off headlights: Untuk game yang hanya memiliki lampu utama hidup/mati
+Game FFB to Output FFB ratio: Rasio FFB Game terhadap Output FFB
+General mode: Mode umum
+Hold button as long as signal is active: Tahan tombol selama sinyal aktif
+Idle: Siaga
+Idle effect: Efek siaga
+Indicator settings: Pengaturan indikator
+Is it my turn now?: Apakah sekarang giliranku?
+Knob (+/-): Kenop (+/-)
+Left Stick Mode: Mode Stik Kiri
+Match: Sesuaikan
+Match with telemetry: Sesuaikan dengan telemetri
+Miliseconds: Milidetik
+Mode: Mode
+Mostly causes issues: Sering kali menimbulkan masalah
+No promising devices: Tidak ada perangkat yang cocok
+Offsets first curve point to the left: Menggeser titik kurva pertama ke kiri
+One and done: Sekali dan selesai
+Paddle Shifter Synchronization: Sinkronisasi Paddle Shifter
+Percent: Persen
+Perfectly balanced, as all things should be: Seimbang sempurna, sebagaimana mestinya
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Tekan tombol lagi saat membatalkan
+Pretty immersive: Cukup imersif
+Preview: Pratinjau
+Quick wipe emulation: Emulasi sapuan cepat
+RPM Blinking: Kedipan RPM
+RPM Indicator Display Mode: Mode Tampilan Indikator RPM
+RPM Indicator Mode: Mode Indikator RPM
+RPM Indicator Timing: Waktu Indikator RPM
+RPM Mode: Mode RPM
+Rear wiper as ignition: Wiper belakang sebagai kunci kontak
+Repaired non-monotonic handbrake response curve: Kurva respons rem tangan non-monotonik diperbaiki
+Rotary Encoder Mode: Mode Encoder Putar
+S1 Color: Warna S1
+S2 Color: Warna S2
+Saving: Menyimpan
+Select music: Pilih musik
+Shift into R > 7th > R > Neutral: Masukkan gigi R > 7 > R > Netral
+Skip positional: Lewati posisi
+Startup music enabled: Musik startup diaktifkan
+Stick D-Pad Mode: Mode Stik D-Pad
+Stronger around center: Lebih kuat di sekitar tengah
+Telemetry test: Uji telemetri
+Throttle blip: Blip gas
+Timeout minutes: Batas waktu (menit)
+Unsupported in firmware: Tidak didukung di firmware
+Up/Down instead of discrete buttons: Atas/Bawah alih-alih tombol terpisah
+Use the same buttons as paddle shifters. Works with USB now!: Gunakan tombol yang sama dengan paddle shifter. Kini berfungsi melalui USB!
+Very loud over 20: Sangat keras di atas 20
+We are so in sync!: Kita benar-benar sinkron!
+Wheel indicator test: Uji indikator setir
+Wipers alternative: Alternatif wiper
+'"Improves" FFB by interpolating between values.': '"Meningkatkan" FFB dengan menginterpolasi antar nilai.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = hanya sudut; 100 % = hanya load cell. Atur ke 100 % jika Anda memiliki kit load cell.
+0 – 30 min: 0 – 30 mnt
+10 for a centered curve.: 10 untuk kurva terpusat.
+10 for daytime; lower in a dark room.: 10 untuk siang hari; turunkan di ruangan gelap.
+10 min: 10 mnt
+10 min, or 0 to keep idle lighting always off.: 10 mnt, atau 0 agar lampu siaga selalu mati.
+100 % for a linear brake curve.: 100 % untuk kurva rem linear.
+100 % for a linear clutch curve.: 100 % untuk kurva kopling linear.
+100 % for a linear curve.: 100 % untuk kurva linear.
+100 % for a linear throttle curve.: 100 % untuk kurva gas linear.
+100 % for daytime; lower at night.: 100 % untuk siang hari; turunkan di malam hari.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % untuk sebagian besar pengguna; turunkan hanya jika setir terasa terlalu kuat. Coba 95 % jika FFB tidak berfungsi.
+100 % if the game uses a centering spring; lower otherwise.: 100 % jika game menggunakan pegas pemusat; turunkan jika tidak.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms adalah umum; lebih singkat untuk girboks cepat.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 untuk setir KS/GS; sesuaikan dengan tanda yang disarankan untuk setir Anda.
+120 kph is a safe starting point.: 120 kph adalah titik awal yang aman.
+15 for daytime; lower at night.: 15 untuk siang hari; turunkan di malam hari.
+20 % for a linear brake curve.: 20 % untuk kurva rem linear.
+20 % for a linear clutch curve.: 20 % untuk kurva kopling linear.
+20 % for a linear curve.: 20 % untuk kurva linear.
+20 % for a linear throttle curve.: 20 % untuk kurva gas linear.
+20 or lower; the base speaker can be very loud above 20.: 20 atau lebih rendah; speaker basis bisa sangat keras di atas 20.
+250 is a balanced starting point.: 250 adalah titik awal yang seimbang.
+250 ms for a clear but not distracting blink.: 250 ms untuk kedipan yang jelas namun tidak mengganggu.
+2500 ms for a gentle effect.: 2500 ms untuk efek yang lembut.
+2500 ms for a gentle pulse.: 2500 ms untuk denyutan yang lembut.
+40 % for a linear brake curve.: 40 % untuk kurva rem linear.
+40 % for a linear clutch curve.: 40 % untuk kurva kopling linear.
+40 % for a linear curve.: 40 % untuk kurva linear.
+40 % for a linear throttle curve.: 40 % untuk kurva gas linear.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 seimbang; lebih rendah untuk rasa lebih halus, lebih tinggi untuk detail lebih banyak.
+50 % is a balanced starting point.: 50 % adalah titik awal yang seimbang.
+50 %; adjust to taste.: 50 %; sesuaikan dengan selera.
+50 %; increase for more tire scrub feel.: 50 %; naikkan untuk rasa gesekan ban lebih terasa.
+50 %; reduce if effects feel exaggerated.: 50 %; kurangi jika efek terasa berlebihan.
+6 provides a clear but not harsh limit.: 6 memberikan batas yang jelas namun tidak kasar.
+60 % for a linear brake curve.: 60 % untuk kurva rem linear.
+60 % for a linear clutch curve.: 60 % untuk kurva kopling linear.
+60 % for a linear curve.: 60 % untuk kurva linear.
+60 % for a linear throttle curve.: 60 % untuk kurva gas linear.
+80 % for a linear brake curve.: 80 % untuk kurva rem linear.
+80 % for a linear clutch curve.: 80 % untuk kurva kopling linear.
+80 % for a linear curve.: 80 % untuk kurva linear.
+80 % for a linear throttle curve.: 80 % untuk kurva gas linear.
+Activation threshold when the handbrake is in Button mode.: Ambang aktivasi saat rem tangan berada dalam mode Tombol.
+Adjust the strength of each force feedback frequency band.: Sesuaikan kekuatan setiap pita frekuensi force feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Gunakan penggeser Sensitivitas Jalan untuk menerapkan preset, lalu sesuaikan pita secara individual.
+Adjust to match your car's clutch engagement point.: Sesuaikan dengan titik gigit kopling mobil Anda.
+All off: Semua mati
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Lakukan blip gas otomatis saat turun gigi dengan shifter H-pattern.
+Axis for analog control; Button if your game only supports digital handbrake input.: Sumbu untuk kontrol analog; Tombol jika game hanya mendukung input rem tangan digital.
+Bite point for the split clutch paddles.: Titik gigit untuk paddle kopling terpisah.
+Blend between angle sensor and load cell for brake input.: Campuran antara sensor sudut dan load cell untuk input rem.
+Blink interval for the RPM indicator in milliseconds.: Interval kedip indikator RPM dalam milidetik.
+Blink interval for the button idle LED effect.: Interval kedip efek LED siaga tombol.
+Blink interval for the idle LED effect.: Interval kedip efek LED siaga.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Interval kedip indikator RPM setir lama dalam milidetik.
+Blink interval for the telemetry idle LED effect.: Interval kedip efek LED siaga telemetri.
+Calibrate automatically using the Calibration button.: Kalibrasi otomatis menggunakan tombol Kalibrasi.
+Choose by ear; preview with the Play button.: Pilih sesuai pendengaran; pratinjau dengan tombol Putar.
+Choose how the RPM LEDs are controlled.: Pilih cara pengendalian LED RPM.
+Choose how the clutch paddles behave.: Pilih perilaku paddle kopling.
+Choose how the dash RPM LEDs are controlled.: Pilih cara pengendalian LED RPM dasbor.
+Choose how the dash flag LEDs are controlled.: Pilih cara pengendalian LED bendera dasbor.
+Choose how the older wheel's RPM LEDs are controlled.: Pilih cara pengendalian LED RPM setir lama.
+Choose whether the handbrake is read as an analog axis or a digital button.: Pilih apakah rem tangan dibaca sebagai sumbu analog atau tombol digital.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatif (target 50 °C) untuk operasi lebih senyap; Radikal (60 °C) untuk performa berkelanjutan.
+Constant: Konstan
+Buttons for most sims; Knob if the game supports encoder input.: Tombol untuk sebagian besar sim; Kenop jika game mendukung input encoder.
+Cycle through headlight modes instead of using discrete buttons.: Beralih antar mode lampu utama alih-alih menggunakan tombol terpisah.
+Cycle through wiper modes instead of using discrete buttons.: Beralih antar mode wiper alih-alih menggunakan tombol terpisah.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad untuk navigasi menu; Tombol untuk input tambahan.
+Damping applied at high wheel speeds.: Redaman yang diterapkan pada kecepatan putar setir tinggi.
+Damping effect generated by the wheel base.: Efek redaman yang dihasilkan oleh basis setir.
+Disable if you do not use the MOZA mobile app.: Nonaktifkan jika Anda tidak menggunakan aplikasi seluler MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Nonaktifkan di Linux; hanya aktifkan jika FH5 gagal mendeteksi basis.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Nonaktifkan di Linux; hanya aktifkan jika FH5 gagal mendeteksi pedal.
+Emulate a single quick wipe when a wiper mode is activated.: Emulasikan satu sapuan cepat saat mode wiper diaktifkan.
+Enable Bluetooth on the wheel base for the mobile app.: Aktifkan Bluetooth pada basis setir untuk aplikasi seluler.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Aktifkan mode kompatibilitas Forza Horizon 5 pada pedal.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Aktifkan mode kompatibilitas Forza Horizon 5 pada basis setir.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Aktifkan output force feedback. (Status sakelar dibalik secara internal: AKTIF berarti FFB aktif.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Aktifkan perlindungan lepas tangan untuk mengurangi gerakan setir yang tidak diinginkan saat dilepas.
+Enable the base status LED.: Aktifkan LED status basis.
+Fan and thermal control strategy.: Strategi kontrol kipas dan termal.
+Friction effect generated by the wheel base.: Efek gesekan yang dihasilkan oleh basis setir.
+Gain for game-generated damper effects.: Penguatan untuk efek peredam yang dihasilkan game.
+Gain for game-generated friction effects.: Penguatan untuk efek gesekan yang dihasilkan game.
+Gain for game-generated inertia effects.: Penguatan untuk efek inersia yang dihasilkan game.
+Gain for game-generated spring effects.: Penguatan untuk efek pegas yang dihasilkan game.
+Global road texture and detail sensitivity.: Sensitivitas tekstur jalan dan detail secara global.
+Keep game FFB active when the soft limit is engaged.: Pertahankan FFB game tetap aktif saat batas lunak bekerja.
+Maximum rotational speed of the wheel.: Kecepatan rotasi maksimum setir.
+Maximum torque output delivered by the wheel base.: Output torsi maksimum yang dihasilkan oleh basis setir.
+NEVER use it. It actually breaks FFB in a lot of games: JANGAN PERNAH digunakan. Ini sebenarnya merusak FFB di banyak game
+Overall strength of game force feedback.: Kekuatan keseluruhan force feedback game.
+Put the wheel base into standby mode.: Masukkan basis setir ke mode siaga.
+Reverse the direction of force feedback.: Balikkan arah force feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Atur titik tengah setir. Putar setir ke posisi tengah yang diinginkan, lalu tekan Pusatkan.
+Total rotation angle from lock to lock.: Total sudut rotasi dari ujung ke ujung.
+Speed at which high-speed damping begins to apply.: Kecepatan saat redaman kecepatan tinggi mulai diterapkan.
+Spring effect pulling the wheel to center.: Efek pegas yang menarik setir kembali ke tengah.
+Stiffness of the soft limit at the rotation boundary.: Kekakuan batas lunak pada batas rotasi.
+Strength of the soft limit effect.: Kekuatan efek batas lunak.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Coba Mode 1 terlebih dahulu; beralih ke Mode 2 jika osilasi berlanjut.
+Use sparingly; too much damping makes the wheel feel muddy.: Gunakan secukupnya; terlalu banyak redaman membuat setir terasa berat.
+Leave at 0 % unless high-speed rotation feels unstable.: Biarkan pada 0 % kecuali rotasi kecepatan tinggi terasa tidak stabil.
+Leave at 100 % unless you need to limit wheel spin.: Biarkan pada 100 % kecuali Anda perlu membatasi putaran setir.
+Start at 100 %.: Mulai dari 100 %.
+Start at 100 %; cut rumble by lowering this band.: Mulai dari 100 %; kurangi getaran berlebih dengan menurunkan pita ini.
+Start at 100 %; raise slightly for more high-frequency detail.: Mulai dari 100 %; naikkan sedikit untuk detail frekuensi tinggi lebih banyak.
+Start at 80 % and adjust per game.: Mulai dari 80 % dan sesuaikan per game.
+Keep on unless debugging or using an E-Stop.: Biarkan aktif kecuali saat debugging atau menggunakan E-Stop.
+Keep off during normal use.: Biarkan nonaktif selama penggunaan normal.
+Off; enable only if a specific game inverts FFB.: Nonaktif; hanya aktifkan jika game tertentu membalikkan FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Nonaktif untuk operasi normal; hanya aktifkan jika input pedal terbalik.
+Off for normal operation; enable only if the input is inverted.: Nonaktif untuk operasi normal; hanya aktifkan jika input terbalik.
+Off for normal operation; enable only if upshift/downshift are swapped.: Nonaktif untuk operasi normal; hanya aktifkan jika naik/turun gigi tertukar.
+Reverse the brake pedal direction.: Balikkan arah pedal rem.
+Reverse the clutch pedal direction.: Balikkan arah pedal kopling.
+Reverse the throttle pedal direction.: Balikkan arah pedal gas.
+Reverse the handbrake input direction.: Balikkan arah input rem tangan.
+Reverse the shift direction of the sequential shifter.: Balikkan arah perpindahan gigi shifter sekuensial.
+'On': Aktif
+Play a startup sound when the base powers on.: Putar suara startup saat basis dinyalakan.
+Play the selected startup music track now.: Putar trek musik startup yang dipilih sekarang.
+Select the startup music track.: Pilih trek musik startup.
+Startup music volume.: Volume musik startup.
+Use to preview the selected track and volume.: Gunakan untuk mempratinjau trek dan volume yang dipilih.
+Off if you prefer a silent startup.: Nonaktif jika Anda lebih suka startup tanpa suara.
+FFB equalizer band at 10 Hz.: Pita equalizer FFB pada 10 Hz.
+FFB equalizer band at 15 Hz.: Pita equalizer FFB pada 15 Hz.
+FFB equalizer band at 25 Hz.: Pita equalizer FFB pada 25 Hz.
+FFB equalizer band at 40 Hz.: Pita equalizer FFB pada 40 Hz.
+FFB equalizer band at 60 Hz.: Pita equalizer FFB pada 60 Hz.
+FFB equalizer band at 100 Hz.: Pita equalizer FFB pada 100 Hz.
+FFB curve output at 20 % game FFB input.: Output kurva FFB pada input FFB game 20 %.
+FFB curve output at 40 % game FFB input.: Output kurva FFB pada input FFB game 40 %.
+FFB curve output at 60 % game FFB input.: Output kurva FFB pada input FFB game 60 %.
+FFB curve output at 80 % game FFB input.: Output kurva FFB pada input FFB game 80 %.
+FFB curve output at 100 % game FFB input.: Output kurva FFB pada input FFB game 100 %.
+Brake curve output at 20 % raw input.: Output kurva rem pada input mentah 20 %.
+Brake curve output at 40 % raw input.: Output kurva rem pada input mentah 40 %.
+Brake curve output at 60 % raw input.: Output kurva rem pada input mentah 60 %.
+Brake curve output at 80 % raw input.: Output kurva rem pada input mentah 80 %.
+Brake curve output at 100 % raw input.: Output kurva rem pada input mentah 100 %.
+Throttle curve output at 20 % raw input.: Output kurva gas pada input mentah 20 %.
+Throttle curve output at 40 % raw input.: Output kurva gas pada input mentah 40 %.
+Throttle curve output at 60 % raw input.: Output kurva gas pada input mentah 60 %.
+Throttle curve output at 80 % raw input.: Output kurva gas pada input mentah 80 %.
+Throttle curve output at 100 % raw input.: Output kurva gas pada input mentah 100 %.
+Clutch curve output at 20 % raw input.: Output kurva kopling pada input mentah 20 %.
+Clutch curve output at 40 % raw input.: Output kurva kopling pada input mentah 40 %.
+Clutch curve output at 60 % raw input.: Output kurva kopling pada input mentah 60 %.
+Clutch curve output at 80 % raw input.: Output kurva kopling pada input mentah 80 %.
+Clutch curve output at 100 % raw input.: Output kurva kopling pada input mentah 100 %.
+Handbrake curve output at 20 % raw input.: Output kurva rem tangan pada input mentah 20 %.
+Handbrake curve output at 40 % raw input.: Output kurva rem tangan pada input mentah 40 %.
+Handbrake curve output at 60 % raw input.: Output kurva rem tangan pada input mentah 60 %.
+Handbrake curve output at 80 % raw input.: Output kurva rem tangan pada input mentah 80 %.
+Handbrake curve output at 100 % raw input.: Output kurva rem tangan pada input mentah 100 %.
+Throttle pedal minimum raw value.: Nilai mentah minimum pedal gas.
+Throttle pedal maximum raw value.: Nilai mentah maksimum pedal gas.
+Brake pedal minimum raw value.: Nilai mentah minimum pedal rem.
+Brake pedal maximum raw value.: Nilai mentah maksimum pedal rem.
+Clutch pedal minimum raw value.: Nilai mentah minimum pedal kopling.
+Clutch pedal maximum raw value.: Nilai mentah maksimum pedal kopling.
+RPM at which the first (lowest) LED turns on.: RPM saat LED pertama (terendah) menyala.
+RPM at which the second LED turns on.: RPM saat LED kedua menyala.
+RPM at which the third LED turns on.: RPM saat LED ketiga menyala.
+RPM at which the fourth LED turns on.: RPM saat LED keempat menyala.
+RPM at which the fifth LED turns on.: RPM saat LED kelima menyala.
+RPM at which the sixth LED turns on.: RPM saat LED keenam menyala.
+RPM at which the seventh LED turns on.: RPM saat LED ketujuh menyala.
+RPM at which the eighth LED turns on.: RPM saat LED kedelapan menyala.
+RPM at which the ninth LED turns on.: RPM saat LED kesembilan menyala.
+RPM at which the tenth (highest) LED turns on.: RPM saat LED kesepuluh (tertinggi) menyala.
+Brightness of the RGB buttons.: Kecerahan tombol RGB.
+Brightness of the RPM LEDs.: Kecerahan LED RPM.
+Brightness of the dash RPM LEDs.: Kecerahan LED RPM dasbor.
+Brightness of the dash flag LEDs.: Kecerahan LED bendera dasbor.
+Brightness of the older wheel's RPM LEDs.: Kecerahan LED RPM setir lama.
+Brightness of the sequential shifter LEDs.: Kecerahan LED shifter sekuensial.
+Enable for cars without auto-blip if you heel-and-toe manually.: Aktifkan untuk mobil tanpa blip otomatis jika Anda melakukan heel-and-toe secara manual.
+Enable for games that have only a simple headlight on/off control.: Aktifkan untuk game yang hanya memiliki kontrol lampu utama hidup/mati sederhana.
+Enable for games that only support a single headlight toggle.: Aktifkan untuk game yang hanya mendukung satu tombol toggle lampu utama.
+Enable for games that only support a single wiper toggle.: Aktifkan untuk game yang hanya mendukung satu tombol toggle wiper.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Aktifkan untuk imersi jika pengaturan setir/tuas Anda memetakan input wiper belakang ke kunci kontak.
+Enable for powerful bases if the wheel oscillates when released.: Aktifkan untuk basis bertenaga besar jika setir berosilasi saat dilepas.
+Enable if the preset targets a car driven with a sequential shifter.: Aktifkan jika preset ditujukan untuk mobil dengan shifter sekuensial.
+Enable if the preset targets a car driven with an H-pattern shifter.: Aktifkan jika preset ditujukan untuk mobil dengan shifter H-pattern.
+Enable if the preset targets a car driven with multifunction stalks.: Aktifkan jika preset ditujukan untuk mobil yang menggunakan tuas multifungsi.
+Enable if the preset targets a car that uses the handbrake.: Aktifkan jika preset ditujukan untuk mobil yang menggunakan rem tangan.
+Enable if you want the sequential module and paddles to share bindings.: Aktifkan jika Anda ingin modul sekuensial dan paddle berbagi pengikatan tombol.
+Enable if you want to retain road feel at the limit.: Aktifkan jika Anda ingin mempertahankan rasa permukaan jalan di batas rotasi.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Aktifkan jika mobil Anda memerlukan input sapuan singkat sebelum mode yang dipilih aktif.
+Enable if your game expects a held input for turn signals.: Aktifkan jika game Anda mengharapkan input ditahan untuk lampu sein.
+Enable if your game expects a toggle input for turn signals.: Aktifkan jika game Anda mengharapkan input toggle untuk lampu sein.
+Enable only the combinations you use frequently to avoid accidental triggers.: Aktifkan hanya kombinasi yang sering Anda gunakan untuk menghindari pemicu tidak disengaja.
+Enable or disable wheel button combinations for quick settings changes.: Aktifkan atau nonaktifkan kombinasi tombol setir untuk perubahan pengaturan cepat.
+Flags for game telemetry; On for a static display; Off to disable.: Bendera untuk telemetri game; Aktif untuk tampilan statis; Nonaktif untuk mematikan.
+Games usually provide their own centering spring; set this low.: Game biasanya menyediakan pegas pemusat sendiri; atur ini rendah.
+General simulated rotational inertia added to all wheel movement.: Inersia rotasi simulasi umum yang ditambahkan ke semua gerakan setir.
+Handbrake range end (maximum value).: Akhir rentang rem tangan (nilai maksimum).
+Handbrake range start (minimum value).: Awal rentang rem tangan (nilai minimum).
+Hold the turn signal button for as long as the signal should stay active.: Tahan tombol lampu sein selama sinyal harus tetap aktif.
+How long the throttle blip lasts.: Berapa lama blip gas berlangsung.
+Include H-pattern shifter settings in this preset.: Sertakan pengaturan shifter H-pattern dalam preset ini.
+Include base (wheelbase) settings in this preset.: Sertakan pengaturan basis (wheelbase) dalam preset ini.
+Include dash LED colors in this preset.: Sertakan warna LED dasbor dalam preset ini.
+Include dash indicator settings in this preset.: Sertakan pengaturan indikator dasbor dalam preset ini.
+Include handbrake settings in this preset.: Sertakan pengaturan rem tangan dalam preset ini.
+Include multifunction stalk settings in this preset.: Sertakan pengaturan tuas multifungsi dalam preset ini.
+Include pedal settings in this preset.: Sertakan pengaturan pedal dalam preset ini.
+Include sequential shifter settings in this preset.: Sertakan pengaturan shifter sekuensial dalam preset ini.
+Include wheel LED colors in this preset.: Sertakan warna LED setir dalam preset ini.
+Include wheel settings in this preset.: Sertakan pengaturan setir dalam preset ini.
+Inertia applied by hands-off protection when you release the wheel.: Inersia yang diterapkan oleh perlindungan lepas tangan saat Anda melepas setir.
+LED animation played on the RGB buttons when telemetry shows idle.: Animasi LED yang diputar pada tombol RGB saat telemetri menunjukkan siaga.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animasi LED yang diputar pada LED RPM saat telemetri menunjukkan siaga.
+LED animation played when the wheel is idle.: Animasi LED yang diputar saat setir siaga.
+Low values add realism; high values can mask details.: Nilai rendah menambah realisme; nilai tinggi dapat menutupi detail.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Buat shifter sekuensial menggunakan input tombol yang sama dengan paddle shifter setir.
+Make turn signals toggle on/off with each press instead of being held.: Buat lampu sein hidup/mati setiap kali ditekan alih-alih ditahan.
+Middle for most users; Soft for quieter operation.: Sedang untuk sebagian besar pengguna; Lembut untuk operasi lebih senyap.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Menit ketidakaktifan sebelum lampu siaga dimulai. 0 menonaktifkan batas waktu.
+Off by default; enable only if you want per-preset wheel colors.: Nonaktif secara default; hanya aktifkan jika Anda menginginkan warna setir per preset.
+Off to disable idle lighting; Breathing for a subtle effect.: Nonaktif untuk mematikan lampu siaga; Bernapas untuk efek halus.
+Off to disable; Color cycle for a rainbow effect.: Nonaktif untuk mematikan; Siklus warna untuk efek pelangi.
+Off to disable; Color cycle to match the RPM LEDs.: Nonaktif untuk mematikan; Siklus warna untuk menyesuaikan dengan LED RPM.
+Offset the first curve point to the left or right.: Geser titik kurva pertama ke kiri atau kanan.
+On for a complete car-specific setup.: Aktif untuk pengaturan khusus mobil yang lengkap.
+On if the preset should restore dash LED behavior.: Aktif jika preset harus memulihkan perilaku LED dasbor.
+On if the preset should restore dash color settings.: Aktif jika preset harus memulihkan pengaturan warna dasbor.
+On if your base has the LED.: Aktif jika basis Anda memiliki LED tersebut.
+Percent is easier to transfer between cars; RPM is more precise.: Persen lebih mudah dipindahkan antar mobil; RPM lebih presisi.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM untuk RPM dari game; Nonaktif untuk mematikan; Aktif untuk tampilan statis.
+Select the RPM LED display layout on older wheels.: Pilih tata letak tampilan LED RPM pada setir lama.
+Select the RPM LED display layout.: Pilih tata letak tampilan LED RPM.
+Select the hands-off protection algorithm.: Pilih algoritma perlindungan lepas tangan.
+Set according to your car's power band.: Atur sesuai rentang tenaga mobil Anda.
+Set the left analog stick to behave as buttons or as a D-pad.: Atur stik analog kiri agar berfungsi sebagai tombol atau D-pad.
+Set the rotary encoder to behave as buttons or as a knob.: Atur encoder putar agar berfungsi sebagai tombol atau kenop.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Atur melalui rasio kemudi di dalam game terlebih dahulu; 540–900 ° umum untuk mobil jalan raya.
+Skip positional headlight states and use only on/off.: Lewati status posisi lampu utama dan hanya gunakan hidup/mati.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Terpisah untuk kontrol kopling/titik gigit independen; Gabungan untuk satu kopling analog.
+Start around 50 % and adjust until downshifts are smooth.: Mulai sekitar 50 % dan sesuaikan hingga perpindahan gigi turun mulus.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetri untuk RPM dari game; Statis untuk warna tetap; Nonaktif untuk mematikan.
+Throttle output level used for the auto blip.: Tingkat output gas yang digunakan untuk blip otomatis.
+Try both modes to see which matches your dash hardware.: Coba kedua mode untuk melihat mana yang cocok dengan perangkat keras dasbor Anda.
+Try both modes to see which matches your wheel hardware.: Coba kedua mode untuk melihat mana yang cocok dengan perangkat keras setir Anda.
+Try this alternative if the standard wiper compatibility does not work.: Coba alternatif ini jika kompatibilitas wiper standar tidak berfungsi.
+Use only when the in-game wheel does not match your physical wheel.: Gunakan hanya ketika setir di dalam game tidak cocok dengan setir fisik Anda.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Gunakan persentase RPM maks atau nilai RPM pasti untuk titik waktu setir lama.
+Use percentage of max RPM or exact RPM values for timing points.: Gunakan persentase RPM maks atau nilai RPM pasti untuk titik waktu.
+Use the rear wiper stalk input as an ignition/start button.: Gunakan input tuas wiper belakang sebagai tombol kunci kontak/start.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Gunakan gerakan jungkat atas/bawah untuk kontrol wiper alih-alih tombol terpisah.
+Key Combination Settings: Pengaturan Kombinasi Tombol
+Include Devices: Sertakan Perangkat
+Limit = {limit}°: Batas = {limit}°
+Fully depress throttle once: Injak penuh pedal gas satu kali
+Fully depress brake once: Injak penuh pedal rem satu kali
+Fully depress clutch once: Injak penuh pedal kopling satu kali
+Fully depress the pedal once, then press Calibrate.: Injak penuh pedal satu kali, lalu tekan Kalibrasi.
+If you don't have ES wheel, please update it to the newest firmware: Jika Anda tidak memiliki setir ES, harap perbarui ke firmware terbaru
+These colors are not saved to the dash: Warna-warna ini tidak disimpan ke dasbor
+More to come...: Lainnya segera hadir...
+Doesn't overwrite unavailable devices: Tidak menimpa perangkat yang tidak tersedia
+These colors are not saved to the wheel: Warna-warna ini tidak disimpan ke setir
+'Default: {name}': 'Default: {name}'
+Rotary {n} mode: Mode putar {n}
+Device disconnected...: Perangkat terputus...
+'Device disconnected. Trying wheel id: {id}...': 'Perangkat terputus. Mencoba ID setir: {id}...'
+Preset settings: Pengaturan preset
+Preset name: Nama preset
+Automatic activation: Aktivasi otomatis
+Apply automatically: Terapkan otomatis
+Apply when selected process is running: Terapkan saat proses yang dipilih berjalan
+Process name: Nama proses
+Select running process: Pilih proses yang sedang berjalan
+Default preset: Preset default
+Activate if no other automatic preset applies: Aktifkan jika tidak ada preset otomatis lain yang berlaku
+Delete: Hapus
+Back: Kembali
+Process name filter: Filter nama proses
+Process list: Daftar proses
+Enter at least three letters: Masukkan minimal tiga huruf
+Map game force feedback strength to wheel base output strength at different input levels.: Petakan kekuatan force feedback game ke kekuatan output basis setir pada berbagai tingkat input.
+Reset all base settings to their default values.: Reset semua pengaturan basis ke nilai defaultnya.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Mulai dengan preset Linear; gunakan preset lain hanya jika Anda menginginkan respons non-linear tertentu.
+Use this if the wheel base behaves unexpectedly after tuning.: Gunakan ini jika basis setir berperilaku tidak terduga setelah penyetelan.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Warna LED indikator RPM dasbor dari putaran mesin rendah ke tinggi.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Warna yang digunakan selama urutan kedip uji indikator dasbor. Ini tidak disimpan ke dasbor.
+Default colors for the telemetry flag LEDs on the dash.: Warna default untuk LED bendera telemetri pada dasbor.
+Green (low), Red (mid), Magenta (high): Hijau (rendah), Merah (menengah), Magenta (tinggi)
+Only visible in RPM mode; tune per car and track.: Hanya terlihat dalam mode RPM; sesuaikan per mobil dan trek.
+RPM LED activation points as exact RPM values.: Titik aktivasi LED RPM sebagai nilai RPM pasti.
+RPM LED activation points as percentages of max RPM.: Titik aktivasi LED RPM sebagai persentase RPM maks.
+Reset all dash indicator settings to their default values.: Reset semua pengaturan indikator dasbor ke nilai defaultnya.
+Run a preview of the dash RPM and flag indicator patterns.: Jalankan pratinjau pola indikator RPM dan bendera dasbor.
+Set colors that match your preferred flag meanings.: Atur warna yang sesuai dengan arti bendera pilihan Anda.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Gunakan warna berbeda untuk setiap rentang RPM agar mudah dibaca sekilas.
+Use the Early/Normal/Late presets as a starting point.: Gunakan preset Awal/Normal/Akhir sebagai titik awal.
+Use this if LED timing or colors become inconsistent.: Gunakan ini jika waktu atau warna LED menjadi tidak konsisten.
+Use to verify LED placement and colors without launching a game.: Gunakan untuk memverifikasi posisi dan warna LED tanpa meluncurkan game.
+Used only for the Test button preview.: Hanya digunakan untuk pratinjau tombol Uji.
+No generic devices have been added to the detection fix list yet.: Belum ada perangkat umum yang ditambahkan ke daftar perbaikan deteksi.
+No suitable generic joysticks were found to add to the detection fix list.: Tidak ada joystick umum yang cocok ditemukan untuk ditambahkan ke daftar perbaikan deteksi.
+Return to the list of configured generic devices.: Kembali ke daftar perangkat umum yang terkonfigurasi.
+Use after reviewing available joysticks to add to the detection fix list.: Gunakan setelah meninjau joystick yang tersedia untuk ditambahkan ke daftar perbaikan deteksi.
+Calibrate the H-pattern shifter gate positions.: Kalibrasi posisi gerbang shifter H-pattern.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Ikuti urutan yang ditampilkan pada baris: R, 7, R, Netral.'
+Reset the H-pattern auto-blip settings to their default values.: Reset pengaturan blip otomatis H-pattern ke nilai defaultnya.
+Use this if throttle blip behavior becomes inconsistent.: Gunakan ini jika perilaku blip gas menjadi tidak konsisten.
+Calibrate the handbrake input range.: Kalibrasi rentang input rem tangan.
+Handbrake response curve from raw input to game output.: Kurva respons rem tangan dari input mentah ke output game.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linear untuk respons 1:1; gunakan preset lain hanya jika Anda membutuhkan rasa tertentu.
+Pull the handbrake fully once when prompted.: Tarik rem tangan penuh satu kali saat diminta.
+Reset the handbrake settings to their default values.: Reset pengaturan rem tangan ke nilai defaultnya.
+Use this if the handbrake response feels wrong after tuning.: Gunakan ini jika respons rem tangan terasa salah setelah penyetelan.
+Show information about the Boxflat application and version.: Tampilkan informasi tentang aplikasi dan versi Boxflat.
+Use to check the installed version and project links.: Gunakan untuk memeriksa versi terpasang dan tautan proyek.
+Apply workarounds so some games detect MOZA devices correctly.: Terapkan solusi sementara agar beberapa game mendeteksi perangkat MOZA dengan benar.
+Automatically load the default preset when Boxflat starts.: Muat preset default secara otomatis saat Boxflat dimulai.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Nonaktifkan dengan Proton 10+ atau Wine 10+; hanya aktifkan jika game masih gagal mendeteksi setir.
+Enable if you want Boxflat available without manually launching it.: Aktifkan jika Anda ingin Boxflat tersedia tanpa meluncurkannya secara manual.
+Enable if you want your default preset applied at startup.: Aktifkan jika Anda ingin preset default diterapkan saat startup.
+Enable only when running on startup with background mode active.: Aktifkan hanya saat berjalan pada startup dengan mode latar belakang aktif.
+Enable to keep presets and device handling active.: Aktifkan agar preset dan penanganan perangkat tetap aktif.
+Enter a number; click Read first to see the current value.: Masukkan angka; klik Baca terlebih dahulu untuk melihat nilai saat ini.
+Expose brake calibration controls in the Pedals panel.: Tampilkan kontrol kalibrasi rem di panel Pedal.
+Keep Boxflat running in the background after the window is closed.: Biarkan Boxflat tetap berjalan di latar belakang setelah jendela ditutup.
+Only enable if you need to recalibrate brake limits; use with care.: Hanya aktifkan jika Anda perlu mengkalibrasi ulang batas rem; gunakan dengan hati-hati.
+Read the current value, write a new value, or open the command database.: Baca nilai saat ini, tulis nilai baru, atau buka basis data perintah.
+Serial command name to read or write.: Nama perintah serial untuk dibaca atau ditulis.
+Start Boxflat automatically when you log in.: Mulai Boxflat secara otomatis saat Anda masuk.
+Start Boxflat without showing the main window.: Mulai Boxflat tanpa menampilkan jendela utama.
+Use names from the serial command database.: Gunakan nama dari basis data perintah serial.
+Use only if you know what the command does.: Gunakan hanya jika Anda tahu fungsi perintah tersebut.
+Value to send with the write command.: Nilai yang dikirim bersama perintah tulis.
+Use this if the pedal response feels wrong after tuning.: Gunakan ini jika respons pedal terasa salah setelah penyetelan.
+Choose which device settings are included when saving or loading this preset.: Pilih pengaturan perangkat mana yang disertakan saat menyimpan atau memuat preset ini.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Impor file preset .yml Boxflat dari mana saja di komputer Anda atau buka folder preset.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Impor file preset .yml yang dibagikan lalu klik Muat untuk menerapkannya ke perangkat keras Moza Anda.
+Include only the devices you want the preset to control.: Sertakan hanya perangkat yang ingin dikontrol oleh preset ini.
+Make sure the desired devices are included before saving.: Pastikan perangkat yang diinginkan sudah disertakan sebelum menyimpan.
+Name for the preset being saved.: Nama untuk preset yang akan disimpan.
+Save the current device settings as a preset with the given name.: Simpan pengaturan perangkat saat ini sebagai preset dengan nama yang diberikan.
+Use a descriptive name that identifies the car or game.: Gunakan nama deskriptif yang mengidentifikasi mobil atau game.
+Color of the first sequential shifter LED.: Warna LED pertama shifter sekuensial.
+Color of the second sequential shifter LED.: Warna LED kedua shifter sekuensial.
+Reset the sequential shifter settings to their default values.: Reset pengaturan shifter sekuensial ke nilai defaultnya.
+Use this if shift direction or LED behavior becomes inconsistent.: Gunakan ini jika arah perpindahan gigi atau perilaku LED menjadi tidak konsisten.
+Reset all multifunction stalk compatibility settings to their default values.: Reset semua pengaturan kompatibilitas tuas multifungsi ke nilai defaultnya.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Gunakan ini jika lampu sein, lampu utama, atau wiper berperilaku tidak terduga.
+Calibrate the analog clutch paddle range.: Kalibrasi rentang paddle kopling analog.
+Color of the idle LED effect on the wheel.: Warna efek LED siaga pada setir.
+Colors of the RGB buttons on the wheel.: Warna tombol RGB pada setir.
+Colors of the RPM indicator LEDs from low to high engine speed.: Warna LED indikator RPM dari putaran mesin rendah ke tinggi.
+Colors of the additional TSW/Racing-style button cluster.: Warna gugus tombol tambahan bergaya TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Warna yang digunakan selama urutan kedip uji telemetri. Ini tidak disimpan ke setir.
+Copy the current telemetry idle effect and interval to the button idle settings.: Salin efek siaga dan interval telemetri saat ini ke pengaturan siaga tombol.
+Follow the on-screen instructions and fully depress both paddles.: Ikuti instruksi di layar dan tekan penuh kedua paddle.
+Green (low), Red (mid), Blue (high): Hijau (rendah), Merah (menengah), Biru (tinggi)
+Only visible on wheels that have the extra TSW buttons.: Hanya terlihat pada setir yang memiliki tombol TSW tambahan.
+Reset all wheel settings to their default values.: Reset semua pengaturan setir ke nilai defaultnya.
+Run a preview of the RPM and button LED telemetry patterns.: Jalankan pratinjau pola telemetri LED RPM dan tombol.
+Set per-button colors to help identify controls in the dark.: Atur warna per tombol untuk membantu mengenali kontrol dalam gelap.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Gunakan ini jika perilaku LED, paddle, atau tombol menjadi tidak konsisten.
+Use this to keep button and RPM idle animations consistent.: Gunakan ini agar animasi siaga tombol dan RPM tetap konsisten.
+White: Putih
+White or any dim color to avoid distraction.: Putih atau warna redup apa pun agar tidak mengganggu.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibrasi rentang paddle kopling analog untuk firmware setir lama.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Warna LED indikator RPM setir lama dari putaran mesin rendah ke tinggi.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Warna yang digunakan selama urutan kedip uji indikator setir. Ini tidak disimpan ke setir.
+Reset all old-wheel settings to their default values.: Reset semua pengaturan setir lama ke nilai defaultnya.
+Run a preview of the older wheel's RPM LED patterns.: Jalankan pratinjau pola LED RPM setir lama.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Gunakan ini jika perilaku LED, paddle, atau tombol menjadi tidak konsisten pada setir lama.
+Language changed: Bahasa diubah
+Restart qBoxflat now to apply the selected language?: Mulai ulang qBoxflat sekarang untuk menerapkan bahasa yang dipilih?
+You can keep using qBoxflat and restart later.: Anda dapat terus menggunakan qBoxflat dan memulai ulang nanti.
+Restart now: Mulai ulang sekarang
+Later: Nanti
+Restart failed: Gagal memulai ulang
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat tidak dapat dimulai ulang. Silakan jalankan kembali secara manual.
+Apply the selected language now?: Terapkan bahasa yang dipilih sekarang?
+Apply now: Terapkan sekarang

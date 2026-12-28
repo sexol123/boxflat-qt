@@ -1,0 +1,703 @@
+Home: Kreu
+Base: Baza
+Dash: Ekrani
+Wheel: Timoni
+Wheel Old: Timoni (i vjetër)
+Pedals: Pedalet
+H-Pattern Shifter: Ndërruesi H
+Sequential Shifter: Ndërruesi sekuencial
+Handbrake: Freni i dorës
+Multifunction Stalks: Levat shumëfunksionale
+Universal Hub: Hub-i universal
+Presets: Paracaktimet
+Generic Devices: Pajisje të përgjithshme
+Other: Të tjera
+About: Rreth
+Effects: Efektet
+EQ: EQ
+Curve: Kurba
+Misc: Të ndryshme
+Colors: Ngjyrat
+General: Të përgjithshme
+RPM: RPM
+Buttons: Butonat
+Throttle: Gazi
+Brake: Freni
+Clutch: Friksioni
+Info: Informacion
+Settings: Cilësimet
+Center: Qendërzo
+Calibration: Kalibrimi
+Calibrate: Kalibro
+Reset: Rivendos
+Save: Ruaj
+Load: Ngarko
+Import: Importo
+Open Folder: Hap dosjen
+Remove: Hiq
+Go back: Kthehu
+Test: Testo
+Play: Luaj
+Read: Lexo
+Write: Shkruaj
+Database: Baza e të dhënave
+Close: Mbyll
+Connected: I lidhur
+Connecting...: Duke u lidhur...
+Disconnected: I shkëputur
+Enabled: I aktivizuar
+Disabled: I çaktivizuar
+Device disconnected: Pajisja u shkëput
+Show Window: Shfaq dritaren
+Hide Window: Fshih dritaren
+Quit: Dil
+Preset loaded: Paracaktimi u ngarkua
+'Active preset: {preset}': 'Paracaktimi aktiv: {preset}'
+Running in the background: Duke punuar në sfond
+You can disable this behavior in Other settings: Mund ta çaktivizoni këtë sjellje te cilësimet Të tjera
+Moza Racing software suite — Qt6/KDE edition: Paketa e softuerit Moza Racing — edicioni Qt6/KDE
+'Qt/KDE port: {author}': 'Portimi Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat origjinal: {author}'
+'License: {license}': 'Licenca: {license}'
+Links: Lidhjet
+'{app} repository': Depo e {app}
+Report a Qt/KDE issue: Raporto një problem Qt/KDE
+Upstream Boxflat: Boxflat origjinal
+FFB Driver (universal-pidff): Drejtuesi FFB (universal-pidff)
+udev rules guide: Udhëzuesi i rregullave udev
+Request a feature: Kërko një veçori
+Range: Diapazoni
+Default: Parazgjedhur
+Recommended: Rekomanduar
+Wheelbase: Baza e timonit
+Steering position: Pozicioni i drejtimit
+Adjust center point: Rregullo pikën qendrore
+E-Stop status: Gjendja e ndalimit emergjent (E-Stop)
+Throttle input: Hyrja e gazit
+Brake input: Hyrja e frenit
+Clutch input: Hyrja e friksionit
+Input: Hyrja
+Core settings: Cilësimet bazë
+Basic settings: Cilësimet themelore
+Protection: Mbrojtja
+High Speed Damping: Amortizimi në shpejtësi të lartë
+Steering input: Hyrja e drejtimit
+Wheel Rotation Angle: Këndi i rrotullimit të timonit
+Round and round: Rreth e rrotull
+Standby mode: Modaliteti i gatishmërisë
+Force Feedback: Force Feedback
+E-Stop override: Anashkalimi i E-Stop
+Base torque output: Dalja e çift rrotullues të bazës
+Game FFB strength: Forca e FFB në lojë
+Maximum Wheel Speed: Shpejtësia maksimale e timonit
+Hands-Off Protection: Mbrojtja pa duar
+Protection Mode: Modaliteti i mbrojtjes
+Mode 1: Modaliteti 1
+Mode 2: Modaliteti 2
+Steering Wheel Inertia: Inercia e timonit
+Damping Level: Niveli i amortizimit
+Trigger Speed: Shpejtësia e aktivizimit
+Wheelbase Effects: Efektet e bazës së timonit
+Natural Inertia: Inercia natyrale
+Wheel Friction: Fërkimi i timonit
+Wheel Damper: Amortizuesi i timonit
+Wheel Spring: Susta e timonit
+Game Effects: Efektet e lojës
+Game Spring: Susta e lojës
+Game Damper: Amortizuesi i lojës
+Game Friction: Fërkimi i lojës
+Game Inertia: Inercia e lojës
+Soft limit: Kufiri i butë
+Soft Limit Stiffness: Ngurtësia e kufirit të butë
+Soft Limit Strength: Forca e kufirit të butë
+Soft Limit Retain Game FFB: Ruaj FFB të lojës në kufirin e butë
+Temperature Control Strategy: Strategjia e kontrollit të temperaturës
+Conservative: Konservatore
+Radical: Radikale
+Conservative = 50°C, Radical = 60°C: Konservatore = 50°C, Radikale = 60°C
+Force Feedback Reversal: Përmbysja e Force Feedback
+FFB interpolation: Interpolimi i FFB
+Road Sensitivity: Ndjeshmëria e rrugës
+Base Status Indicator: Treguesi i gjendjes së bazës
+Temperatures: Temperaturat
+Motor Temperature: Temperatura e motorit
+MOSFET Temperature: Temperatura e MOSFET
+MCU Temperature: Temperatura e MCU
+Compatibility modes: Modalitetet e përputhshmërisë
+Restore default settings: Rikthe cilësimet e parazgjedhura
+Other settings: Cilësime të tjera
+Application settings: Cilësimet e aplikacionit
+Background settings: Cilësimet e sfondit
+Base Bluetooth: Bluetooth i bazës
+For the mobile app: Për aplikacionin celular
+Base FH5 compatibility mode: Modaliteti i përputhshmërisë FH5 për bazën
+Pedals FH5 compatibility mode: Modaliteti i përputhshmërisë FH5 për pedalet
+Please, disable this on Linux: Ju lutemi, çaktivizojeni këtë në Linux
+Load default preset on application startup: Ngarko paracaktimin e parazgjedhur në nisje të aplikacionit
+Enable Brake Calibration: Aktivizo kalibrimin e frenit
+Do it at your own risk: Bëjeni me rrezikun tuaj
+Enable Moza detection fixes: Aktivizo rregullimet e zbulimit të Moza
+Not needed with Proton 10+: Nuk nevojitet me Proton 10+
+Run in the background: Ekzekuto në sfond
+Run on startup: Ekzekuto në nisje të sistemit
+Start hidden: Nis i fshehur
+Language: Gjuha
+Restart qBoxflat to apply language changes: Rinisni qBoxflat për të zbatuar ndryshimet e gjuhës
+Automatic (system): Automatike (sistemi)
+Select the interface language.: Zgjidhni gjuhën e ndërfaqes.
+Use Automatic to follow your system locale, or choose a specific language.: Përdorni Automatike për të ndjekur gjuhën e sistemit, ose zgjidhni një gjuhë specifike.
+Tray icon: Ikona e shiritit të sistemit
+Match system theme or pick a specific icon: Përshtat me temën e sistemit ose zgjidh një ikonë specifike
+Automatic (follow theme): Automatike (ndiq temën)
+Monochrome light: Monokrome e çelët
+Monochrome dark: Monokrome e errët
+Full color (app icon): Me ngjyra të plota (ikona e aplikacionit)
+Select the system tray icon style.: Zgjidhni stilin e ikonës në shiritin e sistemit.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Përdorni Automatike për t'u përshtatur me panelet e çelëta dhe të errëta, ose zgjidhni një ikonë fikse.
+Custom command: Komandë e personalizuar
+Command name: Emri i komandës
+Value: Vlera
+Execute command: Ekzekuto komandën
+Linear: Lineare
+S Curve: Kurbë S
+Exponential: Eksponenciale
+Parabolic: Parabolike
+Inverted S: S e përmbysur
+Range Start: Fillimi i diapazonit
+Range End: Fundi i diapazonit
+Reverse Direction: Përmbys drejtimin
+Sensor ratio: Raporti i sensorit
+Handbrake settings: Cilësimet e frenit të dorës
+Handbrake Mode: Modaliteti i frenit të dorës
+Handbrake Range: Diapazoni i frenit të dorës
+Handbrake Curve: Kurba e frenit të dorës
+Handbrake Calibration: Kalibrimi i frenit të dorës
+Axis: Boshti
+Button: Butoni
+Button threshold: Pragu i butonit
+Pull handbrake fully once: Tërhiqni frenin e dorës plotësisht një herë
+Save preset: Ruaj paracaktimin
+Preset Name: Emri i paracaktimit
+Preset files: Skedarët e paracaktimit
+Preset list: Lista e paracaktimeve
+No presets saved yet: Ende nuk ka paracaktim të ruajtur
+Import a .yml preset from disk or open the presets folder: Importoni një paracaktim .yml nga disku ose hapni dosjen e paracaktimeve
+Save your current settings above or import a .yml preset: Ruani cilësimet aktuale më lart ose importoni një paracaktim .yml
+Indicator modes: Modalitetet e treguesit
+RPM settings: Cilësimet e RPM
+Timings: Kohëzgjatjet
+Dash Colors: Ngjyrat e ekranit
+RPM Colors: Ngjyrat e RPM
+Wheel Colors: Ngjyrat e timonit
+Brightness: Ndriçimi
+RPM Brightness: Ndriçimi i RPM
+Buttons Brightness: Ndriçimi i butonave
+Flag Brightness: Ndriçimi i flamujve
+'Off': Fikur
+'On ': 'Ndezur '
+Early: Herët
+Normal: Normal
+Late: Vonë
+Soft: E butë
+Middle: E mesme
+Hard: E fortë
+Left: Majtas
+Right: Djathtas
+None: Asnjë
+Static: Statik
+Breathing: Frymëmarrje
+Combined: I kombinuar
+Split: I ndarë
+Shift Settings: Cilësimet e ndërrimit
+Reverse Shift Direction: Përmbys drejtimin e ndërrimit
+Auto Downshift Throttle Blip: Gaz automatik në zbritje marshi
+Auto Blip Output: Dalja e gazit automatik
+Auto Blip Duration: Kohëzgjatja e gazit automatik
+Device Calibration: Kalibrimi i pajisjes
+Connected joysticks: Levë lojërash të lidhura
+No configured devices: Nuk ka pajisje të konfiguruara
+Fix Detection: Rregullo zbulimin
+Ignore Axes: Injoro boshtet
+Ignore Buttons: Injoro butonat
+Headlights: Fenerët
+Wipers: Fshirëset
+Lights: Dritat
+Turn Signals toggle: Sinjalet e kthesës (ndërro)
+Turn Signals hold: Sinjalet e kthesës (mbaj)
+Base Port: Porta e bazës
+Pedals Port: Porta e pedaleve
+Telemetry: Telemetria
+Telemetry Mode: Modaliteti i telemetrisë
+Startup music: Muzika e nisjes
+Volume: Volumi
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Vetëm sensori i këndit
+
+  100% = Vetëm qeliza e ngarkesës'
+Accessories: Aksesorët
+Blink interval (ms): Intervali i pulsimit (ms)
+Blinking Interval: Intervali i pulsimit
+Calibrate Paddles: Kalibro levat
+Clutch Paddles: Levat e friksionit
+Clutch Split Point: Pika e ndarjes së friksionit
+Current Gear: Marshi aktual
+Cycling instead of discrete buttons: Kalim ciklik në vend të butonave të veçantë
+D-Pad: D-Pad
+Dash indicator test: Testi i treguesve të ekranit
+Default = 100%: Parazgjedhur = 100%
+Default = 50%: Parazgjedhur = 50%
+Devices with detection fix: Pajisjet me rregullim zbulimi
+Does nothing if your base doesn't have it: Nuk bën asgjë nëse baza juaj nuk e ka
+Dual Clutch Paddles Mode: Modaliteti i levave me friksion të dyfishtë
+Easy rev match: Përshtatje e lehtë e xhirove
+FFB Curve: Kurba e FFB
+FFB Equalizer: Ekualizuesi i FFB
+Flag Default Colors: Ngjyrat e parazgjedhura të flamujve
+Flags: Flamujt
+Flags Indicator: Treguesi i flamujve
+Follow instructions here: Ndiqni udhëzimet këtu
+For games that only have on/off headlights: Për lojërat që kanë vetëm fenerë ndezur/fikur
+Game FFB to Output FFB ratio: Raporti i FFB të lojës me FFB dalës
+General mode: Modaliteti i përgjithshëm
+Hold button as long as signal is active: Mbajeni butonin sa kohë sinjali është aktiv
+Idle: Në pritje
+Idle effect: Efekti në pritje
+Indicator settings: Cilësimet e treguesit
+Is it my turn now?: A është radha ime tani?
+Knob (+/-): Rrotullues (+/-)
+Left Stick Mode: Modaliteti i levës së majtë
+Match: Përshtat
+Match with telemetry: Përshtat me telemetrinë
+Miliseconds: Milisekonda
+Mode: Modaliteti
+Mostly causes issues: Zakonisht shkakton probleme
+No promising devices: Nuk ka pajisje të përshtatshme
+Offsets first curve point to the left: Zhvendos pikën e parë të kurbës majtas
+One and done: Një herë e kryer
+Paddle Shifter Synchronization: Sinkronizimi i levave të ndërrimit
+Percent: Përqindje
+Perfectly balanced, as all things should be: E balancuar në mënyrë perfekte, siç duhet të jetë çdo gjë
+Port 1: Porta 1
+Port 2: Porta 2
+Port 3: Porta 3
+Press button again when canceling: Shtypni butonin përsëri kur anuloni
+Pretty immersive: Mjaft zhytëse
+Preview: Parashikim
+Quick wipe emulation: Emulim i fshirjes së shpejtë
+RPM Blinking: Pulsimi i RPM
+RPM Indicator Display Mode: Modaliteti i shfaqjes së treguesit RPM
+RPM Indicator Mode: Modaliteti i treguesit RPM
+RPM Indicator Timing: Kohëzgjatja e treguesit RPM
+RPM Mode: Modaliteti RPM
+Rear wiper as ignition: Fshirësja e pasme si ndezje
+Repaired non-monotonic handbrake response curve: U riparua kurba jomonotonike e frenit të dorës
+Rotary Encoder Mode: Modaliteti i enkoduesit rrotullues
+S1 Color: Ngjyra S1
+S2 Color: Ngjyra S2
+Saving: Duke ruajtur
+Select music: Zgjidhni muzikën
+Shift into R > 7th > R > Neutral: Ndërroni në R > 7 > R > Neutrale
+Skip positional: Anashkalo pozicionet
+Startup music enabled: Muzika e nisjes e aktivizuar
+Stick D-Pad Mode: Modaliteti D-Pad i levës
+Stronger around center: Më e fortë rreth qendrës
+Telemetry test: Testi i telemetrisë
+Throttle blip: Goditje e shpejtë gazi
+Timeout minutes: Koha e skadimit (minuta)
+Unsupported in firmware: Nuk mbështetet në firmware
+Up/Down instead of discrete buttons: Lart/Poshtë në vend të butonave të veçantë
+Use the same buttons as paddle shifters. Works with USB now!: Përdorni të njëjtët butona si levat e ndërrimit. Tani punon me USB!
+Very loud over 20: Shumë e zhurmshme mbi 20
+We are so in sync!: Jemi plotësisht në sinkron!
+Wheel indicator test: Testi i treguesve të timonit
+Wipers alternative: Alternativa e fshirëseve
+'"Improves" FFB by interpolating between values.': '"Përmirëson" FFB duke interpoluar midis vlerave.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = vetëm këndi; 100 % = vetëm qeliza e ngarkesës. Vendoseni në 100 % nëse keni kit me qelizë ngarkese.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 për një kurbë të qendërzuar.
+10 for daytime; lower in a dark room.: 10 për ditën; uleni në dhomë të errët.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, ose 0 për ta mbajtur ndriçimin në pritje gjithmonë fikur.
+100 % for a linear brake curve.: 100 % për një kurbë lineare të frenit.
+100 % for a linear clutch curve.: 100 % për një kurbë lineare të friksionit.
+100 % for a linear curve.: 100 % për një kurbë lineare.
+100 % for a linear throttle curve.: 100 % për një kurbë lineare të gazit.
+100 % for daytime; lower at night.: 100 % për ditën; uleni natën.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % për shumicën e përdoruesve; uleni vetëm nëse timoni ndihet shumë i fortë. Provoni 95 % nëse FFB nuk po ju punon.
+100 % if the game uses a centering spring; lower otherwise.: 100 % nëse loja përdor sustë qendërzimi; më ulët në të kundërt.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms është tipike; më shkurt për kambio të shpejta.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 për timonët KS/GS; përshtateni me shenjën e sugjeruar për timonin tuaj.
+120 kph is a safe starting point.: 120 km/h është një pikënisje e sigurt.
+15 for daytime; lower at night.: 15 për ditën; uleni natën.
+20 % for a linear brake curve.: 20 % për një kurbë lineare të frenit.
+20 % for a linear clutch curve.: 20 % për një kurbë lineare të friksionit.
+20 % for a linear curve.: 20 % për një kurbë lineare.
+20 % for a linear throttle curve.: 20 % për një kurbë lineare të gazit.
+20 or lower; the base speaker can be very loud above 20.: 20 ose më ulët; altoparlanti i bazës mund të jetë shumë i zhurmshëm mbi 20.
+250 is a balanced starting point.: 250 është një pikënisje e balancuar.
+250 ms for a clear but not distracting blink.: 250 ms për një pulsim të qartë por jo shpërqendrues.
+2500 ms for a gentle effect.: 2500 ms për një efekt të butë.
+2500 ms for a gentle pulse.: 2500 ms për një pulsim të butë.
+40 % for a linear brake curve.: 40 % për një kurbë lineare të frenit.
+40 % for a linear clutch curve.: 40 % për një kurbë lineare të friksionit.
+40 % for a linear curve.: 40 % për një kurbë lineare.
+40 % for a linear throttle curve.: 40 % për një kurbë lineare të gazit.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 është e balancuar; më ulët për ndjesi më të lëmuar, më lart për më shumë detaje.
+50 % is a balanced starting point.: 50 % është një pikënisje e balancuar.
+50 %; adjust to taste.: 50 %; rregullojeni sipas shijes.
+50 %; increase for more tire scrub feel.: 50 %; rriteni për më shumë ndjesi të fërkimit të gomave.
+50 %; reduce if effects feel exaggerated.: 50 %; uleni nëse efektet ndihen të ekzagjeruara.
+6 provides a clear but not harsh limit.: 6 ofron një kufi të qartë por jo të ashpër.
+60 % for a linear brake curve.: 60 % për një kurbë lineare të frenit.
+60 % for a linear clutch curve.: 60 % për një kurbë lineare të friksionit.
+60 % for a linear curve.: 60 % për një kurbë lineare.
+60 % for a linear throttle curve.: 60 % për një kurbë lineare të gazit.
+80 % for a linear brake curve.: 80 % për një kurbë lineare të frenit.
+80 % for a linear clutch curve.: 80 % për një kurbë lineare të friksionit.
+80 % for a linear curve.: 80 % për një kurbë lineare.
+80 % for a linear throttle curve.: 80 % për një kurbë lineare të gazit.
+Activation threshold when the handbrake is in Button mode.: Pragu i aktivizimit kur freni i dorës është në modalitetin Buton.
+Adjust the strength of each force feedback frequency band.: Rregulloni forcën e secilit brez frekuencash të Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Përdorni rrëshqitësin e Ndjeshmërisë së Rrugës për të zbatuar një paracaktim, pastaj rregulloni imët brezat veçmas.
+Adjust to match your car's clutch engagement point.: Rregulloni për t'u përshtatur me pikën e kapjes së friksionit të makinës suaj.
+All off: Të gjitha fikur
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Jepni automatikisht gaz të shpejtë gjatë zbritjes së marshit me ndërruesin H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Bosht për kontroll analog; Buton nëse loja juaj mbështet vetëm hyrje digjitale për frenin e dorës.
+Bite point for the split clutch paddles.: Pika e kapjes për levat e ndara të friksionit.
+Blend between angle sensor and load cell for brake input.: Përzierje midis sensorit të këndit dhe qelizës së ngarkesës për hyrjen e frenit.
+Blink interval for the RPM indicator in milliseconds.: Intervali i pulsimit për treguesin RPM në milisekonda.
+Blink interval for the button idle LED effect.: Intervali i pulsimit për efektin LED në pritje të butonave.
+Blink interval for the idle LED effect.: Intervali i pulsimit për efektin LED në pritje.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Intervali i pulsimit për treguesin RPM të timonit të vjetër në milisekonda.
+Blink interval for the telemetry idle LED effect.: Intervali i pulsimit për efektin LED në pritje të telemetrisë.
+Calibrate automatically using the Calibration button.: Kalibroni automatikisht duke përdorur butonin Kalibro.
+Choose by ear; preview with the Play button.: Zgjidhni me vesh; dëgjojeni paraprakisht me butonin Luaj.
+Choose how the RPM LEDs are controlled.: Zgjidhni mënyrën se si kontrollohen LED-et RPM.
+Choose how the clutch paddles behave.: Zgjidhni mënyrën se si sillen levat e friksionit.
+Choose how the dash RPM LEDs are controlled.: Zgjidhni mënyrën se si kontrollohen LED-et RPM të ekranit.
+Choose how the dash flag LEDs are controlled.: Zgjidhni mënyrën se si kontrollohen LED-et e flamujve të ekranit.
+Choose how the older wheel's RPM LEDs are controlled.: Zgjidhni mënyrën se si kontrollohen LED-et RPM të timonit të vjetër.
+Choose whether the handbrake is read as an analog axis or a digital button.: Zgjidhni nëse freni i dorës lexohet si bosht analog apo buton digjital.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatore (synimi 50 °C) për funksionim më të qetë; Radikale (60 °C) për performancë të vazhdueshme.
+Constant: Konstant
+Buttons for most sims; Knob if the game supports encoder input.: Butona për shumicën e simulatorëve; Rrotullues nëse loja mbështet hyrjen e enkoduesit.
+Cycle through headlight modes instead of using discrete buttons.: Kaloni ciklikisht nëpër modalitetet e fenerëve në vend që të përdorni butona të veçantë.
+Cycle through wiper modes instead of using discrete buttons.: Kaloni ciklikisht nëpër modalitetet e fshirëseve në vend që të përdorni butona të veçantë.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad për lundrim në menu; Butona për hyrje shtesë.
+Damping applied at high wheel speeds.: Amortizimi i zbatuar në shpejtësi të larta të timonit.
+Damping effect generated by the wheel base.: Efekti i amortizimit i gjeneruar nga baza e timonit.
+Disable if you do not use the MOZA mobile app.: Çaktivizojeni nëse nuk e përdorni aplikacionin celular MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Çaktivizojeni në Linux; aktivizojeni vetëm nëse FH5 nuk arrin ta zbulojë bazën.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Çaktivizojeni në Linux; aktivizojeni vetëm nëse FH5 nuk arrin t'i zbulojë pedalet.
+Emulate a single quick wipe when a wiper mode is activated.: Emuloni një fshirje të shpejtë të vetme kur aktivizohet një modalitet fshirëseje.
+Enable Bluetooth on the wheel base for the mobile app.: Aktivizoni Bluetooth-in në bazën e timonit për aplikacionin celular.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Aktivizoni modalitetin e përputhshmërisë Forza Horizon 5 në pedale.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Aktivizoni modalitetin e përputhshmërisë Forza Horizon 5 në bazën e timonit.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Aktivizoni daljen e Force Feedback. (Gjendja e çelësit është e përmbysur brenda: NDEZUR do të thotë që FFB është aktiv.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Aktivizoni mbrojtjen pa duar për të ulur lëvizjet e padëshiruara të timonit kur e lëshoni.
+Enable the base status LED.: Aktivizoni LED-in e gjendjes së bazës.
+Fan and thermal control strategy.: Strategjia e ventilatorit dhe kontrollit termik.
+Friction effect generated by the wheel base.: Efekti i fërkimit i gjeneruar nga baza e timonit.
+Gain for game-generated damper effects.: Përforcimi për efektet e amortizimit të gjeneruara nga loja.
+Gain for game-generated friction effects.: Përforcimi për efektet e fërkimit të gjeneruara nga loja.
+Gain for game-generated inertia effects.: Përforcimi për efektet e inercisë të gjeneruara nga loja.
+Gain for game-generated spring effects.: Përforcimi për efektet e sustës të gjeneruara nga loja.
+Global road texture and detail sensitivity.: Ndjeshmëria globale për teksturën e rrugës dhe detajet.
+Keep game FFB active when the soft limit is engaged.: Mbajeni FFB-në e lojës aktive kur kufiri i butë është i aktivizuar.
+Maximum rotational speed of the wheel.: Shpejtësia maksimale e rrotullimit të timonit.
+Maximum torque output delivered by the wheel base.: Çift rrotullues maksimal i dhënë nga baza e timonit.
+NEVER use it. It actually breaks FFB in a lot of games: Mos e përdorni KURRË. Në fakt prish FFB-në në shumë lojëra
+Overall strength of game force feedback.: Forca e përgjithshme e Force Feedback të lojës.
+Put the wheel base into standby mode.: Vendoseni bazën e timonit në modalitetin e gatishmërisë.
+Reverse the direction of force feedback.: Përmbysni drejtimin e Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Vendosni pikën qendrore të timonit. Ktheni timonin në qendrën e dëshiruar, pastaj shtypni Qendërzo.
+Total rotation angle from lock to lock.: Këndi total i rrotullimit nga skaji në skaj.
+Speed at which high-speed damping begins to apply.: Shpejtësia në të cilën fillon të zbatohet amortizimi në shpejtësi të lartë.
+Spring effect pulling the wheel to center.: Efekti i sustës që e tërheq timonin drejt qendrës.
+Stiffness of the soft limit at the rotation boundary.: Ngurtësia e kufirit të butë në skajin e rrotullimit.
+Strength of the soft limit effect.: Forca e efektit të kufirit të butë.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Provoni fillimisht Modalitetin 1; kaloni në Modalitetin 2 nëse lëkundjet vazhdojnë.
+Use sparingly; too much damping makes the wheel feel muddy.: Përdoreni me kursim; tepër amortizim e bën timonin të ndihet i rëndë dhe pa qartësi.
+Leave at 0 % unless high-speed rotation feels unstable.: Lëreni në 0 % përveç nëse rrotullimi me shpejtësi të lartë ndihet i paqëndrueshëm.
+Leave at 100 % unless you need to limit wheel spin.: Lëreni në 100 % përveç nëse duhet të kufizoni rrotullimin e shpejtë të timonit.
+Start at 100 %.: Filloni me 100 %.
+Start at 100 %; cut rumble by lowering this band.: Filloni me 100 %; ulni dridhjet e rënda duke ulur këtë brez.
+Start at 100 %; raise slightly for more high-frequency detail.: Filloni me 100 %; rriteni pak për më shumë detaje me frekuencë të lartë.
+Start at 80 % and adjust per game.: Filloni me 80 % dhe rregullojeni sipas lojës.
+Keep on unless debugging or using an E-Stop.: Mbajeni ndezur përveç gjatë korrigjimit ose përdorimit të E-Stop.
+Keep off during normal use.: Mbajeni fikur gjatë përdorimit normal.
+Off; enable only if a specific game inverts FFB.: Fikur; aktivizojeni vetëm nëse një lojë specifike përmbys FFB-në.
+Off for normal operation; enable only if the pedal input is inverted.: Fikur për funksionim normal; aktivizojeni vetëm nëse hyrja e pedalit është e përmbysur.
+Off for normal operation; enable only if the input is inverted.: Fikur për funksionim normal; aktivizojeni vetëm nëse hyrja është e përmbysur.
+Off for normal operation; enable only if upshift/downshift are swapped.: Fikur për funksionim normal; aktivizojeni vetëm nëse rritja/zbritja e marshit janë të ndërruara.
+Reverse the brake pedal direction.: Përmbysni drejtimin e pedalit të frenit.
+Reverse the clutch pedal direction.: Përmbysni drejtimin e pedalit të friksionit.
+Reverse the throttle pedal direction.: Përmbysni drejtimin e pedalit të gazit.
+Reverse the handbrake input direction.: Përmbysni drejtimin e hyrjes së frenit të dorës.
+Reverse the shift direction of the sequential shifter.: Përmbysni drejtimin e ndërrimit të ndërruesit sekuencial.
+'On': Ndezur
+Play a startup sound when the base powers on.: Luani një tingull nisjeje kur baza ndizet.
+Play the selected startup music track now.: Luani tani këngën e zgjedhur të muzikës së nisjes.
+Select the startup music track.: Zgjidhni këngën e muzikës së nisjes.
+Startup music volume.: Volumi i muzikës së nisjes.
+Use to preview the selected track and volume.: Përdoreni për të dëgjuar paraprakisht këngën dhe volumin e zgjedhur.
+Off if you prefer a silent startup.: Fikur nëse preferoni një nisje të heshtur.
+FFB equalizer band at 10 Hz.: Brezi i ekualizuesit FFB në 10 Hz.
+FFB equalizer band at 15 Hz.: Brezi i ekualizuesit FFB në 15 Hz.
+FFB equalizer band at 25 Hz.: Brezi i ekualizuesit FFB në 25 Hz.
+FFB equalizer band at 40 Hz.: Brezi i ekualizuesit FFB në 40 Hz.
+FFB equalizer band at 60 Hz.: Brezi i ekualizuesit FFB në 60 Hz.
+FFB equalizer band at 100 Hz.: Brezi i ekualizuesit FFB në 100 Hz.
+FFB curve output at 20 % game FFB input.: Dalja e kurbës FFB në 20 % hyrje FFB të lojës.
+FFB curve output at 40 % game FFB input.: Dalja e kurbës FFB në 40 % hyrje FFB të lojës.
+FFB curve output at 60 % game FFB input.: Dalja e kurbës FFB në 60 % hyrje FFB të lojës.
+FFB curve output at 80 % game FFB input.: Dalja e kurbës FFB në 80 % hyrje FFB të lojës.
+FFB curve output at 100 % game FFB input.: Dalja e kurbës FFB në 100 % hyrje FFB të lojës.
+Brake curve output at 20 % raw input.: Dalja e kurbës së frenit në 20 % hyrje të papërpunuar.
+Brake curve output at 40 % raw input.: Dalja e kurbës së frenit në 40 % hyrje të papërpunuar.
+Brake curve output at 60 % raw input.: Dalja e kurbës së frenit në 60 % hyrje të papërpunuar.
+Brake curve output at 80 % raw input.: Dalja e kurbës së frenit në 80 % hyrje të papërpunuar.
+Brake curve output at 100 % raw input.: Dalja e kurbës së frenit në 100 % hyrje të papërpunuar.
+Throttle curve output at 20 % raw input.: Dalja e kurbës së gazit në 20 % hyrje të papërpunuar.
+Throttle curve output at 40 % raw input.: Dalja e kurbës së gazit në 40 % hyrje të papërpunuar.
+Throttle curve output at 60 % raw input.: Dalja e kurbës së gazit në 60 % hyrje të papërpunuar.
+Throttle curve output at 80 % raw input.: Dalja e kurbës së gazit në 80 % hyrje të papërpunuar.
+Throttle curve output at 100 % raw input.: Dalja e kurbës së gazit në 100 % hyrje të papërpunuar.
+Clutch curve output at 20 % raw input.: Dalja e kurbës së friksionit në 20 % hyrje të papërpunuar.
+Clutch curve output at 40 % raw input.: Dalja e kurbës së friksionit në 40 % hyrje të papërpunuar.
+Clutch curve output at 60 % raw input.: Dalja e kurbës së friksionit në 60 % hyrje të papërpunuar.
+Clutch curve output at 80 % raw input.: Dalja e kurbës së friksionit në 80 % hyrje të papërpunuar.
+Clutch curve output at 100 % raw input.: Dalja e kurbës së friksionit në 100 % hyrje të papërpunuar.
+Handbrake curve output at 20 % raw input.: Dalja e kurbës së frenit të dorës në 20 % hyrje të papërpunuar.
+Handbrake curve output at 40 % raw input.: Dalja e kurbës së frenit të dorës në 40 % hyrje të papërpunuar.
+Handbrake curve output at 60 % raw input.: Dalja e kurbës së frenit të dorës në 60 % hyrje të papërpunuar.
+Handbrake curve output at 80 % raw input.: Dalja e kurbës së frenit të dorës në 80 % hyrje të papërpunuar.
+Handbrake curve output at 100 % raw input.: Dalja e kurbës së frenit të dorës në 100 % hyrje të papërpunuar.
+Throttle pedal minimum raw value.: Vlera minimale e papërpunuar e pedalit të gazit.
+Throttle pedal maximum raw value.: Vlera maksimale e papërpunuar e pedalit të gazit.
+Brake pedal minimum raw value.: Vlera minimale e papërpunuar e pedalit të frenit.
+Brake pedal maximum raw value.: Vlera maksimale e papërpunuar e pedalit të frenit.
+Clutch pedal minimum raw value.: Vlera minimale e papërpunuar e pedalit të friksionit.
+Clutch pedal maximum raw value.: Vlera maksimale e papërpunuar e pedalit të friksionit.
+RPM at which the first (lowest) LED turns on.: RPM në të cilën ndizet LED-i i parë (më i ulëti).
+RPM at which the second LED turns on.: RPM në të cilën ndizet LED-i i dytë.
+RPM at which the third LED turns on.: RPM në të cilën ndizet LED-i i tretë.
+RPM at which the fourth LED turns on.: RPM në të cilën ndizet LED-i i katërt.
+RPM at which the fifth LED turns on.: RPM në të cilën ndizet LED-i i pestë.
+RPM at which the sixth LED turns on.: RPM në të cilën ndizet LED-i i gjashtë.
+RPM at which the seventh LED turns on.: RPM në të cilën ndizet LED-i i shtatë.
+RPM at which the eighth LED turns on.: RPM në të cilën ndizet LED-i i tetë.
+RPM at which the ninth LED turns on.: RPM në të cilën ndizet LED-i i nëntë.
+RPM at which the tenth (highest) LED turns on.: RPM në të cilën ndizet LED-i i dhjetë (më i larti).
+Brightness of the RGB buttons.: Ndriçimi i butonave RGB.
+Brightness of the RPM LEDs.: Ndriçimi i LED-eve RPM.
+Brightness of the dash RPM LEDs.: Ndriçimi i LED-eve RPM të ekranit.
+Brightness of the dash flag LEDs.: Ndriçimi i LED-eve të flamujve të ekranit.
+Brightness of the older wheel's RPM LEDs.: Ndriçimi i LED-eve RPM të timonit të vjetër.
+Brightness of the sequential shifter LEDs.: Ndriçimi i LED-eve të ndërruesit sekuencial.
+Enable for cars without auto-blip if you heel-and-toe manually.: Aktivizojeni për makinat pa gaz automatik nëse përdorni teknikën thembër-gisht manualisht.
+Enable for games that have only a simple headlight on/off control.: Aktivizojeni për lojërat që kanë vetëm kontroll të thjeshtë ndezur/fikur për fenerët.
+Enable for games that only support a single headlight toggle.: Aktivizojeni për lojërat që mbështesin vetëm një buton ndërrimi për fenerët.
+Enable for games that only support a single wiper toggle.: Aktivizojeni për lojërat që mbështesin vetëm një buton ndërrimi për fshirëset.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Aktivizojeni për më shumë realizëm nëse konfigurimi juaj e lidh hyrjen e fshirëses së pasme me ndezjen.
+Enable for powerful bases if the wheel oscillates when released.: Aktivizojeni për bazat e fuqishme nëse timoni lëkundet kur lëshohet.
+Enable if the preset targets a car driven with a sequential shifter.: Aktivizojeni nëse paracaktimi synon një makinë që drejtohet me ndërrues sekuencial.
+Enable if the preset targets a car driven with an H-pattern shifter.: Aktivizojeni nëse paracaktimi synon një makinë që drejtohet me ndërrues H.
+Enable if the preset targets a car driven with multifunction stalks.: Aktivizojeni nëse paracaktimi synon një makinë që përdor leva shumëfunksionale.
+Enable if the preset targets a car that uses the handbrake.: Aktivizojeni nëse paracaktimi synon një makinë që përdor frenin e dorës.
+Enable if you want the sequential module and paddles to share bindings.: Aktivizojeni nëse dëshironi që moduli sekuencial dhe levat të ndajnë të njëjtët butona.
+Enable if you want to retain road feel at the limit.: Aktivizojeni nëse dëshironi të ruani ndjesinë e rrugës në kufi.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Aktivizojeni nëse makina juaj kërkon një fshirje të shkurtër para se modaliteti i zgjedhur të hyjë në fuqi.
+Enable if your game expects a held input for turn signals.: Aktivizojeni nëse loja juaj pret mbajtje shtypur për sinjalet e kthesës.
+Enable if your game expects a toggle input for turn signals.: Aktivizojeni nëse loja juaj pret shtypje për ndezje/fikje për sinjalet e kthesës.
+Enable only the combinations you use frequently to avoid accidental triggers.: Aktivizoni vetëm kombinimet që përdorni shpesh për të shmangur aktivizimet aksidentale.
+Enable or disable wheel button combinations for quick settings changes.: Aktivizoni ose çaktivizoni kombinimet e butonave të timonit për ndryshime të shpejta cilësimesh.
+Flags for game telemetry; On for a static display; Off to disable.: Flamujt për telemetrinë e lojës; Ndezur për shfaqje statike; Fikur për ta çaktivizuar.
+Games usually provide their own centering spring; set this low.: Lojërat zakonisht ofrojnë sustën e tyre të qendërzimit; vendoseni këtë ulët.
+General simulated rotational inertia added to all wheel movement.: Inercia e përgjithshme e simuluar e rrotullimit e shtuar në të gjitha lëvizjet e timonit.
+Handbrake range end (maximum value).: Fundi i diapazonit të frenit të dorës (vlera maksimale).
+Handbrake range start (minimum value).: Fillimi i diapazonit të frenit të dorës (vlera minimale).
+Hold the turn signal button for as long as the signal should stay active.: Mbajeni shtypur butonin e sinjalit të kthesës për aq kohë sa duhet të qëndrojë aktiv.
+How long the throttle blip lasts.: Sa zgjat goditja e shpejtë e gazit.
+Include H-pattern shifter settings in this preset.: Përfshini cilësimet e ndërruesit H në këtë paracaktim.
+Include base (wheelbase) settings in this preset.: Përfshini cilësimet e bazës së timonit në këtë paracaktim.
+Include dash LED colors in this preset.: Përfshini ngjyrat LED të ekranit në këtë paracaktim.
+Include dash indicator settings in this preset.: Përfshini cilësimet e treguesve të ekranit në këtë paracaktim.
+Include handbrake settings in this preset.: Përfshini cilësimet e frenit të dorës në këtë paracaktim.
+Include multifunction stalk settings in this preset.: Përfshini cilësimet e levave shumëfunksionale në këtë paracaktim.
+Include pedal settings in this preset.: Përfshini cilësimet e pedaleve në këtë paracaktim.
+Include sequential shifter settings in this preset.: Përfshini cilësimet e ndërruesit sekuencial në këtë paracaktim.
+Include wheel LED colors in this preset.: Përfshini ngjyrat LED të timonit në këtë paracaktim.
+Include wheel settings in this preset.: Përfshini cilësimet e timonit në këtë paracaktim.
+Inertia applied by hands-off protection when you release the wheel.: Inercia e zbatuar nga mbrojtja pa duar kur lëshoni timonin.
+LED animation played on the RGB buttons when telemetry shows idle.: Animacioni LED që luhet në butonat RGB kur telemetria tregon gjendje pritjeje.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animacioni LED që luhet në LED-et RPM kur telemetria tregon gjendje pritjeje.
+LED animation played when the wheel is idle.: Animacioni LED që luhet kur timoni është në pritje.
+Low values add realism; high values can mask details.: Vlerat e ulëta shtojnë realizëm; vlerat e larta mund të mbulojnë detajet.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Bëni që ndërruesi sekuencial të përdorë të njëjtat hyrje butonash si levat e ndërrimit në timon.
+Make turn signals toggle on/off with each press instead of being held.: Bëni që sinjalet e kthesës të ndizen/fiken me çdo shtypje në vend se të mbahen shtypur.
+Middle for most users; Soft for quieter operation.: E mesme për shumicën e përdoruesve; E butë për funksionim më të qetë.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuta pasiviteti para se të nisë ndriçimi në pritje. 0 çaktivizon kohën e skadimit.
+Off by default; enable only if you want per-preset wheel colors.: Fikur si parazgjedhje; aktivizojeni vetëm nëse dëshironi ngjyra timoni për çdo paracaktim.
+Off to disable idle lighting; Breathing for a subtle effect.: Fikur për të çaktivizuar ndriçimin në pritje; Frymëmarrje për një efekt të lehtë.
+Off to disable; Color cycle for a rainbow effect.: Fikur për ta çaktivizuar; Cikël ngjyrash për një efekt ylberi.
+Off to disable; Color cycle to match the RPM LEDs.: Fikur për ta çaktivizuar; Cikël ngjyrash për t'u përshtatur me LED-et RPM.
+Offset the first curve point to the left or right.: Zhvendosni pikën e parë të kurbës majtas ose djathtas.
+On for a complete car-specific setup.: Ndezur për një konfigurim të plotë specifik për makinën.
+On if the preset should restore dash LED behavior.: Ndezur nëse paracaktimi duhet të rikthejë sjelljen e LED-eve të ekranit.
+On if the preset should restore dash color settings.: Ndezur nëse paracaktimi duhet të rikthejë cilësimet e ngjyrave të ekranit.
+On if your base has the LED.: Ndezur nëse baza juaj e ka LED-in.
+Percent is easier to transfer between cars; RPM is more precise.: Përqindja transferohet më lehtë midis makinave; RPM është më e saktë.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM për RPM nga loja; Fikur për ta çaktivizuar; Ndezur për shfaqje statike.
+Select the RPM LED display layout on older wheels.: Zgjidhni paraqitjen e shfaqjes së LED-eve RPM në timonët e vjetër.
+Select the RPM LED display layout.: Zgjidhni paraqitjen e shfaqjes së LED-eve RPM.
+Select the hands-off protection algorithm.: Zgjidhni algoritmin e mbrojtjes pa duar.
+Set according to your car's power band.: Vendoseni sipas brezit të fuqisë së makinës suaj.
+Set the left analog stick to behave as buttons or as a D-pad.: Vendosni levën e majtë analoge të sillet si butona ose si D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: Vendosni enkoduesin rrotullues të sillet si butona ose si rrotullues.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Vendoseni fillimisht raportin e drejtimit në lojë; 540–900 ° është tipike për makinat e rrugës.
+Skip positional headlight states and use only on/off.: Anashkaloni gjendjet pozicionale të fenerëve dhe përdorni vetëm ndezur/fikur.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: I ndarë për kontroll të pavarur të friksionit/pikës së kapjes; I kombinuar për një friksion të vetëm analog.
+Start around 50 % and adjust until downshifts are smooth.: Filloni rreth 50 % dhe rregullojeni derisa zbritjet e marshit të jenë të lëmuara.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria për RPM nga loja; Statik për ngjyrë fikse; Fikur për ta çaktivizuar.
+Throttle output level used for the auto blip.: Niveli i daljes së gazit i përdorur për gazin automatik.
+Try both modes to see which matches your dash hardware.: Provoni të dy modalitetet për të parë cili përshtatet me harduerin e ekranit tuaj.
+Try both modes to see which matches your wheel hardware.: Provoni të dy modalitetet për të parë cili përshtatet me harduerin e timonit tuaj.
+Try this alternative if the standard wiper compatibility does not work.: Provoni këtë alternativë nëse përputhshmëria standarde e fshirëseve nuk funksionon.
+Use only when the in-game wheel does not match your physical wheel.: Përdoreni vetëm kur timoni në lojë nuk përputhet me timonin tuaj fizik.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Përdorni përqindjen e RPM maksimale ose vlerat e sakta RPM për pikat e kohëzgjatjes së timonit të vjetër.
+Use percentage of max RPM or exact RPM values for timing points.: Përdorni përqindjen e RPM maksimale ose vlerat e sakta RPM për pikat e kohëzgjatjes.
+Use the rear wiper stalk input as an ignition/start button.: Përdorni hyrjen e levës së fshirëses së pasme si buton ndezjeje/nisjeje.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Përdorni lëvizjen lart/poshtë për kontrollin e fshirëseve në vend të butonave të veçantë.
+Key Combination Settings: Cilësimet e kombinimit të tasteve
+Include Devices: Përfshi pajisjet
+Limit = {limit}°: Kufiri = {limit}°
+Fully depress throttle once: Shtypni gazin plotësisht një herë
+Fully depress brake once: Shtypni frenin plotësisht një herë
+Fully depress clutch once: Shtypni friksionin plotësisht një herë
+Fully depress the pedal once, then press Calibrate.: Shtypni pedalin plotësisht një herë, pastaj shtypni Kalibro.
+If you don't have ES wheel, please update it to the newest firmware: Nëse nuk keni timon ES, ju lutemi përditësojeni në firmware-in më të ri
+These colors are not saved to the dash: Këto ngjyra nuk ruhen në ekran
+More to come...: Më shumë së shpejti...
+Doesn't overwrite unavailable devices: Nuk mbishkruan pajisjet e padisponueshme
+These colors are not saved to the wheel: Këto ngjyra nuk ruhen në timon
+'Default: {name}': 'Parazgjedhur: {name}'
+Rotary {n} mode: Modaliteti i rrotulluesit {n}
+Device disconnected...: Pajisja u shkëput...
+'Device disconnected. Trying wheel id: {id}...': 'Pajisja u shkëput. Duke provuar ID-në e timonit: {id}...'
+Preset settings: Cilësimet e paracaktimit
+Preset name: Emri i paracaktimit
+Automatic activation: Aktivizimi automatik
+Apply automatically: Zbato automatikisht
+Apply when selected process is running: Zbato kur procesi i zgjedhur është duke punuar
+Process name: Emri i procesit
+Select running process: Zgjidhni procesin aktiv
+Default preset: Paracaktimi i parazgjedhur
+Activate if no other automatic preset applies: Aktivizo nëse nuk zbatohet asnjë paracaktim tjetër automatik
+Delete: Fshi
+Back: Mbrapa
+Process name filter: Filtri i emrit të procesit
+Process list: Lista e proceseve
+Enter at least three letters: Shkruani të paktën tre shkronja
+Map game force feedback strength to wheel base output strength at different input levels.: Harton forcën e Force Feedback të lojës me forcën dalëse të bazës së timonit në nivele të ndryshme hyrjeje.
+Reset all base settings to their default values.: Rivendosni të gjitha cilësimet e bazës në vlerat e parazgjedhura.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Filloni me paracaktimin Linear; përdorni paracaktimet e tjera vetëm nëse dëshironi një përgjigje specifike jolineare.
+Use this if the wheel base behaves unexpectedly after tuning.: Përdoreni këtë nëse baza e timonit sillet në mënyrë të papritur pas rregullimit.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Ngjyrat e LED-eve të treguesit RPM të ekranit nga shpejtësia e ulët në të lartë të motorit.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Ngjyrat e përdorura gjatë sekuencës së testimit të pulsimit të treguesve të ekranit. Këto nuk ruhen në ekran.
+Default colors for the telemetry flag LEDs on the dash.: Ngjyrat e parazgjedhura për LED-et e flamujve të telemetrisë në ekran.
+Green (low), Red (mid), Magenta (high): E gjelbër (ulët), E kuqe (mes), Magenta (lart)
+Only visible in RPM mode; tune per car and track.: E dukshme vetëm në modalitetin RPM; rregullojeni sipas makinës dhe pistës.
+RPM LED activation points as exact RPM values.: Pikat e aktivizimit të LED-eve RPM si vlera të sakta RPM.
+RPM LED activation points as percentages of max RPM.: Pikat e aktivizimit të LED-eve RPM si përqindje të RPM maksimale.
+Reset all dash indicator settings to their default values.: Rivendosni të gjitha cilësimet e treguesve të ekranit në vlerat e parazgjedhura.
+Run a preview of the dash RPM and flag indicator patterns.: Ekzekutoni një parashikim të modeleve të treguesve RPM dhe flamujve të ekranit.
+Set colors that match your preferred flag meanings.: Vendosni ngjyra që përputhen me kuptimet tuaja të preferuara të flamujve.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Përdorni ngjyra të dallueshme për çdo diapazon RPM që të lexohen lehtë me një shikim.
+Use the Early/Normal/Late presets as a starting point.: Përdorni paracaktimet Herët/Normal/Vonë si pikënisje.
+Use this if LED timing or colors become inconsistent.: Përdoreni këtë nëse kohëzgjatja ose ngjyrat e LED-eve bëhen të paqëndrueshme.
+Use to verify LED placement and colors without launching a game.: Përdoreni për të verifikuar vendosjen dhe ngjyrat e LED-eve pa hapur një lojë.
+Used only for the Test button preview.: Përdoret vetëm për parashikimin e butonit Testo.
+No generic devices have been added to the detection fix list yet.: Ende nuk është shtuar asnjë pajisje e përgjithshme në listën e rregullimit të zbulimit.
+No suitable generic joysticks were found to add to the detection fix list.: Nuk u gjet asnjë levë lojërash e përgjithshme e përshtatshme për t'u shtuar në listën e rregullimit të zbulimit.
+Return to the list of configured generic devices.: Kthehuni te lista e pajisjeve të përgjithshme të konfiguruara.
+Use after reviewing available joysticks to add to the detection fix list.: Përdoreni pasi të keni shqyrtuar levat e disponueshme për t'i shtuar në listën e rregullimit të zbulimit.
+Calibrate the H-pattern shifter gate positions.: Kalibroni pozicionet e portave të ndërruesit H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Ndiqni sekuencën e shfaqur në rresht: R, 7, R, Neutrale.'
+Reset the H-pattern auto-blip settings to their default values.: Rivendosni cilësimet e gazit automatik të ndërruesit H në vlerat e parazgjedhura.
+Use this if throttle blip behavior becomes inconsistent.: Përdoreni këtë nëse sjellja e gazit të shpejtë bëhet e paqëndrueshme.
+Calibrate the handbrake input range.: Kalibroni diapazonin e hyrjes së frenit të dorës.
+Handbrake response curve from raw input to game output.: Kurba e reagimit të frenit të dorës nga hyrja e papërpunuar te dalja e lojës.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineare për një reagim 1:1; përdorni paracaktimet e tjera vetëm nëse ju nevojitet një ndjesi specifike.
+Pull the handbrake fully once when prompted.: Tërhiqni frenin e dorës plotësisht një herë kur t'ju kërkohet.
+Reset the handbrake settings to their default values.: Rivendosni cilësimet e frenit të dorës në vlerat e parazgjedhura.
+Use this if the handbrake response feels wrong after tuning.: Përdoreni këtë nëse reagimi i frenit të dorës ndihet i gabuar pas rregullimit.
+Show information about the Boxflat application and version.: Shfaqni informacione rreth aplikacionit Boxflat dhe versionit.
+Use to check the installed version and project links.: Përdoreni për të kontrolluar versionin e instaluar dhe lidhjet e projektit.
+Apply workarounds so some games detect MOZA devices correctly.: Zbatoni zgjidhje alternative që disa lojëra t'i zbulojnë saktë pajisjet MOZA.
+Automatically load the default preset when Boxflat starts.: Ngarkoni automatikisht paracaktimin e parazgjedhur kur nis Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Çaktivizojeni me Proton 10+ ose Wine 10+; aktivizojeni vetëm nëse një lojë ende nuk arrin ta zbulojë timonin.
+Enable if you want Boxflat available without manually launching it.: Aktivizojeni nëse dëshironi që Boxflat të jetë i disponueshëm pa e hapur manualisht.
+Enable if you want your default preset applied at startup.: Aktivizojeni nëse dëshironi që paracaktimi juaj i parazgjedhur të zbatohet në nisje.
+Enable only when running on startup with background mode active.: Aktivizojeni vetëm kur ekzekutohet në nisje me modalitetin në sfond aktiv.
+Enable to keep presets and device handling active.: Aktivizojeni për t'i mbajtur paracaktimet dhe menaxhimin e pajisjeve aktive.
+Enter a number; click Read first to see the current value.: Shkruani një numër; klikoni Lexo fillimisht për të parë vlerën aktuale.
+Expose brake calibration controls in the Pedals panel.: Shfaqni kontrollet e kalibrimit të frenit në panelin Pedalet.
+Keep Boxflat running in the background after the window is closed.: Mbajeni Boxflat duke punuar në sfond pasi të mbyllet dritarja.
+Only enable if you need to recalibrate brake limits; use with care.: Aktivizojeni vetëm nëse duhet të rikalibroni kufijtë e frenit; përdoreni me kujdes.
+Read the current value, write a new value, or open the command database.: Lexoni vlerën aktuale, shkruani një vlerë të re ose hapni bazën e të dhënave të komandave.
+Serial command name to read or write.: Emri i komandës serike për lexim ose shkrim.
+Start Boxflat automatically when you log in.: Nisni Boxflat automatikisht kur hyni në sistem.
+Start Boxflat without showing the main window.: Nisni Boxflat pa shfaqur dritaren kryesore.
+Use names from the serial command database.: Përdorni emrat nga baza e të dhënave e komandave serike.
+Use only if you know what the command does.: Përdoreni vetëm nëse e dini se çfarë bën komanda.
+Value to send with the write command.: Vlera për t'u dërguar me komandën e shkrimit.
+Use this if the pedal response feels wrong after tuning.: Përdoreni këtë nëse reagimi i pedalit ndihet i gabuar pas rregullimit.
+Choose which device settings are included when saving or loading this preset.: Zgjidhni cilat cilësime pajisjesh përfshihen kur ruani ose ngarkoni këtë paracaktim.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importoni një skedar paracaktimi .yml të Boxflat nga kudo në kompjuterin tuaj ose hapni dosjen e paracaktimeve.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importoni një skedar paracaktimi .yml të ndarë dhe pastaj klikoni Ngarko për ta zbatuar në harduerin tuaj Moza.
+Include only the devices you want the preset to control.: Përfshini vetëm pajisjet që dëshironi të kontrollojë paracaktimi.
+Make sure the desired devices are included before saving.: Sigurohuni që pajisjet e dëshiruara të jenë përfshirë para se të ruani.
+Name for the preset being saved.: Emri për paracaktimin që po ruhet.
+Save the current device settings as a preset with the given name.: Ruani cilësimet aktuale të pajisjeve si paracaktim me emrin e dhënë.
+Use a descriptive name that identifies the car or game.: Përdorni një emër përshkrues që identifikon makinën ose lojën.
+Color of the first sequential shifter LED.: Ngjyra e LED-it të parë të ndërruesit sekuencial.
+Color of the second sequential shifter LED.: Ngjyra e LED-it të dytë të ndërruesit sekuencial.
+Reset the sequential shifter settings to their default values.: Rivendosni cilësimet e ndërruesit sekuencial në vlerat e parazgjedhura.
+Use this if shift direction or LED behavior becomes inconsistent.: Përdoreni këtë nëse drejtimi i ndërrimit ose sjellja e LED-eve bëhet e paqëndrueshme.
+Reset all multifunction stalk compatibility settings to their default values.: Rivendosni të gjitha cilësimet e përputhshmërisë së levave shumëfunksionale në vlerat e parazgjedhura.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Përdoreni këtë nëse sinjalet e kthesës, fenerët ose fshirëset sillen në mënyrë të papritur.
+Calibrate the analog clutch paddle range.: Kalibroni diapazonin e levave analoge të friksionit.
+Color of the idle LED effect on the wheel.: Ngjyra e efektit LED në pritje në timon.
+Colors of the RGB buttons on the wheel.: Ngjyrat e butonave RGB në timon.
+Colors of the RPM indicator LEDs from low to high engine speed.: Ngjyrat e LED-eve të treguesit RPM nga shpejtësia e ulët në të lartë të motorit.
+Colors of the additional TSW/Racing-style button cluster.: Ngjyrat e grupit shtesë të butonave të stilit TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Ngjyrat e përdorura gjatë sekuencës së testimit të pulsimit të telemetrisë. Këto nuk ruhen në timon.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopjoni efektin dhe intervalin aktual të telemetrisë në pritje te cilësimet në pritje të butonave.
+Follow the on-screen instructions and fully depress both paddles.: Ndiqni udhëzimet në ekran dhe shtypni plotësisht të dyja levat.
+Green (low), Red (mid), Blue (high): E gjelbër (ulët), E kuqe (mes), E kaltër (lart)
+Only visible on wheels that have the extra TSW buttons.: E dukshme vetëm në timonët që kanë butonat shtesë TSW.
+Reset all wheel settings to their default values.: Rivendosni të gjitha cilësimet e timonit në vlerat e parazgjedhura.
+Run a preview of the RPM and button LED telemetry patterns.: Ekzekutoni një parashikim të modeleve të telemetrisë së LED-eve RPM dhe butonave.
+Set per-button colors to help identify controls in the dark.: Vendosni ngjyra për çdo buton për të ndihmuar në identifikimin e kontrolleve në errësirë.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Përdoreni këtë nëse sjellja e LED-eve, levave ose butonave bëhet e paqëndrueshme.
+Use this to keep button and RPM idle animations consistent.: Përdoreni këtë për t'i mbajtur animacionet në pritje të butonave dhe RPM të qëndrueshme.
+White: E bardhë
+White or any dim color to avoid distraction.: E bardhë ose çdo ngjyrë e zbehtë për të shmangur shpërqendrimin.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibroni diapazonin e levave analoge të friksionit për firmware-in më të vjetër të timonit.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Ngjyrat e LED-eve të treguesit RPM të timonit të vjetër nga shpejtësia e ulët në të lartë të motorit.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Ngjyrat e përdorura gjatë sekuencës së testimit të pulsimit të treguesve të timonit. Këto nuk ruhen në timon.
+Reset all old-wheel settings to their default values.: Rivendosni të gjitha cilësimet e timonit të vjetër në vlerat e parazgjedhura.
+Run a preview of the older wheel's RPM LED patterns.: Ekzekutoni një parashikim të modeleve të LED-eve RPM të timonit të vjetër.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Përdoreni këtë nëse sjellja e LED-eve, levave ose butonave bëhet e paqëndrueshme në një timon të vjetër.
+Language changed: Gjuha u ndryshua
+Restart qBoxflat now to apply the selected language?: Ta rinisni qBoxflat tani për të zbatuar gjuhën e zgjedhur?
+You can keep using qBoxflat and restart later.: Mund të vazhdoni ta përdorni qBoxflat dhe ta rinisni më vonë.
+Restart now: Rinis tani
+Later: Më vonë
+Restart failed: Rinisja dështoi
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat nuk mundi të riniset. Ju lutemi niseni përsëri manualisht.
+Apply the selected language now?: Ta zbatoni gjuhën e zgjedhur tani?
+Apply now: Zbato tani

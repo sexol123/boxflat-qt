@@ -2,30 +2,702 @@ Home: 主页
 Base: 基座
 Dash: 仪表盘
 Wheel: 方向盘
+Wheel Old: 旧款方向盘
 Pedals: 踏板
+H-Pattern Shifter: H 型换挡器
+Sequential Shifter: 序列式换挡器
+Handbrake: 手刹
+Multifunction Stalks: 多功能拨杆
+Universal Hub: 通用集线器
 Presets: 预设
+Generic Devices: 通用设备
 Other: 其他
 About: 关于
-Settings: 设置
+Effects: 效果
+EQ: 均衡器
+Curve: 曲线
+Misc: 杂项
+Colors: 颜色
 General: 常规
+RPM: RPM
+Buttons: 按钮
+Throttle: 油门
+Brake: 刹车
+Clutch: 离合器
+Info: 信息
+Settings: 设置
+Center: 居中
+Calibration: 校准
+Calibrate: 校准
+Reset: 重置
 Save: 保存
 Load: 加载
 Import: 导入
+Open Folder: 打开文件夹
 Remove: 移除
+Go back: 返回
+Test: 测试
+Play: 播放
+Read: 读取
+Write: 写入
+Database: 数据库
 Close: 关闭
 Connected: 已连接
 Connecting...: 正在连接…
 Disconnected: 已断开
 Enabled: 已启用
 Disabled: 已禁用
+Device disconnected: 设备已断开
+Show Window: 显示窗口
+Hide Window: 隐藏窗口
+Quit: 退出
+Preset loaded: 预设已加载
+'Active preset: {preset}': 当前预设：{preset}
+Running in the background: 正在后台运行
+You can disable this behavior in Other settings: 可在“其他”设置中禁用此行为
+Moza Racing software suite — Qt6/KDE edition: Moza Racing 软件套件 — Qt6/KDE 版
+'Qt/KDE port: {author}': Qt/KDE 移植：{author}
+'Upstream Boxflat: {author}': 上游 Boxflat：{author}
+'License: {license}': 许可证：{license}
+Links: 链接
+'{app} repository': '{app} 仓库'
+Report a Qt/KDE issue: 报告 Qt/KDE 问题
+Upstream Boxflat: 上游 Boxflat
+FFB Driver (universal-pidff): FFB 驱动（universal-pidff）
+udev rules guide: udev 规则指南
+Request a feature: 提交功能请求
+Range: 范围
+Default: 默认
+Recommended: 推荐
+Wheelbase: 基座
+Steering position: 转向位置
+Adjust center point: 调整中心点
+E-Stop status: 急停状态
+Throttle input: 油门输入
+Brake input: 刹车输入
+Clutch input: 离合器输入
+Input: 输入
+Core settings: 核心设置
+Basic settings: 基本设置
+Protection: 保护
+High Speed Damping: 高速阻尼
+Steering input: 转向输入
+Wheel Rotation Angle: 方向盘旋转角度
+Round and round: 转个不停
+Standby mode: 待机模式
+Force Feedback: 力反馈
+E-Stop override: 急停解除
+Base torque output: 基座扭矩输出
+Game FFB strength: 游戏力反馈强度
+Maximum Wheel Speed: 方向盘最大转速
+Hands-Off Protection: 松手保护
+Protection Mode: 保护模式
+Mode 1: 模式 1
+Mode 2: 模式 2
+Steering Wheel Inertia: 方向盘惯性
+Damping Level: 阻尼级别
+Trigger Speed: 触发速度
+Wheelbase Effects: 基座效果
+Natural Inertia: 自然惯性
+Wheel Friction: 方向盘摩擦力
+Wheel Damper: 方向盘阻尼
+Wheel Spring: 方向盘弹簧
+Game Effects: 游戏效果
+Game Spring: 游戏弹簧
+Game Damper: 游戏阻尼
+Game Friction: 游戏摩擦力
+Game Inertia: 游戏惯性
+Soft limit: 软限位
+Soft Limit Stiffness: 软限位刚度
+Soft Limit Strength: 软限位强度
+Soft Limit Retain Game FFB: 软限位保留游戏 FFB
+Temperature Control Strategy: 温控策略
+Conservative: 保守
+Radical: 激进
+Conservative = 50°C, Radical = 60°C: 保守 = 50°C，激进 = 60°C
+Force Feedback Reversal: 力反馈反向
+FFB interpolation: FFB 插值
+Road Sensitivity: 路面敏感度
+Base Status Indicator: 基座状态指示灯
+Temperatures: 温度
+Motor Temperature: 电机温度
+MOSFET Temperature: MOSFET 温度
+MCU Temperature: MCU 温度
+Compatibility modes: 兼容模式
+Restore default settings: 恢复默认设置
+Other settings: 其他设置
+Application settings: 应用设置
+Background settings: 后台设置
+Base Bluetooth: 基座蓝牙
+For the mobile app: 用于手机应用
+Base FH5 compatibility mode: 基座 FH5 兼容模式
+Pedals FH5 compatibility mode: 踏板 FH5 兼容模式
+Please, disable this on Linux: 在 Linux 上请禁用此项
+Load default preset on application startup: 应用启动时加载默认预设
+Enable Brake Calibration: 启用刹车校准
+Do it at your own risk: 风险自负
+Enable Moza detection fixes: 启用 Moza 检测修复
+Not needed with Proton 10+: Proton 10+ 无需此项
+Run in the background: 在后台运行
+Run on startup: 随系统启动运行
+Start hidden: 启动时隐藏
 Language: 语言
-Automatic (system): 自动（系统）
-Tray icon: 托盘图标
-Apply now: 立即应用
-Apply the selected language now?: 现在应用所选语言吗？
 Restart qBoxflat to apply language changes: 重启 qBoxflat 以应用语言更改
+Automatic (system): 自动（系统）
+Select the interface language.: 选择界面语言。
+Use Automatic to follow your system locale, or choose a specific language.: 选择“自动”以跟随系统区域设置，或指定一种语言。
+Tray icon: 托盘图标
+Match system theme or pick a specific icon: 跟随系统主题或选择指定图标
+Automatic (follow theme): 自动（跟随主题）
+Monochrome light: 单色浅色
+Monochrome dark: 单色深色
+Full color (app icon): 全彩（应用图标）
+Select the system tray icon style.: 选择系统托盘图标样式。
+Use Automatic to match light and dark panels, or pick a fixed icon.: 选择“自动”以匹配浅色和深色面板，或选择固定图标。
+Custom command: 自定义命令
+Command name: 命令名称
+Value: 数值
+Execute command: 执行命令
+Linear: 线性
+S Curve: S 曲线
+Exponential: 指数
+Parabolic: 抛物线
+Inverted S: 反向 S
+Range Start: 范围起点
+Range End: 范围终点
+Reverse Direction: 反向
+Sensor ratio: 传感器比例
+Handbrake settings: 手刹设置
+Handbrake Mode: 手刹模式
+Handbrake Range: 手刹范围
+Handbrake Curve: 手刹曲线
+Handbrake Calibration: 手刹校准
+Axis: 轴
+Button: 按钮
+Button threshold: 按钮阈值
+Pull handbrake fully once: 将手刹完全拉到底一次
+Save preset: 保存预设
+Preset Name: 预设名称
+Preset files: 预设文件
+Preset list: 预设列表
+No presets saved yet: 尚未保存任何预设
+Import a .yml preset from disk or open the presets folder: 从磁盘导入 .yml 预设，或打开预设文件夹
+Save your current settings above or import a .yml preset: 保存上方当前设置，或导入 .yml 预设
+Indicator modes: 指示灯模式
+RPM settings: RPM 设置
+Timings: 时序
+Dash Colors: 仪表盘颜色
+RPM Colors: RPM 颜色
+Wheel Colors: 方向盘颜色
+Brightness: 亮度
+RPM Brightness: RPM 亮度
+Buttons Brightness: 按钮亮度
+Flag Brightness: 旗标亮度
+'Off': 关
+'On ': '开 '
+Early: 早
+Normal: 正常
+Late: 晚
+Soft: 软
+Middle: 中
+Hard: 硬
+Left: 左
+Right: 右
+None: 无
+Static: 静态
+Breathing: 呼吸
+Combined: 组合
+Split: 分体
+Shift Settings: 换挡设置
+Reverse Shift Direction: 反转换挡方向
+Auto Downshift Throttle Blip: 自动降挡补油
+Auto Blip Output: 自动补油输出
+Auto Blip Duration: 自动补油持续时间
+Device Calibration: 设备校准
+Connected joysticks: 已连接的摇杆
+No configured devices: 未配置任何设备
+Fix Detection: 修复检测
+Ignore Axes: 忽略轴
+Ignore Buttons: 忽略按钮
+Headlights: 大灯
+Wipers: 雨刮器
+Lights: 灯光
+Turn Signals toggle: 转向灯（切换）
+Turn Signals hold: 转向灯（按住）
+Base Port: 基座端口
+Pedals Port: 踏板端口
+Telemetry: 遥测
+Telemetry Mode: 遥测模式
+Startup music: 启动音乐
+Volume: 音量
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = 仅角度传感器
+
+  100% = 仅称重传感器'
+Accessories: 配件
+Blink interval (ms): 闪烁间隔（毫秒）
+Blinking Interval: 闪烁间隔
+Calibrate Paddles: 校准拨片
+Clutch Paddles: 离合拨片
+Clutch Split Point: 离合结合点
+Current Gear: 当前挡位
+Cycling instead of discrete buttons: 循环切换而非独立按钮
+D-Pad: 方向键
+Dash indicator test: 仪表盘指示灯测试
+Default = 100%: 默认 = 100%
+Default = 50%: 默认 = 50%
+Devices with detection fix: 已应用检测修复的设备
+Does nothing if your base doesn't have it: 如果基座不支持此功能，则不起作用
+Dual Clutch Paddles Mode: 双离合拨片模式
+Easy rev match: 轻松补油匹配转速
+FFB Curve: FFB 曲线
+FFB Equalizer: FFB 均衡器
+Flag Default Colors: 默认旗标颜色
+Flags: 旗标
+Flags Indicator: 旗标指示灯
+Follow instructions here: 按照此处说明操作
+For games that only have on/off headlights: 适用于大灯仅支持开/关的游戏
+Game FFB to Output FFB ratio: 游戏 FFB 与输出 FFB 的比例
+General mode: 常规模式
+Hold button as long as signal is active: 信号激活期间持续按住按钮
+Idle: 空闲
+Idle effect: 空闲效果
+Indicator settings: 指示灯设置
+Is it my turn now?: 轮到我了吗？
+Knob (+/-): 旋钮（+/-）
+Left Stick Mode: 左摇杆模式
+Match: 匹配
+Match with telemetry: 与遥测匹配
+Miliseconds: 毫秒
+Mode: 模式
+Mostly causes issues: 通常会导致问题
+No promising devices: 没有合适的设备
+Offsets first curve point to the left: 将曲线首个点向左偏移
+One and done: 一次搞定
+Paddle Shifter Synchronization: 换挡拨片同步
+Percent: 百分比
+Perfectly balanced, as all things should be: 完美平衡，万物皆应如此
+Port 1: 端口 1
+Port 2: 端口 2
+Port 3: 端口 3
+Press button again when canceling: 取消时再次按下按钮
+Pretty immersive: 沉浸感十足
+Preview: 预览
+Quick wipe emulation: 快速刮拭模拟
+RPM Blinking: RPM 闪烁
+RPM Indicator Display Mode: RPM 指示灯显示模式
+RPM Indicator Mode: RPM 指示灯模式
+RPM Indicator Timing: RPM 指示灯触发时机
+RPM Mode: RPM 模式
+Rear wiper as ignition: 后雨刮作为点火开关
+Repaired non-monotonic handbrake response curve: 已修复非单调的手刹响应曲线
+Rotary Encoder Mode: 旋转编码器模式
+S1 Color: S1 颜色
+S2 Color: S2 颜色
+Saving: 保存中
+Select music: 选择音乐
+Shift into R > 7th > R > Neutral: 依次换挡：R > 7 挡 > R > 空挡
+Skip positional: 跳过位置灯
+Startup music enabled: 启动音乐已启用
+Stick D-Pad Mode: 摇杆方向键模式
+Stronger around center: 中心区域更强
+Telemetry test: 遥测测试
+Throttle blip: 补油
+Timeout minutes: 超时时间（分钟）
+Unsupported in firmware: 固件不支持
+Up/Down instead of discrete buttons: 上/下切换而非独立按钮
+Use the same buttons as paddle shifters. Works with USB now!: 使用与换挡拨片相同的按钮。现已支持 USB！
+Very loud over 20: 超过 20 会非常响
+We are so in sync!: 我们完全同步！
+Wheel indicator test: 方向盘指示灯测试
+Wipers alternative: 备用雨刮模式
+'"Improves" FFB by interpolating between values.': 通过在数值之间插值来“改善”FFB。
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0% = 仅角度传感器；100% = 仅称重传感器。如果安装了称重传感器套件，请设为 100%。
+0 – 30 min: 0–30 分钟
+10 for a centered curve.: 设为 10 可获得居中曲线。
+10 for daytime; lower in a dark room.: 白天设为 10；在暗室中可调低。
+10 min: 10 分钟
+10 min, or 0 to keep idle lighting always off.: 10 分钟，或设为 0 让空闲灯效始终保持关闭。
+100 % for a linear brake curve.: 刹车曲线设为 100% 即为线性。
+100 % for a linear clutch curve.: 离合曲线设为 100% 即为线性。
+100 % for a linear curve.: 设为 100% 即为线性曲线。
+100 % for a linear throttle curve.: 油门曲线设为 100% 即为线性。
+100 % for daytime; lower at night.: 白天设为 100%；夜间可调低。
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 大多数用户保持 100%；仅在方向盘力度过强时调低。如果 FFB 无法正常工作，可尝试 95%。
+100 % if the game uses a centering spring; lower otherwise.: 如果游戏使用居中弹簧，则设为 100%；否则调低。
+100–300 ms is typical; shorter for fast gearboxes.: 通常为 100–300 毫秒；快速变速箱可设置得更短。
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS 方向盘设为 1100；请按方向盘的推荐刻度匹配。
+120 kph is a safe starting point.: 120 公里/小时是安全的起始值。
+15 for daytime; lower at night.: 白天设为 15；夜间可调低。
+20 % for a linear brake curve.: 刹车曲线设为 20% 即为线性。
+20 % for a linear clutch curve.: 离合曲线设为 20% 即为线性。
+20 % for a linear curve.: 设为 20% 即为线性曲线。
+20 % for a linear throttle curve.: 油门曲线设为 20% 即为线性。
+20 or lower; the base speaker can be very loud above 20.: 设为 20 或更低；超过 20 时基座扬声器会非常响。
+250 is a balanced starting point.: 250 是均衡的起始值。
+250 ms for a clear but not distracting blink.: 250 毫秒可让闪烁清晰但不分散注意力。
+2500 ms for a gentle effect.: 2500 毫秒可获得柔和效果。
+2500 ms for a gentle pulse.: 2500 毫秒可获得柔和脉冲。
+40 % for a linear brake curve.: 刹车曲线设为 40% 即为线性。
+40 % for a linear clutch curve.: 离合曲线设为 40% 即为线性。
+40 % for a linear curve.: 设为 40% 即为线性曲线。
+40 % for a linear throttle curve.: 油门曲线设为 40% 即为线性。
+5 is balanced; lower for smoother feel, higher for more detail.: 5 较为均衡；调低更平顺，调高细节更丰富。
+50 % is a balanced starting point.: 50% 是均衡的起始值。
+50 %; adjust to taste.: 50%；可按喜好调整。
+50 %; increase for more tire scrub feel.: 50%；提高可增强轮胎摩擦感。
+50 %; reduce if effects feel exaggerated.: 50%；如果效果显得夸张，请调低。
+6 provides a clear but not harsh limit.: 6 可提供清晰但不生硬的限位。
+60 % for a linear brake curve.: 刹车曲线设为 60% 即为线性。
+60 % for a linear clutch curve.: 离合曲线设为 60% 即为线性。
+60 % for a linear curve.: 设为 60% 即为线性曲线。
+60 % for a linear throttle curve.: 油门曲线设为 60% 即为线性。
+80 % for a linear brake curve.: 刹车曲线设为 80% 即为线性。
+80 % for a linear clutch curve.: 离合曲线设为 80% 即为线性。
+80 % for a linear curve.: 设为 80% 即为线性曲线。
+80 % for a linear throttle curve.: 油门曲线设为 80% 即为线性。
+Activation threshold when the handbrake is in Button mode.: 手刹处于按钮模式时的激活阈值。
+Adjust the strength of each force feedback frequency band.: 调整各力反馈频段的强度。
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: 使用“路面敏感度”滑块应用预设，然后微调各频段。
+Adjust to match your car's clutch engagement point.: 调整以匹配车辆的离合结合点。
+All off: 全部关闭
+Automatically blip the throttle on downshifts with an H-pattern shifter.: 使用 H 型换挡器降挡时自动补油。
+Axis for analog control; Button if your game only supports digital handbrake input.: 模拟控制使用轴；如果游戏仅支持数字手刹输入，请选择按钮。
+Bite point for the split clutch paddles.: 分体式离合拨片的结合点。
+Blend between angle sensor and load cell for brake input.: 混合角度传感器与称重传感器的刹车输入。
+Blink interval for the RPM indicator in milliseconds.: RPM 指示灯的闪烁间隔（毫秒）。
+Blink interval for the button idle LED effect.: 按钮空闲 LED 效果的闪烁间隔。
+Blink interval for the idle LED effect.: 空闲 LED 效果的闪烁间隔。
+Blink interval for the older wheel's RPM indicator in milliseconds.: 旧款方向盘 RPM 指示灯的闪烁间隔（毫秒）。
+Blink interval for the telemetry idle LED effect.: 遥测空闲 LED 效果的闪烁间隔。
+Calibrate automatically using the Calibration button.: 使用“校准”按钮自动校准。
+Choose by ear; preview with the Play button.: 凭听觉选择；使用“播放”按钮预览。
+Choose how the RPM LEDs are controlled.: 选择 RPM LED 的控制方式。
+Choose how the clutch paddles behave.: 选择离合拨片的工作方式。
+Choose how the dash RPM LEDs are controlled.: 选择仪表盘 RPM LED 的控制方式。
+Choose how the dash flag LEDs are controlled.: 选择仪表盘旗标 LED 的控制方式。
+Choose how the older wheel's RPM LEDs are controlled.: 选择旧款方向盘 RPM LED 的控制方式。
+Choose whether the handbrake is read as an analog axis or a digital button.: 选择将手刹作为模拟轴还是数字按钮读取。
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: 保守模式（目标 50°C）更安静；激进模式（60°C）可维持持续性能。
+Constant: 常亮
+Buttons for most sims; Knob if the game supports encoder input.: 大多数模拟游戏使用按钮；如果游戏支持编码器输入，请选择旋钮。
+Cycle through headlight modes instead of using discrete buttons.: 循环切换大灯模式，而不是使用独立按钮。
+Cycle through wiper modes instead of using discrete buttons.: 循环切换雨刮模式，而不是使用独立按钮。
+D-Pad for menu navigation; Buttons for extra inputs.: 菜单导航使用方向键；额外输入使用按钮。
+Damping applied at high wheel speeds.: 方向盘高速转动时施加的阻尼。
+Damping effect generated by the wheel base.: 基座产生的阻尼效果。
+Disable if you do not use the MOZA mobile app.: 如果未使用 MOZA 手机应用，请禁用。
+Disable on Linux; only enable if FH5 fails to detect the base.: 在 Linux 上禁用；仅在 FH5 无法检测到基座时启用。
+Disable on Linux; only enable if FH5 fails to detect the pedals.: 在 Linux 上禁用；仅在 FH5 无法检测到踏板时启用。
+Emulate a single quick wipe when a wiper mode is activated.: 激活雨刮模式时模拟一次快速刮拭。
+Enable Bluetooth on the wheel base for the mobile app.: 为手机应用启用基座蓝牙。
+Enable Forza Horizon 5 compatibility mode on the pedals.: 在踏板上启用 Forza Horizon 5 兼容模式。
+Enable Forza Horizon 5 compatibility mode on the wheel base.: 在基座上启用 Forza Horizon 5 兼容模式。
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 启用力反馈输出。（开关状态在内部为反向逻辑：ON 表示 FFB 已激活。）
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: 启用松手保护，以减少松开方向盘后出现的意外转动。
+Enable the base status LED.: 启用基座状态 LED。
+Fan and thermal control strategy.: 风扇与温控策略。
+Friction effect generated by the wheel base.: 基座产生的摩擦力效果。
+Gain for game-generated damper effects.: 游戏生成的阻尼效果增益。
+Gain for game-generated friction effects.: 游戏生成的摩擦力效果增益。
+Gain for game-generated inertia effects.: 游戏生成的惯性效果增益。
+Gain for game-generated spring effects.: 游戏生成的弹簧效果增益。
+Global road texture and detail sensitivity.: 全局路面纹理与细节敏感度。
+Keep game FFB active when the soft limit is engaged.: 触发软限位时保留游戏 FFB。
+Maximum rotational speed of the wheel.: 方向盘的最大旋转速度。
+Maximum torque output delivered by the wheel base.: 基座输出的最大扭矩。
+NEVER use it. It actually breaks FFB in a lot of games: 切勿使用。它实际上会在许多游戏中破坏 FFB
+Overall strength of game force feedback.: 游戏力反馈的整体强度。
+Put the wheel base into standby mode.: 让基座进入待机模式。
+Reverse the direction of force feedback.: 反转力反馈方向。
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 设置方向盘中心点。将方向盘转到所需中心位置，然后按“居中”。
+Total rotation angle from lock to lock.: 从一端打满到另一端的旋转总角度。
+Speed at which high-speed damping begins to apply.: 开始施加高速阻尼的速度。
+Spring effect pulling the wheel to center.: 将方向盘拉回中心的弹簧效果。
+Stiffness of the soft limit at the rotation boundary.: 旋转边界处软限位的刚度。
+Strength of the soft limit effect.: 软限位效果的强度。
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: 先尝试模式 1；如果仍持续振荡，请切换到模式 2。
+Use sparingly; too much damping makes the wheel feel muddy.: 谨慎使用；阻尼过大让方向盘手感发糊。
+Leave at 0 % unless high-speed rotation feels unstable.: 除非高速转动时感觉不稳定，否则保持 0%。
+Leave at 100 % unless you need to limit wheel spin.: 除非需要限制方向盘转速，否则保持 100%。
+Start at 100 %.: 从 100% 开始。
+Start at 100 %; cut rumble by lowering this band.: 从 100% 开始；调低此频段可减少低频震动。
+Start at 100 %; raise slightly for more high-frequency detail.: 从 100% 开始；略微提高可增加高频细节。
+Start at 80 % and adjust per game.: 从 80% 开始，并按游戏调整。
+Keep on unless debugging or using an E-Stop.: 除非调试或使用急停，否则保持开启。
+Keep off during normal use.: 正常使用期间保持关闭。
+Off; enable only if a specific game inverts FFB.: 关闭；仅在特定游戏反转 FFB 时启用。
+Off for normal operation; enable only if the pedal input is inverted.: 正常使用时关闭；仅在踏板输入反向时启用。
+Off for normal operation; enable only if the input is inverted.: 正常使用时关闭；仅在输入反向时启用。
+Off for normal operation; enable only if upshift/downshift are swapped.: 正常使用时关闭；仅在升挡/降挡颠倒时启用。
+Reverse the brake pedal direction.: 反转刹车踏板方向。
+Reverse the clutch pedal direction.: 反转离合踏板方向。
+Reverse the throttle pedal direction.: 反转油门踏板方向。
+Reverse the handbrake input direction.: 反转手刹输入方向。
+Reverse the shift direction of the sequential shifter.: 反转序列式换挡器的换挡方向。
+'On': 开
+Play a startup sound when the base powers on.: 基座通电时播放启动提示音。
+Play the selected startup music track now.: 立即播放所选启动音乐曲目。
+Select the startup music track.: 选择启动音乐曲目。
+Startup music volume.: 启动音乐音量。
+Use to preview the selected track and volume.: 用于试听所选曲目及音量。
+Off if you prefer a silent startup.: 如果希望静音启动，请关闭。
+FFB equalizer band at 10 Hz.: 10 Hz 处的 FFB 均衡器频段。
+FFB equalizer band at 15 Hz.: 15 Hz 处的 FFB 均衡器频段。
+FFB equalizer band at 25 Hz.: 25 Hz 处的 FFB 均衡器频段。
+FFB equalizer band at 40 Hz.: 40 Hz 处的 FFB 均衡器频段。
+FFB equalizer band at 60 Hz.: 60 Hz 处的 FFB 均衡器频段。
+FFB equalizer band at 100 Hz.: 100 Hz 处的 FFB 均衡器频段。
+FFB curve output at 20 % game FFB input.: 游戏 FFB 输入 20% 时的 FFB 曲线输出。
+FFB curve output at 40 % game FFB input.: 游戏 FFB 输入 40% 时的 FFB 曲线输出。
+FFB curve output at 60 % game FFB input.: 游戏 FFB 输入 60% 时的 FFB 曲线输出。
+FFB curve output at 80 % game FFB input.: 游戏 FFB 输入 80% 时的 FFB 曲线输出。
+FFB curve output at 100 % game FFB input.: 游戏 FFB 输入 100% 时的 FFB 曲线输出。
+Brake curve output at 20 % raw input.: 原始输入 20% 时的刹车曲线输出。
+Brake curve output at 40 % raw input.: 原始输入 40% 时的刹车曲线输出。
+Brake curve output at 60 % raw input.: 原始输入 60% 时的刹车曲线输出。
+Brake curve output at 80 % raw input.: 原始输入 80% 时的刹车曲线输出。
+Brake curve output at 100 % raw input.: 原始输入 100% 时的刹车曲线输出。
+Throttle curve output at 20 % raw input.: 原始输入 20% 时的油门曲线输出。
+Throttle curve output at 40 % raw input.: 原始输入 40% 时的油门曲线输出。
+Throttle curve output at 60 % raw input.: 原始输入 60% 时的油门曲线输出。
+Throttle curve output at 80 % raw input.: 原始输入 80% 时的油门曲线输出。
+Throttle curve output at 100 % raw input.: 原始输入 100% 时的油门曲线输出。
+Clutch curve output at 20 % raw input.: 原始输入 20% 时的离合曲线输出。
+Clutch curve output at 40 % raw input.: 原始输入 40% 时的离合曲线输出。
+Clutch curve output at 60 % raw input.: 原始输入 60% 时的离合曲线输出。
+Clutch curve output at 80 % raw input.: 原始输入 80% 时的离合曲线输出。
+Clutch curve output at 100 % raw input.: 原始输入 100% 时的离合曲线输出。
+Handbrake curve output at 20 % raw input.: 原始输入 20% 时的手刹曲线输出。
+Handbrake curve output at 40 % raw input.: 原始输入 40% 时的手刹曲线输出。
+Handbrake curve output at 60 % raw input.: 原始输入 60% 时的手刹曲线输出。
+Handbrake curve output at 80 % raw input.: 原始输入 80% 时的手刹曲线输出。
+Handbrake curve output at 100 % raw input.: 原始输入 100% 时的手刹曲线输出。
+Throttle pedal minimum raw value.: 油门踏板最小原始值。
+Throttle pedal maximum raw value.: 油门踏板最大原始值。
+Brake pedal minimum raw value.: 刹车踏板最小原始值。
+Brake pedal maximum raw value.: 刹车踏板最大原始值。
+Clutch pedal minimum raw value.: 离合踏板最小原始值。
+Clutch pedal maximum raw value.: 离合踏板最大原始值。
+RPM at which the first (lowest) LED turns on.: 第一个（最低）LED 亮起时的 RPM。
+RPM at which the second LED turns on.: 第二个 LED 亮起时的 RPM。
+RPM at which the third LED turns on.: 第三个 LED 亮起时的 RPM。
+RPM at which the fourth LED turns on.: 第四个 LED 亮起时的 RPM。
+RPM at which the fifth LED turns on.: 第五个 LED 亮起时的 RPM。
+RPM at which the sixth LED turns on.: 第六个 LED 亮起时的 RPM。
+RPM at which the seventh LED turns on.: 第七个 LED 亮起时的 RPM。
+RPM at which the eighth LED turns on.: 第八个 LED 亮起时的 RPM。
+RPM at which the ninth LED turns on.: 第九个 LED 亮起时的 RPM。
+RPM at which the tenth (highest) LED turns on.: 第十个（最高）LED 亮起时的 RPM。
+Brightness of the RGB buttons.: RGB 按钮亮度。
+Brightness of the RPM LEDs.: RPM LED 亮度。
+Brightness of the dash RPM LEDs.: 仪表盘 RPM LED 亮度。
+Brightness of the dash flag LEDs.: 仪表盘旗标 LED 亮度。
+Brightness of the older wheel's RPM LEDs.: 旧款方向盘 RPM LED 亮度。
+Brightness of the sequential shifter LEDs.: 序列式换挡器 LED 亮度。
+Enable for cars without auto-blip if you heel-and-toe manually.: 如果车辆没有自动补油且需要手动跟趾，请启用。
+Enable for games that have only a simple headlight on/off control.: 适用于大灯仅支持简单开/关控制的游戏。
+Enable for games that only support a single headlight toggle.: 适用于仅支持单个大灯切换键的游戏。
+Enable for games that only support a single wiper toggle.: 适用于仅支持单个雨刮切换键的游戏。
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: 如果方向盘/拨杆配置将后雨刮输入映射为点火开关，启用可增强沉浸感。
+Enable for powerful bases if the wheel oscillates when released.: 如果松开方向盘时出现振荡，请在强力基座上启用。
+Enable if the preset targets a car driven with a sequential shifter.: 如果该预设针对使用序列式换挡器驾驶的车辆，请启用。
+Enable if the preset targets a car driven with an H-pattern shifter.: 如果该预设针对使用 H 型换挡器驾驶的车辆，请启用。
+Enable if the preset targets a car driven with multifunction stalks.: 如果该预设针对使用多功能拨杆驾驶的车辆，请启用。
+Enable if the preset targets a car that uses the handbrake.: 如果该预设针对使用手刹的车辆，请启用。
+Enable if you want the sequential module and paddles to share bindings.: 如果希望序列式换挡模块与换挡拨片共用按键绑定，请启用。
+Enable if you want to retain road feel at the limit.: 如果希望在极限状态下保留路感，请启用。
+Enable if your car requires a brief wipe input before the selected mode takes over.: 如果车辆在进入所选模式前需要短暂刮拭输入，请启用。
+Enable if your game expects a held input for turn signals.: 如果游戏要求按住转向灯输入，请启用。
+Enable if your game expects a toggle input for turn signals.: 如果游戏要求切换式转向灯输入，请启用。
+Enable only the combinations you use frequently to avoid accidental triggers.: 仅启用常用的组合，以避免误触发。
+Enable or disable wheel button combinations for quick settings changes.: 启用或禁用方向盘按键组合，以便快速更改设置。
+Flags for game telemetry; On for a static display; Off to disable.: 游戏遥测旗标；开启则静态显示；关闭则禁用。
+Games usually provide their own centering spring; set this low.: 游戏通常自带居中弹簧；请将此值设低。
+General simulated rotational inertia added to all wheel movement.: 为所有方向盘动作添加的通用模拟旋转惯性。
+Handbrake range end (maximum value).: 手刹范围终点（最大值）。
+Handbrake range start (minimum value).: 手刹范围起点（最小值）。
+Hold the turn signal button for as long as the signal should stay active.: 转向灯信号需要保持期间，持续按住转向灯按钮。
+How long the throttle blip lasts.: 补油持续时间。
+Include H-pattern shifter settings in this preset.: 在此预设中包含 H 型换挡器设置。
+Include base (wheelbase) settings in this preset.: 在此预设中包含基座设置。
+Include dash LED colors in this preset.: 在此预设中包含仪表盘 LED 颜色。
+Include dash indicator settings in this preset.: 在此预设中包含仪表盘指示灯设置。
+Include handbrake settings in this preset.: 在此预设中包含手刹设置。
+Include multifunction stalk settings in this preset.: 在此预设中包含多功能拨杆设置。
+Include pedal settings in this preset.: 在此预设中包含踏板设置。
+Include sequential shifter settings in this preset.: 在此预设中包含序列式换挡器设置。
+Include wheel LED colors in this preset.: 在此预设中包含方向盘 LED 颜色。
+Include wheel settings in this preset.: 在此预设中包含方向盘设置。
+Inertia applied by hands-off protection when you release the wheel.: 松开方向盘时由松手保护施加的惯性。
+LED animation played on the RGB buttons when telemetry shows idle.: 遥测显示空闲时 RGB 按钮播放的 LED 动画。
+LED animation played on the RPM LEDs when telemetry shows idle.: 遥测显示空闲时 RPM LED 播放的 LED 动画。
+LED animation played when the wheel is idle.: 方向盘空闲时播放的 LED 动画。
+Low values add realism; high values can mask details.: 较低数值可增加真实感；较高数值会掩盖细节。
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: 让序列式换挡器使用与方向盘换挡拨片相同的按钮输入。
+Make turn signals toggle on/off with each press instead of being held.: 让转向灯每次按下时切换开/关，而非按住。
+Middle for most users; Soft for quieter operation.: 大多数用户选择“中”；选择“软”运行更安静。
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: 空闲灯效开始前的无操作分钟数。设为 0 可禁用超时。
+Off by default; enable only if you want per-preset wheel colors.: 默认关闭；仅在需要按预设保存方向盘颜色时启用。
+Off to disable idle lighting; Breathing for a subtle effect.: 关闭可禁用空闲灯效；选择“呼吸”可获得柔和效果。
+Off to disable; Color cycle for a rainbow effect.: 关闭则禁用；选择“颜色循环”可获得彩虹效果。
+Off to disable; Color cycle to match the RPM LEDs.: 关闭则禁用；选择“颜色循环”可与 RPM LED 颜色一致。
+Offset the first curve point to the left or right.: 将曲线首个点向左或向右偏移。
+On for a complete car-specific setup.: 开启可创建完整的车辆专用配置。
+On if the preset should restore dash LED behavior.: 如果预设需要恢复仪表盘 LED 行为，请开启。
+On if the preset should restore dash color settings.: 如果预设需要恢复仪表盘颜色设置，请开启。
+On if your base has the LED.: 如果基座配有该 LED，请开启。
+Percent is easier to transfer between cars; RPM is more precise.: 百分比更便于在不同车辆间通用；RPM 更精确。
+RPM for game-driven RPM; Off to disable; On for a static display.: 选择 RPM 由游戏驱动；关闭则禁用；开启则静态显示。
+Select the RPM LED display layout on older wheels.: 选择旧款方向盘的 RPM LED 显示布局。
+Select the RPM LED display layout.: 选择 RPM LED 显示布局。
+Select the hands-off protection algorithm.: 选择松手保护算法。
+Set according to your car's power band.: 根据车辆的动力区间设置。
+Set the left analog stick to behave as buttons or as a D-pad.: 将左模拟摇杆设置为按钮或方向键。
+Set the rotary encoder to behave as buttons or as a knob.: 将旋转编码器设置为按钮或旋钮。
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: 优先在游戏内设置转向比；公路车通常为 540–900°。
+Skip positional headlight states and use only on/off.: 跳过位置灯状态，仅使用开/关。
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: 分体模式可独立控制离合/结合点；组合模式作为单一模拟离合。
+Start around 50 % and adjust until downshifts are smooth.: 从约 50% 开始调整，直到降挡平顺。
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: 选择遥测由游戏驱动 RPM；静态为固定颜色；关闭则禁用。
+Throttle output level used for the auto blip.: 自动补油使用的油门输出量。
+Try both modes to see which matches your dash hardware.: 尝试两种模式，看哪种适合你的仪表盘硬件。
+Try both modes to see which matches your wheel hardware.: 尝试两种模式，看哪种适合你的方向盘硬件。
+Try this alternative if the standard wiper compatibility does not work.: 如果标准雨刮兼容模式无效，请尝试此替代方案。
+Use only when the in-game wheel does not match your physical wheel.: 仅在游戏内方向盘与实际方向盘不一致时使用。
+Use percentage of max RPM or exact RPM values for older wheel timing points.: 旧款方向盘的触发点可使用最大 RPM 百分比或精确 RPM 值。
+Use percentage of max RPM or exact RPM values for timing points.: 触发点可使用最大 RPM 百分比或精确 RPM 值。
+Use the rear wiper stalk input as an ignition/start button.: 将后雨刮拨杆输入用作点火/启动按钮。
+Use up/down rocker motion for wiper control instead of discrete buttons.: 使用上/下翘板动作控制雨刮，而不是独立按钮。
+Key Combination Settings: 按键组合设置
+Include Devices: 包含设备
+Limit = {limit}°: 限位 = {limit}°
+Fully depress throttle once: 将油门完全踩到底一次
+Fully depress brake once: 将刹车完全踩到底一次
+Fully depress clutch once: 将离合完全踩到底一次
+Fully depress the pedal once, then press Calibrate.: 将踏板完全踩到底一次，然后按“校准”。
+If you don't have ES wheel, please update it to the newest firmware: 如果没有 ES 方向盘，请将其固件更新至最新版本
+These colors are not saved to the dash: 这些颜色不会保存到仪表盘
+More to come...: 后续还有更多...
+Doesn't overwrite unavailable devices: 不会覆盖不可用的设备
+These colors are not saved to the wheel: 这些颜色不会保存到方向盘
+'Default: {name}': 默认：{name}
+Rotary {n} mode: 旋钮 {n} 模式
+Device disconnected...: 设备已断开…
+'Device disconnected. Trying wheel id: {id}...': 设备已断开。正在尝试方向盘 ID：{id}…
+Preset settings: 预设设置
+Preset name: 预设名称
+Automatic activation: 自动激活
+Apply automatically: 自动应用
+Apply when selected process is running: 所选进程运行时应用
+Process name: 进程名称
+Select running process: 选择正在运行的进程
+Default preset: 默认预设
+Activate if no other automatic preset applies: 如果没有其他自动预设适用，则激活
+Delete: 删除
+Back: 返回
+Process name filter: 进程名称筛选
+Process list: 进程列表
+Enter at least three letters: 至少输入三个字符
+Map game force feedback strength to wheel base output strength at different input levels.: 将不同输入级别下的游戏力反馈强度映射到基座输出强度。
+Reset all base settings to their default values.: 将所有基座设置重置为默认值。
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: 从“线性”预设开始；仅当需要特定的非线性响应时才使用其他预设。
+Use this if the wheel base behaves unexpectedly after tuning.: 如果调校后基座表现异常，请使用此项。
+Colors of the dash RPM indicator LEDs from low to high engine speed.: 仪表盘 RPM 指示灯 LED 从低转速到高转速的颜色。
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: 仪表盘指示灯测试闪烁序列使用的颜色。这些颜色不会保存到仪表盘。
+Default colors for the telemetry flag LEDs on the dash.: 仪表盘遥测旗标 LED 的默认颜色。
+Green (low), Red (mid), Magenta (high): 绿色（低）、红色（中）、品红色（高）
+Only visible in RPM mode; tune per car and track.: 仅在 RPM 模式下可见；请按车辆和赛道调整。
+RPM LED activation points as exact RPM values.: 以精确 RPM 值表示 RPM LED 激活点。
+RPM LED activation points as percentages of max RPM.: 以最大 RPM 百分比表示 RPM LED 激活点。
+Reset all dash indicator settings to their default values.: 将所有仪表盘指示灯设置重置为默认值。
+Run a preview of the dash RPM and flag indicator patterns.: 预览仪表盘 RPM 和旗标指示灯图案。
+Set colors that match your preferred flag meanings.: 设置符合你习惯的旗标含义的颜色。
+Use distinct colors for each RPM range so they are easy to read at a glance.: 为每个 RPM 区间使用不同颜色，以便一眼看清。
+Use the Early/Normal/Late presets as a starting point.: 使用“早/正常/晚”预设作为起点。
+Use this if LED timing or colors become inconsistent.: 如果 LED 触发时机或颜色异常，请使用此项。
+Use to verify LED placement and colors without launching a game.: 无需启动游戏即可检查 LED 位置和颜色。
+Used only for the Test button preview.: 仅用于“测试”按钮的预览。
+No generic devices have been added to the detection fix list yet.: 尚未将任何通用设备添加到检测修复列表。
+No suitable generic joysticks were found to add to the detection fix list.: 未找到可添加到检测修复列表的通用摇杆。
+Return to the list of configured generic devices.: 返回已配置的通用设备列表。
+Use after reviewing available joysticks to add to the detection fix list.: 查看可用摇杆后，用于添加到检测修复列表。
+Calibrate the H-pattern shifter gate positions.: 校准 H 型换挡器的挡位槽位置。
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 按行中显示的顺序操作：R、7 挡、R、空挡。
+Reset the H-pattern auto-blip settings to their default values.: 将 H 型换挡器自动补油设置重置为默认值。
+Use this if throttle blip behavior becomes inconsistent.: 如果补油行为异常，请使用此项。
+Calibrate the handbrake input range.: 校准手刹输入范围。
+Handbrake response curve from raw input to game output.: 从原始输入到游戏输出的手刹响应曲线。
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 线性预设提供 1:1 响应；仅当需要特定手感时才使用其他预设。
+Pull the handbrake fully once when prompted.: 出现提示时，将手刹完全拉到底一次。
+Reset the handbrake settings to their default values.: 将手刹设置重置为默认值。
+Use this if the handbrake response feels wrong after tuning.: 如果调校后手刹响应手感不对，请使用此项。
+Show information about the Boxflat application and version.: 显示 Boxflat 应用及版本信息。
+Use to check the installed version and project links.: 用于查看已安装版本和项目链接。
+Apply workarounds so some games detect MOZA devices correctly.: 应用兼容方案，让部分游戏正确检测 MOZA 设备。
+Automatically load the default preset when Boxflat starts.: Boxflat 启动时自动加载默认预设。
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: 使用 Proton 10+ 或 Wine 10+ 时请禁用；仅在游戏仍无法检测到方向盘时启用。
+Enable if you want Boxflat available without manually launching it.: 如果希望无需手动启动即可使用 Boxflat，请启用。
+Enable if you want your default preset applied at startup.: 如果希望在启动时应用默认预设，请启用。
+Enable only when running on startup with background mode active.: 仅在启用开机启动且后台模式开启时启用。
+Enable to keep presets and device handling active.: 启用以保持预设和设备管理功能运行。
+Enter a number; click Read first to see the current value.: 输入数字；先点击“读取”查看当前值。
+Expose brake calibration controls in the Pedals panel.: 在踏板面板中显示刹车校准控件。
+Keep Boxflat running in the background after the window is closed.: 关闭窗口后让 Boxflat 继续在后台运行。
+Only enable if you need to recalibrate brake limits; use with care.: 仅在需要重新校准刹车限位时启用；请谨慎使用。
+Read the current value, write a new value, or open the command database.: 读取当前值、写入新值，或打开命令数据库。
+Serial command name to read or write.: 要读取或写入的串口命令名称。
+Start Boxflat automatically when you log in.: 登录时自动启动 Boxflat。
+Start Boxflat without showing the main window.: 启动 Boxflat 时不显示主窗口。
+Use names from the serial command database.: 使用串口命令数据库中的名称。
+Use only if you know what the command does.: 仅在了解该命令作用时使用。
+Value to send with the write command.: 随写入命令发送的数值。
+Use this if the pedal response feels wrong after tuning.: 如果调校后踏板响应手感不对，请使用此项。
+Choose which device settings are included when saving or loading this preset.: 选择保存或加载此预设时包含哪些设备设置。
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: 从计算机任意位置导入 Boxflat .yml 预设文件，或打开预设文件夹。
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: 导入共享的 .yml 预设文件，然后点击“加载”将其应用到 Moza 硬件。
+Include only the devices you want the preset to control.: 仅包含希望此预设控制的设备。
+Make sure the desired devices are included before saving.: 保存前请确认已包含所需设备。
+Name for the preset being saved.: 正在保存的预设名称。
+Save the current device settings as a preset with the given name.: 以指定名称将当前设备设置保存为预设。
+Use a descriptive name that identifies the car or game.: 使用能标识车辆或游戏的可读名称。
+Color of the first sequential shifter LED.: 序列式换挡器第一个 LED 的颜色。
+Color of the second sequential shifter LED.: 序列式换挡器第二个 LED 的颜色。
+Reset the sequential shifter settings to their default values.: 将序列式换挡器设置重置为默认值。
+Use this if shift direction or LED behavior becomes inconsistent.: 如果换挡方向或 LED 行为异常，请使用此项。
+Reset all multifunction stalk compatibility settings to their default values.: 将所有多功能拨杆兼容性设置重置为默认值。
+Use this if turn signals, headlights, or wipers behave unexpectedly.: 如果转向灯、大灯或雨刮器表现异常，请使用此项。
+Calibrate the analog clutch paddle range.: 校准模拟离合拨片范围。
+Color of the idle LED effect on the wheel.: 方向盘空闲 LED 效果的颜色。
+Colors of the RGB buttons on the wheel.: 方向盘 RGB 按钮的颜色。
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM 指示灯 LED 从低转速到高转速的颜色。
+Colors of the additional TSW/Racing-style button cluster.: 额外 TSW/赛车风格按钮组的颜色。
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: 遥测测试闪烁序列使用的颜色。这些颜色不会保存到方向盘。
+Copy the current telemetry idle effect and interval to the button idle settings.: 将当前遥测空闲效果和间隔复制到按钮空闲设置。
+Follow the on-screen instructions and fully depress both paddles.: 按照屏幕提示操作，并将两个拨片完全按到底。
+Green (low), Red (mid), Blue (high): 绿色（低）、红色（中）、蓝色（高）
+Only visible on wheels that have the extra TSW buttons.: 仅在带有额外 TSW 按钮的方向盘上可见。
+Reset all wheel settings to their default values.: 将所有方向盘设置重置为默认值。
+Run a preview of the RPM and button LED telemetry patterns.: 预览 RPM 和按钮 LED 遥测图案。
+Set per-button colors to help identify controls in the dark.: 设置各按钮颜色，便于在黑暗中识别控件。
+Use this if LED, paddle, or button behavior becomes inconsistent.: 如果 LED、拨片或按钮行为异常，请使用此项。
+Use this to keep button and RPM idle animations consistent.: 用于让按钮和 RPM 的空闲动画保持一致。
+White: 白色
+White or any dim color to avoid distraction.: 白色或任何较暗颜色，以免分散注意力。
+Calibrate the analog clutch paddle range for older wheel firmware.: 为旧款方向盘固件校准模拟离合拨片范围。
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: 旧款方向盘 RPM 指示灯 LED 从低转速到高转速的颜色。
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: 方向盘指示灯测试闪烁序列使用的颜色。这些颜色不会保存到方向盘。
+Reset all old-wheel settings to their default values.: 将所有旧款方向盘设置重置为默认值。
+Run a preview of the older wheel's RPM LED patterns.: 预览旧款方向盘的 RPM LED 图案。
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: 如果旧款方向盘的 LED、拨片或按钮行为异常，请使用此项。
+Language changed: 语言已更改
+Restart qBoxflat now to apply the selected language?: 立即重启 qBoxflat 以应用所选语言？
+You can keep using qBoxflat and restart later.: 您可以继续使用 qBoxflat，稍后再重启。
+Restart now: 立即重启
 Later: 稍后
 Restart failed: 重启失败
-Back: 返回
-Delete: 删除
-Default: 默认
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat 无法重启，请手动重新启动。
+Apply the selected language now?: 现在应用所选语言吗？
+Apply now: 立即应用

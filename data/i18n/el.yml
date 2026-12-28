@@ -2,29 +2,702 @@ Home: Αρχική
 Base: Βάση
 Dash: Οθόνη
 Wheel: Τιμόνι
+Wheel Old: Παλιό τιμόνι
 Pedals: Πεντάλ
+H-Pattern Shifter: Μοχλός ταχυτήτων H
+Sequential Shifter: Σειριακός μοχλός ταχυτήτων
+Handbrake: Χειρόφρενο
+Multifunction Stalks: Πολυλειτουργικοί μοχλοί στήλης
+Universal Hub: Κεντρικός κόμβος (Universal Hub)
 Presets: Προφίλ
+Generic Devices: Γενικές συσκευές
 Other: Άλλα
 About: Σχετικά
-Settings: Ρυθμίσεις
+Effects: Εφέ
+EQ: EQ
+Curve: Καμπύλη
+Misc: Διάφορα
+Colors: Χρώματα
 General: Γενικά
+RPM: RPM
+Buttons: Κουμπιά
+Throttle: Γκάζι
+Brake: Φρένο
+Clutch: Συμπλέκτης
+Info: Πληροφορίες
+Settings: Ρυθμίσεις
+Center: Κέντραρισμα
+Calibration: Βαθμονόμηση
+Calibrate: Βαθμονόμηση
+Reset: Επαναφορά
 Save: Αποθήκευση
 Load: Φόρτωση
 Import: Εισαγωγή
+Open Folder: Άνοιγμα φακέλου
 Remove: Αφαίρεση
+Go back: Πίσω
+Test: Δοκιμή
+Play: Αναπαραγωγή
+Read: Ανάγνωση
+Write: Εγγραφή
+Database: Βάση δεδομένων
 Close: Κλείσιμο
 Connected: Συνδεδεμένο
 Connecting...: Σύνδεση...
 Disconnected: Αποσυνδεδεμένο
 Enabled: Ενεργό
 Disabled: Ανενεργό
+Device disconnected: Η συσκευή αποσυνδέθηκε
+Show Window: Εμφάνιση παραθύρου
+Hide Window: Απόκρυψη παραθύρου
+Quit: Έξοδος
+Preset loaded: Το προφίλ φορτώθηκε
+'Active preset: {preset}': 'Ενεργό προφίλ: {preset}'
+Running in the background: Εκτελείται στο παρασκήνιο
+You can disable this behavior in Other settings: Μπορείτε να απενεργοποιήσετε αυτή τη συμπεριφορά στις ρυθμίσεις «Άλλα»
+Moza Racing software suite — Qt6/KDE edition: Σουίτα λογισμικού Moza Racing — Έκδοση Qt6/KDE
+'Qt/KDE port: {author}': 'Μεταφορά σε Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Αρχικό Boxflat: {author}'
+'License: {license}': 'Άδεια: {license}'
+Links: Σύνδεσμοι
+'{app} repository': Αποθετήριο {app}
+Report a Qt/KDE issue: Αναφορά προβλήματος Qt/KDE
+Upstream Boxflat: Αρχικό Boxflat
+FFB Driver (universal-pidff): Οδηγός FFB (universal-pidff)
+udev rules guide: Οδηγός κανόνων udev
+Request a feature: Αίτημα για λειτουργία
+Range: Εύρος
+Default: Προεπιλογή
+Recommended: Συνιστάται
+Wheelbase: Βάση τιμονιού
+Steering position: Θέση διεύθυνσης
+Adjust center point: Ρύθμιση κεντρικού σημείου
+E-Stop status: Κατάσταση E-Stop
+Throttle input: Είσοδος γκαζιού
+Brake input: Είσοδος φρένου
+Clutch input: Είσοδος συμπλέκτη
+Input: Είσοδος
+Core settings: Βασικές ρυθμίσεις
+Basic settings: Βασικές ρυθμίσεις
+Protection: Προστασία
+High Speed Damping: Απόσβεση υψηλής ταχύτητας
+Steering input: Είσοδος διεύθυνσης
+Wheel Rotation Angle: Γωνία περιστροφής τιμονιού
+Round and round: Γύρω γύρω
+Standby mode: Λειτουργία αναμονής
+Force Feedback: Force Feedback
+E-Stop override: Παράκαμψη E-Stop
+Base torque output: Έξοδος ροπής βάσης
+Game FFB strength: Ισχύς FFB παιχνιδιού
+Maximum Wheel Speed: Μέγιστη ταχύτητα περιστροφής τιμονιού
+Hands-Off Protection: Προστασία Hands-Off
+Protection Mode: Λειτουργία προστασίας
+Mode 1: Λειτουργία 1
+Mode 2: Λειτουργία 2
+Steering Wheel Inertia: Αδράνεια τιμονιού
+Damping Level: Επίπεδο απόσβεσης
+Trigger Speed: Ταχύτητα ενεργοποίησης
+Wheelbase Effects: Εφέ βάσης τιμονιού
+Natural Inertia: Φυσική αδράνεια
+Wheel Friction: Τριβή τιμονιού
+Wheel Damper: Απόσβεση τιμονιού
+Wheel Spring: Ελατήριο τιμονιού
+Game Effects: Εφέ παιχνιδιού
+Game Spring: Ελατήριο παιχνιδιού
+Game Damper: Απόσβεση παιχνιδιού
+Game Friction: Τριβή παιχνιδιού
+Game Inertia: Αδράνεια παιχνιδιού
+Soft limit: Μαλακό όριο
+Soft Limit Stiffness: Ακαμψία μαλακού ορίου
+Soft Limit Strength: Ισχύς μαλακού ορίου
+Soft Limit Retain Game FFB: Διατήρηση FFB παιχνιδιού στο μαλακό όριο
+Temperature Control Strategy: Στρατηγική ελέγχου θερμοκρασίας
+Conservative: Συντηρητική
+Radical: Ριζική
+Conservative = 50°C, Radical = 60°C: Συντηρητική = 50°C, Ριζική = 60°C
+Force Feedback Reversal: Αντιστροφή Force Feedback
+FFB interpolation: Παρεμβολή FFB
+Road Sensitivity: Ευαισθησία δρόμου
+Base Status Indicator: Ένδειξη κατάστασης βάσης
+Temperatures: Θερμοκρασίες
+Motor Temperature: Θερμοκρασία κινητήρα
+MOSFET Temperature: Θερμοκρασία MOSFET
+MCU Temperature: Θερμοκρασία MCU
+Compatibility modes: Λειτουργίες συμβατότητας
+Restore default settings: Επαναφορά προεπιλεγμένων ρυθμίσεων
+Other settings: Άλλες ρυθμίσεις
+Application settings: Ρυθμίσεις εφαρμογής
+Background settings: Ρυθμίσεις παρασκηνίου
+Base Bluetooth: Bluetooth βάσης
+For the mobile app: Για την εφαρμογή για κινητά
+Base FH5 compatibility mode: Λειτουργία συμβατότητας FH5 βάσης
+Pedals FH5 compatibility mode: Λειτουργία συμβατότητας FH5 πεντάλ
+Please, disable this on Linux: Παρακαλούμε απενεργοποιήστε το στο Linux
+Load default preset on application startup: Φόρτωση προεπιλεγμένου προφίλ κατά την εκκίνηση της εφαρμογής
+Enable Brake Calibration: Ενεργοποίηση βαθμονόμησης φρένων
+Do it at your own risk: Με δική σας ευθύνη
+Enable Moza detection fixes: Ενεργοποίηση διορθώσεων ανίχνευσης Moza
+Not needed with Proton 10+: Δεν απαιτείται με Proton 10+
+Run in the background: Εκτέλεση στο παρασκήνιο
+Run on startup: Εκτέλεση κατά την εκκίνηση
+Start hidden: Εκκίνηση κρυφά
 Language: Γλώσσα
-Automatic (system): Αυτόματα (σύστημα)
-Tray icon: Εικονίδιο περιοχής ειδοποιήσεων
-Apply now: Εφαρμογή τώρα
-Apply the selected language now?: Να εφαρμοστεί τώρα η επιλεγμένη γλώσσα;
 Restart qBoxflat to apply language changes: Επανεκκινήστε το qBoxflat για να εφαρμοστεί η αλλαγή γλώσσας
+Automatic (system): Αυτόματα (σύστημα)
+Select the interface language.: Επιλέξτε τη γλώσσα διεπαφής.
+Use Automatic to follow your system locale, or choose a specific language.: Χρησιμοποιήστε το «Αυτόματα» για να ακολουθείτε την τοπική ρύθμιση του συστήματος ή επιλέξτε συγκεκριμένη γλώσσα.
+Tray icon: Εικονίδιο περιοχής ειδοποιήσεων
+Match system theme or pick a specific icon: Ταίριασμα με το θέμα συστήματος ή επιλογή συγκεκριμένου εικονιδίου
+Automatic (follow theme): Αυτόματα (ακολουθεί το θέμα)
+Monochrome light: Μονόχρωμο φωτεινό
+Monochrome dark: Μονόχρωμο σκούρο
+Full color (app icon): Πλήρες χρώμα (εικονίδιο εφαρμογής)
+Select the system tray icon style.: Επιλέξτε το στυλ του εικονιδίου της περιοχής ειδοποιήσεων.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Χρησιμοποιήστε το «Αυτόματα» για να ταιριάζει με φωτεινά και σκούρα πάνελ ή επιλέξτε σταθερό εικονίδιο.
+Custom command: Προσαρμοσμένη εντολή
+Command name: Όνομα εντολής
+Value: Τιμή
+Execute command: Εκτέλεση εντολής
+Linear: Γραμμική
+S Curve: Καμπύλη S
+Exponential: Εκθετική
+Parabolic: Παραβολική
+Inverted S: Αντεστραμμένη S
+Range Start: Αρχή εύρους
+Range End: Τέλος εύρους
+Reverse Direction: Αντίστροφη κατεύθυνση
+Sensor ratio: Αναλογία αισθητήρα
+Handbrake settings: Ρυθμίσεις χειρόφρενου
+Handbrake Mode: Λειτουργία χειρόφρενου
+Handbrake Range: Εύρος χειρόφρενου
+Handbrake Curve: Καμπύλη χειρόφρενου
+Handbrake Calibration: Βαθμονόμηση χειρόφρενου
+Axis: Άξονας
+Button: Κουμπί
+Button threshold: Κατώφλι κουμπιού
+Pull handbrake fully once: Τραβήξτε τέρμα το χειρόφρενο μία φορά
+Save preset: Αποθήκευση προφίλ
+Preset Name: Όνομα προφίλ
+Preset files: Αρχεία προφίλ
+Preset list: Λίστα προφίλ
+No presets saved yet: Δεν υπάρχουν αποθηκευμένα προφίλ ακόμη
+Import a .yml preset from disk or open the presets folder: Εισαγάγετε ένα προφίλ .yml από τον δίσκο ή ανοίξτε τον φάκελο προφίλ
+Save your current settings above or import a .yml preset: Αποθηκεύστε τις τρέχουσες ρυθμίσεις παραπάνω ή εισαγάγετε ένα προφίλ .yml
+Indicator modes: Λειτουργίες ένδειξης
+RPM settings: Ρυθμίσεις RPM
+Timings: Χρονισμοί
+Dash Colors: Χρώματα οθόνης
+RPM Colors: Χρώματα RPM
+Wheel Colors: Χρώματα τιμονιού
+Brightness: Φωτεινότητα
+RPM Brightness: Φωτεινότητα RPM
+Buttons Brightness: Φωτεινότητα κουμπιών
+Flag Brightness: Φωτεινότητα σημαιών
+'Off': Ανενεργό
+'On ': 'Ενεργό '
+Early: Νωρίς
+Normal: Κανονικά
+Late: Αργά
+Soft: Μαλακό
+Middle: Μέτριο
+Hard: Σκληρό
+Left: Αριστερά
+Right: Δεξιά
+None: Κανένα
+Static: Στατική
+Breathing: Αναπνοή
+Combined: Συνδυασμένη
+Split: Διαχωρισμένη
+Shift Settings: Ρυθμίσεις αλλαγών ταχυτήτων
+Reverse Shift Direction: Αντιστροφή κατεύθυνσης αλλαγής ταχυτήτων
+Auto Downshift Throttle Blip: Αυτόματο χτύπημα γκαζιού στο κατέβασμα
+Auto Blip Output: Έξοδος αυτόματου χτυπήματος γκαζιού
+Auto Blip Duration: Διάρκεια αυτόματου χτυπήματος γκαζιού
+Device Calibration: Βαθμονόμηση συσκευής
+Connected joysticks: Συνδεδεμένα joysticks
+No configured devices: Δεν υπάρχουν διαμορφωμένες συσκευές
+Fix Detection: Διόρθωση ανίχνευσης
+Ignore Axes: Αγνόηση αξόνων
+Ignore Buttons: Αγνόηση κουμπιών
+Headlights: Προβολείς
+Wipers: Υαλοκαθαριστήρες
+Lights: Φώτα
+Turn Signals toggle: Φλας (εναλλαγή)
+Turn Signals hold: Φλας (κράτημα)
+Base Port: Θύρα βάσης
+Pedals Port: Θύρα πεντάλ
+Telemetry: Τηλεμετρία
+Telemetry Mode: Λειτουργία τηλεμετρίας
+Startup music: Μουσική εκκίνησης
+Volume: Ένταση
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Μόνο αισθητήρας γωνίας
+
+  100% = Μόνο κυψέλη φορτίου'
+Accessories: Αξεσουάρ
+Blink interval (ms): Διάστημα αναβοσβήματος (ms)
+Blinking Interval: Διάστημα αναβοσβήματος
+Calibrate Paddles: Βαθμονόμηση πτερυγίων
+Clutch Paddles: Πτερύγια συμπλέκτη
+Clutch Split Point: Σημείο διαχωρισμού συμπλέκτη
+Current Gear: Τρέχουσα ταχύτητα
+Cycling instead of discrete buttons: Εναλλαγή αντί για διακριτά κουμπιά
+D-Pad: D-Pad (σταυρός κατεύθυνσης)
+Dash indicator test: Δοκιμή ενδείξεων οθόνης
+Default = 100%: Προεπιλογή = 100%
+Default = 50%: Προεπιλογή = 50%
+Devices with detection fix: Συσκευές με διόρθωση ανίχνευσης
+Does nothing if your base doesn't have it: Δεν κάνει τίποτα αν η βάση σας δεν το διαθέτει
+Dual Clutch Paddles Mode: Λειτουργία διπλών πτερυγίων συμπλέκτη
+Easy rev match: Εύκολο ταίριασμα στροφών
+FFB Curve: Καμπύλη FFB
+FFB Equalizer: Ισοσταθμιστής FFB
+Flag Default Colors: Προεπιλεγμένα χρώματα σημαιών
+Flags: Σημαίες
+Flags Indicator: Ένδειξη σημαιών
+Follow instructions here: Ακολουθήστε τις οδηγίες εδώ
+For games that only have on/off headlights: Για παιχνίδια με προβολείς μόνο on/off
+Game FFB to Output FFB ratio: Αναλογία FFB παιχνιδιού προς FFB εξόδου
+General mode: Γενική λειτουργία
+Hold button as long as signal is active: Κρατήστε το κουμπί πατημένο όσο είναι ενεργό το σήμα
+Idle: Αδράνεια
+Idle effect: Εφέ αδράνειας
+Indicator settings: Ρυθμίσεις ενδείξεων
+Is it my turn now?: Είναι η σειρά μου τώρα;
+Knob (+/-): Περιστροφικό κουμπί (+/-)
+Left Stick Mode: Λειτουργία αριστερού μοχλού
+Match: Ταίριασμα
+Match with telemetry: Ταίριασμα με τηλεμετρία
+Miliseconds: Χιλιοστά του δευτερολέπτου
+Mode: Λειτουργία
+Mostly causes issues: Συνήθως προκαλεί προβλήματα
+No promising devices: Δεν βρέθηκαν κατάλληλες συσκευές
+Offsets first curve point to the left: Μετατοπίζει το πρώτο σημείο της καμπύλης προς τα αριστερά
+One and done: Μία φορά και τέλος
+Paddle Shifter Synchronization: Συγχρονισμός πτερυγίων αλλαγής ταχυτήτων
+Percent: Ποσοστό
+Perfectly balanced, as all things should be: Απόλυτα ισορροπημένο, όπως πρέπει να είναι τα πάντα
+Port 1: Θύρα 1
+Port 2: Θύρα 2
+Port 3: Θύρα 3
+Press button again when canceling: Πατήστε ξανά το κουμπί για ακύρωση
+Pretty immersive: Αρκετά καθηλωτικό
+Preview: Προεπισκόπηση
+Quick wipe emulation: Εξομοίωση γρήγορου σκουπίσματος
+RPM Blinking: Αναβόσβημα RPM
+RPM Indicator Display Mode: Λειτουργία ένδειξης RPM
+RPM Indicator Mode: Λειτουργία ένδειξης RPM
+RPM Indicator Timing: Χρονισμός ένδειξης RPM
+RPM Mode: Λειτουργία RPM
+Rear wiper as ignition: Πίσω υαλοκαθαριστήρας ως ανάφλεξη
+Repaired non-monotonic handbrake response curve: Επιδιορθώθηκε η μη μονότονη καμπύλη απόκρισης του χειρόφρενου
+Rotary Encoder Mode: Λειτουργία περιστροφικού κωδικοποιητή
+S1 Color: Χρώμα S1
+S2 Color: Χρώμα S2
+Saving: Αποθήκευση
+Select music: Επιλογή μουσικής
+Shift into R > 7th > R > Neutral: Αλλαγή σε R > 7η > R > Νεκρά
+Skip positional: Παράλειψη ενδιάμεσων θέσεων
+Startup music enabled: Η μουσική εκκίνησης είναι ενεργή
+Stick D-Pad Mode: Λειτουργία D-Pad μοχλού
+Stronger around center: Πιο δυνατό γύρω από το κέντρο
+Telemetry test: Δοκιμή τηλεμετρίας
+Throttle blip: Χτύπημα γκαζιού
+Timeout minutes: Λεπτά χρονικού ορίου
+Unsupported in firmware: Δεν υποστηρίζεται από το υλικολογισμικό
+Up/Down instead of discrete buttons: Πάνω/Κάτω αντί για διακριτά κουμπιά
+Use the same buttons as paddle shifters. Works with USB now!: Χρησιμοποιήστε τα ίδια κουμπιά με τα πτερύγια αλλαγής ταχυτήτων. Λειτουργεί πλέον μέσω USB!
+Very loud over 20: Πολύ δυνατά πάνω από 20
+We are so in sync!: Είμαστε απόλυτα συγχρονισμένοι!
+Wheel indicator test: Δοκιμή ενδείξεων τιμονιού
+Wipers alternative: Εναλλακτικός έλεγχος υαλοκαθαριστήρων
+'"Improves" FFB by interpolating between values.': «Βελτιώνει» το FFB με παρεμβολή μεταξύ τιμών.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = μόνο αισθητήρας γωνίας, 100 % = μόνο κυψέλη φορτίου. Ρυθμίστε στο 100 % αν έχετε κιτ κυψέλης φορτίου.
+0 – 30 min: 0 – 30 λεπτά
+10 for a centered curve.: 10 για κεντραρισμένη καμπύλη.
+10 for daytime; lower in a dark room.: 10 για τη μέρα, χαμηλότερα σε σκοτεινό δωμάτιο.
+10 min: 10 λεπτά
+10 min, or 0 to keep idle lighting always off.: 10 λεπτά ή 0 για να μένει πάντα σβηστός ο φωτισμός αδράνειας.
+100 % for a linear brake curve.: 100 % για γραμμική καμπύλη φρένου.
+100 % for a linear clutch curve.: 100 % για γραμμική καμπύλη συμπλέκτη.
+100 % for a linear curve.: 100 % για γραμμική καμπύλη.
+100 % for a linear throttle curve.: 100 % για γραμμική καμπύλη γκαζιού.
+100 % for daytime; lower at night.: 100 % για τη μέρα, χαμηλότερα τη νύχτα.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % για τους περισσότερους χρήστες, χαμηλώστε το μόνο αν το τιμόνι φαίνεται πολύ δυνατό. Δοκιμάστε 95 % αν το FFB δεν λειτουργεί για εσάς.
+100 % if the game uses a centering spring; lower otherwise.: 100 % αν το παιχνίδι χρησιμοποιεί ελατήριο κεντραρίσματος, αλλιώς χαμηλότερα.
+100–300 ms is typical; shorter for fast gearboxes.: Τα 100–300 ms είναι τυπικά, μικρότερο για γρήγορα κιβώτια ταχυτήτων.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 για τιμόνια KS/GS, αντιστοιχίστε με τη συνιστώμενη ένδειξη για το τιμόνι σας.
+120 kph is a safe starting point.: Τα 120 χλμ/ώρα είναι ένα ασφαλές σημείο εκκίνησης.
+15 for daytime; lower at night.: 15 για τη μέρα, χαμηλότερα τη νύχτα.
+20 % for a linear brake curve.: 20 % για γραμμική καμπύλη φρένου.
+20 % for a linear clutch curve.: 20 % για γραμμική καμπύλη συμπλέκτη.
+20 % for a linear curve.: 20 % για γραμμική καμπύλη.
+20 % for a linear throttle curve.: 20 % για γραμμική καμπύλη γκαζιού.
+20 or lower; the base speaker can be very loud above 20.: 20 ή χαμηλότερα, το ηχείο της βάσης μπορεί να είναι πολύ δυνατό πάνω από 20.
+250 is a balanced starting point.: Το 250 είναι ένα ισορροπημένο σημείο εκκίνησης.
+250 ms for a clear but not distracting blink.: 250 ms για ευδιάκριτο αλλά όχι ενοχλητικό αναβόσβημα.
+2500 ms for a gentle effect.: 2500 ms για ήπιο εφέ.
+2500 ms for a gentle pulse.: 2500 ms για ήπιο παλμό.
+40 % for a linear brake curve.: 40 % για γραμμική καμπύλη φρένου.
+40 % for a linear clutch curve.: 40 % για γραμμική καμπύλη συμπλέκτη.
+40 % for a linear curve.: 40 % για γραμμική καμπύλη.
+40 % for a linear throttle curve.: 40 % για γραμμική καμπύλη γκαζιού.
+5 is balanced; lower for smoother feel, higher for more detail.: Το 5 είναι ισορροπημένο, χαμηλότερα για πιο ομαλή αίσθηση, ψηλότερα για περισσότερη λεπτομέρεια.
+50 % is a balanced starting point.: Το 50 % είναι ένα ισορροπημένο σημείο εκκίνησης.
+50 %; adjust to taste.: 50 %, προσαρμόστε κατά βούληση.
+50 %; increase for more tire scrub feel.: 50 %, αυξήστε για περισσότερη αίσθηση τριβής ελαστικών.
+50 %; reduce if effects feel exaggerated.: 50 %, μειώστε αν τα εφέ φαίνονται υπερβολικά.
+6 provides a clear but not harsh limit.: Το 6 παρέχει σαφές αλλά όχι σκληρό όριο.
+60 % for a linear brake curve.: 60 % για γραμμική καμπύλη φρένου.
+60 % for a linear clutch curve.: 60 % για γραμμική καμπύλη συμπλέκτη.
+60 % for a linear curve.: 60 % για γραμμική καμπύλη.
+60 % for a linear throttle curve.: 60 % για γραμμική καμπύλη γκαζιού.
+80 % for a linear brake curve.: 80 % για γραμμική καμπύλη φρένου.
+80 % for a linear clutch curve.: 80 % για γραμμική καμπύλη συμπλέκτη.
+80 % for a linear curve.: 80 % για γραμμική καμπύλη.
+80 % for a linear throttle curve.: 80 % για γραμμική καμπύλη γκαζιού.
+Activation threshold when the handbrake is in Button mode.: Όριο ενεργοποίησης όταν το χειρόφρενο βρίσκεται σε λειτουργία κουμπιού.
+Adjust the strength of each force feedback frequency band.: Ρυθμίστε την ισχύ κάθε ζώνης συχνοτήτων του Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Χρησιμοποιήστε το ρυθμιστικό «Ευαισθησία δρόμου» για να εφαρμόσετε ένα προφίλ και μετά ρυθμίστε μεμονωμένες ζώνες.
+Adjust to match your car's clutch engagement point.: Ρυθμίστε ώστε να ταιριάζει με το σημείο σύμπλεξης του συμπλέκτη του αυτοκινήτου σας.
+All off: Όλα ανενεργά
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Αυτόματο χτύπημα γκαζιού στις αλλαγές προς τα κάτω με μοχλό ταχυτήτων H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Άξονας για αναλογικό έλεγχο, κουμπί αν το παιχνίδι σας υποστηρίζει μόνο ψηφιακή είσοδο χειρόφρενου.
+Bite point for the split clutch paddles.: Σημείο σύμπλεξης για τα διαχωρισμένα πτερύγια συμπλέκτη.
+Blend between angle sensor and load cell for brake input.: Ανάμειξη αισθητήρα γωνίας και κυψέλης φορτίου για την είσοδο φρένου.
+Blink interval for the RPM indicator in milliseconds.: Διάστημα αναβοσβήματος της ένδειξης RPM σε χιλιοστά του δευτερολέπτου.
+Blink interval for the button idle LED effect.: Διάστημα αναβοσβήματος για το εφέ LED αδράνειας των κουμπιών.
+Blink interval for the idle LED effect.: Διάστημα αναβοσβήματος για το εφέ LED αδράνειας.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Διάστημα αναβοσβήματος της ένδειξης RPM του παλιού τιμονιού σε χιλιοστά του δευτερολέπτου.
+Blink interval for the telemetry idle LED effect.: Διάστημα αναβοσβήματος για το εφέ LED αδράνειας τηλεμετρίας.
+Calibrate automatically using the Calibration button.: Αυτόματη βαθμονόμηση με το κουμπί «Βαθμονόμηση».
+Choose by ear; preview with the Play button.: Επιλέξτε ακουστικά, κάντε προεπισκόπηση με το κουμπί «Αναπαραγωγή».
+Choose how the RPM LEDs are controlled.: Επιλέξτε πώς ελέγχονται τα LED RPM.
+Choose how the clutch paddles behave.: Επιλέξτε τη συμπεριφορά των πτερυγίων συμπλέκτη.
+Choose how the dash RPM LEDs are controlled.: Επιλέξτε πώς ελέγχονται τα LED RPM της οθόνης.
+Choose how the dash flag LEDs are controlled.: Επιλέξτε πώς ελέγχονται τα LED σημαιών της οθόνης.
+Choose how the older wheel's RPM LEDs are controlled.: Επιλέξτε πώς ελέγχονται τα LED RPM του παλιού τιμονιού.
+Choose whether the handbrake is read as an analog axis or a digital button.: Επιλέξτε αν το χειρόφρενο διαβάζεται ως αναλογικός άξονας ή ως ψηφιακό κουμπί.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Συντηρητική (στόχος 50 °C) για πιο αθόρυβη λειτουργία, Ριζική (60 °C) για σταθερή απόδοση.
+Constant: Σταθερό
+Buttons for most sims; Knob if the game supports encoder input.: Κουμπιά για τα περισσότερα sim, περιστροφικό κουμπί αν το παιχνίδι υποστηρίζει είσοδο κωδικοποιητή.
+Cycle through headlight modes instead of using discrete buttons.: Εναλλαγή λειτουργιών προβολέων αντί για διακριτά κουμπιά.
+Cycle through wiper modes instead of using discrete buttons.: Εναλλαγή λειτουργιών υαλοκαθαριστήρα αντί για διακριτά κουμπιά.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad για πλοήγηση στα μενού, κουμπιά για πρόσθετες εισόδους.
+Damping applied at high wheel speeds.: Απόσβεση που εφαρμόζεται σε υψηλές ταχύτητες περιστροφής του τιμονιού.
+Damping effect generated by the wheel base.: Εφέ απόσβεσης που παράγεται από τη βάση τιμονιού.
+Disable if you do not use the MOZA mobile app.: Απενεργοποιήστε το αν δεν χρησιμοποιείτε την εφαρμογή MOZA για κινητά.
+Disable on Linux; only enable if FH5 fails to detect the base.: Απενεργοποιήστε το στο Linux, ενεργοποιήστε το μόνο αν το FH5 δεν ανιχνεύει τη βάση.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Απενεργοποιήστε το στο Linux, ενεργοποιήστε το μόνο αν το FH5 δεν ανιχνεύει τα πεντάλ.
+Emulate a single quick wipe when a wiper mode is activated.: Εξομοίωση ενός μόνο γρήγορου σκουπίσματος όταν ενεργοποιείται λειτουργία υαλοκαθαριστήρα.
+Enable Bluetooth on the wheel base for the mobile app.: Ενεργοποίηση Bluetooth στη βάση τιμονιού για την εφαρμογή κινητού.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Ενεργοποίηση λειτουργίας συμβατότητας Forza Horizon 5 στα πεντάλ.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Ενεργοποίηση λειτουργίας συμβατότητας Forza Horizon 5 στη βάση τιμονιού.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Ενεργοποίηση εξόδου Force Feedback. (Η κατάσταση του διακόπτη αντιστρέφεται εσωτερικά: ON σημαίνει ότι το FFB είναι ενεργό.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Ενεργοποιήστε την Προστασία Hands-Off για να μειωθεί η ανεπιθύμητη κίνηση του τιμονιού όταν το αφήνετε.
+Enable the base status LED.: Ενεργοποίηση της LED κατάστασης βάσης.
+Fan and thermal control strategy.: Στρατηγική ελέγχου ανεμιστήρα και θερμοκρασίας.
+Friction effect generated by the wheel base.: Εφέ τριβής που παράγεται από τη βάση τιμονιού.
+Gain for game-generated damper effects.: Κέρδος για εφέ απόσβεσης που δημιουργεί το παιχνίδι.
+Gain for game-generated friction effects.: Κέρδος για εφέ τριβής που δημιουργεί το παιχνίδι.
+Gain for game-generated inertia effects.: Κέρδος για εφέ αδράνειας που δημιουργεί το παιχνίδι.
+Gain for game-generated spring effects.: Κέρδος για εφέ ελατηρίου που δημιουργεί το παιχνίδι.
+Global road texture and detail sensitivity.: Συνολική ευαισθησία υφής δρόμου και λεπτομέρειας.
+Keep game FFB active when the soft limit is engaged.: Διατήρηση ενεργού του FFB παιχνιδιού όταν ενεργοποιείται το μαλακό όριο.
+Maximum rotational speed of the wheel.: Μέγιστη ταχύτητα περιστροφής του τιμονιού.
+Maximum torque output delivered by the wheel base.: Μέγιστη ροπή εξόδου από τη βάση τιμονιού.
+NEVER use it. It actually breaks FFB in a lot of games: ΜΗΝ το χρησιμοποιήσετε ΠΟΤΕ. Σπάει στην πραγματικότητα το FFB σε πολλά παιχνίδια
+Overall strength of game force feedback.: Συνολική ισχύς του Force Feedback του παιχνιδιού.
+Put the wheel base into standby mode.: Θέση βάσης τιμονιού σε λειτουργία αναμονής.
+Reverse the direction of force feedback.: Αντιστροφή κατεύθυνσης του Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Ορίστε το κεντρικό σημείο του τιμονιού. Γυρίστε το τιμόνι στο επιθυμητό κέντρο και μετά πατήστε «Κέντραρισμα».
+Total rotation angle from lock to lock.: Συνολική γωνία περιστροφής από τέρμα σε τέρμα.
+Speed at which high-speed damping begins to apply.: Ταχύτητα στην οποία αρχίζει να εφαρμόζεται η απόσβεση υψηλής ταχύτητας.
+Spring effect pulling the wheel to center.: Εφέ ελατηρίου που τραβά το τιμόνι προς το κέντρο.
+Stiffness of the soft limit at the rotation boundary.: Ακαμψία του μαλακού ορίου στο όριο περιστροφής.
+Strength of the soft limit effect.: Ισχύς του εφέ μαλακού ορίου.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Δοκιμάστε πρώτα τη Λειτουργία 1, αλλάξτε σε Λειτουργία 2 αν οι ταλαντώσεις συνεχίζονται.
+Use sparingly; too much damping makes the wheel feel muddy.: Χρησιμοποιήστε με φειδώ, η υπερβολική απόσβεση κάνει το τιμόνι να μοιάζει λασπωμένο.
+Leave at 0 % unless high-speed rotation feels unstable.: Αφήστε στο 0 % εκτός αν η γρήγορη περιστροφή φαίνεται ασταθής.
+Leave at 100 % unless you need to limit wheel spin.: Αφήστε στο 100 % εκτός αν χρειάζεται να περιορίσετε την ταχύτητα περιστροφής του τιμονιού.
+Start at 100 %.: Ξεκινήστε από 100 %.
+Start at 100 %; cut rumble by lowering this band.: Ξεκινήστε από 100 %, μειώστε το βουητό χαμηλώνοντας αυτή τη ζώνη.
+Start at 100 %; raise slightly for more high-frequency detail.: Ξεκινήστε από 100 %, ανεβάστε ελαφρώς για περισσότερη λεπτομέρεια υψηλών συχνοτήτων.
+Start at 80 % and adjust per game.: Ξεκινήστε από 80 % και προσαρμόστε ανά παιχνίδι.
+Keep on unless debugging or using an E-Stop.: Κρατήστε το ενεργό εκτός αν κάνετε αποσφαλμάτωση ή χρησιμοποιείτε E-Stop.
+Keep off during normal use.: Κρατήστε το ανενεργό κατά την κανονική χρήση.
+Off; enable only if a specific game inverts FFB.: Ανενεργό, ενεργοποιήστε το μόνο αν κάποιο παιχνίδι αντιστρέφει το FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Ανενεργό για κανονική λειτουργία, ενεργοποιήστε το μόνο αν η είσοδος του πεντάλ είναι αντεστραμμένη.
+Off for normal operation; enable only if the input is inverted.: Ανενεργό για κανονική λειτουργία, ενεργοποιήστε το μόνο αν η είσοδος είναι αντεστραμμένη.
+Off for normal operation; enable only if upshift/downshift are swapped.: Ανενεργό για κανονική λειτουργία, ενεργοποιήστε το μόνο αν οι αλλαγές προς τα πάνω/κάτω είναι αντιστραμμένες.
+Reverse the brake pedal direction.: Αντιστροφή κατεύθυνσης πεντάλ φρένου.
+Reverse the clutch pedal direction.: Αντιστροφή κατεύθυνσης πεντάλ συμπλέκτη.
+Reverse the throttle pedal direction.: Αντιστροφή κατεύθυνσης πεντάλ γκαζιού.
+Reverse the handbrake input direction.: Αντιστροφή κατεύθυνσης εισόδου χειρόφρενου.
+Reverse the shift direction of the sequential shifter.: Αντιστροφή κατεύθυνσης αλλαγών του σειριακού μοχλού ταχυτήτων.
+'On': Ενεργό
+Play a startup sound when the base powers on.: Αναπαραγωγή ήχου εκκίνησης όταν ενεργοποιείται η βάση.
+Play the selected startup music track now.: Αναπαραγωγή του επιλεγμένου κομματιού μουσικής εκκίνησης τώρα.
+Select the startup music track.: Επιλογή κομματιού μουσικής εκκίνησης.
+Startup music volume.: Ένταση μουσικής εκκίνησης.
+Use to preview the selected track and volume.: Χρησιμοποιήστε το για προεπισκόπηση του επιλεγμένου κομματιού και της έντασης.
+Off if you prefer a silent startup.: Ανενεργό αν προτιμάτε αθόρυβη εκκίνηση.
+FFB equalizer band at 10 Hz.: Ζώνη ισοσταθμιστή FFB στα 10 Hz.
+FFB equalizer band at 15 Hz.: Ζώνη ισοσταθμιστή FFB στα 15 Hz.
+FFB equalizer band at 25 Hz.: Ζώνη ισοσταθμιστή FFB στα 25 Hz.
+FFB equalizer band at 40 Hz.: Ζώνη ισοσταθμιστή FFB στα 40 Hz.
+FFB equalizer band at 60 Hz.: Ζώνη ισοσταθμιστή FFB στα 60 Hz.
+FFB equalizer band at 100 Hz.: Ζώνη ισοσταθμιστή FFB στα 100 Hz.
+FFB curve output at 20 % game FFB input.: Έξοδος καμπύλης FFB στο 20 % της εισόδου FFB του παιχνιδιού.
+FFB curve output at 40 % game FFB input.: Έξοδος καμπύλης FFB στο 40 % της εισόδου FFB του παιχνιδιού.
+FFB curve output at 60 % game FFB input.: Έξοδος καμπύλης FFB στο 60 % της εισόδου FFB του παιχνιδιού.
+FFB curve output at 80 % game FFB input.: Έξοδος καμπύλης FFB στο 80 % της εισόδου FFB του παιχνιδιού.
+FFB curve output at 100 % game FFB input.: Έξοδος καμπύλης FFB στο 100 % της εισόδου FFB του παιχνιδιού.
+Brake curve output at 20 % raw input.: Έξοδος καμπύλης φρένου στο 20 % της ακατέργαστης εισόδου.
+Brake curve output at 40 % raw input.: Έξοδος καμπύλης φρένου στο 40 % της ακατέργαστης εισόδου.
+Brake curve output at 60 % raw input.: Έξοδος καμπύλης φρένου στο 60 % της ακατέργαστης εισόδου.
+Brake curve output at 80 % raw input.: Έξοδος καμπύλης φρένου στο 80 % της ακατέργαστης εισόδου.
+Brake curve output at 100 % raw input.: Έξοδος καμπύλης φρένου στο 100 % της ακατέργαστης εισόδου.
+Throttle curve output at 20 % raw input.: Έξοδος καμπύλης γκαζιού στο 20 % της ακατέργαστης εισόδου.
+Throttle curve output at 40 % raw input.: Έξοδος καμπύλης γκαζιού στο 40 % της ακατέργαστης εισόδου.
+Throttle curve output at 60 % raw input.: Έξοδος καμπύλης γκαζιού στο 60 % της ακατέργαστης εισόδου.
+Throttle curve output at 80 % raw input.: Έξοδος καμπύλης γκαζιού στο 80 % της ακατέργαστης εισόδου.
+Throttle curve output at 100 % raw input.: Έξοδος καμπύλης γκαζιού στο 100 % της ακατέργαστης εισόδου.
+Clutch curve output at 20 % raw input.: Έξοδος καμπύλης συμπλέκτη στο 20 % της ακατέργαστης εισόδου.
+Clutch curve output at 40 % raw input.: Έξοδος καμπύλης συμπλέκτη στο 40 % της ακατέργαστης εισόδου.
+Clutch curve output at 60 % raw input.: Έξοδος καμπύλης συμπλέκτη στο 60 % της ακατέργαστης εισόδου.
+Clutch curve output at 80 % raw input.: Έξοδος καμπύλης συμπλέκτη στο 80 % της ακατέργαστης εισόδου.
+Clutch curve output at 100 % raw input.: Έξοδος καμπύλης συμπλέκτη στο 100 % της ακατέργαστης εισόδου.
+Handbrake curve output at 20 % raw input.: Έξοδος καμπύλης χειρόφρενου στο 20 % της ακατέργαστης εισόδου.
+Handbrake curve output at 40 % raw input.: Έξοδος καμπύλης χειρόφρενου στο 40 % της ακατέργαστης εισόδου.
+Handbrake curve output at 60 % raw input.: Έξοδος καμπύλης χειρόφρενου στο 60 % της ακατέργαστης εισόδου.
+Handbrake curve output at 80 % raw input.: Έξοδος καμπύλης χειρόφρενου στο 80 % της ακατέργαστης εισόδου.
+Handbrake curve output at 100 % raw input.: Έξοδος καμπύλης χειρόφρενου στο 100 % της ακατέργαστης εισόδου.
+Throttle pedal minimum raw value.: Ελάχιστη ακατέργαστη τιμή πεντάλ γκαζιού.
+Throttle pedal maximum raw value.: Μέγιστη ακατέργαστη τιμή πεντάλ γκαζιού.
+Brake pedal minimum raw value.: Ελάχιστη ακατέργαστη τιμή πεντάλ φρένου.
+Brake pedal maximum raw value.: Μέγιστη ακατέργαστη τιμή πεντάλ φρένου.
+Clutch pedal minimum raw value.: Ελάχιστη ακατέργαστη τιμή πεντάλ συμπλέκτη.
+Clutch pedal maximum raw value.: Μέγιστη ακατέργαστη τιμή πεντάλ συμπλέκτη.
+RPM at which the first (lowest) LED turns on.: Στροφές στις οποίες ανάβει το πρώτο (χαμηλότερο) LED.
+RPM at which the second LED turns on.: Στροφές στις οποίες ανάβει το δεύτερο LED.
+RPM at which the third LED turns on.: Στροφές στις οποίες ανάβει το τρίτο LED.
+RPM at which the fourth LED turns on.: Στροφές στις οποίες ανάβει το τέταρτο LED.
+RPM at which the fifth LED turns on.: Στροφές στις οποίες ανάβει το πέμπτο LED.
+RPM at which the sixth LED turns on.: Στροφές στις οποίες ανάβει το έκτο LED.
+RPM at which the seventh LED turns on.: Στροφές στις οποίες ανάβει το έβδομο LED.
+RPM at which the eighth LED turns on.: Στροφές στις οποίες ανάβει το όγδοο LED.
+RPM at which the ninth LED turns on.: Στροφές στις οποίες ανάβει το ένατο LED.
+RPM at which the tenth (highest) LED turns on.: Στροφές στις οποίες ανάβει το δέκατο (υψηλότερο) LED.
+Brightness of the RGB buttons.: Φωτεινότητα των κουμπιών RGB.
+Brightness of the RPM LEDs.: Φωτεινότητα των LED RPM.
+Brightness of the dash RPM LEDs.: Φωτεινότητα των LED RPM της οθόνης.
+Brightness of the dash flag LEDs.: Φωτεινότητα των LED σημαιών της οθόνης.
+Brightness of the older wheel's RPM LEDs.: Φωτεινότητα των LED RPM του παλιού τιμονιού.
+Brightness of the sequential shifter LEDs.: Φωτεινότητα των LED του σειριακού μοχλού ταχυτήτων.
+Enable for cars without auto-blip if you heel-and-toe manually.: Ενεργοποιήστε το για αυτοκίνητα χωρίς αυτόματο χτύπημα γκαζιού αν κάνετε heel-and-toe χειροκίνητα.
+Enable for games that have only a simple headlight on/off control.: Ενεργοποιήστε το για παιχνίδια που έχουν μόνο απλό διακόπτη προβολέων on/off.
+Enable for games that only support a single headlight toggle.: Ενεργοποιήστε το για παιχνίδια που υποστηρίζουν μόνο μία εναλλαγή προβολέων.
+Enable for games that only support a single wiper toggle.: Ενεργοποιήστε το για παιχνίδια που υποστηρίζουν μόνο μία εναλλαγή υαλοκαθαριστήρα.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Ενεργοποιήστε το για μεγαλύτερη εμβύθιση αν η ρύθμιση τιμονιού/μοχλού αντιστοιχίζει είσοδο πίσω υαλοκαθαριστήρα στην ανάφλεξη.
+Enable for powerful bases if the wheel oscillates when released.: Ενεργοποιήστε το για ισχυρές βάσεις αν το τιμόνι ταλαντεύεται όταν το αφήνετε.
+Enable if the preset targets a car driven with a sequential shifter.: Ενεργοποιήστε το αν το προφίλ αφορά αυτοκίνητο που οδηγείται με σειριακό μοχλό ταχυτήτων.
+Enable if the preset targets a car driven with an H-pattern shifter.: Ενεργοποιήστε το αν το προφίλ αφορά αυτοκίνητο με μοχλό ταχυτήτων H.
+Enable if the preset targets a car driven with multifunction stalks.: Ενεργοποιήστε το αν το προφίλ αφορά αυτοκίνητο με πολυλειτουργικούς μοχλούς στήλης.
+Enable if the preset targets a car that uses the handbrake.: Ενεργοποιήστε το αν το προφίλ αφορά αυτοκίνητο που χρησιμοποιεί χειρόφρενο.
+Enable if you want the sequential module and paddles to share bindings.: Ενεργοποιήστε το αν θέλετε η σειριακή μονάδα και τα πτερύγια να μοιράζονται αντιστοιχίσεις.
+Enable if you want to retain road feel at the limit.: Ενεργοποιήστε το αν θέλετε να διατηρείται η αίσθηση του δρόμου στο όριο.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Ενεργοποιήστε το αν το αυτοκίνητό σας απαιτεί σύντομη είσοδο σκουπίσματος πριν αναλάβει η επιλεγμένη λειτουργία.
+Enable if your game expects a held input for turn signals.: Ενεργοποιήστε το αν το παιχνίδι σας περιμένει παρατεταμένη είσοδο για τα φλας.
+Enable if your game expects a toggle input for turn signals.: Ενεργοποιήστε το αν το παιχνίδι σας περιμένει είσοδο εναλλαγής για τα φλας.
+Enable only the combinations you use frequently to avoid accidental triggers.: Ενεργοποιήστε μόνο τους συνδυασμούς που χρησιμοποιείτε συχνά για να αποφεύγετε τυχαίες ενεργοποιήσεις.
+Enable or disable wheel button combinations for quick settings changes.: Ενεργοποιήστε ή απενεργοποιήστε συνδυασμούς κουμπιών του τιμονιού για γρήγορες αλλαγές ρυθμίσεων.
+Flags for game telemetry; On for a static display; Off to disable.: Σημαίες για την τηλεμετρία του παιχνιδιού, Ενεργό για σταθερή ένδειξη, Ανενεργό για απενεργοποίηση.
+Games usually provide their own centering spring; set this low.: Τα παιχνίδια συνήθως παρέχουν το δικό τους ελατήριο κεντραρίσματος, κρατήστε το χαμηλά.
+General simulated rotational inertia added to all wheel movement.: Γενική προσομοιωμένη περιστροφική αδράνεια που προστίθεται σε κάθε κίνηση του τιμονιού.
+Handbrake range end (maximum value).: Τέλος εύρους χειρόφρενου (μέγιστη τιμή).
+Handbrake range start (minimum value).: Αρχή εύρους χειρόφρενου (ελάχιστη τιμή).
+Hold the turn signal button for as long as the signal should stay active.: Κρατήστε πατημένο το κουμπί φλας όσο θέλετε να παραμείνει ενεργό το σήμα.
+How long the throttle blip lasts.: Διάρκεια του χτυπήματος γκαζιού.
+Include H-pattern shifter settings in this preset.: Συμπερίληψη ρυθμίσεων μοχλού ταχυτήτων H σε αυτό το προφίλ.
+Include base (wheelbase) settings in this preset.: Συμπερίληψη ρυθμίσεων βάσης τιμονιού σε αυτό το προφίλ.
+Include dash LED colors in this preset.: Συμπερίληψη χρωμάτων LED οθόνης σε αυτό το προφίλ.
+Include dash indicator settings in this preset.: Συμπερίληψη ρυθμίσεων ενδείξεων οθόνης σε αυτό το προφίλ.
+Include handbrake settings in this preset.: Συμπερίληψη ρυθμίσεων χειρόφρενου σε αυτό το προφίλ.
+Include multifunction stalk settings in this preset.: Συμπερίληψη ρυθμίσεων πολυλειτουργικών μοχλών στήλης σε αυτό το προφίλ.
+Include pedal settings in this preset.: Συμπερίληψη ρυθμίσεων πεντάλ σε αυτό το προφίλ.
+Include sequential shifter settings in this preset.: Συμπερίληψη ρυθμίσεων σειριακού μοχλού ταχυτήτων σε αυτό το προφίλ.
+Include wheel LED colors in this preset.: Συμπερίληψη χρωμάτων LED τιμονιού σε αυτό το προφίλ.
+Include wheel settings in this preset.: Συμπερίληψη ρυθμίσεων τιμονιού σε αυτό το προφίλ.
+Inertia applied by hands-off protection when you release the wheel.: Αδράνεια που εφαρμόζεται από την Προστασία Hands-Off όταν αφήνετε το τιμόνι.
+LED animation played on the RGB buttons when telemetry shows idle.: Κινούμενο σχέδιο LED στα κουμπιά RGB όταν η τηλεμετρία δείχνει αδράνεια.
+LED animation played on the RPM LEDs when telemetry shows idle.: Κινούμενο σχέδιο LED στα LED RPM όταν η τηλεμετρία δείχνει αδράνεια.
+LED animation played when the wheel is idle.: Κινούμενο σχέδιο LED όταν το τιμόνι βρίσκεται σε αδράνεια.
+Low values add realism; high values can mask details.: Οι χαμηλές τιμές προσθέτουν ρεαλισμό, οι υψηλές μπορούν να κρύψουν λεπτομέρειες.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Κάντε τον σειριακό μοχλό ταχυτήτων να χρησιμοποιεί τις ίδιες εισόδους κουμπιών με τα πτερύγια αλλαγής ταχυτήτων του τιμονιού.
+Make turn signals toggle on/off with each press instead of being held.: Κάντε τα φλας να ενεργοποιούνται/απενεργοποιούνται με κάθε πάτημα αντί να κρατιούνται πατημένα.
+Middle for most users; Soft for quieter operation.: Μέτριο για τους περισσότερους χρήστες, μαλακό για πιο αθόρυβη λειτουργία.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Λεπτά αδράνειας πριν ξεκινήσει ο φωτισμός αδράνειας. Το 0 απενεργοποιεί το χρονικό όριο.
+Off by default; enable only if you want per-preset wheel colors.: Ανενεργό από προεπιλογή, ενεργοποιήστε το μόνο αν θέλετε χρώματα τιμονιού ανά προφίλ.
+Off to disable idle lighting; Breathing for a subtle effect.: Ανενεργό για απενεργοποίηση του φωτισμού αδράνειας, «Αναπνοή» για διακριτικό εφέ.
+Off to disable; Color cycle for a rainbow effect.: Ανενεργό για απενεργοποίηση, εναλλαγή χρωμάτων για εφέ ουράνιου τόξου.
+Off to disable; Color cycle to match the RPM LEDs.: Ανενεργό για απενεργοποίηση, εναλλαγή χρωμάτων για να ταιριάζει με τα LED RPM.
+Offset the first curve point to the left or right.: Μετατοπίστε το πρώτο σημείο της καμπύλης αριστερά ή δεξιά.
+On for a complete car-specific setup.: Ενεργό για πλήρη ρύθμιση συγκεκριμένου αυτοκινήτου.
+On if the preset should restore dash LED behavior.: Ενεργό αν το προφίλ πρέπει να επαναφέρει τη συμπεριφορά των LED της οθόνης.
+On if the preset should restore dash color settings.: Ενεργό αν το προφίλ πρέπει να επαναφέρει τις ρυθμίσεις χρωμάτων της οθόνης.
+On if your base has the LED.: Ενεργό αν η βάση σας διαθέτει LED.
+Percent is easier to transfer between cars; RPM is more precise.: Το ποσοστό μεταφέρεται ευκολότερα μεταξύ αυτοκινήτων, το RPM είναι πιο ακριβές.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM για RPM καθοδηγούμενο από το παιχνίδι, Ανενεργό για απενεργοποίηση, Ενεργό για σταθερή ένδειξη.
+Select the RPM LED display layout on older wheels.: Επιλέξτε τη διάταξη εμφάνισης LED RPM σε παλιότερα τιμόνια.
+Select the RPM LED display layout.: Επιλέξτε τη διάταξη εμφάνισης LED RPM.
+Select the hands-off protection algorithm.: Επιλέξτε τον αλγόριθμο Προστασίας Hands-Off.
+Set according to your car's power band.: Ρυθμίστε ανάλογα με την καμπύλη ισχύος του αυτοκινήτου σας.
+Set the left analog stick to behave as buttons or as a D-pad.: Ρυθμίστε τον αριστερό αναλογικό μοχλό να λειτουργεί ως κουμπιά ή ως D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: Ρυθμίστε τον περιστροφικό κωδικοποιητή να λειτουργεί ως κουμπιά ή ως περιστροφικό κουμπί.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Ρυθμίστε πρώτα από την αναλογία διεύθυνσης του παιχνιδιού, 540–900 ° είναι τυπικές για αυτοκίνητα δρόμου.
+Skip positional headlight states and use only on/off.: Παράλειψη των ενδιάμεσων θέσεων των προβολέων και χρήση μόνο on/off.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: «Διαχωρισμένη» για ανεξάρτητο έλεγχο συμπλέκτη/σημείου σύμπλεξης, «Συνδυασμένη» για έναν αναλογικό συμπλέκτη.
+Start around 50 % and adjust until downshifts are smooth.: Ξεκινήστε γύρω στο 50 % και προσαρμόστε μέχρι οι αλλαγές προς τα κάτω να είναι ομαλές.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Τηλεμετρία για RPM καθοδηγούμενο από το παιχνίδι, Στατική για σταθερό χρώμα, Ανενεργό για απενεργοποίηση.
+Throttle output level used for the auto blip.: Επίπεδο εξόδου γκαζιού για το αυτόματο χτύπημα γκαζιού.
+Try both modes to see which matches your dash hardware.: Δοκιμάστε και τις δύο λειτουργίες για να δείτε ποια ταιριάζει με το υλικό της οθόνης σας.
+Try both modes to see which matches your wheel hardware.: Δοκιμάστε και τις δύο λειτουργίες για να δείτε ποια ταιριάζει με το υλικό του τιμονιού σας.
+Try this alternative if the standard wiper compatibility does not work.: Δοκιμάστε αυτή την εναλλακτική αν η τυπική συμβατότητα υαλοκαθαριστήρα δεν λειτουργεί.
+Use only when the in-game wheel does not match your physical wheel.: Χρησιμοποιήστε το μόνο όταν το τιμόνι του παιχνιδιού δεν ταιριάζει με το φυσικό σας τιμόνι.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Χρησιμοποιήστε ποσοστό των μέγιστων στροφών ή ακριβείς τιμές RPM για τα σημεία χρονισμού του παλιού τιμονιού.
+Use percentage of max RPM or exact RPM values for timing points.: Χρησιμοποιήστε ποσοστό των μέγιστων στροφών ή ακριβείς τιμές RPM για τα σημεία χρονισμού.
+Use the rear wiper stalk input as an ignition/start button.: Χρησιμοποιήστε την είσοδο του μοχλού πίσω υαλοκαθαριστήρα ως κουμπί ανάφλεξης/εκκίνησης.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Χρησιμοποιήστε κίνηση πάνω/κάτω για τον έλεγχο του υαλοκαθαριστήρα αντί για διακριτά κουμπιά.
+Key Combination Settings: Ρυθμίσεις συνδυασμών πλήκτρων
+Include Devices: Συμπερίληψη συσκευών
+Limit = {limit}°: Όριο = {limit}°
+Fully depress throttle once: Πατήστε τέρμα το γκάζι μία φορά
+Fully depress brake once: Πατήστε τέρμα το φρένο μία φορά
+Fully depress clutch once: Πατήστε τέρμα τον συμπλέκτη μία φορά
+Fully depress the pedal once, then press Calibrate.: Πατήστε τέρμα το πεντάλ μία φορά και μετά πατήστε «Βαθμονόμηση».
+If you don't have ES wheel, please update it to the newest firmware: Αν δεν έχετε τιμόνι ES, παρακαλούμε ενημερώστε το στο νεότερο υλικολογισμικό
+These colors are not saved to the dash: Αυτά τα χρώματα δεν αποθηκεύονται στην οθόνη
+More to come...: Περισσότερα έρχονται...
+Doesn't overwrite unavailable devices: Δεν αντικαθιστά μη διαθέσιμες συσκευές
+These colors are not saved to the wheel: Αυτά τα χρώματα δεν αποθηκεύονται στο τιμόνι
+'Default: {name}': 'Προεπιλογή: {name}'
+Rotary {n} mode: Λειτουργία περιστροφικού κωδικοποιητή {n}
+Device disconnected...: Η συσκευή αποσυνδέθηκε...
+'Device disconnected. Trying wheel id: {id}...': 'Η συσκευή αποσυνδέθηκε. Δοκιμή αναγνωριστικού τιμονιού: {id}...'
+Preset settings: Ρυθμίσεις προφίλ
+Preset name: Όνομα προφίλ
+Automatic activation: Αυτόματη ενεργοποίηση
+Apply automatically: Εφαρμογή αυτόματα
+Apply when selected process is running: Εφαρμογή όταν εκτελείται η επιλεγμένη διεργασία
+Process name: Όνομα διεργασίας
+Select running process: Επιλογή εκτελούμενης διεργασίας
+Default preset: Προεπιλεγμένο προφίλ
+Activate if no other automatic preset applies: Ενεργοποίηση αν δεν ισχύει άλλο αυτόματο προφίλ
+Delete: Διαγραφή
+Back: Πίσω
+Process name filter: Φίλτρο ονόματος διεργασίας
+Process list: Λίστα διεργασιών
+Enter at least three letters: Εισαγάγετε τουλάχιστον τρία γράμματα
+Map game force feedback strength to wheel base output strength at different input levels.: Αντιστοίχιση της ισχύος Force Feedback του παιχνιδιού με την ισχύ εξόδου της βάσης τιμονιού σε διαφορετικά επίπεδα εισόδου.
+Reset all base settings to their default values.: Επαναφορά όλων των ρυθμίσεων της βάσης στις προεπιλεγμένες τιμές.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Ξεκινήστε με το προφίλ «Γραμμική», χρησιμοποιήστε άλλα προφίλ μόνο αν θέλετε συγκεκριμένη μη γραμμική απόκριση.
+Use this if the wheel base behaves unexpectedly after tuning.: Χρησιμοποιήστε το αν η βάση τιμονιού συμπεριφέρεται απρόσμενα μετά τη ρύθμιση.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Χρώματα των LED ένδειξης RPM της οθόνης από χαμηλές έως υψηλές στροφές κινητήρα.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Χρώματα που χρησιμοποιούνται στη δοκιμαστική ακολουθία αναβοσβήματος των ενδείξεων της οθόνης. Δεν αποθηκεύονται στην οθόνη.
+Default colors for the telemetry flag LEDs on the dash.: Προεπιλεγμένα χρώματα για τα LED σημαιών τηλεμετρίας στην οθόνη.
+Green (low), Red (mid), Magenta (high): Πράσινο (χαμηλό), Κόκκινο (μεσαίο), Ματζέντα (υψηλό)
+Only visible in RPM mode; tune per car and track.: Ορατό μόνο σε λειτουργία RPM, ρυθμίστε ανά αυτοκίνητο και πίστα.
+RPM LED activation points as exact RPM values.: Σημεία ενεργοποίησης των LED RPM ως ακριβείς τιμές RPM.
+RPM LED activation points as percentages of max RPM.: Σημεία ενεργοποίησης των LED RPM ως ποσοστά των μέγιστων στροφών.
+Reset all dash indicator settings to their default values.: Επαναφορά όλων των ρυθμίσεων ενδείξεων της οθόνης στις προεπιλεγμένες τιμές.
+Run a preview of the dash RPM and flag indicator patterns.: Εκτελέστε προεπισκόπηση των μοτίβων των ενδείξεων RPM και σημαιών της οθόνης.
+Set colors that match your preferred flag meanings.: Ορίστε χρώματα που ταιριάζουν με τις προτιμώμενες σημασίες σημαιών σας.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Χρησιμοποιήστε διακριτά χρώματα για κάθε εύρος στροφών ώστε να διαβάζονται εύκολα με μια ματιά.
+Use the Early/Normal/Late presets as a starting point.: Χρησιμοποιήστε τις προεπιλογές Νωρίς/Κανονικά/Αργά ως σημείο εκκίνησης.
+Use this if LED timing or colors become inconsistent.: Χρησιμοποιήστε το αν ο χρονισμός ή τα χρώματα των LED γίνουν ασυνεπή.
+Use to verify LED placement and colors without launching a game.: Χρησιμοποιήστε το για έλεγχο της θέσης και των χρωμάτων των LED χωρίς να ξεκινήσετε παιχνίδι.
+Used only for the Test button preview.: Χρησιμοποιείται μόνο για την προεπισκόπηση του κουμπιού «Δοκιμή».
+No generic devices have been added to the detection fix list yet.: Δεν έχουν προστεθεί ακόμη γενικές συσκευές στη λίστα διορθώσεων ανίχνευσης.
+No suitable generic joysticks were found to add to the detection fix list.: Δεν βρέθηκαν κατάλληλα γενικά joysticks για προσθήκη στη λίστα διορθώσεων ανίχνευσης.
+Return to the list of configured generic devices.: Επιστροφή στη λίστα των διαμορφωμένων γενικών συσκευών.
+Use after reviewing available joysticks to add to the detection fix list.: Χρησιμοποιήστε το αφού δείτε τα διαθέσιμα joysticks που θα προστεθούν στη λίστα διορθώσεων ανίχνευσης.
+Calibrate the H-pattern shifter gate positions.: Βαθμονόμηση των θέσεων των αυλακώσεων του μοχλού ταχυτήτων H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Ακολουθήστε τη σειρά που εμφανίζεται στη γραμμή: R, 7η, R, Νεκρά.'
+Reset the H-pattern auto-blip settings to their default values.: Επαναφορά των ρυθμίσεων αυτόματου χτυπήματος γκαζιού του μοχλού H στις προεπιλεγμένες τιμές.
+Use this if throttle blip behavior becomes inconsistent.: Χρησιμοποιήστε το αν η συμπεριφορά του χτυπήματος γκαζιού γίνει ασυνεπής.
+Calibrate the handbrake input range.: Βαθμονόμηση του εύρους εισόδου του χειρόφρενου.
+Handbrake response curve from raw input to game output.: Καμπύλη απόκρισης χειρόφρενου από την ακατέργαστη είσοδο στην έξοδο του παιχνιδιού.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Γραμμική για απόκριση 1:1, χρησιμοποιήστε άλλα προφίλ μόνο αν χρειάζεστε συγκεκριμένη αίσθηση.
+Pull the handbrake fully once when prompted.: Τραβήξτε τέρμα το χειρόφρενο μία φορά όταν σας ζητηθεί.
+Reset the handbrake settings to their default values.: Επαναφορά των ρυθμίσεων του χειρόφρενου στις προεπιλεγμένες τιμές.
+Use this if the handbrake response feels wrong after tuning.: Χρησιμοποιήστε το αν η απόκριση του χειρόφρενου φαίνεται λάθος μετά τη ρύθμιση.
+Show information about the Boxflat application and version.: Εμφάνιση πληροφοριών για την εφαρμογή Boxflat και την έκδοση.
+Use to check the installed version and project links.: Χρησιμοποιήστε το για να δείτε την εγκατεστημένη έκδοση και τους συνδέσμους του έργου.
+Apply workarounds so some games detect MOZA devices correctly.: Εφαρμογή διορθώσεων ώστε ορισμένα παιχνίδια να ανιχνεύουν σωστά τις συσκευές MOZA.
+Automatically load the default preset when Boxflat starts.: Αυτόματη φόρτωση του προεπιλεγμένου προφίλ κατά την εκκίνηση του Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Απενεργοποιήστε το με Proton 10+ ή Wine 10+, ενεργοποιήστε το μόνο αν κάποιο παιχνίδι εξακολουθεί να μην ανιχνεύει το τιμόνι.
+Enable if you want Boxflat available without manually launching it.: Ενεργοποιήστε το αν θέλετε το Boxflat διαθέσιμο χωρίς χειροκίνητη εκκίνηση.
+Enable if you want your default preset applied at startup.: Ενεργοποιήστε το αν θέλετε να εφαρμόζεται το προεπιλεγμένο προφίλ κατά την εκκίνηση.
+Enable only when running on startup with background mode active.: Ενεργοποιήστε το μόνο όταν εκτελείται στην εκκίνηση με ενεργή λειτουργία παρασκηνίου.
+Enable to keep presets and device handling active.: Ενεργοποιήστε το για να μένουν ενεργά τα προφίλ και ο χειρισμός συσκευών.
+Enter a number; click Read first to see the current value.: Εισαγάγετε έναν αριθμό, κάντε κλικ στο «Ανάγνωση» πρώτα για να δείτε την τρέχουσα τιμή.
+Expose brake calibration controls in the Pedals panel.: Εμφάνιση χειριστηρίων βαθμονόμησης φρένων στον πίνακα «Πεντάλ».
+Keep Boxflat running in the background after the window is closed.: Διατηρήστε το Boxflat σε λειτουργία στο παρασκήνιο μετά το κλείσιμο του παραθύρου.
+Only enable if you need to recalibrate brake limits; use with care.: Ενεργοποιήστε το μόνο αν χρειάζεται να επαναβαθμονομήσετε τα όρια φρένου, χρησιμοποιήστε το με προσοχή.
+Read the current value, write a new value, or open the command database.: Διαβάστε την τρέχουσα τιμή, γράψτε μια νέα τιμή ή ανοίξτε τη βάση δεδομένων εντολών.
+Serial command name to read or write.: Όνομα σειριακής εντολής για ανάγνωση ή εγγραφή.
+Start Boxflat automatically when you log in.: Εκκίνηση του Boxflat αυτόματα κατά τη σύνδεσή σας.
+Start Boxflat without showing the main window.: Εκκίνηση του Boxflat χωρίς εμφάνιση του κύριου παραθύρου.
+Use names from the serial command database.: Χρησιμοποιήστε ονόματα από τη βάση δεδομένων σειριακών εντολών.
+Use only if you know what the command does.: Χρησιμοποιήστε το μόνο αν γνωρίζετε τι κάνει η εντολή.
+Value to send with the write command.: Τιμή που αποστέλλεται με την εντολή εγγραφής.
+Use this if the pedal response feels wrong after tuning.: Χρησιμοποιήστε το αν η απόκριση του πεντάλ φαίνεται λάθος μετά τη ρύθμιση.
+Choose which device settings are included when saving or loading this preset.: Επιλέξτε ποιες ρυθμίσεις συσκευών περιλαμβάνονται κατά την αποθήκευση ή φόρτωση αυτού του προφίλ.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Εισαγάγετε ένα αρχείο προφίλ Boxflat .yml από οπουδήποτε στον υπολογιστή σας ή ανοίξτε τον φάκελο προφίλ.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Εισαγάγετε ένα κοινόχρηστο αρχείο προφίλ .yml και μετά κάντε κλικ στο «Φόρτωση» για να το εφαρμόσετε στο υλικό Moza σας.
+Include only the devices you want the preset to control.: Συμπεριλάβετε μόνο τις συσκευές που θέλετε να ελέγχει το προφίλ.
+Make sure the desired devices are included before saving.: Βεβαιωθείτε ότι οι επιθυμητές συσκευές περιλαμβάνονται πριν την αποθήκευση.
+Name for the preset being saved.: Όνομα για το προφίλ που αποθηκεύεται.
+Save the current device settings as a preset with the given name.: Αποθηκεύστε τις τρέχουσες ρυθμίσεις συσκευών ως προφίλ με το συγκεκριμένο όνομα.
+Use a descriptive name that identifies the car or game.: Χρησιμοποιήστε ένα περιγραφικό όνομα που προσδιορίζει το αυτοκίνητο ή το παιχνίδι.
+Color of the first sequential shifter LED.: Χρώμα της πρώτης λυχνίας LED του σειριακού μοχλού ταχυτήτων.
+Color of the second sequential shifter LED.: Χρώμα της δεύτερης λυχνίας LED του σειριακού μοχλού ταχυτήτων.
+Reset the sequential shifter settings to their default values.: Επαναφορά των ρυθμίσεων του σειριακού μοχλού ταχυτήτων στις προεπιλεγμένες τιμές.
+Use this if shift direction or LED behavior becomes inconsistent.: Χρησιμοποιήστε το αν η κατεύθυνση αλλαγών ή η συμπεριφορά των LED γίνει ασυνεπής.
+Reset all multifunction stalk compatibility settings to their default values.: Επαναφορά όλων των ρυθμίσεων συμβατότητας των πολυλειτουργικών μοχλών στήλης στις προεπιλεγμένες τιμές.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Χρησιμοποιήστε το αν τα φλας, οι προβολείς ή οι υαλοκαθαριστήρες συμπεριφέρονται απρόσμενα.
+Calibrate the analog clutch paddle range.: Βαθμονόμηση του εύρους των αναλογικών πτερυγίων συμπλέκτη.
+Color of the idle LED effect on the wheel.: Χρώμα του εφέ LED αδράνειας στο τιμόνι.
+Colors of the RGB buttons on the wheel.: Χρώματα των κουμπιών RGB στο τιμόνι.
+Colors of the RPM indicator LEDs from low to high engine speed.: Χρώματα των LED ένδειξης RPM από χαμηλές έως υψηλές στροφές κινητήρα.
+Colors of the additional TSW/Racing-style button cluster.: Χρώματα της πρόσθετης ομάδας κουμπιών τύπου TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Χρώματα που χρησιμοποιούνται στη δοκιμαστική ακολουθία αναβοσβήματος τηλεμετρίας. Δεν αποθηκεύονται στο τιμόνι.
+Copy the current telemetry idle effect and interval to the button idle settings.: Αντιγραφή του τρέχοντος εφέ αδράνειας τηλεμετρίας και του διαστήματος στις ρυθμίσεις αδράνειας κουμπιών.
+Follow the on-screen instructions and fully depress both paddles.: Ακολουθήστε τις οδηγίες στην οθόνη και πατήστε τέρμα και τα δύο πτερύγια.
+Green (low), Red (mid), Blue (high): Πράσινο (χαμηλό), Κόκκινο (μεσαίο), Μπλε (υψηλό)
+Only visible on wheels that have the extra TSW buttons.: Ορατό μόνο σε τιμόνια με τα πρόσθετα κουμπιά TSW.
+Reset all wheel settings to their default values.: Επαναφορά όλων των ρυθμίσεων του τιμονιού στις προεπιλεγμένες τιμές.
+Run a preview of the RPM and button LED telemetry patterns.: Εκτελέστε προεπισκόπηση των μοτίβων τηλεμετρίας LED για RPM και κουμπιά.
+Set per-button colors to help identify controls in the dark.: Ορίστε χρώματα ανά κουμπί για να αναγνωρίζετε ευκολότερα τα χειριστήρια στο σκοτάδι.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Χρησιμοποιήστε το αν η συμπεριφορά των LED, των πτερυγίων ή των κουμπιών γίνει ασυνεπής.
+Use this to keep button and RPM idle animations consistent.: Χρησιμοποιήστε το για να διατηρούνται συνεπή τα κινούμενα σχέδια αδράνειας κουμπιών και RPM.
+White: Λευκό
+White or any dim color to avoid distraction.: Λευκό ή οποιοδήποτε διακριτικό χρώμα για να μην αποσπά την προσοχή.
+Calibrate the analog clutch paddle range for older wheel firmware.: Βαθμονόμηση του εύρους των αναλογικών πτερυγίων συμπλέκτη για παλιότερο υλικολογισμικό τιμονιού.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Χρώματα των LED ένδειξης RPM του παλιού τιμονιού από χαμηλές έως υψηλές στροφές κινητήρα.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Χρώματα που χρησιμοποιούνται στη δοκιμαστική ακολουθία αναβοσβήματος των ενδείξεων του τιμονιού. Δεν αποθηκεύονται στο τιμόνι.
+Reset all old-wheel settings to their default values.: Επαναφορά όλων των ρυθμίσεων του παλιού τιμονιού στις προεπιλεγμένες τιμές.
+Run a preview of the older wheel's RPM LED patterns.: Εκτελέστε προεπισκόπηση των μοτίβων LED RPM του παλιού τιμονιού.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Χρησιμοποιήστε το αν η συμπεριφορά των LED, των πτερυγίων ή των κουμπιών γίνει ασυνεπής σε παλιότερο τιμόνι.
+Language changed: Η γλώσσα άλλαξε
+Restart qBoxflat now to apply the selected language?: Να γίνει επανεκκίνηση του qBoxflat τώρα για να εφαρμοστεί η επιλεγμένη γλώσσα;
+You can keep using qBoxflat and restart later.: Μπορείτε να συνεχίσετε να χρησιμοποιείτε το qBoxflat και να κάνετε επανεκκίνηση αργότερα.
+Restart now: Επανεκκίνηση τώρα
 Later: Αργότερα
 Restart failed: Η επανεκκίνηση απέτυχε
-Back: Πίσω
-Delete: Διαγραφή
+qBoxflat could not be restarted. Please start it again manually.: Δεν ήταν δυνατή η επανεκκίνηση του qBoxflat. Παρακαλούμε ξεκινήστε το ξανά χειροκίνητα.
+Apply the selected language now?: Να εφαρμοστεί τώρα η επιλεγμένη γλώσσα;
+Apply now: Εφαρμογή τώρα

@@ -32,6 +32,9 @@ jobs:
             python3-psutil
           flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 
+      - name: Prepare RPM build directory
+        run: mkdir -p dist/rpm-fedora dist/rpm-opensuse
+
       - name: Verify tag matches fork version
         run: |
           git merge-base --is-ancestor "$GITHUB_SHA" origin/main || {
@@ -63,6 +66,20 @@ jobs:
 
       - name: Build Debian package
         run: python3 tools/build_deb.py --output-dir dist
+
+      - name: Build Fedora RPM
+        run: |
+          docker run --rm -v "$PWD:/src" -w /src fedora:latest sh -ec '
+            dnf install -y rpm-build python3-pyqt6 python3-pyserial python3-pyyaml python3-evdev python3-psutil
+            python3 tools/build_rpm.py --output-dir dist/rpm-fedora
+          '
+
+      - name: Build openSUSE RPM
+        run: |
+          docker run --rm -v "$PWD:/src" -w /src opensuse/tumbleweed:latest sh -ec '
+            zypper --non-interactive install rpm-build python313-PyQt6 python313-pyserial python313-PyYAML python313-evdev python313-psutil
+            python3 tools/build_rpm.py --output-dir dist/rpm-opensuse
+          '
 
       - name: Install and smoke-test Debian package
         run: |
@@ -97,7 +114,7 @@ jobs:
       - name: Generate checksums
         run: |
           cd dist
-          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb > SHA256SUMS
+          sha256sum qboxflat-*.tar.gz qboxflat-*.flatpak qboxflat_*.deb rpm-fedora/*.rpm rpm-opensuse/*.rpm > SHA256SUMS
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
@@ -107,5 +124,7 @@ jobs:
             dist/qboxflat-*.tar.gz.sha256
             dist/qboxflat-*.flatpak
             dist/qboxflat_*.deb
+            dist/rpm-fedora/*.rpm
+            dist/rpm-opensuse/*.rpm
             dist/SHA256SUMS
           fail_on_unmatched_files: true

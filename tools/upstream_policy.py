@@ -205,6 +205,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_deb_package.py",),
     ),
     PolicyEntry(
+        "tools/build_rpm.py",
+        CATEGORY_FORK_OWNED,
+        "Builds a Qt-only noarch RPM and derives Requires from the host RPM owners of installed Python modules.",
+        ("tests/test_rpm_package.py",),
+    ),
+    PolicyEntry(
         "packaging/debian/copyright",
         CATEGORY_FORK_OWNED,
         "Machine-readable GPL-3 copyright and license metadata installed in the Debian package.",

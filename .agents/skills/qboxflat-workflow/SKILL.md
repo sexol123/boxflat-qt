@@ -84,6 +84,7 @@ Track and verify all version locations together:
   - `conflicts.py`: detects classic GTK processes, autostart entries, and the `io.github.lawstorant.boxflat` session D-Bus name; inside Flatpak it warns only and disables host autostart cleanup.
 - `tools/build_source_archive.py` — deterministic `git archive --format=tar.gz` source tarball named from `FORK_VERSION` with a matching prefix and `.sha256`; excludes upstream GTK `screens/` (kept in git for merges).
 - `tools/build_deb.py` — stages the Qt-only native installer and builds an architecture-independent Debian package with runtime dependencies, desktop/AppStream integration, and the udev rule.
+- `tools/build_rpm.py` — stages the same Qt-only installer and builds a noarch RPM with dependencies resolved from the host RPM owners of the Python modules.
 - `tools/bump_release.py` — prepares a monotonically increasing fork version and matching top AppStream release entry from one command; refuses to reuse an existing release tag.
 - `tools/check_project.py` — mandatory verification gate (includes upstream policy/baseline diff check).
 - `tools/upstream_baseline.json` / `tools/upstream_policy.py` / `tools/upstream_sync.py` — recorded upstream baseline, file-ownership policy + test requirements, and fetch/report/merge/record-baseline tool.

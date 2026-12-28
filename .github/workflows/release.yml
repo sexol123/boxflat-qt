@@ -88,6 +88,12 @@ jobs:
           sudo snapcraft --destructive-mode
           mv qboxflat_*.snap ../dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
+      - name: Publish Snap to Snap Store
+        if: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}
+        env:
+          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
+        run: snapcraft upload --release=edge dist/qboxflat-*.snap
+
       - name: Sign RPM release packages
         env:
           RPM_SIGNING_KEY: ${{ secrets.RPM_SIGNING_KEY }}

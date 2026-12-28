@@ -5,11 +5,22 @@ summary: Qt6/KDE application for Moza sim racing devices
 description: |
   qBoxflat configures Moza Racing hardware with a native Qt 6 and KDE interface.
 grade: devel
-confinement: classic
+confinement: strict
 
 apps:
   qboxflat:
     command: bin/qboxflat-snap
+    desktop: usr/share/applications/io.github.sexol123.qBoxflat.desktop
+    plugs:
+      - desktop
+      - desktop-legacy
+      - wayland
+      - x11
+      - home
+      - serial-port
+      - joystick
+      - raw-usb
+      - hardware-observe
 
 parts:
   qboxflat:

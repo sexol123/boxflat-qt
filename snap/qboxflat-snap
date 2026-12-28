@@ -1,2 +1,24 @@
 #!/bin/sh
-exec python3 "$SNAP/usr/share/qboxflat/entrypoint.py" --data-path "$SNAP/usr/share/qboxflat/data" --ui qt "$@"
+ARCH_DIR=""
+for d in "$SNAP"/usr/lib/*-linux-gnu; do
+  if [ -d "$d" ]; then
+    ARCH_DIR="$d"
+    break
+  fi
+done
+
+if [ -n "$ARCH_DIR" ]; then
+  export LD_LIBRARY_PATH="$ARCH_DIR${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+  if [ -d "$ARCH_DIR/qt6/plugins" ]; then
+    export QT_PLUGIN_PATH="$ARCH_DIR/qt6/plugins${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}"
+  fi
+fi
+
+for py_dist in "$SNAP/usr/lib/python3/dist-packages" "$SNAP"/usr/lib/python3.*/dist-packages; do
+  if [ -d "$py_dist" ]; then
+    export PYTHONPATH="$py_dist${PYTHONPATH:+:$PYTHONPATH}"
+  fi
+done
+
+export XDG_DATA_DIRS="$SNAP/usr/share${XDG_DATA_DIRS:+:$XDG_DATA_DIRS}"
+exec "$SNAP/usr/bin/python3" "$SNAP/usr/share/qboxflat/entrypoint.py" --data-path "$SNAP/usr/share/qboxflat/data" --ui qt "$@"

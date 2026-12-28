@@ -205,6 +205,16 @@ class TestProjectConsistency(unittest.TestCase):
         from boxflat.ui_qt.branding import FORK_VERSION
         self.assertEqual(snap["version"], FORK_VERSION)
         self.assertEqual(snap["confinement"], "classic")
+        snap_packages = set(snap["parts"]["qboxflat"]["stage-packages"])
+        for dependency in (
+            "python3-pyqt6",
+            "python3-pyqt6.qtsvg",
+            "python3-serial",
+            "python3-yaml",
+            "python3-evdev",
+            "python3-psutil",
+        ):
+            self.assertIn(dependency, snap_packages)
         self.assertIn("snapcraft --destructive-mode", ci)
         self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("rpm -Uvh --nosignature", ci)

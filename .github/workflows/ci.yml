@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -82,7 +82,7 @@ jobs:
           )
 
       - name: Upload Flatpak artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: qboxflat-flatpak
           path: dist/qboxflat-flatpak.flatpak
@@ -91,7 +91,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -115,7 +115,7 @@ jobs:
           QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
 
       - name: Upload Debian package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: qboxflat-deb
           path: dist/qboxflat_*.deb
@@ -136,7 +136,7 @@ jobs:
     name: Debian package on ${{ matrix.distro }}
     steps:
       - name: Download Debian package
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: qboxflat-deb
           path: dist
@@ -150,3 +150,54 @@ jobs:
               DEBIAN_FRONTEND=noninteractive apt-get install -y /packages/*.deb
               QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
             '
+
+  rpm:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - distro: Fedora
+            image: fedora:latest
+          - distro: openSUSE Tumbleweed
+            image: opensuse/tumbleweed:latest
+    name: RPM package on ${{ matrix.distro }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Build, install, and smoke-test RPM
+        run: |
+          docker run --rm -v "$PWD:/src" -w /src "${{ matrix.image }}" sh -ec '
+            if command -v dnf >/dev/null; then
+              dnf install -y rpm-build python3-pyqt6 python3-pyserial python3-pyyaml python3-evdev python3-psutil
+            else
+              zypper --non-interactive install rpm-build python3-PyQt6 python3-pyserial python3-PyYAML python3-evdev python3-psutil
+            fi
+            python3 tools/build_rpm.py --output-dir dist
+            rpm -Uvh --nosignature --replacepkgs dist/qboxflat-*.noarch.rpm
+            QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+          '
+      - uses: actions/upload-artifact@v6
+        with:
+          name: qboxflat-rpm-${{ matrix.distro }}
+          path: dist/qboxflat-*.noarch.rpm
+
+  aur-arch:
+    runs-on: ubuntu-24.04
+    name: AUR package on Arch Linux
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Build and smoke-test PKGBUILD in Arch
+        run: |
+          docker run --rm -v "$PWD:/src" archlinux:latest bash -ec '
+            pacman -Syu --noconfirm --needed base-devel git sudo
+            useradd -m builder
+            printf "builder ALL=(ALL) NOPASSWD: ALL\\n" >> /etc/sudoers
+            chown -R builder:builder /src
+            runuser -u builder -- bash -lc "cd /src && makepkg --noconfirm --syncdeps"
+            pacman -U --noconfirm /src/qboxflat-git-*.pkg.tar.zst
+            QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+          '

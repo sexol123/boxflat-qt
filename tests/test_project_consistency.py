@@ -199,6 +199,8 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("tools/build_rpm.py", ci)
         self.assertIn("fedora:latest", ci)
         self.assertIn("opensuse/tumbleweed:latest", ci)
+        self.assertIn("archlinux:latest", ci)
+        self.assertIn("makepkg --noconfirm --syncdeps", ci)
         self.assertIn("rpm -Uvh --nosignature", ci)
         self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("tools/build_deb.py", ci)

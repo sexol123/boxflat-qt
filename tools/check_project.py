@@ -95,6 +95,8 @@ REQUIRED_FILES = [
     "tools/bump_release.py",
     "tools/build_deb.py",
     "tools/build_rpm.py",
+    "PKGBUILD",
+    ".SRCINFO",
     "packaging/debian/copyright",
     "requirements-qt.txt",
     "README-QT.md",

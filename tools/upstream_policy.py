@@ -211,6 +211,18 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_rpm_package.py",),
     ),
     PolicyEntry(
+        "PKGBUILD",
+        CATEGORY_FORK_OWNED,
+        "AUR qboxflat-git package stages the Qt-only native install and declares Arch runtime dependencies.",
+        ("tests/test_project_consistency.py",),
+    ),
+    PolicyEntry(
+        ".SRCINFO",
+        CATEGORY_FORK_OWNED,
+        "Generated AUR metadata for the qboxflat-git PKGBUILD.",
+        ("tests/test_project_consistency.py",),
+    ),
+    PolicyEntry(
         "packaging/debian/copyright",
         CATEGORY_FORK_OWNED,
         "Machine-readable GPL-3 copyright and license metadata installed in the Debian package.",

@@ -182,3 +182,22 @@ jobs:
         with:
           name: qboxflat-rpm-${{ matrix.distro }}
           path: dist/qboxflat-*.noarch.rpm
+
+  aur-arch:
+    runs-on: ubuntu-24.04
+    name: AUR package on Arch Linux
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Build and smoke-test PKGBUILD in Arch
+        run: |
+          docker run --rm -v "$PWD:/src" archlinux:latest bash -ec '
+            pacman -Syu --noconfirm --needed base-devel git sudo
+            useradd -m builder
+            printf "builder ALL=(ALL) NOPASSWD: ALL\\n" >> /etc/sudoers
+            chown -R builder:builder /src
+            runuser -u builder -- bash -lc "cd /src && makepkg --noconfirm --syncdeps"
+            pacman -U --noconfirm /src/qboxflat-git-*.pkg.tar.zst
+            QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+          '

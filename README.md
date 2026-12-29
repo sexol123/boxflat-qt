@@ -98,6 +98,8 @@ yay -S qboxflat-git
 
 ### Snap
 
+[![qboxflat](https://snapcraft.io/qboxflat/badge.svg)](https://snapcraft.io/qboxflat)
+
 GitHub Releases include a strict-confined Snap package. Install the downloaded asset and connect the required hardware interfaces:
 
 ```bash

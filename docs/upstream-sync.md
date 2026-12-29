@@ -60,7 +60,7 @@ ownership. Every fork-modified path must match one of these categories:
 |----------|---------|---------------|
 | `fork-owned` | New fork files/directories (`boxflat/ui_qt/`, `tests/`, `tools/`, `flatpak/`, `docs/`, `icons-qt/`, `screens-qt/`, packaging/metadata, `boxflat/curve.py`, etc.) | Keep the fork implementation; adopt upstream changes only intentionally. |
 | `integration-seam` | Small guarded fork block inside an upstream file (`entrypoint.py`, `boxflat/widgets/__init__.py`, `boxflat/panels/settings_panel.py`, `home.py`, `others.py`, `presets.py`) | Start from upstream, reapply the Qt seam, run the listed regression tests. |
-| `shared-patch` | Intentional functional change to shared backend/panel code (`boxflat/panels/handbrake.py`, `pedals.py`, `boxflat/preset_handler.py`, `boxflat/process_handler.py`) | Merge upstream logic with the fork behavior; preserve documented behavior and run tests. |
+| `shared-patch` | Intentional functional change to shared backend/panel/rule code (`boxflat/panels/handbrake.py`, `pedals.py`, `boxflat/preset_handler.py`, `boxflat/process_handler.py`, `boxflat/serial_handler.py`, `udev/99-boxflat.rules`) | Merge upstream logic with the fork behavior; preserve documented behavior and run tests. |
 | `fork-replaced` | Upstream file wholly superseded by fork version (`README.md`, `install.sh`) | Keep fork version (`git checkout --ours` during conflict), manually port relevant upstream fixes/notes. |
 | *(unlisted)* | Upstream-owned file: must not be edited by the fork | Accept upstream (`git checkout --theirs -- <path>`) and implement Qt behavior in `boxflat/ui_qt/` or via a newly declared seam. |
 

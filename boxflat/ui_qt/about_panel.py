@@ -40,7 +40,7 @@ class AboutSettings(SettingsPanel):
             version=self._version,
             developer=UPSTREAM_AUTHOR,
             license_text=APP_LICENSE,
-            comments="Moza Racing software suite — Qt6/KDE edition",
+            comments="Moza Racing software suite",
             data_path=self._data_path,
         )
         self._current_page.add(hero)

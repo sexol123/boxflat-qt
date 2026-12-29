@@ -200,22 +200,22 @@ jobs:
           fetch-depth: 0
       - name: Build and smoke-test PKGBUILD in Arch
         run: |
-          docker run --rm -v "$PWD:/src" archlinux:latest bash -ec '
+          docker run --rm -i -v "$PWD:/src" archlinux:latest bash -euo pipefail <<'ARCH_EOF'
             pacman -Syu --noconfirm --needed base-devel git sudo
             useradd -m builder
-            printf "builder ALL=(ALL) NOPASSWD: ALL\\n" >> /etc/sudoers
+            printf "builder ALL=(ALL) NOPASSWD: ALL\n" >> /etc/sudoers
             chown -R builder:builder /src
-            runuser -u builder -- bash -lc "
-              mkdir -p /tmp/aur &&
-              cp /src/PKGBUILD /tmp/aur/PKGBUILD &&
-              sed -i 's|https://github.com/sexol123/qBoxflat.git#branch=main|file:///src|' /tmp/aur/PKGBUILD &&
-              cd /tmp/aur &&
+            runuser -u builder -- bash -lc '
+              mkdir -p /tmp/aur
+              cp /src/PKGBUILD /tmp/aur/PKGBUILD
+              sed -i "s|https://github.com/sexol123/qBoxflat.git#branch=main|file:///src|" /tmp/aur/PKGBUILD
+              cd /tmp/aur
               makepkg --noconfirm --syncdeps
-            "
+            '
             pacman -U --noconfirm /tmp/aur/qboxflat-git-*.pkg.tar.zst
             QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
             QT_QPA_PLATFORM=offscreen python3 -c "from PyQt6.QtSvg import QSvgRenderer; assert QSvgRenderer is not None"
-          '
+          ARCH_EOF
 
   snap:
     runs-on: ubuntu-24.04

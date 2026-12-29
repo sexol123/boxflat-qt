@@ -172,7 +172,7 @@ Flatpak applications cannot install host udev rules themselves. On startup qBoxf
 
 ```bash
 sudo tee /etc/udev/rules.d/99-boxflat.rules >/dev/null <<'EOF'
-SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", MODE="0666", TAG+="uaccess"
+SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add|change", MODE="0666", TAG+="uaccess"
 SUBSYSTEM=="misc", KERNEL=="uinput", OPTIONS+="static_node=uinput", TAG+="uaccess"
 EOF
 sudo udevadm control --reload-rules

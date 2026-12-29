@@ -319,6 +319,7 @@ _LIMIT_RE = re.compile(r"^Limit = (\d+)°$")
 _DEFAULT_PRESET_RE = re.compile(r"^Default: (.+)$")
 _ROTARY_MODE_RE = re.compile(r"^Rotary (\d+) mode$")
 _WHEEL_ID_RE = re.compile(r"^Device disconnected\. Trying wheel id: (.+)\.\.\.$")
+_PRESET_DESC_RE = re.compile(r"^Load or configure the '(.+)' preset\.$")
 
 
 def tr(text: str) -> str:
@@ -339,6 +340,9 @@ def tr(text: str) -> str:
     m = _WHEEL_ID_RE.match(text)
     if m:
         return tr_format("Device disconnected. Trying wheel id: {id}...", id=m.group(1))
+    m = _PRESET_DESC_RE.match(text)
+    if m:
+        return tr_format("Load or configure the '{name}' preset.", name=m.group(1))
     return text
 
 

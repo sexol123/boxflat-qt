@@ -8,9 +8,11 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+from boxflat.ui_qt.conflicts import is_snap_environment
 from boxflat.ui_qt.udev import (
     HOST_UDEV_RULES_PATH,
     build_flatpak_udev_command,
+    build_snap_udev_command,
     connected_moza_tty_devices,
     find_inaccessible_device_paths,
     load_bundled_udev_rules,
@@ -116,6 +118,118 @@ class TestQtUdev(unittest.TestCase):
                 self.assertIn("/dev/ttyACM0", fake_box.setInformativeText.call_args[0][0])
                 self.assertNotIn("pkexec", QApplication.clipboard().text())
                 self.assertIn("udevadm control --reload-rules", QApplication.clipboard().text())
+            finally:
+                app._shutdown()
+
+    def test_is_snap_environment_detects_snap_vars(self) -> None:
+        self.assertFalse(is_snap_environment({}))
+        self.assertTrue(is_snap_environment({"SNAP": "/snap/qboxflat/1"}))
+        self.assertTrue(is_snap_environment({"SNAP_NAME": "qboxflat"}))
+
+    def test_find_inaccessible_device_paths_can_skip_uinput(self) -> None:
+        missing = find_inaccessible_device_paths(
+            uinput_path="/dev/uinput",
+            include_uinput=False,
+            tty_devices=["/dev/ttyACM0"],
+            checker=lambda _path: True,
+        )
+        self.assertEqual(missing, [])
+
+    def test_build_snap_udev_command_includes_plugs_and_udev_rules(self) -> None:
+        cmd = build_snap_udev_command('SUBSYSTEM=="tty", KERNEL=="ttyACM*"', snap_name="qboxflat")
+        self.assertIn("sudo snap connect qboxflat:raw-usb", cmd)
+        self.assertIn("sudo snap connect qboxflat:serial-port", cmd)
+        self.assertIn("sudo snap connect qboxflat:hardware-observe", cmd)
+        self.assertIn(HOST_UDEV_RULES_PATH, cmd)
+        self.assertIn("udevadm control --reload-rules", cmd)
+        self.assertNotIn("pkexec", cmd)
+
+    def test_snap_udev_warning_shows_copy_and_guide_buttons(self) -> None:
+        os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+        from PyQt6.QtWidgets import QApplication, QMessageBox
+        from boxflat.ui_qt.app import MyApp
+
+        data_path = str(Path(__file__).resolve().parents[1] / "data")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                data_path,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                win = app.on_activate()
+                copy_btn = object()
+                guide_btn = object()
+                close_btn = object()
+                fake_box = mock.MagicMock()
+                fake_box.addButton.side_effect = [copy_btn, guide_btn, close_btn]
+                fake_box.clickedButton.return_value = copy_btn
+                qmsgbox_cls = mock.MagicMock(return_value=fake_box)
+                qmsgbox_cls.Icon = QMessageBox.Icon
+                qmsgbox_cls.ButtonRole = QMessageBox.ButtonRole
+
+                with (
+                    mock.patch("boxflat.ui_qt.app.is_flatpak_environment", return_value=False),
+                    mock.patch("boxflat.ui_qt.app.is_snap_environment", return_value=True),
+                    mock.patch(
+                        "boxflat.ui_qt.app.find_inaccessible_device_paths",
+                        return_value=["/dev/ttyACM0"],
+                    ),
+                    mock.patch("boxflat.ui_qt.app.QMessageBox", qmsgbox_cls),
+                ):
+                    win.check_udev(data_path)
+
+                fake_box.addButton.assert_any_call("Copy", QMessageBox.ButtonRole.ActionRole)
+                fake_box.addButton.assert_any_call("Guide", QMessageBox.ButtonRole.HelpRole)
+                fake_box.addButton.assert_any_call("Close", QMessageBox.ButtonRole.RejectRole)
+                self.assertIn("/dev/ttyACM0", fake_box.setInformativeText.call_args[0][0])
+                self.assertIn("sudo snap connect", QApplication.clipboard().text())
+                self.assertIn("udevadm control --reload-rules", QApplication.clipboard().text())
+                self.assertIsNone(win._settings.read_setting("rules-version"))
+            finally:
+                app._shutdown()
+
+    def test_snap_udev_first_run_notice_without_connected_devices_runs_once(self) -> None:
+        os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+        from PyQt6.QtWidgets import QMessageBox
+        from boxflat.ui_qt.app import MyApp
+
+        data_path = str(Path(__file__).resolve().parents[1] / "data")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            app = MyApp(
+                data_path,
+                tmpdir,
+                dry_run=True,
+                custom=False,
+                autostart=False,
+                demo=False,
+                enable_tray=False,
+            )
+            try:
+                win = app.on_activate()
+                fake_box = mock.MagicMock()
+                fake_box.addButton.side_effect = [object(), object(), object()]
+                fake_box.clickedButton.return_value = None
+                qmsgbox_cls = mock.MagicMock(return_value=fake_box)
+                qmsgbox_cls.Icon = QMessageBox.Icon
+                qmsgbox_cls.ButtonRole = QMessageBox.ButtonRole
+
+                with (
+                    mock.patch("boxflat.ui_qt.app.is_flatpak_environment", return_value=False),
+                    mock.patch("boxflat.ui_qt.app.is_snap_environment", return_value=True),
+                    mock.patch("boxflat.ui_qt.app.find_inaccessible_device_paths", return_value=[]),
+                    mock.patch("boxflat.ui_qt.app.connected_moza_tty_devices", return_value=[]),
+                    mock.patch("boxflat.ui_qt.app.QMessageBox", qmsgbox_cls),
+                ):
+                    win.check_udev(data_path)
+                    win.check_udev(data_path)
+
+                self.assertEqual(fake_box.exec.call_count, 1)
+                self.assertEqual(win._settings.read_setting("rules-version"), 2)
             finally:
                 app._shutdown()
 

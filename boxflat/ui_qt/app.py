@@ -65,6 +65,7 @@ from boxflat.ui_qt.conflicts import (
     find_conflicting_gtk_processes,
     is_flatpak_environment,
     is_gtk_boxflat_dbus_running,
+    is_snap_environment,
     terminate_conflicting_processes,
 )
 from boxflat.ui_qt.connection import QtConnectionManager
@@ -85,6 +86,8 @@ from boxflat.ui_qt.runtime import (
 from boxflat.ui_qt.single_instance import SingleInstanceGuard, default_socket_path
 from boxflat.ui_qt.udev import (
     build_flatpak_udev_command,
+    build_snap_udev_command,
+    connected_moza_tty_devices,
     find_inaccessible_device_paths,
     load_bundled_udev_rules,
 )
@@ -240,6 +243,9 @@ class MainWindow(QMainWindow):
         if is_flatpak:
             self._check_flatpak_device_access()
             return
+        if is_snap_environment():
+            self._check_snap_device_access()
+            return
 
         rules_version = self._settings.read_setting("rules-version") or 0
 
@@ -330,6 +336,73 @@ class MainWindow(QMainWindow):
             return
         command = self._flatpak_udev_command()
         self._show_flatpak_access_warning(missing, command)
+
+    def _snap_udev_command(self) -> str:
+        rules_text = load_bundled_udev_rules(self._data_path or "")
+        snap_name = os.environ.get("SNAP_INSTANCE_NAME") or os.environ.get("SNAP_NAME") or "qboxflat"
+        return build_snap_udev_command(rules_text, snap_name=snap_name)
+
+    def _build_snap_access_message(self, missing_paths: list[str], command: str) -> str:
+        if missing_paths:
+            items = "".join(
+                f"<li><code>{html.escape(path)}</code></li>" for path in missing_paths
+            )
+            intro = (
+                "<p>qBoxflat (Snap) cannot read and write these Moza device nodes:</p>"
+                f"<ul>{items}</ul>"
+            )
+        else:
+            intro = (
+                "<p>qBoxflat is running in a strict Snap sandbox. "
+                "To allow access to Moza <code>/dev/ttyACM*</code> devices, "
+                "connect the required Snap interfaces and install the host udev rule.</p>"
+            )
+        return (
+            f"{intro}"
+            "<p>Run these commands in a host terminal, then reconnect your device "
+            "and restart qBoxflat:</p>"
+            f"<pre><code>{html.escape(command)}</code></pre>"
+        )
+
+    def _show_snap_access_warning(self, missing_paths: list[str], command: str) -> None:
+        box = QMessageBox(self)
+        box.setIcon(QMessageBox.Icon.Warning)
+        box.setWindowTitle("Device access required")
+        heading = (
+            "Device access required for Moza hardware"
+            if missing_paths
+            else "Snap device access setup"
+        )
+        box.setText(f"<b>{heading}</b>")
+        box.setInformativeText(self._build_snap_access_message(missing_paths, command))
+        box.setTextFormat(Qt.TextFormat.RichText)
+
+        copy_btn = box.addButton("Copy", QMessageBox.ButtonRole.ActionRole)
+        guide_btn = box.addButton("Guide", QMessageBox.ButtonRole.HelpRole)
+        box.addButton("Close", QMessageBox.ButtonRole.RejectRole)
+        box.exec()
+        clicked = box.clickedButton()
+        if clicked is copy_btn:
+            QApplication.clipboard().setText(command)
+        elif clicked is guide_btn:
+            QDesktopServices.openUrl(QUrl(UDEV_GUIDE_URL))
+
+    def _check_snap_device_access(self) -> None:
+        missing = find_inaccessible_device_paths(include_uinput=False)
+        if missing:
+            self._show_snap_access_warning(missing, self._snap_udev_command())
+            return
+
+        if connected_moza_tty_devices():
+            self._settings.write_setting(2, "rules-version")
+            return
+
+        rules_version = self._settings.read_setting("rules-version") or 0
+        if rules_version >= 2:
+            return
+
+        self._show_snap_access_warning([], self._snap_udev_command())
+        self._settings.write_setting(2, "rules-version")
 
     def _check_native(self) -> bool:
         return os.path.isfile("/etc/udev/rules.d/99-boxflat.rules") or os.path.isfile(

@@ -51,6 +51,12 @@ def is_flatpak_environment(env: dict[str, str] | None = None) -> bool:
     return values.get("BOXFLAT_FLATPAK_EDITION") == "true" or bool(values.get("FLATPAK_ID", "").strip())
 
 
+def is_snap_environment(env: dict[str, str] | None = None) -> bool:
+    """Return True when running inside a Snap sandbox."""
+    values = os.environ if env is None else env
+    return bool(values.get("SNAP", "").strip()) or bool(values.get("SNAP_NAME", "").strip())
+
+
 def is_dbus_name_owned(
     name: str = UPSTREAM_APP_ID,
     *,

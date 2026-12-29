@@ -13,6 +13,8 @@ UINPUT_PATH = "/dev/uinput"
 TTY_DEVICE_GLOB = "/dev/ttyACM*"
 SYSFS_TTY_ROOT = "/sys/class/tty"
 HOST_UDEV_RULES_PATH = "/etc/udev/rules.d/99-boxflat.rules"
+SNAP_DEFAULT_NAME = "qboxflat"
+SNAP_REQUIRED_PLUGS = ("raw-usb", "serial-port", "hardware-observe")
 
 DEFAULT_UDEV_RULES_TEXT = (
     'SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", '
@@ -60,6 +62,7 @@ def _is_read_write_accessible(path: str) -> bool:
 def find_inaccessible_device_paths(
     *,
     uinput_path: str = UINPUT_PATH,
+    include_uinput: bool = True,
     tty_devices: Iterable[str] | None = None,
     tty_glob: str = TTY_DEVICE_GLOB,
     sysfs_root: str | Path = SYSFS_TTY_ROOT,
@@ -67,13 +70,14 @@ def find_inaccessible_device_paths(
 ) -> list[str]:
     """Return required device paths missing read/write access.
 
-    Checks /dev/uinput and every connected Moza /dev/ttyACM* device. When no
-    Moza serial device is connected, only /dev/uinput is checked.
+    Checks /dev/uinput (when *include_uinput* is True) and every connected
+    Moza /dev/ttyACM* device. When no Moza serial device is connected and
+    *include_uinput* is True, only /dev/uinput is checked.
     """
     if tty_devices is None:
         tty_devices = connected_moza_tty_devices(dev_glob=tty_glob, sysfs_root=sysfs_root)
     check = checker or _is_read_write_accessible
-    required = [uinput_path, *tty_devices]
+    required = [uinput_path, *tty_devices] if include_uinput else list(tty_devices)
     return [path for path in required if not check(path)]
 
 
@@ -87,6 +91,19 @@ def build_flatpak_udev_command(rules_text: str = DEFAULT_UDEV_RULES_TEXT) -> str
         "sudo udevadm control --reload-rules\n"
         "sudo udevadm trigger"
     )
+
+
+def build_snap_udev_command(
+    rules_text: str = DEFAULT_UDEV_RULES_TEXT,
+    snap_name: str = SNAP_DEFAULT_NAME,
+) -> str:
+    """Build the copyable host command that connects Snap plugs and installs udev rules."""
+    name = (snap_name or SNAP_DEFAULT_NAME).strip() or SNAP_DEFAULT_NAME
+    connect_lines = "\n".join(
+        f"sudo snap connect {name}:{plug}"
+        for plug in SNAP_REQUIRED_PLUGS
+    )
+    return f"{connect_lines}\n{build_flatpak_udev_command(rules_text)}"
 
 
 def load_bundled_udev_rules(data_path: str | os.PathLike[str]) -> str:

@@ -183,10 +183,7 @@ class MainWindow(QMainWindow):
         brand_text.setContentsMargins(0, 0, 0, 0)
         brand_text.setSpacing(0)
         title_lbl = QLabel(f"<b>{APP_NAME}</b>", sidebar)
-        subtitle_lbl = QLabel(format_version_label(version), sidebar)
-        subtitle_lbl.setObjectName("BoxflatSubtitle")
         brand_text.addWidget(title_lbl)
-        brand_text.addWidget(subtitle_lbl)
         packaging_label = get_packaging_edition()
         if packaging_label:
             env_lbl = QLabel(packaging_label, sidebar)

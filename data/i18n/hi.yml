@@ -1,0 +1,703 @@
+Home: होम
+Base: बेस
+Dash: डैश
+Wheel: व्हील
+Wheel Old: पुराना व्हील
+Pedals: पैडल
+H-Pattern Shifter: H-पैटर्न शिफ्टर
+Sequential Shifter: सीक्वेंशियल शिफ्टर
+Handbrake: हैंडब्रेक
+Multifunction Stalks: मल्टीफंक्शन स्टॉक्स
+Universal Hub: यूनिवर्सल हब
+Presets: प्रीसेट
+Generic Devices: सामान्य डिवाइस
+Other: अन्य
+About: परिचय
+Effects: इफेक्ट्स
+EQ: EQ
+Curve: कर्व
+Misc: विविध
+Colors: रंग
+General: सामान्य
+RPM: RPM
+Buttons: बटन
+Throttle: थ्रॉटल
+Brake: ब्रेक
+Clutch: क्लच
+Info: जानकारी
+Settings: सेटिंग्स
+Center: सेंटर
+Calibration: कैलिब्रेशन
+Calibrate: कैलिब्रेट करें
+Reset: रीसेट
+Save: सहेजें
+Load: लोड करें
+Import: आयात करें
+Open Folder: फ़ोल्डर खोलें
+Remove: हटाएं
+Go back: वापस जाएं
+Test: टेस्ट
+Play: चलाएं
+Read: पढ़ें
+Write: लिखें
+Database: डेटाबेस
+Close: बंद करें
+Connected: कनेक्टेड
+Connecting...: कनेक्ट हो रहा है...
+Disconnected: डिस्कनेक्टेड
+Enabled: सक्षम
+Disabled: अक्षम
+Device disconnected: डिवाइस डिस्कनेक्ट हो गया
+Show Window: विंडो दिखाएं
+Hide Window: विंडो छिपाएं
+Quit: बाहर निकलें
+Preset loaded: प्रीसेट लोड हो गया
+'Active preset: {preset}': 'सक्रिय प्रीसेट: {preset}'
+Running in the background: पृष्ठभूमि में चल रहा है
+You can disable this behavior in Other settings: आप इसे अन्य सेटिंग्स में अक्षम कर सकते हैं
+Moza Racing software suite — Qt6/KDE edition: Moza Racing सॉफ़्टवेयर सुइट — Qt6/KDE संस्करण
+'Qt/KDE port: {author}': 'Qt/KDE पोर्ट: {author}'
+'Upstream Boxflat: {author}': 'अपस्ट्रीम Boxflat: {author}'
+'License: {license}': 'लाइसेंस: {license}'
+Links: लिंक
+'{app} repository': '{app} रिपॉजिटरी'
+Report a Qt/KDE issue: Qt/KDE समस्या रिपोर्ट करें
+Upstream Boxflat: अपस्ट्रीम Boxflat
+FFB Driver (universal-pidff): FFB ड्राइवर (universal-pidff)
+udev rules guide: udev नियम गाइड
+Request a feature: फ़ीचर का अनुरोध करें
+Range: रेंज
+Default: डिफ़ॉल्ट
+Recommended: अनुशंसित
+Wheelbase: व्हीलबेस
+Steering position: स्टीयरिंग स्थिति
+Adjust center point: केंद्र बिंदु समायोजित करें
+E-Stop status: ई-स्टॉप स्थिति
+Throttle input: थ्रॉटल इनपुट
+Brake input: ब्रेक इनपुट
+Clutch input: क्लच इनपुट
+Input: इनपुट
+Core settings: मुख्य सेटिंग्स
+Basic settings: बुनियादी सेटिंग्स
+Protection: सुरक्षा
+High Speed Damping: उच्च गति डैम्पिंग
+Steering input: स्टीयरिंग इनपुट
+Wheel Rotation Angle: व्हील घूर्णन कोण
+Round and round: लगातार घूमता रहे
+Standby mode: स्टैंडबाय मोड
+Force Feedback: फोर्स फीडबैक
+E-Stop override: ई-स्टॉप ओवरराइड
+Base torque output: बेस टॉर्क आउटपुट
+Game FFB strength: गेम FFB शक्ति
+Maximum Wheel Speed: अधिकतम व्हील गति
+Hands-Off Protection: हैंड्स-ऑफ सुरक्षा
+Protection Mode: सुरक्षा मोड
+Mode 1: मोड 1
+Mode 2: मोड 2
+Steering Wheel Inertia: स्टीयरिंग व्हील जड़त्व
+Damping Level: डैम्पिंग स्तर
+Trigger Speed: ट्रिगर गति
+Wheelbase Effects: व्हीलबेस इफेक्ट्स
+Natural Inertia: प्राकृतिक जड़त्व
+Wheel Friction: व्हील घर्षण
+Wheel Damper: व्हील डैम्पर
+Wheel Spring: व्हील स्प्रिंग
+Game Effects: गेम इफेक्ट्स
+Game Spring: गेम स्प्रिंग
+Game Damper: गेम डैम्पर
+Game Friction: गेम घर्षण
+Game Inertia: गेम जड़त्व
+Soft limit: सॉफ्ट लिमिट
+Soft Limit Stiffness: सॉफ्ट लिमिट कठोरता
+Soft Limit Strength: सॉफ्ट लिमिट शक्ति
+Soft Limit Retain Game FFB: सॉफ्ट लिमिट पर गेम FFB बनाए रखें
+Temperature Control Strategy: तापमान नियंत्रण रणनीति
+Conservative: संतुलित
+Radical: आक्रामक
+Conservative = 50°C, Radical = 60°C: संतुलित = 50°C, आक्रामक = 60°C
+Force Feedback Reversal: फोर्स फीडबैक उलटाव
+FFB interpolation: FFB इंटरपोलेशन
+Road Sensitivity: सड़क संवेदनशीलता
+Base Status Indicator: बेस स्थिति संकेतक
+Temperatures: तापमान
+Motor Temperature: मोटर तापमान
+MOSFET Temperature: MOSFET तापमान
+MCU Temperature: MCU तापमान
+Compatibility modes: संगतता मोड
+Restore default settings: डिफ़ॉल्ट सेटिंग्स पुनर्स्थापित करें
+Other settings: अन्य सेटिंग्स
+Application settings: एप्लिकेशन सेटिंग्स
+Background settings: पृष्ठभूमि सेटिंग्स
+Base Bluetooth: बेस ब्लूटूथ
+For the mobile app: मोबाइल ऐप के लिए
+Base FH5 compatibility mode: बेस FH5 संगतता मोड
+Pedals FH5 compatibility mode: पैडल FH5 संगतता मोड
+Please, disable this on Linux: कृपया इसे Linux पर अक्षम करें
+Load default preset on application startup: एप्लिकेशन शुरू होने पर डिफ़ॉल्ट प्रीसेट लोड करें
+Enable Brake Calibration: ब्रेक कैलिब्रेशन सक्षम करें
+Do it at your own risk: अपने जोखिम पर करें
+Enable Moza detection fixes: Moza पहचान सुधार सक्षम करें
+Not needed with Proton 10+: Proton 10+ के साथ आवश्यक नहीं
+Run in the background: पृष्ठभूमि में चलाएं
+Run on startup: सिस्टम स्टार्टअप पर चलाएं
+Start hidden: छिपाकर शुरू करें
+Language: भाषा
+Restart qBoxflat to apply language changes: भाषा परिवर्तन लागू करने के लिए qBoxflat को पुनः आरंभ करें
+Automatic (system): स्वचालित (सिस्टम)
+Select the interface language.: इंटरफ़ेस भाषा चुनें।
+Use Automatic to follow your system locale, or choose a specific language.: अपने सिस्टम लोकल का पालन करने के लिए स्वचालित चुनें, या कोई विशिष्ट भाषा चुनें।
+Tray icon: ट्रे आइकन
+Match system theme or pick a specific icon: सिस्टम थीम से मिलाएं या कोई विशिष्ट आइकन चुनें
+Automatic (follow theme): स्वचालित (थीम के अनुसार)
+Monochrome light: मोनोक्रोम हल्का
+Monochrome dark: मोनोक्रोम गहरा
+Full color (app icon): पूर्ण रंग (ऐप आइकन)
+Select the system tray icon style.: सिस्टम ट्रे आइकन शैली चुनें।
+Use Automatic to match light and dark panels, or pick a fixed icon.: हल्के और गहरे पैनल से मिलान के लिए स्वचालित चुनें, या एक निश्चित आइकन चुनें।
+Custom command: कस्टम कमांड
+Command name: कमांड नाम
+Value: मान
+Execute command: कमांड निष्पादित करें
+Linear: रैखिक (Linear)
+S Curve: S कर्व
+Exponential: घातांकीय (Exponential)
+Parabolic: परवलयिक (Parabolic)
+Inverted S: उलटा S
+Range Start: रेंज प्रारंभ
+Range End: रेंज अंत
+Reverse Direction: दिशा उलटें
+Sensor ratio: सेंसर अनुपात
+Handbrake settings: हैंडब्रेक सेटिंग्स
+Handbrake Mode: हैंडब्रेक मोड
+Handbrake Range: हैंडब्रेक रेंज
+Handbrake Curve: हैंडब्रेक कर्व
+Handbrake Calibration: हैंडब्रेक कैलिब्रेशन
+Axis: अक्ष (Axis)
+Button: बटन
+Button threshold: बटन सीमा
+Pull handbrake fully once: हैंडब्रेक को एक बार पूरा खींचें
+Save preset: प्रीसेट सहेजें
+Preset Name: प्रीसेट नाम
+Preset files: प्रीसेट फ़ाइलें
+Preset list: प्रीसेट सूची
+No presets saved yet: अभी तक कोई प्रीसेट सहेजा नहीं गया
+Import a .yml preset from disk or open the presets folder: डिस्क से .yml प्रीसेट आयात करें या प्रीसेट फ़ोल्डर खोलें
+Save your current settings above or import a .yml preset: ऊपर अपनी वर्तमान सेटिंग्स सहेजें या .yml प्रीसेट आयात करें
+Indicator modes: संकेतक मोड
+RPM settings: RPM सेटिंग्स
+Timings: टाइमिंग
+Dash Colors: डैश रंग
+RPM Colors: RPM रंग
+Wheel Colors: व्हील रंग
+Brightness: चमक
+RPM Brightness: RPM चमक
+Buttons Brightness: बटन चमक
+Flag Brightness: फ्लैग चमक
+'Off': बंद
+'On ': 'चालू '
+Early: जल्दी
+Normal: सामान्य
+Late: देर से
+Soft: नरम
+Middle: मध्यम
+Hard: कठोर
+Left: बाएं
+Right: दाएं
+None: कोई नहीं
+Static: स्थिर
+Breathing: ब्रीदिंग
+Combined: संयुक्त
+Split: विभाजित
+Shift Settings: शिफ्ट सेटिंग्स
+Reverse Shift Direction: शिफ्ट दिशा उलटें
+Auto Downshift Throttle Blip: ऑटो डाउनशिफ्ट थ्रॉटल ब्लिप
+Auto Blip Output: ऑटो ब्लिप आउटपुट
+Auto Blip Duration: ऑटो ब्लिप अवधि
+Device Calibration: डिवाइस कैलिब्रेशन
+Connected joysticks: कनेक्टेड जॉयस्टिक
+No configured devices: कोई कॉन्फ़िगर किया गया डिवाइस नहीं
+Fix Detection: पहचान सुधारें
+Ignore Axes: अक्ष अनदेखा करें
+Ignore Buttons: बटन अनदेखा करें
+Headlights: हेडलाइट्स
+Wipers: वाइपर
+Lights: लाइट्स
+Turn Signals toggle: टर्न सिग्नल टॉगल
+Turn Signals hold: टर्न सिग्नल होल्ड
+Base Port: बेस पोर्ट
+Pedals Port: पैडल पोर्ट
+Telemetry: टेलीमेट्री
+Telemetry Mode: टेलीमेट्री मोड
+Startup music: स्टार्टअप संगीत
+Volume: आवाज़
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = केवल कोण सेंसर
+
+  100% = केवल लोड सेल'
+Accessories: एक्सेसरीज़
+Blink interval (ms): ब्लिंक अंतराल (ms)
+Blinking Interval: ब्लिंकिंग अंतराल
+Calibrate Paddles: पैडल कैलिब्रेट करें
+Clutch Paddles: क्लच पैडल
+Clutch Split Point: क्लच स्प्लिट पॉइंट
+Current Gear: वर्तमान गियर
+Cycling instead of discrete buttons: अलग-अलग बटनों के बजाय चक्रण
+D-Pad: D-पैड
+Dash indicator test: डैश संकेतक टेस्ट
+Default = 100%: डिफ़ॉल्ट = 100%
+Default = 50%: डिफ़ॉल्ट = 50%
+Devices with detection fix: पहचान सुधार वाले डिवाइस
+Does nothing if your base doesn't have it: यदि आपके बेस में यह नहीं है तो कुछ नहीं होता
+Dual Clutch Paddles Mode: डुअल क्लच पैडल मोड
+Easy rev match: आसान रेव मैच
+FFB Curve: FFB कर्व
+FFB Equalizer: FFB इक्वलाइज़र
+Flag Default Colors: फ्लैग डिफ़ॉल्ट रंग
+Flags: फ्लैग
+Flags Indicator: फ्लैग संकेतक
+Follow instructions here: यहाँ दिए निर्देशों का पालन करें
+For games that only have on/off headlights: उन गेम्स के लिए जिनमें केवल ऑन/ऑफ हेडलाइट्स हैं
+Game FFB to Output FFB ratio: गेम FFB से आउटपुट FFB अनुपात
+General mode: सामान्य मोड
+Hold button as long as signal is active: सिग्नल सक्रिय रहने तक बटन दबाए रखें
+Idle: निष्क्रिय (Idle)
+Idle effect: निष्क्रिय इफेक्ट
+Indicator settings: संकेतक सेटिंग्स
+Is it my turn now?: क्या अब मेरी बारी है?
+Knob (+/-): नॉब (+/-)
+Left Stick Mode: बायां स्टिक मोड
+Match: मिलान करें
+Match with telemetry: टेलीमेट्री से मिलाएं
+Miliseconds: मिलीसेकंड
+Mode: मोड
+Mostly causes issues: अधिकतर समस्याएं उत्पन्न करता है
+No promising devices: कोई उपयुक्त डिवाइस नहीं
+Offsets first curve point to the left: पहले कर्व बिंदु को बाईं ओर खिसकाता है
+One and done: एक बार में पूरा
+Paddle Shifter Synchronization: पैडल शिफ्टर सिंक्रोनाइज़ेशन
+Percent: प्रतिशत
+Perfectly balanced, as all things should be: पूरी तरह संतुलित, जैसा हर चीज़ को होना चाहिए
+Port 1: पोर्ट 1
+Port 2: पोर्ट 2
+Port 3: पोर्ट 3
+Press button again when canceling: रद्द करते समय बटन फिर से दबाएं
+Pretty immersive: काफी इमर्सिव
+Preview: पूर्वावलोकन
+Quick wipe emulation: त्वरित वाइप एमुलेशन
+RPM Blinking: RPM ब्लिंकिंग
+RPM Indicator Display Mode: RPM संकेतक डिस्प्ले मोड
+RPM Indicator Mode: RPM संकेतक मोड
+RPM Indicator Timing: RPM संकेतक टाइमिंग
+RPM Mode: RPM मोड
+Rear wiper as ignition: इग्निशन के रूप में रियर वाइपर
+Repaired non-monotonic handbrake response curve: नॉन-मोनोटोनिक हैंडब्रेक प्रतिक्रिया कर्व ठीक किया गया
+Rotary Encoder Mode: रोटरी एनकोडर मोड
+S1 Color: S1 रंग
+S2 Color: S2 रंग
+Saving: सहेजा जा रहा है
+Select music: संगीत चुनें
+Shift into R > 7th > R > Neutral: 'गियर बदलें: R > 7th > R > न्यूट्रल'
+Skip positional: पोजीशनल छोड़ें
+Startup music enabled: स्टार्टअप संगीत सक्षम
+Stick D-Pad Mode: स्टिक D-पैड मोड
+Stronger around center: केंद्र के आसपास अधिक मजबूत
+Telemetry test: टेलीमेट्री टेस्ट
+Throttle blip: थ्रॉटल ब्लिप
+Timeout minutes: टाइमआउट मिनट
+Unsupported in firmware: फर्मवेयर में असमर्थित
+Up/Down instead of discrete buttons: अलग बटनों के बजाय ऊपर/नीचे
+Use the same buttons as paddle shifters. Works with USB now!: पैडल शिफ्टर जैसे ही बटन उपयोग करें। अब USB के साथ काम करता है!
+Very loud over 20: 20 से ऊपर बहुत तेज़
+We are so in sync!: हम पूरी तरह सिंक में हैं!
+Wheel indicator test: व्हील संकेतक टेस्ट
+Wipers alternative: वैकल्पिक वाइपर
+'"Improves" FFB by interpolating between values.': मानों के बीच इंटरपोलेशन करके FFB को "बेहतर" बनाता है।
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = केवल कोण; 100 % = केवल लोड सेल। यदि आपके पास लोड सेल किट है तो 100 % पर सेट करें।
+0 – 30 min: 0 – 30 मिनट
+10 for a centered curve.: केंद्रित कर्व के लिए 10।
+10 for daytime; lower in a dark room.: दिन के लिए 10; अंधेरे कमरे में कम करें।
+10 min: 10 मिनट
+10 min, or 0 to keep idle lighting always off.: 10 मिनट, या निष्क्रिय लाइटिंग हमेशा बंद रखने के लिए 0।
+100 % for a linear brake curve.: रैखिक ब्रेक कर्व के लिए 100 %।
+100 % for a linear clutch curve.: रैखिक क्लच कर्व के लिए 100 %।
+100 % for a linear curve.: रैखिक कर्व के लिए 100 %।
+100 % for a linear throttle curve.: रैखिक थ्रॉटल कर्व के लिए 100 %।
+100 % for daytime; lower at night.: दिन के लिए 100 %; रात में कम करें।
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: अधिकांश उपयोगकर्ताओं के लिए 100 %; केवल तभी कम करें जब व्हील बहुत भारी लगे। यदि FFB काम नहीं कर रहा तो 95 % आज़माएं।
+100 % if the game uses a centering spring; lower otherwise.: यदि गेम सेंटरिंग स्प्रिंग का उपयोग करता है तो 100 %; अन्यथा कम करें।
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms सामान्य है; तेज़ गियरबॉक्स के लिए कम रखें।
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS व्हील्स के लिए 1100; अपने व्हील के सुझाए गए निशान से मिलाएं।
+120 kph is a safe starting point.: 120 kph एक सुरक्षित शुरुआती बिंदु है।
+15 for daytime; lower at night.: दिन के लिए 15; रात में कम करें।
+20 % for a linear brake curve.: रैखिक ब्रेक कर्व के लिए 20 %।
+20 % for a linear clutch curve.: रैखिक क्लच कर्व के लिए 20 %।
+20 % for a linear curve.: रैखिक कर्व के लिए 20 %।
+20 % for a linear throttle curve.: रैखिक थ्रॉटल कर्व के लिए 20 %।
+20 or lower; the base speaker can be very loud above 20.: 20 या उससे कम; 20 से ऊपर बेस स्पीकर बहुत तेज़ हो सकता है।
+250 is a balanced starting point.: 250 एक संतुलित शुरुआती बिंदु है।
+250 ms for a clear but not distracting blink.: स्पष्ट लेकिन ध्यान न भटकाने वाले ब्लिंक के लिए 250 ms।
+2500 ms for a gentle effect.: हल्के इफेक्ट के लिए 2500 ms।
+2500 ms for a gentle pulse.: हल्के पल्स के लिए 2500 ms।
+40 % for a linear brake curve.: रैखिक ब्रेक कर्व के लिए 40 %।
+40 % for a linear clutch curve.: रैखिक क्लच कर्व के लिए 40 %।
+40 % for a linear curve.: रैखिक कर्व के लिए 40 %।
+40 % for a linear throttle curve.: रैखिक थ्रॉटल कर्व के लिए 40 %।
+5 is balanced; lower for smoother feel, higher for more detail.: 5 संतुलित है; अधिक स्मूद अनुभव के लिए कम, अधिक विवरण के लिए बढ़ाएं।
+50 % is a balanced starting point.: 50 % एक संतुलित शुरुआती बिंदु है।
+50 %; adjust to taste.: 50 %; अपनी पसंद के अनुसार समायोजित करें।
+50 %; increase for more tire scrub feel.: 50 %; टायर स्क्रब के अधिक अनुभव के लिए बढ़ाएं।
+50 %; reduce if effects feel exaggerated.: 50 %; यदि इफेक्ट्स अत्यधिक लगें तो कम करें।
+6 provides a clear but not harsh limit.: 6 एक स्पष्ट लेकिन कठोर न होने वाली सीमा प्रदान करता है।
+60 % for a linear brake curve.: रैखिक ब्रेक कर्व के लिए 60 %।
+60 % for a linear clutch curve.: रैखिक क्लच कर्व के लिए 60 %।
+60 % for a linear curve.: रैखिक कर्व के लिए 60 %।
+60 % for a linear throttle curve.: रैखिक थ्रॉटल कर्व के लिए 60 %।
+80 % for a linear brake curve.: रैखिक ब्रेक कर्व के लिए 80 %।
+80 % for a linear clutch curve.: रैखिक क्लच कर्व के लिए 80 %।
+80 % for a linear curve.: रैखिक कर्व के लिए 80 %।
+80 % for a linear throttle curve.: रैखिक थ्रॉटल कर्व के लिए 80 %।
+Activation threshold when the handbrake is in Button mode.: हैंडब्रेक बटन मोड में होने पर सक्रियण सीमा।
+Adjust the strength of each force feedback frequency band.: प्रत्येक फोर्स फीडबैक फ़्रीक्वेंसी बैंड की शक्ति समायोजित करें।
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: प्रीसेट लागू करने के लिए सड़क संवेदनशीलता स्लाइडर का उपयोग करें, फिर अलग-अलग बैंड को फाइन-ट्यून करें।
+Adjust to match your car's clutch engagement point.: अपनी कार के क्लच एंगेजमेंट पॉइंट से मिलाने के लिए समायोजित करें।
+All off: सभी बंद
+Automatically blip the throttle on downshifts with an H-pattern shifter.: H-पैटर्न शिफ्टर से डाउनशिफ्ट करते समय स्वचालित रूप से थ्रॉटल ब्लिप करें।
+Axis for analog control; Button if your game only supports digital handbrake input.: एनालॉग नियंत्रण के लिए अक्ष; यदि आपका गेम केवल डिजिटल हैंडब्रेक इनपुट का समर्थन करता है तो बटन।
+Bite point for the split clutch paddles.: स्प्लिट क्लच पैडल के लिए बाइट पॉइंट।
+Blend between angle sensor and load cell for brake input.: ब्रेक इनपुट के लिए कोण सेंसर और लोड सेल के बीच मिश्रण।
+Blink interval for the RPM indicator in milliseconds.: मिलीसेकंड में RPM संकेतक के लिए ब्लिंक अंतराल।
+Blink interval for the button idle LED effect.: बटन निष्क्रिय LED इफेक्ट के लिए ब्लिंक अंतराल।
+Blink interval for the idle LED effect.: निष्क्रिय LED इफेक्ट के लिए ब्लिंक अंतराल।
+Blink interval for the older wheel's RPM indicator in milliseconds.: पुराने व्हील के RPM संकेतक के लिए मिलीसेकंड में ब्लिंक अंतराल।
+Blink interval for the telemetry idle LED effect.: टेलीमेट्री निष्क्रिय LED इफेक्ट के लिए ब्लिंक अंतराल।
+Calibrate automatically using the Calibration button.: कैलिब्रेशन बटन का उपयोग करके स्वचालित रूप से कैलिब्रेट करें।
+Choose by ear; preview with the Play button.: सुनकर चुनें; चलाएं बटन से पूर्वावलोकन करें।
+Choose how the RPM LEDs are controlled.: चुनें कि RPM LED को कैसे नियंत्रित किया जाए।
+Choose how the clutch paddles behave.: चुनें कि क्लच पैडल कैसे व्यवहार करें।
+Choose how the dash RPM LEDs are controlled.: चुनें कि डैश RPM LED को कैसे नियंत्रित किया जाए।
+Choose how the dash flag LEDs are controlled.: चुनें कि डैश फ्लैग LED को कैसे नियंत्रित किया जाए।
+Choose how the older wheel's RPM LEDs are controlled.: चुनें कि पुराने व्हील के RPM LED को कैसे नियंत्रित किया जाए।
+Choose whether the handbrake is read as an analog axis or a digital button.: चुनें कि हैंडब्रेक को एनालॉग अक्ष या डिजिटल बटन के रूप में पढ़ा जाए।
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: शांत संचालन के लिए संतुलित (50 °C लक्ष्य); निरंतर प्रदर्शन के लिए आक्रामक (60 °C)।
+Constant: स्थिर
+Buttons for most sims; Knob if the game supports encoder input.: अधिकांश सिम्स के लिए बटन; यदि गेम एनकोडर इनपुट का समर्थन करता है तो नॉब।
+Cycle through headlight modes instead of using discrete buttons.: अलग-अलग बटनों के बजाय हेडलाइट मोड के बीच चक्रण करें।
+Cycle through wiper modes instead of using discrete buttons.: अलग-अलग बटनों के बजाय वाइपर मोड के बीच चक्रण करें।
+D-Pad for menu navigation; Buttons for extra inputs.: मेनू नेविगेशन के लिए D-पैड; अतिरिक्त इनपुट के लिए बटन।
+Damping applied at high wheel speeds.: उच्च व्हील गति पर लागू डैम्पिंग।
+Damping effect generated by the wheel base.: व्हील बेस द्वारा उत्पन्न डैम्पिंग इफेक्ट।
+Disable if you do not use the MOZA mobile app.: यदि आप MOZA मोबाइल ऐप का उपयोग नहीं करते हैं तो अक्षम करें।
+Disable on Linux; only enable if FH5 fails to detect the base.: Linux पर अक्षम करें; केवल तभी सक्षम करें जब FH5 बेस को पहचानने में विफल हो।
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux पर अक्षम करें; केवल तभी सक्षम करें जब FH5 पैडल को पहचानने में विफल हो।
+Emulate a single quick wipe when a wiper mode is activated.: वाइपर मोड सक्रिय होने पर एक त्वरित वाइप एमुलेट करें।
+Enable Bluetooth on the wheel base for the mobile app.: मोबाइल ऐप के लिए व्हील बेस पर ब्लूटूथ सक्षम करें।
+Enable Forza Horizon 5 compatibility mode on the pedals.: पैडल पर Forza Horizon 5 संगतता मोड सक्षम करें।
+Enable Forza Horizon 5 compatibility mode on the wheel base.: व्हील बेस पर Forza Horizon 5 संगतता मोड सक्षम करें।
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'फोर्स फीडबैक आउटपुट सक्षम करें। (स्विच स्थिति आंतरिक रूप से उलटी है: चालू का अर्थ है FFB सक्रिय है।)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: हाथ छोड़ने पर अवांछित व्हील गति को कम करने के लिए हैंड्स-ऑफ सुरक्षा सक्षम करें।
+Enable the base status LED.: बेस स्थिति LED सक्षम करें।
+Fan and thermal control strategy.: पंख़ा और तापीय नियंत्रण रणनीति।
+Friction effect generated by the wheel base.: व्हील बेस द्वारा उत्पन्न घर्षण इफेक्ट।
+Gain for game-generated damper effects.: गेम द्वारा उत्पन्न डैम्पर इफेक्ट्स के लिए गेन।
+Gain for game-generated friction effects.: गेम द्वारा उत्पन्न घर्षण इफेक्ट्स के लिए गेन।
+Gain for game-generated inertia effects.: गेम द्वारा उत्पन्न जड़त्व इफेक्ट्स के लिए गेन।
+Gain for game-generated spring effects.: गेम द्वारा उत्पन्न स्प्रिंग इफेक्ट्स के लिए गेन।
+Global road texture and detail sensitivity.: वैश्विक सड़क बनावट और विवरण संवेदनशीलता।
+Keep game FFB active when the soft limit is engaged.: सॉफ्ट लिमिट सक्रिय होने पर गेम FFB को सक्रिय रखें।
+Maximum rotational speed of the wheel.: व्हील की अधिकतम घूर्णन गति।
+Maximum torque output delivered by the wheel base.: व्हील बेस द्वारा दिया जाने वाला अधिकतम टॉर्क आउटपुट।
+NEVER use it. It actually breaks FFB in a lot of games: इसका उपयोग कभी न करें। यह वास्तव में कई गेम्स में FFB को खराब कर देता है
+Overall strength of game force feedback.: गेम फोर्स फीडबैक की समग्र शक्ति।
+Put the wheel base into standby mode.: व्हील बेस को स्टैंडबाय मोड में रखें।
+Reverse the direction of force feedback.: फोर्स फीडबैक की दिशा उलटें।
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: व्हील का केंद्र बिंदु सेट करें। व्हील को वांछित केंद्र पर घुमाएं, फिर सेंटर दबाएं।
+Total rotation angle from lock to lock.: लॉक से लॉक तक कुल घूर्णन कोण।
+Speed at which high-speed damping begins to apply.: वह गति जिस पर उच्च गति डैम्पिंग लागू होना शुरू होती है।
+Spring effect pulling the wheel to center.: व्हील को केंद्र की ओर खींचने वाला स्प्रिंग इफेक्ट।
+Stiffness of the soft limit at the rotation boundary.: घूर्णन सीमा पर सॉफ्ट लिमिट की कठोरता।
+Strength of the soft limit effect.: सॉफ्ट लिमिट इफेक्ट की शक्ति।
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: पहले मोड 1 आज़माएं; यदि कंपन बना रहे तो मोड 2 पर स्विच करें।
+Use sparingly; too much damping makes the wheel feel muddy.: संयम से उपयोग करें; बहुत अधिक डैम्पिंग से व्हील सुस्त महसूस होता है।
+Leave at 0 % unless high-speed rotation feels unstable.: 0 % पर छोड़ दें जब तक कि उच्च गति पर घूर्णन अस्थिर न लगे।
+Leave at 100 % unless you need to limit wheel spin.: 100 % पर छोड़ दें जब तक कि आपको व्हील स्पिन को सीमित करने की आवश्यकता न हो।
+Start at 100 %.: 100 % से शुरू करें।
+Start at 100 %; cut rumble by lowering this band.: 100 % से शुरू करें; इस बैंड को कम करके गड़गड़ाहट कम करें।
+Start at 100 %; raise slightly for more high-frequency detail.: 100 % से शुरू करें; अधिक उच्च-आवृत्ति विवरण के लिए थोड़ा बढ़ाएं।
+Start at 80 % and adjust per game.: 80 % से शुरू करें और प्रति गेम समायोजित करें।
+Keep on unless debugging or using an E-Stop.: डीबगिंग या ई-स्टॉप के उपयोग को छोड़कर चालू रखें।
+Keep off during normal use.: सामान्य उपयोग के दौरान बंद रखें।
+Off; enable only if a specific game inverts FFB.: बंद; केवल तभी सक्षम करें जब कोई विशिष्ट गेम FFB को उलट दे।
+Off for normal operation; enable only if the pedal input is inverted.: सामान्य संचालन के लिए बंद; केवल तभी सक्षम करें जब पैडल इनपुट उलटा हो।
+Off for normal operation; enable only if the input is inverted.: सामान्य संचालन के लिए बंद; केवल तभी सक्षम करें जब इनपुट उलटा हो।
+Off for normal operation; enable only if upshift/downshift are swapped.: सामान्य संचालन के लिए बंद; केवल तभी सक्षम करें जब अपशिफ्ट/डाउनशिफ्ट आपस में बदल गए हों।
+Reverse the brake pedal direction.: ब्रेक पैडल की दिशा उलटें।
+Reverse the clutch pedal direction.: क्लच पैडल की दिशा उलटें।
+Reverse the throttle pedal direction.: थ्रॉटल पैडल की दिशा उलटें।
+Reverse the handbrake input direction.: हैंडब्रेक इनपुट दिशा उलटें।
+Reverse the shift direction of the sequential shifter.: सीक्वेंशियल शिफ्टर की शिफ्ट दिशा उलटें।
+'On': चालू
+Play a startup sound when the base powers on.: बेस चालू होने पर स्टार्टअप ध्वनि चलाएं।
+Play the selected startup music track now.: चयनित स्टार्टअप संगीत ट्रैक अभी चलाएं।
+Select the startup music track.: स्टार्टअप संगीत ट्रैक चुनें।
+Startup music volume.: स्टार्टअप संगीत की आवाज़।
+Use to preview the selected track and volume.: चयनित ट्रैक और आवाज़ का पूर्वावलोकन करने के लिए उपयोग करें।
+Off if you prefer a silent startup.: यदि आप शांत स्टार्टअप पसंद करते हैं तो बंद रखें।
+FFB equalizer band at 10 Hz.: 10 Hz पर FFB इक्वलाइज़र बैंड।
+FFB equalizer band at 15 Hz.: 15 Hz पर FFB इक्वलाइज़र बैंड।
+FFB equalizer band at 25 Hz.: 25 Hz पर FFB इक्वलाइज़र बैंड।
+FFB equalizer band at 40 Hz.: 40 Hz पर FFB इक्वलाइज़र बैंड।
+FFB equalizer band at 60 Hz.: 60 Hz पर FFB इक्वलाइज़र बैंड।
+FFB equalizer band at 100 Hz.: 100 Hz पर FFB इक्वलाइज़र बैंड।
+FFB curve output at 20 % game FFB input.: 20 % गेम FFB इनपुट पर FFB कर्व आउटपुट।
+FFB curve output at 40 % game FFB input.: 40 % गेम FFB इनपुट पर FFB कर्व आउटपुट।
+FFB curve output at 60 % game FFB input.: 60 % गेम FFB इनपुट पर FFB कर्व आउटपुट।
+FFB curve output at 80 % game FFB input.: 80 % गेम FFB इनपुट पर FFB कर्व आउटपुट।
+FFB curve output at 100 % game FFB input.: 100 % गेम FFB इनपुट पर FFB कर्व आउटपुट।
+Brake curve output at 20 % raw input.: 20 % रॉ इनपुट पर ब्रेक कर्व आउटपुट।
+Brake curve output at 40 % raw input.: 40 % रॉ इनपुट पर ब्रेक कर्व आउटपुट।
+Brake curve output at 60 % raw input.: 60 % रॉ इनपुट पर ब्रेक कर्व आउटपुट।
+Brake curve output at 80 % raw input.: 80 % रॉ इनपुट पर ब्रेक कर्व आउटपुट।
+Brake curve output at 100 % raw input.: 100 % रॉ इनपुट पर ब्रेक कर्व आउटपुट।
+Throttle curve output at 20 % raw input.: 20 % रॉ इनपुट पर थ्रॉटल कर्व आउटपुट।
+Throttle curve output at 40 % raw input.: 40 % रॉ इनपुट पर थ्रॉटल कर्व आउटपुट।
+Throttle curve output at 60 % raw input.: 60 % रॉ इनपुट पर थ्रॉटल कर्व आउटपुट।
+Throttle curve output at 80 % raw input.: 80 % रॉ इनपुट पर थ्रॉटल कर्व आउटपुट।
+Throttle curve output at 100 % raw input.: 100 % रॉ इनपुट पर थ्रॉटल कर्व आउटपुट।
+Clutch curve output at 20 % raw input.: 20 % रॉ इनपुट पर क्लच कर्व आउटपुट।
+Clutch curve output at 40 % raw input.: 40 % रॉ इनपुट पर क्लच कर्व आउटपुट।
+Clutch curve output at 60 % raw input.: 60 % रॉ इनपुट पर क्लच कर्व आउटपुट।
+Clutch curve output at 80 % raw input.: 80 % रॉ इनपुट पर क्लच कर्व आउटपुट।
+Clutch curve output at 100 % raw input.: 100 % रॉ इनपुट पर क्लच कर्व आउटपुट।
+Handbrake curve output at 20 % raw input.: 20 % रॉ इनपुट पर हैंडब्रेक कर्व आउटपुट।
+Handbrake curve output at 40 % raw input.: 40 % रॉ इनपुट पर हैंडब्रेक कर्व आउटपुट।
+Handbrake curve output at 60 % raw input.: 60 % रॉ इनपुट पर हैंडब्रेक कर्व आउटपुट।
+Handbrake curve output at 80 % raw input.: 80 % रॉ इनपुट पर हैंडब्रेक कर्व आउटपुट।
+Handbrake curve output at 100 % raw input.: 100 % रॉ इनपुट पर हैंडब्रेक कर्व आउटपुट।
+Throttle pedal minimum raw value.: थ्रॉटल पैडल न्यूनतम रॉ मान।
+Throttle pedal maximum raw value.: थ्रॉटल पैडल अधिकतम रॉ मान।
+Brake pedal minimum raw value.: ब्रेक पैडल न्यूनतम रॉ मान।
+Brake pedal maximum raw value.: ब्रेक पैडल अधिकतम रॉ मान।
+Clutch pedal minimum raw value.: क्लच पैडल न्यूनतम रॉ मान।
+Clutch pedal maximum raw value.: क्लच पैडल अधिकतम रॉ मान।
+RPM at which the first (lowest) LED turns on.: वह RPM जिस पर पहली (सबसे निचली) LED चालू होती है।
+RPM at which the second LED turns on.: वह RPM जिस पर दूसरी LED चालू होती है।
+RPM at which the third LED turns on.: वह RPM जिस पर तीसरी LED चालू होती है।
+RPM at which the fourth LED turns on.: वह RPM जिस पर चौथी LED चालू होती है।
+RPM at which the fifth LED turns on.: वह RPM जिस पर पाँचवीं LED चालू होती है।
+RPM at which the sixth LED turns on.: वह RPM जिस पर छठी LED चालू होती है।
+RPM at which the seventh LED turns on.: वह RPM जिस पर सातवीं LED चालू होती है।
+RPM at which the eighth LED turns on.: वह RPM जिस पर आठवीं LED चालू होती है।
+RPM at which the ninth LED turns on.: वह RPM जिस पर नौवीं LED चालू होती है।
+RPM at which the tenth (highest) LED turns on.: वह RPM जिस पर दसवीं (सबसे ऊँची) LED चालू होती है।
+Brightness of the RGB buttons.: RGB बटनों की चमक।
+Brightness of the RPM LEDs.: RPM LEDs की चमक।
+Brightness of the dash RPM LEDs.: डैश RPM LEDs की चमक।
+Brightness of the dash flag LEDs.: डैश फ्लैग LEDs की चमक।
+Brightness of the older wheel's RPM LEDs.: पुराने व्हील के RPM LEDs की चमक।
+Brightness of the sequential shifter LEDs.: सीक्वेंशियल शिफ्टर LEDs की चमक।
+Enable for cars without auto-blip if you heel-and-toe manually.: यदि आप मैन्युअल रूप से हील-एंड-टो करते हैं तो बिना ऑटो-ब्लिप वाली कारों के लिए सक्षम करें।
+Enable for games that have only a simple headlight on/off control.: उन गेम्स के लिए सक्षम करें जिनमें केवल सरल हेडलाइट ऑन/ऑफ नियंत्रण है।
+Enable for games that only support a single headlight toggle.: उन गेम्स के लिए सक्षम करें जो केवल एक हेडलाइट टॉगल का समर्थन करते हैं।
+Enable for games that only support a single wiper toggle.: उन गेम्स के लिए सक्षम करें जो केवल एक वाइपर टॉगल का समर्थन करते हैं।
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: इमर्शन के लिए सक्षम करें यदि आपका व्हील/स्टॉक सेटअप रियर वाइपर इनपुट को इग्निशन पर मैप करता है।
+Enable for powerful bases if the wheel oscillates when released.: शक्तिशाली बेस के लिए सक्षम करें यदि छोड़ने पर व्हील दोलन करता है।
+Enable if the preset targets a car driven with a sequential shifter.: यदि प्रीसेट सीक्वेंशियल शिफ्टर वाली कार के लिए है तो सक्षम करें।
+Enable if the preset targets a car driven with an H-pattern shifter.: यदि प्रीसेट H-पैटर्न शिफ्टर वाली कार के लिए है तो सक्षम करें।
+Enable if the preset targets a car driven with multifunction stalks.: यदि प्रीसेट मल्टीफंक्शन स्टॉक्स वाली कार के लिए है तो सक्षम करें।
+Enable if the preset targets a car that uses the handbrake.: यदि प्रीसेट हैंडब्रेक उपयोग करने वाली कार के लिए है तो सक्षम करें।
+Enable if you want the sequential module and paddles to share bindings.: यदि आप चाहते हैं कि सीक्वेंशियल मॉड्यूल और पैडल बाइंडिंग साझा करें तो सक्षम करें।
+Enable if you want to retain road feel at the limit.: यदि आप सीमा पर सड़क का अनुभव बनाए रखना चाहते हैं तो सक्षम करें।
+Enable if your car requires a brief wipe input before the selected mode takes over.: यदि चयनित मोड लागू होने से पहले आपकी कार को संक्षिप्त वाइप इनपुट की आवश्यकता है तो सक्षम करें।
+Enable if your game expects a held input for turn signals.: यदि आपका गेम टर्न सिग्नल के लिए दबाए रखे गए इनपुट की अपेक्षा करता है तो सक्षम करें।
+Enable if your game expects a toggle input for turn signals.: यदि आपका गेम टर्न सिग्नल के लिए टॉगल इनपुट की अपेक्षा करता है तो सक्षम करें।
+Enable only the combinations you use frequently to avoid accidental triggers.: आकस्मिक ट्रिगर से बचने के लिए केवल उन्हीं संयोजनों को सक्षम करें जिनका आप अक्सर उपयोग करते हैं।
+Enable or disable wheel button combinations for quick settings changes.: त्वरित सेटिंग्स परिवर्तन के लिए व्हील बटन संयोजन सक्षम या अक्षम करें।
+Flags for game telemetry; On for a static display; Off to disable.: गेम टेलीमेट्री के लिए फ्लैग्स; स्थिर डिस्प्ले के लिए चालू; अक्षम करने के लिए बंद।
+Games usually provide their own centering spring; set this low.: गेम्स आमतौर पर अपनी खुद की सेंटरिंग स्प्रिंग प्रदान करते हैं; इसे कम रखें।
+General simulated rotational inertia added to all wheel movement.: सभी व्हील गति में जोड़ा गया सामान्य सिमुलेटेड घूर्णन जड़त्व।
+Handbrake range end (maximum value).: हैंडब्रेक रेंज अंत (अधिकतम मान)।
+Handbrake range start (minimum value).: हैंडब्रेक रेंज प्रारंभ (न्यूनतम मान)।
+Hold the turn signal button for as long as the signal should stay active.: जब तक सिग्नल सक्रिय रहना चाहिए, टर्न सिग्नल बटन को दबाए रखें।
+How long the throttle blip lasts.: थ्रॉटल ब्लिप कितनी देर तक रहता है।
+Include H-pattern shifter settings in this preset.: इस प्रीसेट में H-पैटर्न शिफ्टर सेटिंग्स शामिल करें।
+Include base (wheelbase) settings in this preset.: इस प्रीसेट में बेस (व्हीलबेस) सेटिंग्स शामिल करें।
+Include dash LED colors in this preset.: इस प्रीसेट में डैश LED रंग शामिल करें।
+Include dash indicator settings in this preset.: इस प्रीसेट में डैश संकेतक सेटिंग्स शामिल करें।
+Include handbrake settings in this preset.: इस प्रीसेट में हैंडब्रेक सेटिंग्स शामिल करें।
+Include multifunction stalk settings in this preset.: इस प्रीसेट में मल्टीफंक्शन स्टॉक सेटिंग्स शामिल करें।
+Include pedal settings in this preset.: इस प्रीसेट में पैडल सेटिंग्स शामिल करें।
+Include sequential shifter settings in this preset.: इस प्रीसेट में सीक्वेंशियल शिफ्टर सेटिंग्स शामिल करें।
+Include wheel LED colors in this preset.: इस प्रीसेट में व्हील LED रंग शामिल करें।
+Include wheel settings in this preset.: इस प्रीसेट में व्हील सेटिंग्स शामिल करें।
+Inertia applied by hands-off protection when you release the wheel.: व्हील छोड़ने पर हैंड्स-ऑफ सुरक्षा द्वारा लागू जड़त्व।
+LED animation played on the RGB buttons when telemetry shows idle.: टेलीमेट्री निष्क्रिय दिखाने पर RGB बटनों पर चलने वाला LED एनीमेशन।
+LED animation played on the RPM LEDs when telemetry shows idle.: टेलीमेट्री निष्क्रिय दिखाने पर RPM LEDs पर चलने वाला LED एनीमेशन।
+LED animation played when the wheel is idle.: व्हील निष्क्रिय होने पर चलने वाला LED एनीमेशन।
+Low values add realism; high values can mask details.: कम मान यथार्थवाद जोड़ते हैं; उच्च मान विवरण को छिपा सकते हैं।
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: सीक्वेंशियल शिफ्टर को व्हील पैडल शिफ्टर जैसे ही बटन इनपुट का उपयोग कराएं।
+Make turn signals toggle on/off with each press instead of being held.: टर्न सिग्नल को दबाए रखने के बजाय प्रत्येक बार दबाने पर चालू/बंद टॉगल करें।
+Middle for most users; Soft for quieter operation.: अधिकांश उपयोगकर्ताओं के लिए मध्यम; शांत संचालन के लिए नरम।
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: निष्क्रिय लाइटिंग शुरू होने से पहले निष्क्रियता के मिनट। 0 टाइमआउट को अक्षम करता है।
+Off by default; enable only if you want per-preset wheel colors.: डिफ़ॉल्ट रूप से बंद; केवल तभी सक्षम करें जब आप प्रति-प्रीसेट व्हील रंग चाहते हैं।
+Off to disable idle lighting; Breathing for a subtle effect.: निष्क्रिय लाइटिंग बंद करने के लिए बंद; हल्के इफेक्ट के लिए ब्रीदिंग।
+Off to disable; Color cycle for a rainbow effect.: बंद करने के लिए बंद; इंद्रधनुष इफेक्ट के लिए रंग चक्र।
+Off to disable; Color cycle to match the RPM LEDs.: बंद करने के लिए बंद; RPM LEDs से मिलान के लिए रंग चक्र।
+Offset the first curve point to the left or right.: पहले कर्व बिंदु को बाईं या दाईं ओर खिसकाएं।
+On for a complete car-specific setup.: पूर्ण कार-विशिष्ट सेटअप के लिए चालू।
+On if the preset should restore dash LED behavior.: यदि प्रीसेट को डैश LED व्यवहार पुनर्स्थापित करना चाहिए तो चालू।
+On if the preset should restore dash color settings.: यदि प्रीसेट को डैश रंग सेटिंग्स पुनर्स्थापित करनी चाहिए तो चालू।
+On if your base has the LED.: यदि आपके बेस में LED है तो चालू।
+Percent is easier to transfer between cars; RPM is more precise.: कारों के बीच स्थानांतरित करने के लिए प्रतिशत आसान है; RPM अधिक सटीक है।
+RPM for game-driven RPM; Off to disable; On for a static display.: गेम-संचालित RPM के लिए RPM; अक्षम करने के लिए बंद; स्थिर डिस्प्ले के लिए चालू।
+Select the RPM LED display layout on older wheels.: पुराने व्हील्स पर RPM LED डिस्प्ले लेआउट चुनें।
+Select the RPM LED display layout.: RPM LED डिस्प्ले लेआउट चुनें।
+Select the hands-off protection algorithm.: हैंड्स-ऑफ सुरक्षा एल्गोरिदम चुनें।
+Set according to your car's power band.: अपनी कार के पावर बैंड के अनुसार सेट करें।
+Set the left analog stick to behave as buttons or as a D-pad.: बाएं एनालॉग स्टिक को बटन या D-पैड के रूप में व्यवहार करने के लिए सेट करें।
+Set the rotary encoder to behave as buttons or as a knob.: रोटरी एनकोडर को बटन या नॉब के रूप में व्यवहार करने के लिए सेट करें।
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: पहले इन-गेम स्टीयरिंग अनुपात से सेट करें; रोड कारों के लिए 540–900 ° सामान्य है।
+Skip positional headlight states and use only on/off.: पोजीशनल हेडलाइट स्थितियां छोड़ें और केवल ऑन/ऑफ का उपयोग करें।
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: स्वतंत्र क्लच/बाइट-पॉइंट नियंत्रण के लिए विभाजित; एकल एनालॉग क्लच के लिए संयुक्त।
+Start around 50 % and adjust until downshifts are smooth.: लगभग 50 % से शुरू करें और डाउनशिफ्ट स्मूद होने तक समायोजित करें।
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: गेम-संचालित RPM के लिए टेलीमेट्री; निश्चित रंग के लिए स्थिर; अक्षम करने के लिए बंद।
+Throttle output level used for the auto blip.: ऑटो ब्लिप के लिए उपयोग किया जाने वाला थ्रॉटल आउटपुट स्तर।
+Try both modes to see which matches your dash hardware.: दोनों मोड आज़माएं कि कौन सा आपके डैश हार्डवेयर से मेल खाता है।
+Try both modes to see which matches your wheel hardware.: दोनों मोड आज़माएं कि कौन सा आपके व्हील हार्डवेयर से मेल खाता है।
+Try this alternative if the standard wiper compatibility does not work.: यदि मानक वाइपर संगतता काम नहीं करती है तो इस विकल्प को आज़माएं।
+Use only when the in-game wheel does not match your physical wheel.: केवल तभी उपयोग करें जब इन-गेम व्हील आपके भौतिक व्हील से मेल नहीं खाता हो।
+Use percentage of max RPM or exact RPM values for older wheel timing points.: पुराने व्हील टाइमिंग बिंदुओं के लिए अधिकतम RPM का प्रतिशत या सटीक RPM मान उपयोग करें।
+Use percentage of max RPM or exact RPM values for timing points.: टाइमिंग बिंदुओं के लिए अधिकतम RPM का प्रतिशत या सटीक RPM मान उपयोग करें।
+Use the rear wiper stalk input as an ignition/start button.: इग्निशन/स्टार्ट बटन के रूप में रियर वाइपर स्टॉक इनपुट का उपयोग करें।
+Use up/down rocker motion for wiper control instead of discrete buttons.: अलग-अलग बटनों के बजाय वाइपर नियंत्रण के लिए ऊपर/नीचे रॉकर गति का उपयोग करें।
+Key Combination Settings: कुंजी संयोजन सेटिंग्स
+Include Devices: डिवाइस शामिल करें
+Limit = {limit}°: सीमा = {limit}°
+Fully depress throttle once: थ्रॉटल को एक बार पूरा दबाएं
+Fully depress brake once: ब्रेक को एक बार पूरा दबाएं
+Fully depress clutch once: क्लच को एक बार पूरा दबाएं
+Fully depress the pedal once, then press Calibrate.: पैडल को एक बार पूरा दबाएं, फिर कैलिब्रेट करें दबाएं।
+If you don't have ES wheel, please update it to the newest firmware: यदि आपके पास ES व्हील नहीं है, तो कृपया इसे नवीनतम फर्मवेयर पर अपडेट करें
+These colors are not saved to the dash: ये रंग डैश में सहेजे नहीं जाते हैं
+More to come...: जल्द ही और भी...
+Doesn't overwrite unavailable devices: अनुपलब्ध डिवाइसों को ओवरराइट नहीं करता
+These colors are not saved to the wheel: ये रंग व्हील में सहेजे नहीं जाते हैं
+'Default: {name}': 'डिफ़ॉल्ट: {name}'
+Rotary {n} mode: रोटरी {n} मोड
+Device disconnected...: डिवाइस डिस्कनेक्ट हो गया...
+'Device disconnected. Trying wheel id: {id}...': 'डिवाइस डिस्कनेक्ट हो गया। व्हील ID आज़माया जा रहा है: {id}...'
+Preset settings: प्रीसेट सेटिंग्स
+Preset name: प्रीसेट नाम
+Automatic activation: स्वचालित सक्रियण
+Apply automatically: स्वचालित रूप से लागू करें
+Apply when selected process is running: चयनित प्रोसेस चलने पर लागू करें
+Process name: प्रोसेस नाम
+Select running process: चल रहा प्रोसेस चुनें
+Default preset: डिफ़ॉल्ट प्रीसेट
+Activate if no other automatic preset applies: यदि कोई अन्य स्वचालित प्रीसेट लागू न हो तो सक्रिय करें
+Delete: हटाएं
+Back: वापस
+Process name filter: प्रोसेस नाम फ़िल्टर
+Process list: प्रोसेस सूची
+Enter at least three letters: कम से कम तीन अक्षर दर्ज करें
+Map game force feedback strength to wheel base output strength at different input levels.: विभिन्न इनपुट स्तरों पर गेम फोर्स फीडबैक शक्ति को व्हील बेस आउटपुट शक्ति से मैप करें।
+Reset all base settings to their default values.: सभी बेस सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: रैखिक प्रीसेट से शुरू करें; अन्य प्रीसेट का उपयोग केवल तभी करें जब आप कोई विशिष्ट गैर-रैखिक प्रतिक्रिया चाहते हों।
+Use this if the wheel base behaves unexpectedly after tuning.: यदि ट्यूनिंग के बाद व्हील बेस अप्रत्याशित व्यवहार करे तो इसका उपयोग करें।
+Colors of the dash RPM indicator LEDs from low to high engine speed.: कम से उच्च इंजन गति तक डैश RPM संकेतक LEDs के रंग।
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: डैश संकेतक टेस्ट ब्लिंक अनुक्रम के दौरान उपयोग किए जाने वाले रंग। ये डैश में सहेजे नहीं जाते हैं।
+Default colors for the telemetry flag LEDs on the dash.: डैश पर टेलीमेट्री फ्लैग LEDs के लिए डिफ़ॉल्ट रंग।
+Green (low), Red (mid), Magenta (high): हरा (कम), लाल (मध्यम), मैजेंटा (उच्च)
+Only visible in RPM mode; tune per car and track.: केवल RPM मोड में दिखाई देता है; प्रति कार और ट्रैक ट्यून करें।
+RPM LED activation points as exact RPM values.: सटीक RPM मानों के रूप में RPM LED सक्रियण बिंदु।
+RPM LED activation points as percentages of max RPM.: अधिकतम RPM के प्रतिशत के रूप में RPM LED सक्रियण बिंदु।
+Reset all dash indicator settings to their default values.: सभी डैश संकेतक सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Run a preview of the dash RPM and flag indicator patterns.: डैश RPM और फ्लैग संकेतक पैटर्न का पूर्वावलोकन चलाएं।
+Set colors that match your preferred flag meanings.: ऐसे रंग सेट करें जो आपके पसंदीदा फ्लैग अर्थों से मेल खाते हों।
+Use distinct colors for each RPM range so they are easy to read at a glance.: प्रत्येक RPM रेंज के लिए अलग रंग उपयोग करें ताकि वे एक नज़र में पढ़ने में आसान हों।
+Use the Early/Normal/Late presets as a starting point.: शुरुआती बिंदु के रूप में जल्दी/सामान्य/देर से प्रीसेट का उपयोग करें।
+Use this if LED timing or colors become inconsistent.: यदि LED टाइमिंग या रंग असंगत हो जाएं तो इसका उपयोग करें।
+Use to verify LED placement and colors without launching a game.: गेम लॉन्च किए बिना LED स्थान और रंग सत्यापित करने के लिए उपयोग करें।
+Used only for the Test button preview.: केवल टेस्ट बटन पूर्वावलोकन के लिए उपयोग किया जाता है।
+No generic devices have been added to the detection fix list yet.: पहचान सुधार सूची में अभी तक कोई सामान्य डिवाइस नहीं जोड़ा गया है।
+No suitable generic joysticks were found to add to the detection fix list.: पहचान सुधार सूची में जोड़ने के लिए कोई उपयुक्त सामान्य जॉयस्टिक नहीं मिला।
+Return to the list of configured generic devices.: कॉन्फ़िगर किए गए सामान्य डिवाइसों की सूची पर वापस जाएं।
+Use after reviewing available joysticks to add to the detection fix list.: पहचान सुधार सूची में जोड़ने के लिए उपलब्ध जॉयस्टिक की समीक्षा के बाद उपयोग करें।
+Calibrate the H-pattern shifter gate positions.: H-पैटर्न शिफ्टर गेट स्थितियों को कैलिब्रेट करें।
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'पंक्ति में दिखाए गए क्रम का पालन करें: R, 7th, R, न्यूट्रल।'
+Reset the H-pattern auto-blip settings to their default values.: H-पैटर्न ऑटो-ब्लिप सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Use this if throttle blip behavior becomes inconsistent.: यदि थ्रॉटल ब्लिप व्यवहार असंगत हो जाए तो इसका उपयोग करें।
+Calibrate the handbrake input range.: हैंडब्रेक इनपुट रेंज कैलिब्रेट करें।
+Handbrake response curve from raw input to game output.: रॉ इनपुट से गेम आउटपुट तक हैंडब्रेक प्रतिक्रिया कर्व।
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 प्रतिक्रिया के लिए रैखिक; अन्य प्रीसेट केवल तभी उपयोग करें जब आपको कोई विशिष्ट अनुभव चाहिए।
+Pull the handbrake fully once when prompted.: संकेत मिलने पर हैंडब्रेक को एक बार पूरा खींचें।
+Reset the handbrake settings to their default values.: हैंडब्रेक सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Use this if the handbrake response feels wrong after tuning.: यदि ट्यूनिंग के बाद हैंडब्रेक प्रतिक्रिया गलत लगे तो इसका उपयोग करें।
+Show information about the Boxflat application and version.: Boxflat एप्लिकेशन और संस्करण के बारे में जानकारी दिखाएं।
+Use to check the installed version and project links.: इंस्टॉल किए गए संस्करण और प्रोजेक्ट लिंक जांचने के लिए उपयोग करें।
+Apply workarounds so some games detect MOZA devices correctly.: कुछ गेम्स द्वारा MOZA डिवाइसों को सही ढंग से पहचानने के लिए समाधान लागू करें।
+Automatically load the default preset when Boxflat starts.: Boxflat शुरू होने पर डिफ़ॉल्ट प्रीसेट स्वचालित रूप से लोड करें।
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ या Wine 10+ के साथ अक्षम करें; केवल तभी सक्षम करें जब कोई गेम अभी भी व्हील को पहचानने में विफल हो।
+Enable if you want Boxflat available without manually launching it.: यदि आप चाहते हैं कि Boxflat को मैन्युअल रूप से लॉन्च किए बिना यह उपलब्ध रहे तो सक्षम करें।
+Enable if you want your default preset applied at startup.: यदि आप चाहते हैं कि स्टार्टअप पर आपका डिफ़ॉल्ट प्रीसेट लागू हो तो सक्षम करें।
+Enable only when running on startup with background mode active.: केवल तभी सक्षम करें जब पृष्ठभूमि मोड सक्रिय होने पर स्टार्टअप पर चलाया जा रहा हो।
+Enable to keep presets and device handling active.: प्रीसेट और डिवाइस हैंडलिंग को सक्रिय रखने के लिए सक्षम करें।
+Enter a number; click Read first to see the current value.: एक संख्या दर्ज करें; वर्तमान मान देखने के लिए पहले पढ़ें पर क्लिक करें।
+Expose brake calibration controls in the Pedals panel.: पैडल पैनल में ब्रेक कैलिब्रेशन नियंत्रण दिखाएं।
+Keep Boxflat running in the background after the window is closed.: विंडो बंद होने के बाद भी Boxflat को पृष्ठभूमि में चलाते रहें।
+Only enable if you need to recalibrate brake limits; use with care.: केवल तभी सक्षम करें जब आपको ब्रेक सीमाओं को पुनः कैलिब्रेट करने की आवश्यकता हो; सावधानी से उपयोग करें।
+Read the current value, write a new value, or open the command database.: वर्तमान मान पढ़ें, नया मान लिखें, या कमांड डेटाबेस खोलें।
+Serial command name to read or write.: पढ़ने या लिखने के लिए सीरियल कमांड नाम।
+Start Boxflat automatically when you log in.: लॉग इन करने पर Boxflat को स्वचालित रूप से शुरू करें।
+Start Boxflat without showing the main window.: मुख्य विंडो दिखाए बिना Boxflat शुरू करें।
+Use names from the serial command database.: सीरियल कमांड डेटाबेस से नाम उपयोग करें।
+Use only if you know what the command does.: केवल तभी उपयोग करें जब आप जानते हों कि कमांड क्या करता है।
+Value to send with the write command.: राइट कमांड के साथ भेजने के लिए मान।
+Use this if the pedal response feels wrong after tuning.: यदि ट्यूनिंग के बाद पैडल प्रतिक्रिया गलत लगे तो इसका उपयोग करें।
+Choose which device settings are included when saving or loading this preset.: चुनें कि इस प्रीसेट को सहेजते या लोड करते समय कौन सी डिवाइस सेटिंग्स शामिल की जाएं।
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: अपने कंप्यूटर पर कहीं से भी Boxflat .yml प्रीसेट फ़ाइल आयात करें या प्रीसेट फ़ोल्डर खोलें।
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: साझा की गई .yml प्रीसेट फ़ाइल आयात करें और फिर अपने Moza हार्डवेयर पर लागू करने के लिए लोड करें पर क्लिक करें।
+Include only the devices you want the preset to control.: केवल उन्हीं डिवाइसों को शामिल करें जिन्हें आप चाहते हैं कि प्रीसेट नियंत्रित करे।
+Make sure the desired devices are included before saving.: सहेजने से पहले सुनिश्चित करें कि वांछित डिवाइस शामिल हैं।
+Name for the preset being saved.: सहेजे जा रहे प्रीसेट के लिए नाम।
+Save the current device settings as a preset with the given name.: वर्तमान डिवाइस सेटिंग्स को दिए गए नाम के साथ प्रीसेट के रूप में सहेजें।
+Use a descriptive name that identifies the car or game.: ऐसा वर्णनात्मक नाम उपयोग करें जो कार या गेम की पहचान करे।
+Color of the first sequential shifter LED.: पहले सीक्वेंशियल शिफ्टर LED का रंग।
+Color of the second sequential shifter LED.: दूसरे सीक्वेंशियल शिफ्टर LED का रंग।
+Reset the sequential shifter settings to their default values.: सीक्वेंशियल शिफ्टर सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Use this if shift direction or LED behavior becomes inconsistent.: यदि शिफ्ट दिशा या LED व्यवहार असंगत हो जाए तो इसका उपयोग करें।
+Reset all multifunction stalk compatibility settings to their default values.: सभी मल्टीफंक्शन स्टॉक संगतता सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Use this if turn signals, headlights, or wipers behave unexpectedly.: यदि टर्न सिग्नल, हेडलाइट्स, या वाइपर अप्रत्याशित व्यवहार करें तो इसका उपयोग करें।
+Calibrate the analog clutch paddle range.: एनालॉग क्लच पैडल रेंज कैलिब्रेट करें।
+Color of the idle LED effect on the wheel.: व्हील पर निष्क्रिय LED इफेक्ट का रंग।
+Colors of the RGB buttons on the wheel.: व्हील पर RGB बटनों के रंग।
+Colors of the RPM indicator LEDs from low to high engine speed.: कम से उच्च इंजन गति तक RPM संकेतक LEDs के रंग।
+Colors of the additional TSW/Racing-style button cluster.: अतिरिक्त TSW/रेसिंग-शैली बटन क्लस्टर के रंग।
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: टेलीमेट्री टेस्ट ब्लिंक अनुक्रम के दौरान उपयोग किए जाने वाले रंग। ये व्हील में सहेजे नहीं जाते हैं।
+Copy the current telemetry idle effect and interval to the button idle settings.: वर्तमान टेलीमेट्री निष्क्रिय इफेक्ट और अंतराल को बटन निष्क्रिय सेटिंग्स में कॉपी करें।
+Follow the on-screen instructions and fully depress both paddles.: ऑन-स्क्रीन निर्देशों का पालन करें और दोनों पैडल को पूरा दबाएं।
+Green (low), Red (mid), Blue (high): हरा (कम), लाल (मध्यम), नीला (उच्च)
+Only visible on wheels that have the extra TSW buttons.: केवल उन्हीं व्हील्स पर दिखाई देता है जिनमें अतिरिक्त TSW बटन हैं।
+Reset all wheel settings to their default values.: सभी व्हील सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Run a preview of the RPM and button LED telemetry patterns.: RPM और बटन LED टेलीमेट्री पैटर्न का पूर्वावलोकन चलाएं।
+Set per-button colors to help identify controls in the dark.: अंधेरे में नियंत्रणों की पहचान करने में मदद के लिए प्रति-बटन रंग सेट करें।
+Use this if LED, paddle, or button behavior becomes inconsistent.: यदि LED, पैडल, या बटन व्यवहार असंगत हो जाए तो इसका उपयोग करें।
+Use this to keep button and RPM idle animations consistent.: बटन और RPM निष्क्रिय एनीमेशन को सुसंगत रखने के लिए इसका उपयोग करें।
+White: सफ़ेद
+White or any dim color to avoid distraction.: ध्यान भटकने से बचने के लिए सफ़ेद या कोई हल्का रंग।
+Calibrate the analog clutch paddle range for older wheel firmware.: पुराने व्हील फर्मवेयर के लिए एनालॉग क्लच पैडल रेंज कैलिब्रेट करें।
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: कम से उच्च इंजन गति तक पुराने व्हील के RPM संकेतक LEDs के रंग।
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: व्हील संकेतक टेस्ट ब्लिंक अनुक्रम के दौरान उपयोग किए जाने वाले रंग। ये व्हील में सहेजे नहीं जाते हैं।
+Reset all old-wheel settings to their default values.: सभी पुराने-व्हील सेटिंग्स को उनके डिफ़ॉल्ट मानों पर रीसेट करें।
+Run a preview of the older wheel's RPM LED patterns.: पुराने व्हील के RPM LED पैटर्न का पूर्वावलोकन चलाएं।
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: यदि पुराने व्हील पर LED, पैडल, या बटन व्यवहार असंगत हो जाए तो इसका उपयोग करें।
+Language changed: भाषा बदली गई
+Restart qBoxflat now to apply the selected language?: चयनित भाषा लागू करने के लिए क्या अभी qBoxflat को पुनः आरंभ करें?
+You can keep using qBoxflat and restart later.: आप qBoxflat का उपयोग जारी रख सकते हैं और बाद में पुनः आरंभ कर सकते हैं।
+Restart now: अभी पुनः आरंभ करें
+Later: बाद में
+Restart failed: पुनः आरंभ विफल
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat को पुनः आरंभ नहीं किया जा सका। कृपया इसे मैन्युअल रूप से फिर से शुरू करें।
+Apply the selected language now?: चयनित भाषा अभी लागू करें?
+Apply now: अभी लागू करें

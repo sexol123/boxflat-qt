@@ -1,6 +1,6 @@
 # Maintainer: qBoxflat contributors <sexol123@users.noreply.github.com>
 pkgname=qboxflat-git
-pkgver=0.2.0.r0.g0000000
+pkgver=0.2.1.r0.g0000000
 pkgrel=1
 pkgdesc='Qt6/KDE configuration application for Moza sim racing devices'
 arch=('any')

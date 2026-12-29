@@ -15,7 +15,7 @@ This document describes the architecture, development workflow, packaging, relea
   - `connection.py` — Qt connection manager wrapper with USB-latched disconnect debouncing.
   - `single_instance.py` — atomic `flock` + Unix socket single-instance guard (Flatpak uses `$XDG_RUNTIME_DIR/app/$FLATPAK_ID`).
   - `udev.py` — Flatpak read/write access checks for `/dev/uinput` and connected `/dev/ttyACM*` devices, plus the copyable host udev setup command (no `pkexec`).
-  - `presets_io.py` — bundled preset seeding and validated YAML import.
+  - `presets_io.py` — bundled preset seeding, validated YAML import, and Base/Game preset classification helpers.
   - `flatpak_portal.py` — XDG Background portal autostart helper for Flatpak via `gdbus`.
 - `boxflat/` — upstream shared Moza backend and 14 panels. GTK-only `boxflat/app.py` and `boxflat/widgets/*.py` remain in the repository for upstream compatibility but are excluded from installed Qt-only copies. Fork-owned modifications to shared backend modules (e.g. `boxflat/process_handler.py` Flatpak error handling) must stay declared in `tools/upstream_policy.py`.
 - `qboxflat.sh` — installed launcher (`/usr/bin/qboxflat`), switches to `/app/share/qboxflat/entrypoint.py --flatpak` inside Flatpak and always passes `--ui qt`.
@@ -35,6 +35,7 @@ This document describes the architecture, development workflow, packaging, relea
 - `docs/upstream-sync.md` — normative upstream sync runbook, Qt-only pruning boundary, and fork-extension/change-ownership policy.
 - `.github/workflows/ci.yml` and `.github/workflows/release.yml` — checks, source archive, Flatpak build/smoke test, and tag-driven release publishing.
 - `tools/check_project.py` — mandatory project verification gate.
+- `tools/convert_pithouse_presets.py` — MOZA Pit House (`.mzpreset` / `preset.json`) to Boxflat YAML preset converter.
 - `tools/build_source_archive.py` — deterministic source tarball and SHA-256 checksum builder.
 - `tools/upstream_baseline.json` — recorded upstream commit/version/date of the last completed synchronization.
 - `tools/upstream_policy.py` — single source of truth for fork/upstream file ownership categories, reasons, and required regression tests.
@@ -202,10 +203,11 @@ After the version bump is merged to `main`, push a matching `v<VERSION>` tag. `.
 - a versioned source archive and `.sha256` from `tools/build_source_archive.py`;
 - an architecture-independent Debian package from `tools/build_deb.py`;
 - Fedora and openSUSE RPM packages from `tools/build_rpm.py`;
+- a Snap package from `snap/snapcraft.yaml`;
 - a versioned Flatpak bundle;
-- `SHA256SUMS` covering the archive, Flatpak, Debian package, and both RPMs.
+- `SHA256SUMS` covering the archive, DEB, RPMs, Snap, and Flatpak.
 
-The workflow validates AppStream metadata, runs `tools/check_project.py`, builds the Debian and RPM packages plus the Flatpak bundle, runs headless package and Flatpak smoke tests, signs RPMs, generates checksums, and publishes the GitHub Release. Before a release, configure GitHub Actions secrets `RPM_SIGNING_KEY` (ASCII-armored private key) and `RPM_SIGNING_KEY_ID` (full fingerprint). CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, and builds RPMs on Fedora and openSUSE Tumbleweed. Never move or reuse a release tag; prepare a new version instead.
+The workflow validates AppStream metadata, runs `tools/check_project.py`, builds DEB/RPM/Snap/Flatpak packages, runs package smoke tests, signs RPMs, generates checksums, and publishes the GitHub Release. Before a release, configure GitHub Actions secrets `RPM_SIGNING_KEY` (ASCII-armored private key) and `RPM_SIGNING_KEY_ID` (full fingerprint). CI checks Debian packages on Debian Sid and Ubuntu 26.04 LTS/26.10, RPMs on Fedora and openSUSE Tumbleweed, and the AUR PKGBUILD on Arch Linux. Never move or reuse a release tag; prepare a new version instead.
 
 Do **not** create tags or publish releases without explicit approval. The source archive builder is deterministic: repeated builds from the same git tree produce identical bytes and SHA-256 checksums. It excludes the upstream GTK `screens/` directory (kept in git for clean upstream merges); no screenshots or GTK assets are installed by `install.sh` or included in the Flatpak payload.
 

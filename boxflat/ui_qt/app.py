@@ -68,7 +68,7 @@ from boxflat.ui_qt.conflicts import (
     terminate_conflicting_processes,
 )
 from boxflat.ui_qt.connection import QtConnectionManager
-from boxflat.ui_qt.i18n import set_active_language, tr, tr_format
+from boxflat.ui_qt.i18n import is_rtl_language, set_active_language, tr, tr_format
 from boxflat.ui_qt.presets_io import list_preset_names, seed_bundled_presets
 from boxflat.ui_qt.runtime import (
     Notification,
@@ -455,7 +455,12 @@ class MyApp:
         self._qt_app.aboutToQuit.connect(self._shutdown)
 
         self._settings = SettingsHandler(config_path)
-        set_active_language(self._settings.read_setting("language"), data_path)
+        active_lang = set_active_language(self._settings.read_setting("language"), data_path)
+        self._qt_app.setLayoutDirection(
+            Qt.LayoutDirection.RightToLeft
+            if is_rtl_language(active_lang)
+            else Qt.LayoutDirection.LeftToRight
+        )
         if self._settings.read_setting("moza-detection-fix-enabled") is None:
             self._settings.write_setting(1, "moza-detection-fix-enabled")
 

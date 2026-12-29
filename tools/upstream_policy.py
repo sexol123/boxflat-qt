@@ -132,16 +132,16 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_qt_app.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
-        "data/presets/Default.yml",
+        "data/presets/",
         CATEGORY_FORK_OWNED,
-        "Bundled preset shipped by the fork.",
-        ("tests/test_presets_io.py", "tests/test_project_consistency.py"),
+        "Bundled presets shipped by the fork (including converted Moza R3 / SR-P Lite presets).",
+        ("tests/test_presets_io.py", "tests/test_pithouse_presets.py", "tests/test_project_consistency.py"),
     ),
     PolicyEntry(
-        "data/presets/Moza R3 - ETS2.yml",
+        "tools/convert_pithouse_presets.py",
         CATEGORY_FORK_OWNED,
-        "Bundled preset shipped by the fork.",
-        ("tests/test_presets_io.py", "tests/test_project_consistency.py"),
+        "MOZA Pit House (.mzpreset) to Boxflat YAML preset converter.",
+        ("tests/test_pithouse_presets.py",),
     ),
     PolicyEntry(
         "data/i18n/",

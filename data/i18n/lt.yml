@@ -1,0 +1,703 @@
+Home: Pradžia
+Base: Bazė
+Dash: Ekranas
+Wheel: Vairas
+Wheel Old: Vairas (senas)
+Pedals: Pedalai
+H-Pattern Shifter: H tipo pavarų svirtis
+Sequential Shifter: Sekvencinė pavarų svirtis
+Handbrake: Rankinis stabdys
+Multifunction Stalks: Daugiafunkcės svirtys
+Universal Hub: Universalus šakotuvas
+Presets: Profiliai
+Generic Devices: Bendrieji įrenginiai
+Other: Kita
+About: Apie
+Effects: Efektai
+EQ: EQ
+Curve: Kreivė
+Misc: Įvairūs
+Colors: Spalvos
+General: Bendra
+RPM: RPM
+Buttons: Mygtukai
+Throttle: Akceleratorius
+Brake: Stabdys
+Clutch: Sankaba
+Info: Informacija
+Settings: Nustatymai
+Center: Centruoti
+Calibration: Kalibravimas
+Calibrate: Kalibruoti
+Reset: Atstatyti
+Save: Išsaugoti
+Load: Įkelti
+Import: Importuoti
+Open Folder: Atverti aplanką
+Remove: Pašalinti
+Go back: Grįžti
+Test: Testas
+Play: Groti
+Read: Skaityti
+Write: Rašyti
+Database: Duomenų bazė
+Close: Uždaryti
+Connected: Prisijungta
+Connecting...: Jungiamasi...
+Disconnected: Atjungta
+Enabled: Įjungta
+Disabled: Išjungta
+Device disconnected: Įrenginys atjungtas
+Show Window: Rodyti langą
+Hide Window: Slėpti langą
+Quit: Išeiti
+Preset loaded: Profilis įkeltas
+'Active preset: {preset}': 'Aktyvus profilis: {preset}'
+Running in the background: Veikia fone
+You can disable this behavior in Other settings: Šią elgseną galite išjungti skiltyje Kita
+Moza Racing software suite — Qt6/KDE edition: „Moza Racing“ programinės įrangos rinkinys — Qt6/KDE laida
+'Qt/KDE port: {author}': 'Qt/KDE perkėlimas: {author}'
+'Upstream Boxflat: {author}': 'Originalus „Boxflat“: {author}'
+'License: {license}': 'Licencija: {license}'
+Links: Nuorodos
+'{app} repository': '{app} saugykla'
+Report a Qt/KDE issue: Pranešti apie Qt/KDE klaidą
+Upstream Boxflat: Originalus „Boxflat“
+FFB Driver (universal-pidff): FFB tvarkyklė (universal-pidff)
+udev rules guide: udev taisyklių gidas
+Request a feature: Pasiūlyti funkciją
+Range: Diapazonas
+Default: Numatytoji
+Recommended: Rekomenduojama
+Wheelbase: Vairo bazė
+Steering position: Vairo padėtis
+Adjust center point: Reguliuoti centro tašką
+E-Stop status: Avarinio stabdžio (E-Stop) būsena
+Throttle input: Akceleratoriaus įvestis
+Brake input: Stabdžio įvestis
+Clutch input: Sankabos įvestis
+Input: Įvestis
+Core settings: Pagrindiniai nustatymai
+Basic settings: Baziniai nustatymai
+Protection: Apsauga
+High Speed Damping: Didelio greičio slopinimas
+Steering input: Vairavimo įvestis
+Wheel Rotation Angle: Vairo pasukimo kampas
+Round and round: Sukasi be galo
+Standby mode: Budėjimo režimas
+Force Feedback: Grįžtamasis ryšys (FFB)
+E-Stop override: Avarinio stabdžio nepaisymas
+Base torque output: Bazės sukimo momentas
+Game FFB strength: Žaidimo FFB stiprumas
+Maximum Wheel Speed: Maksimalus vairo greitis
+Hands-Off Protection: Apsauga paleidus vairą
+Protection Mode: Apsaugos režimas
+Mode 1: 1 režimas
+Mode 2: 2 režimas
+Steering Wheel Inertia: Vairo inercija
+Damping Level: Slopinimo lygis
+Trigger Speed: Suveikimo greitis
+Wheelbase Effects: Vairo bazės efektai
+Natural Inertia: Natūrali inercija
+Wheel Friction: Vairo trintis
+Wheel Damper: Vairo slopintuvas
+Wheel Spring: Vairo spyruoklė
+Game Effects: Žaidimo efektai
+Game Spring: Žaidimo spyruoklė
+Game Damper: Žaidimo slopintuvas
+Game Friction: Žaidimo trintis
+Game Inertia: Žaidimo inercija
+Soft limit: Minkštas ribotuvas
+Soft Limit Stiffness: Minkšto ribotuvo standumas
+Soft Limit Strength: Minkšto ribotuvo stiprumas
+Soft Limit Retain Game FFB: Išlaikyti žaidimo FFB ties ribotuvu
+Temperature Control Strategy: Temperatūros valdymo strategija
+Conservative: Konservatyvi
+Radical: Radikali
+Conservative = 50°C, Radical = 60°C: Konservatyvi = 50°C, Radikali = 60°C
+Force Feedback Reversal: Grįžtamojo ryšio (FFB) apvertimas
+FFB interpolation: FFB interpoliacija
+Road Sensitivity: Kelio jautrumas
+Base Status Indicator: Bazės būsenos indikatorius
+Temperatures: Temperatūros
+Motor Temperature: Variklio temperatūra
+MOSFET Temperature: MOSFET temperatūra
+MCU Temperature: MCU temperatūra
+Compatibility modes: Suderinamumo režimai
+Restore default settings: Atkurti numatytuosius nustatymus
+Other settings: Kiti nustatymai
+Application settings: Programos nustatymai
+Background settings: Foninės veiklos nustatymai
+Base Bluetooth: Bazės „Bluetooth“
+For the mobile app: Mobiliajai programėlei
+Base FH5 compatibility mode: Bazės FH5 suderinamumo režimas
+Pedals FH5 compatibility mode: Pedalų FH5 suderinamumo režimas
+Please, disable this on Linux: „Linux“ sistemoje tai išjunkite
+Load default preset on application startup: Paleidus programą įkelti numatytąjį profilį
+Enable Brake Calibration: Įjungti stabdžio kalibravimą
+Do it at your own risk: Darykite tai savo rizika
+Enable Moza detection fixes: Įjungti „Moza“ aptikimo pataisymus
+Not needed with Proton 10+: Nereikalinga su „Proton 10+“
+Run in the background: Veikti fone
+Run on startup: Paleisti įjungus sistemą
+Start hidden: Paleisti paslėptą
+Language: Kalba
+Restart qBoxflat to apply language changes: Paleiskite „qBoxflat“ iš naujo, kad pritaikytumėte kalbos pakeitimus
+Automatic (system): Automatinė (sistemos)
+Select the interface language.: Pasirinkite sąsajos kalbą.
+Use Automatic to follow your system locale, or choose a specific language.: Pasirinkite „Automatinė“, kad būtų naudojama sistemos kalba, arba nurodykite konkrečią kalbą.
+Tray icon: Sistemos dėklo piktograma
+Match system theme or pick a specific icon: Derinti prie sistemos temos arba pasirinkti konkrečią piktogramą
+Automatic (follow theme): Automatinė (pagal temą)
+Monochrome light: Vienspalvė šviesi
+Monochrome dark: Vienspalvė tamsi
+Full color (app icon): Spalvota (programos piktograma)
+Select the system tray icon style.: Pasirinkite sistemos dėklo piktogramos stilių.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Pasirinkite „Automatinė“, kad derėtų prie šviesių ir tamsių skydelių, arba nurodykite fiksuotą piktogramą.
+Custom command: Pasirinktinė komanda
+Command name: Komandos pavadinimas
+Value: Reikšmė
+Execute command: Vykdyti komandą
+Linear: Linijinė
+S Curve: S kreivė
+Exponential: Eksponentinė
+Parabolic: Parabolinė
+Inverted S: Apversta S
+Range Start: Diapazono pradžia
+Range End: Diapazono pabaiga
+Reverse Direction: Apversti kryptį
+Sensor ratio: Jutiklių santykis
+Handbrake settings: Rankinio stabdžio nustatymai
+Handbrake Mode: Rankinio stabdžio režimas
+Handbrake Range: Rankinio stabdžio diapazonas
+Handbrake Curve: Rankinio stabdžio kreivė
+Handbrake Calibration: Rankinio stabdžio kalibravimas
+Axis: Ašis
+Button: Mygtukas
+Button threshold: Mygtuko slenkstis
+Pull handbrake fully once: Vieną kartą iki galo patraukite rankinį stabdį
+Save preset: Išsaugoti profilį
+Preset Name: Profilio pavadinimas
+Preset files: Profilių failai
+Preset list: Profilių sąrašas
+No presets saved yet: Dar neišsaugota jokių profilių
+Import a .yml preset from disk or open the presets folder: Importuokite .yml profilį iš disko arba atverkite profilių aplanką
+Save your current settings above or import a .yml preset: Išsaugokite dabartinius nustatymus viršuje arba importuokite .yml profilį
+Indicator modes: Indikatorių režimai
+RPM settings: RPM nustatymai
+Timings: Laikai
+Dash Colors: Ekrano spalvos
+RPM Colors: RPM spalvos
+Wheel Colors: Vairo spalvos
+Brightness: Ryškumas
+RPM Brightness: RPM ryškumas
+Buttons Brightness: Mygtukų ryškumas
+Flag Brightness: Vėliavų ryškumas
+'Off': Išjungta
+'On ': 'Įjungta '
+Early: Ankstyvas
+Normal: Normalus
+Late: Vėlyvas
+Soft: Švelnus
+Middle: Vidutinis
+Hard: Kietas
+Left: Kairė
+Right: Dešinė
+None: Joks
+Static: Statinis
+Breathing: Kvėpavimas
+Combined: Sujungtas
+Split: Padalintas
+Shift Settings: Perjungimo nustatymai
+Reverse Shift Direction: Apversti pavarų perjungimo kryptį
+Auto Downshift Throttle Blip: Automatinis tarpinis gazas žeminant pavarą
+Auto Blip Output: Automatinio tarpinio gazo stiprumas
+Auto Blip Duration: Automatinio tarpinio gazo trukmė
+Device Calibration: Įrenginio kalibravimas
+Connected joysticks: Prijungti vairalazdės įrenginiai
+No configured devices: Nėra sukonfigūruotų įrenginių
+Fix Detection: Pataisyti aptikimą
+Ignore Axes: Ignoruoti ašis
+Ignore Buttons: Ignoruoti mygtukus
+Headlights: Priekiniai žibintai
+Wipers: Valytuvai
+Lights: Šviesos
+Turn Signals toggle: Posūkio signalai (perjungimas)
+Turn Signals hold: Posūkio signalai (laikymas)
+Base Port: Bazės prievadas
+Pedals Port: Pedalų prievadas
+Telemetry: Telemetrija
+Telemetry Mode: Telemetrijos režimas
+Startup music: Paleidimo muzika
+Volume: Garsumas
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0 % = tik kampo jutiklis
+
+  100 % = tik apkrovos jutiklis'
+Accessories: Priedai
+Blink interval (ms): Mirksėjimo intervalas (ms)
+Blinking Interval: Mirksėjimo intervalas
+Calibrate Paddles: Kalibruoti menteles
+Clutch Paddles: Sankabos mentelės
+Clutch Split Point: Sankabos atskyrimo taškas
+Current Gear: Dabartinė pavara
+Cycling instead of discrete buttons: Perjungimas ratu vietoj atskirų mygtukų
+D-Pad: Kryžminis valdiklis (D-Pad)
+Dash indicator test: Ekrano indikatorių testas
+Default = 100%: Numatytoji = 100%
+Default = 50%: Numatytoji = 50%
+Devices with detection fix: Įrenginiai su aptikimo pataisymu
+Does nothing if your base doesn't have it: Nieko nedaro, jei jūsų bazė to nepalaiko
+Dual Clutch Paddles Mode: Dvigubos sankabos mentelių režimas
+Easy rev match: Lengvas apsukų suderinimas
+FFB Curve: FFB kreivė
+FFB Equalizer: FFB ekvalaizeris
+Flag Default Colors: Numatytosios vėliavų spalvos
+Flags: Vėliavos
+Flags Indicator: Vėliavų indikatorius
+Follow instructions here: Vykdykite čia pateiktus nurodymus
+For games that only have on/off headlights: Žaidimams, turintiems tik įjungimo/išjungimo žibintus
+Game FFB to Output FFB ratio: Žaidimo FFB ir išvesties FFB santykis
+General mode: Bendrasis režimas
+Hold button as long as signal is active: Laikykite mygtuką, kol signalas aktyvus
+Idle: Laukimo būsena
+Idle effect: Laukimo būsenos efektas
+Indicator settings: Indikatorių nustatymai
+Is it my turn now?: Ar dabar mano eilė?
+Knob (+/-): Rankenėlė (+/-)
+Left Stick Mode: Kairiosios svirtelės režimas
+Match: Suderinti
+Match with telemetry: Suderinti su telemetrija
+Miliseconds: Milisekundės
+Mode: Režimas
+Mostly causes issues: Dažniausiai sukelia problemų
+No promising devices: Tinkamų įrenginių nerasta
+Offsets first curve point to the left: Pastumia pirmąjį kreivės tašką į kairę
+One and done: Vienas veiksmas ir baigta
+Paddle Shifter Synchronization: Pavarų mentelių sinchronizavimas
+Percent: Procentai
+Perfectly balanced, as all things should be: Idealus balansas, kaip ir turi būti
+Port 1: 1 prievadas
+Port 2: 2 prievadas
+Port 3: 3 prievadas
+Press button again when canceling: Atšaukdami dar kartą paspauskite mygtuką
+Pretty immersive: Labai įtraukiantis
+Preview: Peržiūra
+Quick wipe emulation: Greito valymo emuliacija
+RPM Blinking: RPM mirksėjimas
+RPM Indicator Display Mode: RPM indikatoriaus rodymo režimas
+RPM Indicator Mode: RPM indikatoriaus režimas
+RPM Indicator Timing: RPM indikatoriaus laikas
+RPM Mode: RPM režimas
+Rear wiper as ignition: Galinis valytuvas kaip užvedimas
+Repaired non-monotonic handbrake response curve: Pataisyta nemonotoninė rankinio stabdžio atsako kreivė
+Rotary Encoder Mode: Sukamojo enkoderio režimas
+S1 Color: S1 spalva
+S2 Color: S2 spalva
+Saving: Išsaugojimas
+Select music: Pasirinkti muziką
+Shift into R > 7th > R > Neutral: Įjunkite R > 7 > R > Laisva
+Skip positional: Praleisti padėties šviesas
+Startup music enabled: Paleidimo muzika įjungta
+Stick D-Pad Mode: Svirtelės D-Pad režimas
+Stronger around center: Stipriau aplink centrą
+Telemetry test: Telemetrijos testas
+Throttle blip: Tarpinis gazas
+Timeout minutes: Laukimo laikas (minutėmis)
+Unsupported in firmware: Nepalaikoma programinėje įrangoje
+Up/Down instead of discrete buttons: Aukštyn/žemyn vietoj atskirų mygtukų
+Use the same buttons as paddle shifters. Works with USB now!: Naudoti tuos pačius mygtukus kaip pavarų mentelėms. Dabar veikia per USB!
+Very loud over 20: Labai garsu virš 20
+We are so in sync!: Puikiai sinchronizuota!
+Wheel indicator test: Vairo indikatorių testas
+Wipers alternative: Alternatyvūs valytuvai
+'"Improves" FFB by interpolating between values.': „Pagerina“ FFB interpoliuojant tarp reikšmių.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = tik kampo jutiklis; 100 % = tik apkrovos jutiklis. Nustatykite 100 %, jei turite apkrovos jutiklio rinkinį.
+0 – 30 min: 0 – 30 min.
+10 for a centered curve.: 10 – centruotai kreivei.
+10 for daytime; lower in a dark room.: 10 – dieną; sumažinkite tamsiame kambaryje.
+10 min: 10 min.
+10 min, or 0 to keep idle lighting always off.: 10 min., arba 0, kad laukimo apšvietimas visada būtų išjungtas.
+100 % for a linear brake curve.: 100 % – linijinei stabdžio kreivei.
+100 % for a linear clutch curve.: 100 % – linijinei sankabos kreivei.
+100 % for a linear curve.: 100 % – linijinei kreivei.
+100 % for a linear throttle curve.: 100 % – linijinei akceleratoriaus kreivei.
+100 % for daytime; lower at night.: 100 % – dieną; sumažinkite naktį.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % – daugumai naudotojų; sumažinkite tik jei vairas per stiprus. Jei FFB neveikia, išbandykite 95 %.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, jei žaidimas naudoja centravimo spyruoklę; kitu atveju – mažiau.
+100–300 ms is typical; shorter for fast gearboxes.: Įprasta 100–300 ms; trumpiau greitoms pavarų dėžėms.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 – KS/GS vairams; priderinkite prie savo vairo rekomenduojamos žymos.
+120 kph is a safe starting point.: 120 km/h yra saugus pradinis taškas.
+15 for daytime; lower at night.: 15 – dieną; sumažinkite naktį.
+20 % for a linear brake curve.: 20 % – linijinei stabdžio kreivei.
+20 % for a linear clutch curve.: 20 % – linijinei sankabos kreivei.
+20 % for a linear curve.: 20 % – linijinei kreivei.
+20 % for a linear throttle curve.: 20 % – linijinei akceleratoriaus kreivei.
+20 or lower; the base speaker can be very loud above 20.: 20 arba mažiau; virš 20 bazės garsiakalbis gali būti labai garsus.
+250 is a balanced starting point.: 250 yra subalansuotas pradinis taškas.
+250 ms for a clear but not distracting blink.: 250 ms – aiškiam, bet neblaškančiam mirksėjimui.
+2500 ms for a gentle effect.: 2500 ms – švelniam efektui.
+2500 ms for a gentle pulse.: 2500 ms – švelniam pulsavimui.
+40 % for a linear brake curve.: 40 % – linijinei stabdžio kreivei.
+40 % for a linear clutch curve.: 40 % – linijinei sankabos kreivei.
+40 % for a linear curve.: 40 % – linijinei kreivei.
+40 % for a linear throttle curve.: 40 % – linijinei akceleratoriaus kreivei.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 yra subalansuota; mažiau – švelnesniam pojūčiui, daugiau – didesniam detalumui.
+50 % is a balanced starting point.: 50 % yra subalansuotas pradinis taškas.
+50 %; adjust to taste.: 50 %; sureguliuokite pagal skonį.
+50 %; increase for more tire scrub feel.: 50 %; padidinkite, kad geriau jaustumėte padangų slydimą.
+50 %; reduce if effects feel exaggerated.: 50 %; sumažinkite, jei efektai atrodo per stiprūs.
+6 provides a clear but not harsh limit.: 6 suteikia aiškų, bet ne per kietą ribotuvą.
+60 % for a linear brake curve.: 60 % – linijinei stabdžio kreivei.
+60 % for a linear clutch curve.: 60 % – linijinei sankabos kreivei.
+60 % for a linear curve.: 60 % – linijinei kreivei.
+60 % for a linear throttle curve.: 60 % – linijinei akceleratoriaus kreivei.
+80 % for a linear brake curve.: 80 % – linijinei stabdžio kreivei.
+80 % for a linear clutch curve.: 80 % – linijinei sankabos kreivei.
+80 % for a linear curve.: 80 % – linijinei kreivei.
+80 % for a linear throttle curve.: 80 % – linijinei akceleratoriaus kreivei.
+Activation threshold when the handbrake is in Button mode.: Suveikimo slenkstis, kai rankinis stabdys veikia mygtuko režimu.
+Adjust the strength of each force feedback frequency band.: Sureguliuokite kiekvienos grįžtamojo ryšio dažnių juostos stiprumą.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Naudokite kelio jautrumo slankiklį profiliui pritaikyti, tada tiksliai sureguliuokite atskiras juostas.
+Adjust to match your car's clutch engagement point.: Sureguliuokite pagal savo automobilio sankabos sukibimo tašką.
+All off: Visi išjungti
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Automatiškai duoti tarpinį gazą žeminant pavaras H tipo svirtimi.
+Axis for analog control; Button if your game only supports digital handbrake input.: Ašis – analoginiam valdymui; mygtukas – jei žaidimas palaiko tik skaitmeninį rankinį stabdį.
+Bite point for the split clutch paddles.: Padalintų sankabos mentelių sukibimo taškas.
+Blend between angle sensor and load cell for brake input.: Kampo jutiklio ir apkrovos jutiklio maišymas stabdžio įvesčiai.
+Blink interval for the RPM indicator in milliseconds.: RPM indikatoriaus mirksėjimo intervalas milisekundėmis.
+Blink interval for the button idle LED effect.: Mygtukų laukimo būsenos LED efekto mirksėjimo intervalas.
+Blink interval for the idle LED effect.: Laukimo būsenos LED efekto mirksėjimo intervalas.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Senesnio vairo RPM indikatoriaus mirksėjimo intervalas milisekundėmis.
+Blink interval for the telemetry idle LED effect.: Telemetrijos laukimo būsenos LED efekto mirksėjimo intervalas.
+Calibrate automatically using the Calibration button.: Kalibruokite automatiškai paspausdami mygtuką „Kalibruoti“.
+Choose by ear; preview with the Play button.: Pasirinkite iš klausos; perklausykite mygtuku „Groti“.
+Choose how the RPM LEDs are controlled.: Pasirinkite, kaip valdomi RPM šviesos diodai.
+Choose how the clutch paddles behave.: Pasirinkite sankabos mentelių elgseną.
+Choose how the dash RPM LEDs are controlled.: Pasirinkite, kaip valdomi ekrano RPM šviesos diodai.
+Choose how the dash flag LEDs are controlled.: Pasirinkite, kaip valdomi ekrano vėliavų šviesos diodai.
+Choose how the older wheel's RPM LEDs are controlled.: Pasirinkite, kaip valdomi senesnio vairo RPM šviesos diodai.
+Choose whether the handbrake is read as an analog axis or a digital button.: Pasirinkite, ar rankinis stabdys skaitomas kaip analoginė ašis, ar kaip skaitmeninis mygtukas.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatyvi (50 °C tikslas) – tylesniam veikimui; radikali (60 °C) – ilgalaikiam našumui.
+Constant: Pastovus
+Buttons for most sims; Knob if the game supports encoder input.: Mygtukai – daugumai simuliatorių; rankenėlė – jei žaidimas palaiko enkoderio įvestį.
+Cycle through headlight modes instead of using discrete buttons.: Perjunginėti žibintų režimus ratu vietoj atskirų mygtukų.
+Cycle through wiper modes instead of using discrete buttons.: Perjunginėti valytuvų režimus ratu vietoj atskirų mygtukų.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad – meniu naršymui; mygtukai – papildomoms įvestims.
+Damping applied at high wheel speeds.: Slopinimas, taikomas esant dideliam vairo sukimo greičiui.
+Damping effect generated by the wheel base.: Vairo bazės generuojamas slopinimo efektas.
+Disable if you do not use the MOZA mobile app.: Išjunkite, jei nenaudojate „MOZA“ mobiliosios programėlės.
+Disable on Linux; only enable if FH5 fails to detect the base.: Išjunkite „Linux“ sistemoje; įjunkite tik jei FH5 neaptinka bazės.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Išjunkite „Linux“ sistemoje; įjunkite tik jei FH5 neaptinka pedalų.
+Emulate a single quick wipe when a wiper mode is activated.: Emuliuoti vieną greitą valymą įjungus valytuvų režimą.
+Enable Bluetooth on the wheel base for the mobile app.: Įjungti „Bluetooth“ vairo bazėje mobiliajai programėlei.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Įjungti „Forza Horizon 5“ suderinamumo režimą pedalams.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Įjungti „Forza Horizon 5“ suderinamumo režimą vairo bazei.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Įjungti grįžtamojo ryšio (FFB) išvestį. (Viduje jungiklio būsena atvirkštinė: ĮJUNGTA reiškia, kad FFB veikia.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Įjungti apsaugą paleidus vairą, kad sumažintumėte nepageidaujamą vairo sukimąsi.
+Enable the base status LED.: Įjungti bazės būsenos šviesos diodą.
+Fan and thermal control strategy.: Ventiliatoriaus ir šiluminio valdymo strategija.
+Friction effect generated by the wheel base.: Vairo bazės generuojamas trinties efektas.
+Gain for game-generated damper effects.: Žaidimo generuojamų slopinimo efektų stiprinimas.
+Gain for game-generated friction effects.: Žaidimo generuojamų trinties efektų stiprinimas.
+Gain for game-generated inertia effects.: Žaidimo generuojamų inercijos efektų stiprinimas.
+Gain for game-generated spring effects.: Žaidimo generuojamų spyruoklės efektų stiprinimas.
+Global road texture and detail sensitivity.: Bendras kelio tekstūros ir detalių jautrumas.
+Keep game FFB active when the soft limit is engaged.: Palikti žaidimo FFB aktyvų, kai suveikia minkštas ribotuvas.
+Maximum rotational speed of the wheel.: Maksimalus vairo sukimosi greitis.
+Maximum torque output delivered by the wheel base.: Maksimalus vairo bazės išduodamas sukimo momentas.
+NEVER use it. It actually breaks FFB in a lot of games: NIEKADA nenaudokite. Tai sugadina FFB daugelyje žaidimų
+Overall strength of game force feedback.: Bendras žaidimo grįžtamojo ryšio (FFB) stiprumas.
+Put the wheel base into standby mode.: Perjungti vairo bazę į budėjimo režimą.
+Reverse the direction of force feedback.: Apversti grįžtamojo ryšio (FFB) kryptį.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Nustatykite vairo centro tašką. Pasukite vairą į norimą centrą ir paspauskite „Centruoti“.
+Total rotation angle from lock to lock.: Visas pasukimo kampas nuo krašto iki krašto.
+Speed at which high-speed damping begins to apply.: Greitis, nuo kurio pradeda veikti didelio greičio slopinimas.
+Spring effect pulling the wheel to center.: Spyruoklės efektas, traukiantis vairą į centrą.
+Stiffness of the soft limit at the rotation boundary.: Minkšto ribotuvo standumas ties pasukimo riba.
+Strength of the soft limit effect.: Minkšto ribotuvo efekto stiprumas.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Pirmiausia išbandykite 1 režimą; jei virpesiai išlieka, perjunkite į 2 režimą.
+Use sparingly; too much damping makes the wheel feel muddy.: Naudokite saikingai; per didelis slopinimas padaro vairą klampų.
+Leave at 0 % unless high-speed rotation feels unstable.: Palikite 0 %, nebent sukimas dideliu greičiu atrodo nestabilus.
+Leave at 100 % unless you need to limit wheel spin.: Palikite 100 %, nebent reikia apriboti vairo sukimąsi.
+Start at 100 %.: Pradėkite nuo 100 %.
+Start at 100 %; cut rumble by lowering this band.: Pradėkite nuo 100 %; sumažinkite dundesį pažemindami šią juostą.
+Start at 100 %; raise slightly for more high-frequency detail.: Pradėkite nuo 100 %; šiek tiek pakelkite, jei norite daugiau aukštų dažnių detalių.
+Start at 80 % and adjust per game.: Pradėkite nuo 80 % ir pritaikykite kiekvienam žaidimui.
+Keep on unless debugging or using an E-Stop.: Palikite įjungtą, nebent derinate arba naudojate avarinį stabdį.
+Keep off during normal use.: Įprastai naudojant palikite išjungtą.
+Off; enable only if a specific game inverts FFB.: Išjungta; įjunkite tik jei konkretus žaidimas apverčia FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Įprastai išjungta; įjunkite tik jei pedalo įvestis apversta.
+Off for normal operation; enable only if the input is inverted.: Įprastai išjungta; įjunkite tik jei įvestis apversta.
+Off for normal operation; enable only if upshift/downshift are swapped.: Įprastai išjungta; įjunkite tik jei aukštesnė/žemesnė pavara sukeistos vietomis.
+Reverse the brake pedal direction.: Apversti stabdžio pedalo kryptį.
+Reverse the clutch pedal direction.: Apversti sankabos pedalo kryptį.
+Reverse the throttle pedal direction.: Apversti akceleratoriaus pedalo kryptį.
+Reverse the handbrake input direction.: Apversti rankinio stabdžio įvesties kryptį.
+Reverse the shift direction of the sequential shifter.: Apversti sekvencinės pavarų svirties perjungimo kryptį.
+'On': Įjungta
+Play a startup sound when the base powers on.: Leisti paleidimo garsą įjungus bazę.
+Play the selected startup music track now.: Dabar groti pasirinktą paleidimo muzikos takelį.
+Select the startup music track.: Pasirinkti paleidimo muzikos takelį.
+Startup music volume.: Paleidimo muzikos garsumas.
+Use to preview the selected track and volume.: Naudokite pasirinktam takeliui ir garsumui perklausyti.
+Off if you prefer a silent startup.: Išjungta, jei pageidaujate tylaus paleidimo.
+FFB equalizer band at 10 Hz.: FFB ekvalaizerio juosta ties 10 Hz.
+FFB equalizer band at 15 Hz.: FFB ekvalaizerio juosta ties 15 Hz.
+FFB equalizer band at 25 Hz.: FFB ekvalaizerio juosta ties 25 Hz.
+FFB equalizer band at 40 Hz.: FFB ekvalaizerio juosta ties 40 Hz.
+FFB equalizer band at 60 Hz.: FFB ekvalaizerio juosta ties 60 Hz.
+FFB equalizer band at 100 Hz.: FFB ekvalaizerio juosta ties 100 Hz.
+FFB curve output at 20 % game FFB input.: FFB kreivės išvestis esant 20 % žaidimo FFB įvesties.
+FFB curve output at 40 % game FFB input.: FFB kreivės išvestis esant 40 % žaidimo FFB įvesties.
+FFB curve output at 60 % game FFB input.: FFB kreivės išvestis esant 60 % žaidimo FFB įvesties.
+FFB curve output at 80 % game FFB input.: FFB kreivės išvestis esant 80 % žaidimo FFB įvesties.
+FFB curve output at 100 % game FFB input.: FFB kreivės išvestis esant 100 % žaidimo FFB įvesties.
+Brake curve output at 20 % raw input.: Stabdžio kreivės išvestis esant 20 % neapdorotos įvesties.
+Brake curve output at 40 % raw input.: Stabdžio kreivės išvestis esant 40 % neapdorotos įvesties.
+Brake curve output at 60 % raw input.: Stabdžio kreivės išvestis esant 60 % neapdorotos įvesties.
+Brake curve output at 80 % raw input.: Stabdžio kreivės išvestis esant 80 % neapdorotos įvesties.
+Brake curve output at 100 % raw input.: Stabdžio kreivės išvestis esant 100 % neapdorotos įvesties.
+Throttle curve output at 20 % raw input.: Akceleratoriaus kreivės išvestis esant 20 % neapdorotos įvesties.
+Throttle curve output at 40 % raw input.: Akceleratoriaus kreivės išvestis esant 40 % neapdorotos įvesties.
+Throttle curve output at 60 % raw input.: Akceleratoriaus kreivės išvestis esant 60 % neapdorotos įvesties.
+Throttle curve output at 80 % raw input.: Akceleratoriaus kreivės išvestis esant 80 % neapdorotos įvesties.
+Throttle curve output at 100 % raw input.: Akceleratoriaus kreivės išvestis esant 100 % neapdorotos įvesties.
+Clutch curve output at 20 % raw input.: Sankabos kreivės išvestis esant 20 % neapdorotos įvesties.
+Clutch curve output at 40 % raw input.: Sankabos kreivės išvestis esant 40 % neapdorotos įvesties.
+Clutch curve output at 60 % raw input.: Sankabos kreivės išvestis esant 60 % neapdorotos įvesties.
+Clutch curve output at 80 % raw input.: Sankabos kreivės išvestis esant 80 % neapdorotos įvesties.
+Clutch curve output at 100 % raw input.: Sankabos kreivės išvestis esant 100 % neapdorotos įvesties.
+Handbrake curve output at 20 % raw input.: Rankinio stabdžio kreivės išvestis esant 20 % neapdorotos įvesties.
+Handbrake curve output at 40 % raw input.: Rankinio stabdžio kreivės išvestis esant 40 % neapdorotos įvesties.
+Handbrake curve output at 60 % raw input.: Rankinio stabdžio kreivės išvestis esant 60 % neapdorotos įvesties.
+Handbrake curve output at 80 % raw input.: Rankinio stabdžio kreivės išvestis esant 80 % neapdorotos įvesties.
+Handbrake curve output at 100 % raw input.: Rankinio stabdžio kreivės išvestis esant 100 % neapdorotos įvesties.
+Throttle pedal minimum raw value.: Minimali neapdorota akceleratoriaus pedalo reikšmė.
+Throttle pedal maximum raw value.: Maksimali neapdorota akceleratoriaus pedalo reikšmė.
+Brake pedal minimum raw value.: Minimali neapdorota stabdžio pedalo reikšmė.
+Brake pedal maximum raw value.: Maksimali neapdorota stabdžio pedalo reikšmė.
+Clutch pedal minimum raw value.: Minimali neapdorota sankabos pedalo reikšmė.
+Clutch pedal maximum raw value.: Maksimali neapdorota sankabos pedalo reikšmė.
+RPM at which the first (lowest) LED turns on.: Apsukos (RPM), ties kuriomis užsidega 1-asis (žemiausias) šviesos diodas.
+RPM at which the second LED turns on.: Apsukos (RPM), ties kuriomis užsidega 2-asis šviesos diodas.
+RPM at which the third LED turns on.: Apsukos (RPM), ties kuriomis užsidega 3-iasis šviesos diodas.
+RPM at which the fourth LED turns on.: Apsukos (RPM), ties kuriomis užsidega 4-asis šviesos diodas.
+RPM at which the fifth LED turns on.: Apsukos (RPM), ties kuriomis užsidega 5-asis šviesos diodas.
+RPM at which the sixth LED turns on.: Apsukos (RPM), ties kuriomis užsidega 6-asis šviesos diodas.
+RPM at which the seventh LED turns on.: Apsukos (RPM), ties kuriomis užsidega 7-asis šviesos diodas.
+RPM at which the eighth LED turns on.: Apsukos (RPM), ties kuriomis užsidega 8-asis šviesos diodas.
+RPM at which the ninth LED turns on.: Apsukos (RPM), ties kuriomis užsidega 9-asis šviesos diodas.
+RPM at which the tenth (highest) LED turns on.: Apsukos (RPM), ties kuriomis užsidega 10-asis (aukščiausias) šviesos diodas.
+Brightness of the RGB buttons.: RGB mygtukų ryškumas.
+Brightness of the RPM LEDs.: RPM šviesos diodų ryškumas.
+Brightness of the dash RPM LEDs.: Ekrano RPM šviesos diodų ryškumas.
+Brightness of the dash flag LEDs.: Ekrano vėliavų šviesos diodų ryškumas.
+Brightness of the older wheel's RPM LEDs.: Senesnio vairo RPM šviesos diodų ryškumas.
+Brightness of the sequential shifter LEDs.: Sekvencinės pavarų svirties šviesos diodų ryškumas.
+Enable for cars without auto-blip if you heel-and-toe manually.: Įjunkite automobiliams be automatinio tarpinio gazo, jei nenaudojate „heel-and-toe“ technikos.
+Enable for games that have only a simple headlight on/off control.: Įjunkite žaidimams, turintiems tik paprastą žibintų įjungimo/išjungimo valdymą.
+Enable for games that only support a single headlight toggle.: Įjunkite žaidimams, palaikantiems tik vieną žibintų perjungimo mygtuką.
+Enable for games that only support a single wiper toggle.: Įjunkite žaidimams, palaikantiems tik vieną valytuvų perjungimo mygtuką.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Įjunkite dėl tikroviškumo, jei jūsų svirčių sąranka galinį valytuvą priskiria užvedimui.
+Enable for powerful bases if the wheel oscillates when released.: Įjunkite galingoms bazėms, jei paleistas vairas pradeda virpėti.
+Enable if the preset targets a car driven with a sequential shifter.: Įjunkite, jei profilis skirtas automobiliui su sekvencine pavarų svirtimi.
+Enable if the preset targets a car driven with an H-pattern shifter.: Įjunkite, jei profilis skirtas automobiliui su H tipo pavarų svirtimi.
+Enable if the preset targets a car driven with multifunction stalks.: Įjunkite, jei profilis skirtas automobiliui su daugiafunkcėmis svirtimis.
+Enable if the preset targets a car that uses the handbrake.: Įjunkite, jei profilis skirtas automobiliui, naudojančiam rankinį stabdį.
+Enable if you want the sequential module and paddles to share bindings.: Įjunkite, jei norite, kad sekvencinė svirtis ir mentelės naudotų tuos pačius priskyrimus.
+Enable if you want to retain road feel at the limit.: Įjunkite, jei norite išlaikyti kelio pojūtį ties ribotuvu.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Įjunkite, jei automobiliui prieš suveikiant pasirinktam režimui reikia trumpo valymo impulso.
+Enable if your game expects a held input for turn signals.: Įjunkite, jei žaidimas reikalauja laikyti nuspaustą posūkio signalo mygtuką.
+Enable if your game expects a toggle input for turn signals.: Įjunkite, jei žaidimas posūkio signalams naudoja perjungimo mygtuką.
+Enable only the combinations you use frequently to avoid accidental triggers.: Įjunkite tik dažnai naudojamas kombinacijas, kad išvengtumėte atsitiktinių paspaudimų.
+Enable or disable wheel button combinations for quick settings changes.: Įjunkite arba išjunkite vairo mygtukų kombinacijas greitam nustatymų keitimui.
+Flags for game telemetry; On for a static display; Off to disable.: Vėliavos – žaidimo telemetrijai; Įjungta – statiniam rodymui; Išjungta – išjungti.
+Games usually provide their own centering spring; set this low.: Žaidimai dažniausiai turi savo centravimo spyruoklę; nustatykite mažą reikšmę.
+General simulated rotational inertia added to all wheel movement.: Bendra simuliuojama sukimosi inercija, pridedama prie visų vairo judesių.
+Handbrake range end (maximum value).: Rankinio stabdžio diapazono pabaiga (maksimali reikšmė).
+Handbrake range start (minimum value).: Rankinio stabdžio diapazono pradžia (minimali reikšmė).
+Hold the turn signal button for as long as the signal should stay active.: Laikykite posūkio signalo mygtuką tiek laiko, kiek signalas turi veikti.
+How long the throttle blip lasts.: Kiek laiko trunka tarpinis gazas.
+Include H-pattern shifter settings in this preset.: Įtraukti H tipo pavarų svirties nustatymus į šį profilį.
+Include base (wheelbase) settings in this preset.: Įtraukti bazės (vairo bazės) nustatymus į šį profilį.
+Include dash LED colors in this preset.: Įtraukti ekrano LED spalvas į šį profilį.
+Include dash indicator settings in this preset.: Įtraukti ekrano indikatorių nustatymus į šį profilį.
+Include handbrake settings in this preset.: Įtraukti rankinio stabdžio nustatymus į šį profilį.
+Include multifunction stalk settings in this preset.: Įtraukti daugiafunkcių svirčių nustatymus į šį profilį.
+Include pedal settings in this preset.: Įtraukti pedalų nustatymus į šį profilį.
+Include sequential shifter settings in this preset.: Įtraukti sekvencinės pavarų svirties nustatymus į šį profilį.
+Include wheel LED colors in this preset.: Įtraukti vairo LED spalvas į šį profilį.
+Include wheel settings in this preset.: Įtraukti vairo nustatymus į šį profilį.
+Inertia applied by hands-off protection when you release the wheel.: Inercija, kurią taiko apsauga paleidus vairą.
+LED animation played on the RGB buttons when telemetry shows idle.: LED animacija, rodoma RGB mygtukuose, kai telemetrija rodo laukimo būseną.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED animacija, rodoma RPM dioduose, kai telemetrija rodo laukimo būseną.
+LED animation played when the wheel is idle.: LED animacija, rodoma vairui esant laukimo būsenoje.
+Low values add realism; high values can mask details.: Mažos reikšmės prideda tikroviškumo; didelės gali paslėpti detales.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Padaryti, kad sekvencinė svirtis naudotų tuos pačius mygtukus kaip vairo pavarų mentelės.
+Make turn signals toggle on/off with each press instead of being held.: Padaryti, kad posūkio signalai įsijungtų/išsijungtų kiekvienu paspaudimu, o ne laikant.
+Middle for most users; Soft for quieter operation.: Vidutinis – daugumai naudotojų; švelnus – tylesniam veikimui.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Neaktyvumo minutės prieš įjungiant laukimo apšvietimą. 0 išjungia šį laikmatį.
+Off by default; enable only if you want per-preset wheel colors.: Numatytai išjungta; įjunkite tik jei norite skirtingų vairo spalvų kiekvienam profiliui.
+Off to disable idle lighting; Breathing for a subtle effect.: Išjungta – išjungti laukimo apšvietimą; Kvėpavimas – subtiliam efektui.
+Off to disable; Color cycle for a rainbow effect.: Išjungta – išjungti; Spalvų ciklas – vaivorykštės efektui.
+Off to disable; Color cycle to match the RPM LEDs.: Išjungta – išjungti; Spalvų ciklas – priderinti prie RPM diodų.
+Offset the first curve point to the left or right.: Pastumti pirmąjį kreivės tašką į kairę arba į dešinę.
+On for a complete car-specific setup.: Įjungta – pilnai konkrečiam automobiliui pritaikytai sąrankai.
+On if the preset should restore dash LED behavior.: Įjungta, jei profilis turi atkurti ekrano LED elgseną.
+On if the preset should restore dash color settings.: Įjungta, jei profilis turi atkurti ekrano spalvų nustatymus.
+On if your base has the LED.: Įjungta, jei jūsų bazė turi šį šviesos diodą.
+Percent is easier to transfer between cars; RPM is more precise.: Procentus lengviau perkelti tarp automobilių; RPM yra tikslesni.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM – žaidimo valdomam RPM; Išjungta – išjungti; Įjungta – statiniam rodymui.
+Select the RPM LED display layout on older wheels.: Pasirinkite RPM šviesos diodų rodymo išdėstymą senesniuose vairuose.
+Select the RPM LED display layout.: Pasirinkite RPM šviesos diodų rodymo išdėstymą.
+Select the hands-off protection algorithm.: Pasirinkite apsaugos paleidus vairą algoritmą.
+Set according to your car's power band.: Nustatykite pagal savo automobilio galios diapazoną.
+Set the left analog stick to behave as buttons or as a D-pad.: Nustatykite, kad kairioji analoginė svirtelė veiktų kaip mygtukai arba kaip D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: Nustatykite, kad sukamasis enkoderis veiktų kaip mygtukai arba kaip rankenėlė.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Pirmiausia nustatykite žaidime; kelių automobiliams įprasta 540–900 °.
+Skip positional headlight states and use only on/off.: Praleisti gabaritinių šviesų padėtis ir naudoti tik įjungimą/išjungimą.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Padalintas – nepriklausomam sankabos/sukibimo taško valdymui; Sujungtas – vienai analoginei sankabai.
+Start around 50 % and adjust until downshifts are smooth.: Pradėkite nuo maždaug 50 % ir reguliuokite, kol pavaros žemės sklandžiai.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrija – žaidimo valdomam RPM; Statinis – fiksuotai spalvai; Išjungta – išjungti.
+Throttle output level used for the auto blip.: Akceleratoriaus lygis, naudojamas automatiniam tarpiniam gazui.
+Try both modes to see which matches your dash hardware.: Išbandykite abu režimus, kad rastumėte tinkamą jūsų ekranui.
+Try both modes to see which matches your wheel hardware.: Išbandykite abu režimus, kad rastumėte tinkamą jūsų vairui.
+Try this alternative if the standard wiper compatibility does not work.: Išbandykite šią alternatyvą, jei standartinis valytuvų suderinamumas neveikia.
+Use only when the in-game wheel does not match your physical wheel.: Naudokite tik tada, kai vairas žaidime nesutampa su jūsų fiziniu vairu.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Naudokite maksimalių RPM procentus arba tikslias RPM reikšmes senesnio vairo laiko taškams.
+Use percentage of max RPM or exact RPM values for timing points.: Naudokite maksimalių RPM procentus arba tikslias RPM reikšmes laiko taškams.
+Use the rear wiper stalk input as an ignition/start button.: Naudokite galinio valytuvo svirtelės įvestį kaip užvedimo mygtuką.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Naudokite svirtelės judesį aukštyn/žemyn valytuvams valdyti vietoj atskirų mygtukų.
+Key Combination Settings: Mygtukų kombinacijų nustatymai
+Include Devices: Įtraukti įrenginius
+Limit = {limit}°: Riba = {limit}°
+Fully depress throttle once: Vieną kartą iki galo nuspauskite akceleratorių
+Fully depress brake once: Vieną kartą iki galo nuspauskite stabdį
+Fully depress clutch once: Vieną kartą iki galo nuspauskite sankabą
+Fully depress the pedal once, then press Calibrate.: Vieną kartą iki galo nuspauskite pedalą, tada paspauskite „Kalibruoti“.
+If you don't have ES wheel, please update it to the newest firmware: Jei neturite ES vairo, atnaujinkite jį į naujausią programinę įrangą
+These colors are not saved to the dash: Šios spalvos nėra išsaugomos ekrane
+More to come...: Bus daugiau...
+Doesn't overwrite unavailable devices: Neperrašo nepasiekiamų įrenginių
+These colors are not saved to the wheel: Šios spalvos nėra išsaugomos vaire
+'Default: {name}': 'Numatytoji: {name}'
+Rotary {n} mode: Enkoderio {n} režimas
+Device disconnected...: Įrenginys atjungtas...
+'Device disconnected. Trying wheel id: {id}...': 'Įrenginys atjungtas. Bandomas vairo ID: {id}...'
+Preset settings: Profilio nustatymai
+Preset name: Profilio pavadinimas
+Automatic activation: Automatinis aktyvinimas
+Apply automatically: Taikyti automatiškai
+Apply when selected process is running: Taikyti, kai veikia pasirinktas procesas
+Process name: Proceso pavadinimas
+Select running process: Pasirinkti veikiantį procesą
+Default preset: Numatytasis profilis
+Activate if no other automatic preset applies: Aktyvinti, jei nepritaikytas joks kitas automatinis profilis
+Delete: Ištrinti
+Back: Atgal
+Process name filter: Proceso pavadinimo filtras
+Process list: Procesų sąrašas
+Enter at least three letters: Įveskite bent tris raides
+Map game force feedback strength to wheel base output strength at different input levels.: Susieja žaidimo grįžtamojo ryšio stiprumą su vairo bazės išvesties stiprumu esant skirtingiems įvesties lygiams.
+Reset all base settings to their default values.: Atstatyti visus bazės nustatymus į numatytąsias reikšmes.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Pradėkite nuo linijinio profilio; kitus naudokite tik jei norite specifinio nelinijinio atsako.
+Use this if the wheel base behaves unexpectedly after tuning.: Naudokite tai, jei po derinimo vairo bazė elgiasi neįprastai.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Ekrano RPM indikatoriaus šviesos diodų spalvos nuo žemų iki aukštų variklio apsukų.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Spalvos, naudojamos ekrano indikatorių testo mirksėjimo metu. Jos nėra išsaugomos ekrane.
+Default colors for the telemetry flag LEDs on the dash.: Numatytosios telemetrijos vėliavų šviesos diodų spalvos ekrane.
+Green (low), Red (mid), Magenta (high): Žalia (žemos), Raudona (vidutinės), Purpurinė (aukštos)
+Only visible in RPM mode; tune per car and track.: Matoma tik RPM režimu; derinkite pagal automobilį ir trasą.
+RPM LED activation points as exact RPM values.: RPM šviesos diodų įsijungimo taškai tiksliomis RPM reikšmėmis.
+RPM LED activation points as percentages of max RPM.: RPM šviesos diodų įsijungimo taškai procentais nuo maksimalių RPM.
+Reset all dash indicator settings to their default values.: Atstatyti visus ekrano indikatorių nustatymus į numatytąsias reikšmes.
+Run a preview of the dash RPM and flag indicator patterns.: Paleisti ekrano RPM ir vėliavų indikatorių šablonų peržiūrą.
+Set colors that match your preferred flag meanings.: Nustatykite spalvas, atitinkančias jūsų pageidaujamas vėliavų reikšmes.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Naudokite aiškiai besiskiriančias spalvas kiekvienam RPM diapazonui, kad būtų lengva skaityti vienu žvilgsniu.
+Use the Early/Normal/Late presets as a starting point.: Kaip pradinį tašką naudokite Ankstyvo/Normalaus/Vėlyvo profilius.
+Use this if LED timing or colors become inconsistent.: Naudokite tai, jei LED laikas ar spalvos tampa nenuoseklios.
+Use to verify LED placement and colors without launching a game.: Naudokite LED išdėstymui ir spalvoms patikrinti nepaleidžiant žaidimo.
+Used only for the Test button preview.: Naudojama tik mygtuko „Testas“ peržiūrai.
+No generic devices have been added to the detection fix list yet.: Į aptikimo pataisymo sąrašą dar neįtraukta jokių bendrųjų įrenginių.
+No suitable generic joysticks were found to add to the detection fix list.: Nerasta jokių tinkamų bendrųjų vairalazdės įrenginių, kuriuos būtų galima pridėti prie aptikimo pataisymo sąrašo.
+Return to the list of configured generic devices.: Grįžti į sukonfigūruotų bendrųjų įrenginių sąrašą.
+Use after reviewing available joysticks to add to the detection fix list.: Naudokite peržiūrėję galimus vairalazdės įrenginius, kad pridėtumėte prie aptikimo pataisymo sąrašo.
+Calibrate the H-pattern shifter gate positions.: Kalibruoti H tipo pavarų svirties pavarų padėtis.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Sekite eilutėje rodomą seką: R, 7, R, Laisva.'
+Reset the H-pattern auto-blip settings to their default values.: Atstatyti H tipo svirties automatinio tarpinio gazo nustatymus į numatytąsias reikšmes.
+Use this if throttle blip behavior becomes inconsistent.: Naudokite tai, jei tarpinio gazo elgsena tampa nenuosekli.
+Calibrate the handbrake input range.: Kalibruoti rankinio stabdžio įvesties diapazoną.
+Handbrake response curve from raw input to game output.: Rankinio stabdžio atsako kreivė nuo neapdorotos įvesties iki žaidimo išvesties.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linijinė – 1:1 atsakui; kitus profilius naudokite tik jei norite specifinio pojūčio.
+Pull the handbrake fully once when prompted.: Kai būsite paraginti, vieną kartą iki galo patraukite rankinį stabdį.
+Reset the handbrake settings to their default values.: Atstatyti rankinio stabdžio nustatymus į numatytąsias reikšmes.
+Use this if the handbrake response feels wrong after tuning.: Naudokite tai, jei po derinimo rankinio stabdžio atsakas atrodo netinkamas.
+Show information about the Boxflat application and version.: Rodyti informaciją apie „Boxflat“ programą ir jos versiją.
+Use to check the installed version and project links.: Naudokite įdiegtai versijai ir projekto nuorodoms patikrinti.
+Apply workarounds so some games detect MOZA devices correctly.: Taikyti sprendimus, kad kai kurie žaidimai tinkamai aptiktų „MOZA“ įrenginius.
+Automatically load the default preset when Boxflat starts.: Automatiškai įkelti numatytąjį profilį paleidus „Boxflat“.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Išjunkite su „Proton 10+“ arba „Wine 10+“; įjunkite tik jei žaidimas vis tiek neaptinka vairo.
+Enable if you want Boxflat available without manually launching it.: Įjunkite, jei norite, kad „qBoxflat“ būtų pasiekiama nepaleidžiant jos rankiniu būdu.
+Enable if you want your default preset applied at startup.: Įjunkite, jei norite, kad numatytasis profilis būtų pritaikytas paleidžiant.
+Enable only when running on startup with background mode active.: Įjunkite tik paleidžiant su sistema, kai aktyvus foninis režimas.
+Enable to keep presets and device handling active.: Įjunkite, kad profiliai ir įrenginių valdymas liktų aktyvūs.
+Enter a number; click Read first to see the current value.: Įveskite skaičių; pirmiausia spustelėkite „Skaityti“, kad pamatytumėte dabartinę reikšmę.
+Expose brake calibration controls in the Pedals panel.: Rodyti stabdžio kalibravimo valdiklius skydelyje „Pedalai“.
+Keep Boxflat running in the background after the window is closed.: Palikti „qBoxflat“ veikti fone uždarius langą.
+Only enable if you need to recalibrate brake limits; use with care.: Įjunkite tik jei reikia iš naujo kalibruoti stabdžio ribas; naudokite atsargiai.
+Read the current value, write a new value, or open the command database.: Nuskaitykite dabartinę reikšmę, įrašykite naują reikšmę arba atverkite komandų duomenų bazę.
+Serial command name to read or write.: Nuosekliosios komandos pavadinimas skaitymui arba rašymui.
+Start Boxflat automatically when you log in.: Automatiškai paleisti „qBoxflat“ prisijungus prie sistemos.
+Start Boxflat without showing the main window.: Paleisti „qBoxflat“ nerodant pagrindinio lango.
+Use names from the serial command database.: Naudokite pavadinimus iš nuosekliųjų komandų duomenų bazės.
+Use only if you know what the command does.: Naudokite tik jei tiksliai žinote, ką komanda daro.
+Value to send with the write command.: Reikšmė, siunčiama su rašymo komanda.
+Use this if the pedal response feels wrong after tuning.: Naudokite tai, jei po derinimo pedalų atsakas atrodo netinkamas.
+Choose which device settings are included when saving or loading this preset.: Pasirinkite, kurių įrenginių nustatymai įtraukiami išsaugant arba įkeliant šį profilį.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importuokite „Boxflat“ .yml profilio failą iš bet kurios kompiuterio vietos arba atverkite profilių aplanką.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importuokite bendrintą .yml profilio failą ir spustelėkite „Įkelti“, kad pritaikytumėte jį savo „Moza“ įrangai.
+Include only the devices you want the preset to control.: Įtraukite tik tuos įrenginius, kuriuos turi valdyti šis profilis.
+Make sure the desired devices are included before saving.: Prieš išsaugodami įsitikinkite, kad įtraukti norimi įrenginiai.
+Name for the preset being saved.: Išsaugomo profilio pavadinimas.
+Save the current device settings as a preset with the given name.: Išsaugoti dabartinius įrenginio nustatymus kaip profilį nurodytu pavadinimu.
+Use a descriptive name that identifies the car or game.: Naudokite aiškų pavadinimą, nurodantį automobilį arba žaidimą.
+Color of the first sequential shifter LED.: Pirmojo sekvencinės pavarų svirties šviesos diodo spalva.
+Color of the second sequential shifter LED.: Antrojo sekvencinės pavarų svirties šviesos diodo spalva.
+Reset the sequential shifter settings to their default values.: Atstatyti sekvencinės pavarų svirties nustatymus į numatytąsias reikšmes.
+Use this if shift direction or LED behavior becomes inconsistent.: Naudokite tai, jei perjungimo kryptis arba LED elgsena tampa nenuosekli.
+Reset all multifunction stalk compatibility settings to their default values.: Atstatyti visus daugiafunkcių svirčių suderinamumo nustatymus į numatytąsias reikšmes.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Naudokite tai, jei posūkio signalai, žibintai ar valytuvai elgiasi netikėtai.
+Calibrate the analog clutch paddle range.: Kalibruoti analoginių sankabos mentelių diapazoną.
+Color of the idle LED effect on the wheel.: Laukimo būsenos LED efekto spalva ant vairo.
+Colors of the RGB buttons on the wheel.: RGB mygtukų spalvos ant vairo.
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM indikatoriaus šviesos diodų spalvos nuo žemų iki aukštų variklio apsukų.
+Colors of the additional TSW/Racing-style button cluster.: Papildomos TSW / lenktyninio stiliaus mygtukų grupės spalvos.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Spalvos, naudojamos telemetrijos testo mirksėjimo metu. Jos nėra išsaugomos vaire.
+Copy the current telemetry idle effect and interval to the button idle settings.: Nukopijuoti dabartinį telemetrijos laukimo efektą ir intervalą į mygtukų laukimo nustatymus.
+Follow the on-screen instructions and fully depress both paddles.: Vykdykite ekrane pateiktus nurodymus ir iki galo nuspauskite abi menteles.
+Green (low), Red (mid), Blue (high): Žalia (žemos), Raudona (vidutinės), Mėlyna (aukštos)
+Only visible on wheels that have the extra TSW buttons.: Matoma tik vairuose, turinčiuose papildomus TSW mygtukus.
+Reset all wheel settings to their default values.: Atstatyti visus vairo nustatymus į numatytąsias reikšmes.
+Run a preview of the RPM and button LED telemetry patterns.: Paleisti RPM ir mygtukų LED telemetrijos šablonų peržiūrą.
+Set per-button colors to help identify controls in the dark.: Nustatykite atskirų mygtukų spalvas, kad būtų lengviau atskirti valdiklius tamsoje.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Naudokite tai, jei LED, mentelių ar mygtukų elgsena tampa nenuosekli.
+Use this to keep button and RPM idle animations consistent.: Naudokite tai, kad mygtukų ir RPM laukimo animacijos būtų vienodos.
+White: Balta
+White or any dim color to avoid distraction.: Balta arba bet kokia blanki spalva, kad neblaškytų.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibruoti analoginių sankabos mentelių diapazoną senesnei vairo programinei įrangai.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Senesnio vairo RPM indikatoriaus šviesos diodų spalvos nuo žemų iki aukštų variklio apsukų.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Spalvos, naudojamos vairo indikatorių testo mirksėjimo metu. Jos nėra išsaugomos vaire.
+Reset all old-wheel settings to their default values.: Atstatyti visus senesnio vairo nustatymus į numatytąsias reikšmes.
+Run a preview of the older wheel's RPM LED patterns.: Paleisti senesnio vairo RPM LED šablonų peržiūrą.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Naudokite tai, jei LED, mentelių ar mygtukų elgsena senesniame vaire tampa nenuosekli.
+Language changed: Kalba pakeista
+Restart qBoxflat now to apply the selected language?: Paleisti „qBoxflat“ iš naujo dabar, kad pritaikytumėte pasirinktą kalbą?
+You can keep using qBoxflat and restart later.: Galite toliau naudoti „qBoxflat“ ir paleisti iš naujo vėliau.
+Restart now: Paleisti iš naujo dabar
+Later: Vėliau
+Restart failed: Nepavyko paleisti iš naujo
+qBoxflat could not be restarted. Please start it again manually.: Nepavyko iš naujo paleisti „qBoxflat“. Paleiskite ją rankiniu būdu.
+Apply the selected language now?: Pritaikyti pasirinktą kalbą dabar?
+Apply now: Pritaikyti dabar

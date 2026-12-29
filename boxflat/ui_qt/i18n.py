@@ -12,7 +12,64 @@ from typing import Any
 import yaml
 from PyQt6.QtCore import QLocale
 
-LANGUAGE_CODES: tuple[str, ...] = ("auto", "en", "de", "fr", "es", "it", "ru", "uk")
+LANGUAGE_CODES: tuple[str, ...] = (
+    "auto",
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "ru",
+    "uk",
+    "pl",
+    "pt",
+    "nl",
+    "ro",
+    "el",
+    "zh",
+    "ja",
+    "ko",
+    "tt",
+    "kk",
+    "be",
+    "mo",
+    "tr",
+    "cs",
+    "sk",
+    "hu",
+    "sv",
+    "da",
+    "fi",
+    "nb",
+    "bg",
+    "hr",
+    "sr",
+    "sl",
+    "lt",
+    "lv",
+    "et",
+    "zh_TW",
+    "id",
+    "vi",
+    "th",
+    "hi",
+    "az",
+    "uz",
+    "ka",
+    "hy",
+    "ky",
+    "ca",
+    "sq",
+    "is",
+    "mk",
+    "ar",
+    "he",
+    "fa",
+    "ru_old",
+    "la",
+    "swg",
+    "en_PT",
+)
 LANGUAGE_LABELS: tuple[str, ...] = (
     "Automatic (system)",
     "English",
@@ -22,11 +79,146 @@ LANGUAGE_LABELS: tuple[str, ...] = (
     "Italiano",
     "Русский",
     "Українська",
+    "Polski",
+    "Português (Brasil)",
+    "Nederlands",
+    "Română",
+    "Ελληνικά",
+    "简体中文",
+    "日本語",
+    "한국어",
+    "Татарча",
+    "Қазақша",
+    "Беларуская",
+    "Moldovenească",
+    "Türkçe",
+    "Čeština",
+    "Slovenčina",
+    "Magyar",
+    "Svenska",
+    "Dansk",
+    "Suomi",
+    "Norsk bokmål",
+    "Български",
+    "Hrvatski",
+    "Српски",
+    "Slovenščina",
+    "Lietuvių",
+    "Latviešu",
+    "Eesti",
+    "繁體中文",
+    "Bahasa Indonesia",
+    "Tiếng Việt",
+    "ไทย",
+    "हिन्दी",
+    "Azərbaycanca",
+    "Oʻzbekcha",
+    "ქართული",
+    "Հայերեն",
+    "Кыргызча",
+    "Català",
+    "Shqip",
+    "Íslenska",
+    "Македонски",
+    "العربية",
+    "עברית",
+    "فارسی",
+    "Русскій (дореф.)",
+    "Lingua Latīna",
+    "Schwäbisch",
+    "Pirate English",
 )
-SUPPORTED_LANGUAGES: tuple[str, ...] = ("en", "de", "fr", "es", "it", "ru", "uk")
+SUPPORTED_LANGUAGES: tuple[str, ...] = (
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "ru",
+    "uk",
+    "pl",
+    "pt",
+    "nl",
+    "ro",
+    "el",
+    "zh",
+    "ja",
+    "ko",
+    "tt",
+    "kk",
+    "be",
+    "mo",
+    "tr",
+    "cs",
+    "sk",
+    "hu",
+    "sv",
+    "da",
+    "fi",
+    "nb",
+    "bg",
+    "hr",
+    "sr",
+    "sl",
+    "lt",
+    "lv",
+    "et",
+    "zh_TW",
+    "id",
+    "vi",
+    "th",
+    "hi",
+    "az",
+    "uz",
+    "ka",
+    "hy",
+    "ky",
+    "ca",
+    "sq",
+    "is",
+    "mk",
+    "ar",
+    "he",
+    "fa",
+    "ru_old",
+    "la",
+    "swg",
+    "en_PT",
+)
 
 _active_language: str = "en"
 _translations: dict[str, str] = {}
+
+
+_TRADITIONAL_CHINESE_TAGS = frozenset(
+    {"zh_tw", "zh_hk", "zh_mo", "zh_hant", "zh_hant_tw", "zh_hant_hk"}
+)
+RTL_LANGUAGES: frozenset[str] = frozenset({"ar", "he", "fa"})
+BONUS_LANGUAGE_SEPARATOR_BEFORE: str = "ru_old"
+
+
+def is_rtl_language(lang: str | None = None) -> bool:
+    """Return whether *lang* (or the active language) uses right-to-left layout."""
+    target = _active_language if lang is None else resolve_language(lang)
+    return target in RTL_LANGUAGES
+
+
+def _match_locale_tag(locale: str) -> str | None:
+    cleaned = locale.strip().lower()
+    if not cleaned:
+        return None
+    base = cleaned.split(".", 1)[0].split("@", 1)[0].replace("-", "_")
+    if base in _TRADITIONAL_CHINESE_TAGS:
+        return "zh_TW"
+    for lang in SUPPORTED_LANGUAGES:
+        if base == lang.lower():
+            return lang
+    short = base.split("_", 1)[0]
+    if short == "iw":
+        return "he"
+    if short in SUPPORTED_LANGUAGES:
+        return short
+    return None
 
 
 def normalize_language_code(value: str | int | None) -> str:
@@ -37,11 +229,11 @@ def normalize_language_code(value: str | int | None) -> str:
         return "auto"
     if isinstance(value, str):
         cleaned = value.strip().lower()
-        if cleaned in LANGUAGE_CODES:
-            return cleaned
-        short = cleaned.split(".", 1)[0].split("_", 1)[0].split("-", 1)[0]
-        if short in SUPPORTED_LANGUAGES:
-            return short
+        if cleaned == "auto":
+            return "auto"
+        matched = _match_locale_tag(cleaned)
+        if matched is not None:
+            return matched
     return "auto"
 
 
@@ -50,16 +242,15 @@ def detect_system_language() -> str:
     for env_key in ("LC_ALL", "LC_MESSAGES", "LANG"):
         env_val = os.environ.get(env_key, "").strip()
         if env_val and env_val.lower() not in ("c", "posix"):
-            short = env_val.split(".", 1)[0].split("_", 1)[0].split("-", 1)[0].lower()
-            if short in SUPPORTED_LANGUAGES:
-                return short
-            if short:
-                return "en"
+            matched = _match_locale_tag(env_val)
+            if matched is not None:
+                return matched
+            return "en"
 
     locale_name = QLocale.system().name() or ""
-    short = locale_name.split("_", 1)[0].split("-", 1)[0].lower()
-    if short in SUPPORTED_LANGUAGES:
-        return short
+    matched = _match_locale_tag(locale_name)
+    if matched is not None:
+        return matched
     return "en"
 
 
@@ -101,9 +292,13 @@ def load_translations(lang: str, data_path: str | None = None) -> dict[str, str]
 
 
 def translation_available(configured: str | int | None, data_path: str | None = None) -> bool:
-    """Return whether the resolved language has a usable translation file."""
+    """Return whether a language file completely covers the English source keys."""
     resolved = resolve_language(configured)
-    return resolved == "en" or bool(load_translations(resolved, data_path))
+    if resolved == "en":
+        return True
+    translations = load_translations(resolved, data_path)
+    reference = load_translations("de", data_path)
+    return bool(translations) and bool(reference) and reference.keys() <= translations.keys()
 
 
 def set_active_language(configured: str | int | None = "auto", data_path: str | None = None) -> str:

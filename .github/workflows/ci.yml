@@ -215,8 +215,8 @@ jobs:
         run: cd snap && sudo snapcraft --destructive-mode
       - name: Install and smoke-test snap
         run: |
-          sudo snap install --dangerous --classic snap/qboxflat_*.snap
-          qboxflat --help >/dev/null
+          sudo snap install --dangerous snap/qboxflat_*.snap
+          QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
       - uses: actions/upload-artifact@v6
         with:
           name: qboxflat-snap

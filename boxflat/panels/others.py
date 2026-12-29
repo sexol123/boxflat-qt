@@ -166,6 +166,7 @@ class OtherSettings(SettingsPanel):
             )
 
             from boxflat.ui_qt.i18n import (
+                BONUS_LANGUAGE_SEPARATOR_BEFORE,
                 LANGUAGE_CODES,
                 LANGUAGE_LABELS,
                 normalize_language_code,
@@ -178,13 +179,22 @@ class OtherSettings(SettingsPanel):
             language_subtitle = (
                 "Restart qBoxflat to apply language changes"
                 if translation_available(current_language, self._data_path)
-                else "! Translation unavailable; English fallback is active."
+                else "! Translation incomplete; untranslated text is shown in English."
             )
             lang_row = BoxflatComboRow("Language", language_subtitle)
             self._language_row = lang_row
             lang_row.add_entries(*LANGUAGE_LABELS)
+            for idx, code in enumerate(LANGUAGE_CODES):
+                lang_row._combo.setItemData(idx, code)
+            if BONUS_LANGUAGE_SEPARATOR_BEFORE in LANGUAGE_CODES:
+                lang_row._combo.insertSeparator(
+                    LANGUAGE_CODES.index(BONUS_LANGUAGE_SEPARATOR_BEFORE)
+                )
             current_lang = normalize_language_code(self._settings.read_setting("language"))
-            lang_row.set_value(LANGUAGE_CODES.index(current_lang))
+            target_index = lang_row._combo.findData(current_lang)
+            lang_row.set_value(
+                target_index if target_index >= 0 else LANGUAGE_CODES.index(current_lang)
+            )
             lang_row.subscribe(self._on_language_changed)
             self._add_row(lang_row,
                 description={
@@ -306,13 +316,18 @@ class OtherSettings(SettingsPanel):
             translation_available,
         )
 
-        code = normalize_language_code(index)
+        selected = (
+            self._language_row._combo.itemData(index)
+            if getattr(self, "_language_row", None) is not None
+            else None
+        )
+        code = normalize_language_code(selected if isinstance(selected, str) else index)
         self._settings.write_setting(code, "language")
         set_active_language(code, self._data_path)
         subtitle = (
             "Restart qBoxflat to apply language changes"
             if translation_available(code, self._data_path)
-            else "! Translation unavailable; English fallback is active."
+            else "! Translation incomplete; untranslated text is shown in English."
         )
         if self._language_row is not None:
             self._language_row.set_subtitle(subtitle)

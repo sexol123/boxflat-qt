@@ -204,7 +204,30 @@ class TestProjectConsistency(unittest.TestCase):
         snap = yaml.safe_load((ROOT / "snap/snapcraft.yaml").read_text(encoding="utf-8"))
         from boxflat.ui_qt.branding import FORK_VERSION
         self.assertEqual(snap["version"], FORK_VERSION)
-        self.assertEqual(snap["confinement"], "classic")
+        self.assertEqual(snap["confinement"], "strict")
+        snap_plugs = set(snap["apps"]["qboxflat"]["plugs"])
+        for plug in (
+            "desktop",
+            "desktop-legacy",
+            "wayland",
+            "x11",
+            "home",
+            "serial-port",
+            "joystick",
+            "raw-usb",
+            "hardware-observe",
+        ):
+            self.assertIn(plug, snap_plugs)
+        snap_packages = set(snap["parts"]["qboxflat"]["stage-packages"])
+        for dependency in (
+            "python3-pyqt6",
+            "python3-pyqt6.qtsvg",
+            "python3-serial",
+            "python3-yaml",
+            "python3-evdev",
+            "python3-psutil",
+        ):
+            self.assertIn(dependency, snap_packages)
         self.assertIn("snapcraft --destructive-mode", ci)
         self.assertIn("tools/build_source_archive.py", ci)
         self.assertIn("rpm -Uvh --nosignature", ci)
@@ -216,6 +239,10 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("tools/build_source_archive.py", release)
         self.assertIn("tools/build_deb.py", release)
         self.assertIn("tools/build_rpm.py", release)
+        self.assertIn("snapcraft --destructive-mode", release)
+        self.assertIn("dist/qboxflat-*.snap", release)
+        self.assertIn("SNAPCRAFT_STORE_CREDENTIALS", release)
+        self.assertIn("snapcraft upload --release=edge", release)
         self.assertIn("secrets.RPM_SIGNING_KEY", release)
         self.assertIn("secrets.RPM_SIGNING_KEY_ID", release)
         self.assertIn("dist/qboxflat_*.deb", release)

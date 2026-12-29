@@ -1,0 +1,703 @@
+Home: Heim
+Base: Grunnur
+Dash: Mælaborð
+Wheel: Stýri
+Wheel Old: Stýri (eldra)
+Pedals: Pedalar
+H-Pattern Shifter: H-gírstöng
+Sequential Shifter: Raðgírstöng
+Handbrake: Handbremsa
+Multifunction Stalks: Stýristangarrofar
+Universal Hub: Alhliða tengibox
+Presets: Forstillingar
+Generic Devices: Almenn tæki
+Other: Annað
+About: Um forritið
+Effects: Áhrif
+EQ: Tónjafnari
+Curve: Kúrfa
+Misc: Ýmislegt
+Colors: Litir
+General: Almennt
+RPM: Snúningshraði
+Buttons: Hnappar
+Throttle: Inngjöf
+Brake: Bremsa
+Clutch: Kúpling
+Info: Upplýsingar
+Settings: Stillingar
+Center: Miðja
+Calibration: Kvörðun
+Calibrate: Kvarða
+Reset: Endurstilla
+Save: Vista
+Load: Hlaða
+Import: Flytja inn
+Open Folder: Opna möppu
+Remove: Fjarlægja
+Go back: Til baka
+Test: Prófa
+Play: Spila
+Read: Lesa
+Write: Skrifa
+Database: Gagnagrunnur
+Close: Loka
+Connected: Tengt
+Connecting...: Tengist...
+Disconnected: Aftengt
+Enabled: Virkt
+Disabled: Óvirkt
+Device disconnected: Tæki aftengt
+Show Window: Sýna glugga
+Hide Window: Fela glugga
+Quit: Hætta
+Preset loaded: Forstilling hlaðin
+'Active preset: {preset}': 'Virk forstilling: {preset}'
+Running in the background: Keyrir í bakgrunni
+You can disable this behavior in Other settings: Þú getur slökkt á þessu í stillingum undir Annað
+Moza Racing software suite — Qt6/KDE edition: Moza Racing hugbúnaðarpakki — Qt6/KDE útgáfa
+'Qt/KDE port: {author}': 'Qt/KDE-útgáfa: {author}'
+'Upstream Boxflat: {author}': 'Upprunalegt Boxflat: {author}'
+'License: {license}': 'Leyfi: {license}'
+Links: Tenglar
+'{app} repository': '{app}-kóðasafn'
+Report a Qt/KDE issue: Tilkynna Qt/KDE-villu
+Upstream Boxflat: Upprunalegt Boxflat
+FFB Driver (universal-pidff): FFB-rekill (universal-pidff)
+udev rules guide: Leiðbeiningar um udev-reglur
+Request a feature: Biðja um nýjan eiginleika
+Range: Svið
+Default: Sjálfgefið
+Recommended: Mælt með
+Wheelbase: Stýrisgrunnur
+Steering position: Staða stýris
+Adjust center point: Stilla miðpunkt
+E-Stop status: Staða neyðarstöðvunar
+Throttle input: Inngjafarmerki
+Brake input: Bremsumerki
+Clutch input: Kúplingsmerki
+Input: Inntak
+Core settings: Kjarnastillingar
+Basic settings: Grunnstillingar
+Protection: Vörn
+High Speed Damping: Háhraðadempun
+Steering input: Stýrismerki
+Wheel Rotation Angle: Snúningshorn stýris
+Round and round: Hring eftir hring
+Standby mode: Biðhamur
+Force Feedback: Aflviðbragð (FFB)
+E-Stop override: Yfirskrifun neyðarstöðvunar
+Base torque output: Hámarkstog grunns
+Game FFB strength: Styrkur FFB í leik
+Maximum Wheel Speed: Hámarkshraði stýris
+Hands-Off Protection: Handlaus vörn
+Protection Mode: Varnarhamur
+Mode 1: Hamur 1
+Mode 2: Hamur 2
+Steering Wheel Inertia: Tregða stýrishjóls
+Damping Level: Dempunarstig
+Trigger Speed: Virkjunarhraði
+Wheelbase Effects: Áhrif stýrisgrunns
+Natural Inertia: Náttúruleg tregða
+Wheel Friction: Núningur stýris
+Wheel Damper: Dempari stýris
+Wheel Spring: Fjöður stýris
+Game Effects: Leikjaáhrif
+Game Spring: Leikjafjöður
+Game Damper: Leikjadempari
+Game Friction: Leikjanúningur
+Game Inertia: Leikjatregða
+Soft limit: Mjúk mörk
+Soft Limit Stiffness: Stífleiki mjúkra marka
+Soft Limit Strength: Styrkur mjúkra marka
+Soft Limit Retain Game FFB: Halda leikja-FFB við mjúk mörk
+Temperature Control Strategy: Hitastýringarstefna
+Conservative: Varfærin
+Radical: Öflug
+Conservative = 50°C, Radical = 60°C: Varfærin = 50°C, Öflug = 60°C
+Force Feedback Reversal: Viðsnúningur aflviðbragðs
+FFB interpolation: FFB-brúun
+Road Sensitivity: Veganæmi
+Base Status Indicator: Stöðuljós grunns
+Temperatures: Hitastig
+Motor Temperature: Hiti mótors
+MOSFET Temperature: Hiti MOSFET
+MCU Temperature: Hiti MCU
+Compatibility modes: Samhæfnishamir
+Restore default settings: Endurheimta sjálfgefnar stillingar
+Other settings: Aðrar stillingar
+Application settings: Forritsstillingar
+Background settings: Bakgrunnsstillingar
+Base Bluetooth: Bluetooth á grunni
+For the mobile app: Fyrir snjallsímaforritið
+Base FH5 compatibility mode: FH5 samhæfnishamur fyrir grunn
+Pedals FH5 compatibility mode: FH5 samhæfnishamur fyrir pedala
+Please, disable this on Linux: Vinsamlegast slökktu á þessu á Linux
+Load default preset on application startup: Hlaða sjálfgefinni forstillingu við ræsingu
+Enable Brake Calibration: Virkja bremsukvörðun
+Do it at your own risk: Á þína eigin ábyrgð
+Enable Moza detection fixes: Virkja Moza-greiningarlagfæringar
+Not needed with Proton 10+: Óþarft með Proton 10+
+Run in the background: Keyra í bakgrunni
+Run on startup: Keyra við ræsingu kerfis
+Start hidden: Ræsa falið
+Language: Tungumál
+Restart qBoxflat to apply language changes: Endurræstu qBoxflat til að virkja tungumálabreytingar
+Automatic (system): Sjálfvirkt (kerfi)
+Select the interface language.: Veldu tungumál viðmótsins.
+Use Automatic to follow your system locale, or choose a specific language.: Notaðu Sjálfvirkt til að fylgja kerfisstillingum, eða veldu ákveðið tungumál.
+Tray icon: Kerfisbakkatákn
+Match system theme or pick a specific icon: Passa við kerfisþema eða velja ákveðið tákn
+Automatic (follow theme): Sjálfvirkt (fylgja þema)
+Monochrome light: Einlitt ljóst
+Monochrome dark: Einlitt dökkt
+Full color (app icon): Fullur litur (forritstákn)
+Select the system tray icon style.: Veldu stíl tákns í kerfisbakka.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Sjálfvirkt lagar sig að ljósum og dökkum stikunum, eða veldu fast tákn.
+Custom command: Sérsniðin skipun
+Command name: Heiti skipunar
+Value: Gildi
+Execute command: Keyra skipun
+Linear: Línuleg
+S Curve: S-kúrfa
+Exponential: Veldisvísis
+Parabolic: Fleygboga
+Inverted S: Öfug S-kúrfa
+Range Start: Upphaf sviðs
+Range End: Endi sviðs
+Reverse Direction: Snúa við stefnu
+Sensor ratio: Hlutfall skynjara
+Handbrake settings: Stillingar handbremsu
+Handbrake Mode: Hamur handbremsu
+Handbrake Range: Svið handbremsu
+Handbrake Curve: Kúrfa handbremsu
+Handbrake Calibration: Kvörðun handbremsu
+Axis: Ás
+Button: Hnappur
+Button threshold: Þröskuldur hnapps
+Pull handbrake fully once: Togaðu handbremsuna alveg einu sinni
+Save preset: Vista forstillingu
+Preset Name: Heiti forstillingar
+Preset files: Forstillingarskrár
+Preset list: Listi yfir forstillingar
+No presets saved yet: Engar forstillingar vistaðar enn
+Import a .yml preset from disk or open the presets folder: Flyttu inn .yml forstillingu af diski eða opnaðu forstillingamöppuna
+Save your current settings above or import a .yml preset: Vistaðu núverandi stillingar hér að ofan eða fluttu inn .yml forstillingu
+Indicator modes: Gaumljósahamir
+RPM settings: Snúningshraðastillingar
+Timings: Tímasetningar
+Dash Colors: Litir mælaborðs
+RPM Colors: RPM-litir
+Wheel Colors: Litir stýris
+Brightness: Birtustig
+RPM Brightness: Birtustig RPM-ljósa
+Buttons Brightness: Birtustig hnappa
+Flag Brightness: Birtustig fánaljósa
+'Off': Slökkt
+'On ': 'Kveikt '
+Early: Snemma
+Normal: Venjulegt
+Late: Seint
+Soft: Mjúkt
+Middle: Miðlungs
+Hard: Hart
+Left: Vinstri
+Right: Hægri
+None: Ekkert
+Static: Stöðugt
+Breathing: Öndun
+Combined: Samsett
+Split: Skipt
+Shift Settings: Gírskiptistillingar
+Reverse Shift Direction: Snúa við gírskiptistefnu
+Auto Downshift Throttle Blip: Sjálfvirk millisigjöf við niðurgírun
+Auto Blip Output: Styrkur millisigjafar
+Auto Blip Duration: Lengd millisigjafar
+Device Calibration: Kvörðun tækis
+Connected joysticks: Tengdir stýripinnar
+No configured devices: Engin stillt tæki
+Fix Detection: Laga greiningu
+Ignore Axes: Hunsa ása
+Ignore Buttons: Hunsa hnappa
+Headlights: Aðalljós
+Wipers: Rúðuþurrkur
+Lights: Ljós
+Turn Signals toggle: Stefnuvísar (víxlrofi)
+Turn Signals hold: Stefnuvísar (halda)
+Base Port: Tengi grunns
+Pedals Port: Tengi pedala
+Telemetry: Fjarmælingar
+Telemetry Mode: Fjarmælingahamur
+Startup music: Ræsitónlist
+Volume: Hljóðstyrkur
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Aðeins hornskynjari
+
+  100% = Aðeins álagsnemi'
+Accessories: Aukabúnaður
+Blink interval (ms): Blikktíðni (ms)
+Blinking Interval: Blikktíðni
+Calibrate Paddles: Kvarða gírspaða
+Clutch Paddles: Kúplingsspaðar
+Clutch Split Point: Skiptipunktur kúplingar
+Current Gear: Núverandi gír
+Cycling instead of discrete buttons: Fara hring í stað stakra hnappa
+D-Pad: Krossrofi
+Dash indicator test: Próf á gaumljósum mælaborðs
+Default = 100%: Sjálfgefið = 100%
+Default = 50%: Sjálfgefið = 50%
+Devices with detection fix: Tæki með greiningarlagfæringu
+Does nothing if your base doesn't have it: Gerir ekkert ef grunnurinn styður þetta ekki
+Dual Clutch Paddles Mode: Hamur tvöfaldra kúplingsspaða
+Easy rev match: Auðveld snúningsjöfnun
+FFB Curve: FFB-kúrfa
+FFB Equalizer: FFB-tónjafnari
+Flag Default Colors: Sjálfgefnir fánalitir
+Flags: Fánar
+Flags Indicator: Fánagaumljós
+Follow instructions here: Fylgdu leiðbeiningunum hér
+For games that only have on/off headlights: Fyrir leiki sem hafa aðeins kveikt/slökkt á aðalljósum
+Game FFB to Output FFB ratio: Hlutfall leikja-FFB á móti úttaks-FFB
+General mode: Almennur hamur
+Hold button as long as signal is active: Halda hnappi á meðan merkið er virkt
+Idle: Aðgerðalaus
+Idle effect: Aðgerðaleysisáhrif
+Indicator settings: Gaumljósastillingar
+Is it my turn now?: Er komið að mér núna?
+Knob (+/-): Snúningshnappur (+/-)
+Left Stick Mode: Hamur vinstri stýripinna
+Match: Samsvara
+Match with telemetry: Samsvara við fjarmælingar
+Miliseconds: Millisekúndur
+Mode: Hamur
+Mostly causes issues: Veldur oftast vandræðum
+No promising devices: Engin hentug tæki fundust
+Offsets first curve point to the left: Hliðrar fyrsta punkti kúrfunnar til vinstri
+One and done: Einu sinni og búið
+Paddle Shifter Synchronization: Samstilling gírspaða
+Percent: Prósenta
+Perfectly balanced, as all things should be: Fullkomlega jafnvægt, eins og allt ætti að vera
+Port 1: Tengi 1
+Port 2: Tengi 2
+Port 3: Tengi 3
+Press button again when canceling: Ýta aftur á hnappinn til að hætta við
+Pretty immersive: Mjög raunverulegt
+Preview: Forskoðun
+Quick wipe emulation: Hermun á snöggþurrku
+RPM Blinking: RPM-blikkljós
+RPM Indicator Display Mode: Sýnihamur RPM-gaumljósa
+RPM Indicator Mode: Hamur RPM-gaumljósa
+RPM Indicator Timing: Tímasetning RPM-gaumljósa
+RPM Mode: RPM-hamur
+Rear wiper as ignition: Afturþurrka sem kveikja
+Repaired non-monotonic handbrake response curve: Lagaði óeinhalla svörunarkúrfu handbremsu
+Rotary Encoder Mode: Hamur snúningskóðara
+S1 Color: S1-litur
+S2 Color: S2-litur
+Saving: Vistun
+Select music: Velja tónlist
+Shift into R > 7th > R > Neutral: Skiptu í R > 7. > R > Hlutlausan
+Skip positional: Sleppa stöðustillingum
+Startup music enabled: Ræsitónlist virk
+Stick D-Pad Mode: Krossrofahamur stýripinna
+Stronger around center: Sterkari við miðjuna
+Telemetry test: Fjarmælingapróf
+Throttle blip: Millisigjöf
+Timeout minutes: Biðtími (mínútur)
+Unsupported in firmware: Ekki stutt í fastbúnaði
+Up/Down instead of discrete buttons: Upp/Niður í stað stakra hnappa
+Use the same buttons as paddle shifters. Works with USB now!: Nota sömu hnappa og gírspaðar. Virkar nú með USB!
+Very loud over 20: Mjög hátt yfir 20
+We are so in sync!: Algjörlega í takt!
+Wheel indicator test: Próf á gaumljósum stýris
+Wipers alternative: Aðrar þurrkustillingar
+'"Improves" FFB by interpolating between values.': „Bætir“ FFB með því að brúa á milli gilda.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = aðeins horn; 100 % = aðeins álagsnemi. Stilltu á 100 % ef þú ert með álagsnemasett.
+0 – 30 min: 0 – 30 mín
+10 for a centered curve.: 10 fyrir miðjaða kúrfu.
+10 for daytime; lower in a dark room.: 10 fyrir dagsbirtu; lægra í dökku herbergi.
+10 min: 10 mín
+10 min, or 0 to keep idle lighting always off.: 10 mín, eða 0 til að hafa aðgerðaleysisbirtu alltaf af.
+100 % for a linear brake curve.: 100 % fyrir línulega bremsukúrfu.
+100 % for a linear clutch curve.: 100 % fyrir línulega kúplingskúrfu.
+100 % for a linear curve.: 100 % fyrir línulega kúrfu.
+100 % for a linear throttle curve.: 100 % fyrir línulega inngjafarkúrfu.
+100 % for daytime; lower at night.: 100 % fyrir dagsbirtu; lægra á nóttunni.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % fyrir flesta notendur; lækkaðu aðeins ef stýrið virðist of sterkt. Prófaðu 95 % ef FFB virkar ekki.
+100 % if the game uses a centering spring; lower otherwise.: 100 % ef leikurinn notar miðjufjöður; lægra annars.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms er dæmigert; styttra fyrir hraða gírkassa.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 fyrir KS/GS stýri; fylgdu ráðlögðu marki fyrir þitt stýri.
+120 kph is a safe starting point.: 120 km/klst er öruggur upphafspunktur.
+15 for daytime; lower at night.: 15 fyrir dagsbirtu; lægra á nóttunni.
+20 % for a linear brake curve.: 20 % fyrir línulega bremsukúrfu.
+20 % for a linear clutch curve.: 20 % fyrir línulega kúplingskúrfu.
+20 % for a linear curve.: 20 % fyrir línulega kúrfu.
+20 % for a linear throttle curve.: 20 % fyrir línulega inngjafarkúrfu.
+20 or lower; the base speaker can be very loud above 20.: 20 eða lægra; hátalari grunnsins getur verið mjög hávær yfir 20.
+250 is a balanced starting point.: 250 er jafnvægur upphafspunktur.
+250 ms for a clear but not distracting blink.: 250 ms fyrir skýrt en ekki truflandi blikk.
+2500 ms for a gentle effect.: 2500 ms fyrir mild áhrif.
+2500 ms for a gentle pulse.: 2500 ms fyrir mildan púls.
+40 % for a linear brake curve.: 40 % fyrir línulega bremsukúrfu.
+40 % for a linear clutch curve.: 40 % fyrir línulega kúplingskúrfu.
+40 % for a linear curve.: 40 % fyrir línulega kúrfu.
+40 % for a linear throttle curve.: 40 % fyrir línulega inngjafarkúrfu.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 er í jafnvægi; lægra fyrir mýkri tilfinningu, hærra fyrir meiri smáatriði.
+50 % is a balanced starting point.: 50 % er jafnvægur upphafspunktur.
+50 %; adjust to taste.: 50 %; stilltu eftir smekk.
+50 %; increase for more tire scrub feel.: 50 %; hækkaðu til að finna meira fyrir dekkaþrýstingi.
+50 %; reduce if effects feel exaggerated.: 50 %; lækkaðu ef áhrif virðast ýkt.
+6 provides a clear but not harsh limit.: 6 gefur skýr en ekki hörð mörk.
+60 % for a linear brake curve.: 60 % fyrir línulega bremsukúrfu.
+60 % for a linear clutch curve.: 60 % fyrir línulega kúplingskúrfu.
+60 % for a linear curve.: 60 % fyrir línulega kúrfu.
+60 % for a linear throttle curve.: 60 % fyrir línulega inngjafarkúrfu.
+80 % for a linear brake curve.: 80 % fyrir línulega bremsukúrfu.
+80 % for a linear clutch curve.: 80 % fyrir línulega kúplingskúrfu.
+80 % for a linear curve.: 80 % fyrir línulega kúrfu.
+80 % for a linear throttle curve.: 80 % fyrir línulega inngjafarkúrfu.
+Activation threshold when the handbrake is in Button mode.: Virkjunarþröskuldur þegar handbremsa er í hnappaham.
+Adjust the strength of each force feedback frequency band.: Stilltu styrk hvers tíðnisviðs aflviðbragðs.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Notaðu sleðann fyrir veganæmi til að velja grunnstillingu og fínstilltu svo einstök svið.
+Adjust to match your car's clutch engagement point.: Stilltu til að passa við snertipunkt kúplingar í bílnum þínum.
+All off: Allt slökkt
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Gefa sjálfkrafa millisigjöf við niðurgírun með H-gírstöng.
+Axis for analog control; Button if your game only supports digital handbrake input.: Ás fyrir hliðstæða stjórn; Hnappur ef leikurinn styður aðeins stafræna handbremsu.
+Bite point for the split clutch paddles.: Snertipunktur fyrir skipta kúplingsspaða.
+Blend between angle sensor and load cell for brake input.: Blöndun milli hornskynjara og álagsnema fyrir bremsumerki.
+Blink interval for the RPM indicator in milliseconds.: Blikktíðni RPM-gaumljóss í millisekúndum.
+Blink interval for the button idle LED effect.: Blikktíðni aðgerðaleysis-LED á hnöppum.
+Blink interval for the idle LED effect.: Blikktíðni aðgerðaleysis-LED áhrifa.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Blikktíðni RPM-gaumljóss á eldri stýrum í millisekúndum.
+Blink interval for the telemetry idle LED effect.: Blikktíðni aðgerðaleysis-LED fyrir fjarmælingar.
+Calibrate automatically using the Calibration button.: Kvarðaðu sjálfkrafa með Kvörðun-hnappnum.
+Choose by ear; preview with the Play button.: Veldu eftir eyranu; forskoðaðu með Spila-hnappnum.
+Choose how the RPM LEDs are controlled.: Veldu hvernig RPM-ljósunum er stjórnað.
+Choose how the clutch paddles behave.: Veldu hvernig kúplingsspaðarnir hegða sér.
+Choose how the dash RPM LEDs are controlled.: Veldu hvernig RPM-ljósum mælaborðsins er stjórnað.
+Choose how the dash flag LEDs are controlled.: Veldu hvernig fánaljósum mælaborðsins er stjórnað.
+Choose how the older wheel's RPM LEDs are controlled.: Veldu hvernig RPM-ljósum eldri stýra er stjórnað.
+Choose whether the handbrake is read as an analog axis or a digital button.: Veldu hvort handbremsan sé lesin sem hliðstæður ás eða stafrænn hnappur.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Varfærin (50 °C markmið) fyrir hljóðlátari rekstur; Öflug (60 °C) fyrir stöðuga frammistöðu.
+Constant: Stöðugt
+Buttons for most sims; Knob if the game supports encoder input.: Hnappar fyrir flesta herma; Snúningshnappur ef leikurinn styður kóðarainntak.
+Cycle through headlight modes instead of using discrete buttons.: Skipta á milli aðalljósahama í hring í stað þess að nota staka hnappa.
+Cycle through wiper modes instead of using discrete buttons.: Skipta á milli þurrkuhama í hring í stað þess að nota staka hnappa.
+D-Pad for menu navigation; Buttons for extra inputs.: Krossrofi fyrir valmyndaleiðsögn; Hnappar fyrir auka inntök.
+Damping applied at high wheel speeds.: Dempun sem beitt er við mikinn stýrishraða.
+Damping effect generated by the wheel base.: Dempunaráhrif framkölluð af stýrisgrunni.
+Disable if you do not use the MOZA mobile app.: Slökktu ef þú notar ekki MOZA snjallsímaforritið.
+Disable on Linux; only enable if FH5 fails to detect the base.: Slökktu á Linux; virkjaðu aðeins ef FH5 greinir ekki grunninn.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Slökktu á Linux; virkjaðu aðeins ef FH5 greinir ekki pedalana.
+Emulate a single quick wipe when a wiper mode is activated.: Herma eina snögga þurrkun þegar þurrkuhamur er virkjaður.
+Enable Bluetooth on the wheel base for the mobile app.: Virkja Bluetooth á stýrisgrunni fyrir snjallsímaforritið.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Virkja Forza Horizon 5 samhæfnisham á pedölum.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Virkja Forza Horizon 5 samhæfnisham á stýrisgrunni.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Virkja aflviðbragð (FFB). (Kveikt þýðir að FFB er virkt.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Virkja handlausa vörn til að draga úr óæskilegum hreyfingum þegar þú sleppir stýrinu.
+Enable the base status LED.: Virkja stöðuljós á stýrisgrunni.
+Fan and thermal control strategy.: Viftu- og hitastýringarstefna.
+Friction effect generated by the wheel base.: Núningsáhrif framkölluð af stýrisgrunni.
+Gain for game-generated damper effects.: Styrkur fyrir dempunaráhrif frá leik.
+Gain for game-generated friction effects.: Styrkur fyrir núningsáhrif frá leik.
+Gain for game-generated inertia effects.: Styrkur fyrir tregðuáhrif frá leik.
+Gain for game-generated spring effects.: Styrkur fyrir fjaðraáhrif frá leik.
+Global road texture and detail sensitivity.: Almennt næmi fyrir yfirborði vegar og smáatriðum.
+Keep game FFB active when the soft limit is engaged.: Halda leikja-FFB virku þegar mjúk mörk taka við.
+Maximum rotational speed of the wheel.: Hámarks snúningshraði stýrisins.
+Maximum torque output delivered by the wheel base.: Hámarkstog sem stýrisgrunnurinn skilar.
+NEVER use it. It actually breaks FFB in a lot of games: ALDREI nota þetta. Það eyðileggur FFB í mörgum leikjum
+Overall strength of game force feedback.: Heildarstyrkur aflviðbragðs frá leik.
+Put the wheel base into standby mode.: Setja stýrisgrunninn í biðham.
+Reverse the direction of force feedback.: Snúa við stefnu aflviðbragðs.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Stilla miðpunkt stýris: Snúðu stýrinu í æskilega miðju og ýttu á Miðja.'
+Total rotation angle from lock to lock.: Heildarsnúningshorn frá enda til enda.
+Speed at which high-speed damping begins to apply.: Hraði þar sem háhraðadempun byrjar að virka.
+Spring effect pulling the wheel to center.: Fjaðraáhrif sem draga stýrið að miðju.
+Stiffness of the soft limit at the rotation boundary.: Stífleiki mjúku markanna við enda snúningshorns.
+Strength of the soft limit effect.: Styrkur áhrifa mjúku markanna.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Prófaðu Ham 1 fyrst; skiptu í Ham 2 ef sveiflur halda áfram.
+Use sparingly; too much damping makes the wheel feel muddy.: Notaðu sparlega; of mikil dempun gerir stýrið þunglamalegt.
+Leave at 0 % unless high-speed rotation feels unstable.: Hafðu í 0 % nema hraður snúningur virðist óstöðugur.
+Leave at 100 % unless you need to limit wheel spin.: Hafðu í 100 % nema þú þurfir að takmarka snúningshraða stýris.
+Start at 100 %.: Byrjaðu í 100 %.
+Start at 100 %; cut rumble by lowering this band.: Byrjaðu í 100 %; minnkaðu drunur með því að lækka þetta svið.
+Start at 100 %; raise slightly for more high-frequency detail.: Byrjaðu í 100 %; hækkaðu örlítið fyrir meiri hátíðnismáatriði.
+Start at 80 % and adjust per game.: Byrjaðu í 80 % og stilltu eftir leik.
+Keep on unless debugging or using an E-Stop.: Hafðu kveikt nema við villuleit eða notkun neyðarstöðvunar.
+Keep off during normal use.: Hafðu slökkt við venjulega notkun.
+Off; enable only if a specific game inverts FFB.: Slökkt; virkjaðu aðeins ef ákveðinn leikur snýr við FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Slökkt við venjulega notkun; virkjaðu aðeins ef pedalmerki er öfugt.
+Off for normal operation; enable only if the input is inverted.: Slökkt við venjulega notkun; virkjaðu aðeins ef inntak er öfugt.
+Off for normal operation; enable only if upshift/downshift are swapped.: Slökkt við venjulega notkun; virkjaðu aðeins ef upp- og niðurgírun er víxlað.
+Reverse the brake pedal direction.: Snúa við stefnu bremsupedals.
+Reverse the clutch pedal direction.: Snúa við stefnu kúplingspedals.
+Reverse the throttle pedal direction.: Snúa við stefnu inngjafarpedals.
+Reverse the handbrake input direction.: Snúa við stefnu handbremsumerkis.
+Reverse the shift direction of the sequential shifter.: Snúa við gírskiptistefnu raðgírstangar.
+'On': Kveikt
+Play a startup sound when the base powers on.: Spila ræsihljóð þegar kveikt er á grunni.
+Play the selected startup music track now.: Spila valið ræsitónlistarlag núna.
+Select the startup music track.: Velja lag fyrir ræsitónlist.
+Startup music volume.: Hljóðstyrkur ræsitónlistar.
+Use to preview the selected track and volume.: Notaðu til að forskoða valið lag og hljóðstyrk.
+Off if you prefer a silent startup.: Slökkt ef þú kýst hljóðlausa ræsingu.
+FFB equalizer band at 10 Hz.: FFB-tónjafnarasvið við 10 Hz.
+FFB equalizer band at 15 Hz.: FFB-tónjafnarasvið við 15 Hz.
+FFB equalizer band at 25 Hz.: FFB-tónjafnarasvið við 25 Hz.
+FFB equalizer band at 40 Hz.: FFB-tónjafnarasvið við 40 Hz.
+FFB equalizer band at 60 Hz.: FFB-tónjafnarasvið við 60 Hz.
+FFB equalizer band at 100 Hz.: FFB-tónjafnarasvið við 100 Hz.
+FFB curve output at 20 % game FFB input.: Úttak FFB-kúrfu við 20 % leikja-FFB inntak.
+FFB curve output at 40 % game FFB input.: Úttak FFB-kúrfu við 40 % leikja-FFB inntak.
+FFB curve output at 60 % game FFB input.: Úttak FFB-kúrfu við 60 % leikja-FFB inntak.
+FFB curve output at 80 % game FFB input.: Úttak FFB-kúrfu við 80 % leikja-FFB inntak.
+FFB curve output at 100 % game FFB input.: Úttak FFB-kúrfu við 100 % leikja-FFB inntak.
+Brake curve output at 20 % raw input.: Úttak bremsukúrfu við 20 % hrátt inntak.
+Brake curve output at 40 % raw input.: Úttak bremsukúrfu við 40 % hrátt inntak.
+Brake curve output at 60 % raw input.: Úttak bremsukúrfu við 60 % hrátt inntak.
+Brake curve output at 80 % raw input.: Úttak bremsukúrfu við 80 % hrátt inntak.
+Brake curve output at 100 % raw input.: Úttak bremsukúrfu við 100 % hrátt inntak.
+Throttle curve output at 20 % raw input.: Úttak inngjafarkúrfu við 20 % hrátt inntak.
+Throttle curve output at 40 % raw input.: Úttak inngjafarkúrfu við 40 % hrátt inntak.
+Throttle curve output at 60 % raw input.: Úttak inngjafarkúrfu við 60 % hrátt inntak.
+Throttle curve output at 80 % raw input.: Úttak inngjafarkúrfu við 80 % hrátt inntak.
+Throttle curve output at 100 % raw input.: Úttak inngjafarkúrfu við 100 % hrátt inntak.
+Clutch curve output at 20 % raw input.: Úttak kúplingskúrfu við 20 % hrátt inntak.
+Clutch curve output at 40 % raw input.: Úttak kúplingskúrfu við 40 % hrátt inntak.
+Clutch curve output at 60 % raw input.: Úttak kúplingskúrfu við 60 % hrátt inntak.
+Clutch curve output at 80 % raw input.: Úttak kúplingskúrfu við 80 % hrátt inntak.
+Clutch curve output at 100 % raw input.: Úttak kúplingskúrfu við 100 % hrátt inntak.
+Handbrake curve output at 20 % raw input.: Úttak handbremsukúrfu við 20 % hrátt inntak.
+Handbrake curve output at 40 % raw input.: Úttak handbremsukúrfu við 40 % hrátt inntak.
+Handbrake curve output at 60 % raw input.: Úttak handbremsukúrfu við 60 % hrátt inntak.
+Handbrake curve output at 80 % raw input.: Úttak handbremsukúrfu við 80 % hrátt inntak.
+Handbrake curve output at 100 % raw input.: Úttak handbremsukúrfu við 100 % hrátt inntak.
+Throttle pedal minimum raw value.: Hrátt lágmarksgildi inngjafarpedals.
+Throttle pedal maximum raw value.: Hrátt hámarksgildi inngjafarpedals.
+Brake pedal minimum raw value.: Hrátt lágmarksgildi bremsupedals.
+Brake pedal maximum raw value.: Hrátt hámarksgildi bremsupedals.
+Clutch pedal minimum raw value.: Hrátt lágmarksgildi kúplingspedals.
+Clutch pedal maximum raw value.: Hrátt hámarksgildi kúplingspedals.
+RPM at which the first (lowest) LED turns on.: Snúningshraði þar sem fyrsta (lægsta) LED-ljósið kviknar.
+RPM at which the second LED turns on.: Snúningshraði þar sem annað LED-ljósið kviknar.
+RPM at which the third LED turns on.: Snúningshraði þar sem þriðja LED-ljósið kviknar.
+RPM at which the fourth LED turns on.: Snúningshraði þar sem fjórða LED-ljósið kviknar.
+RPM at which the fifth LED turns on.: Snúningshraði þar sem fimmta LED-ljósið kviknar.
+RPM at which the sixth LED turns on.: Snúningshraði þar sem sjötta LED-ljósið kviknar.
+RPM at which the seventh LED turns on.: Snúningshraði þar sem sjöunda LED-ljósið kviknar.
+RPM at which the eighth LED turns on.: Snúningshraði þar sem áttunda LED-ljósið kviknar.
+RPM at which the ninth LED turns on.: Snúningshraði þar sem níunda LED-ljósið kviknar.
+RPM at which the tenth (highest) LED turns on.: Snúningshraði þar sem tíunda (hæsta) LED-ljósið kviknar.
+Brightness of the RGB buttons.: Birtustig RGB-hnappanna.
+Brightness of the RPM LEDs.: Birtustig RPM-ljósanna.
+Brightness of the dash RPM LEDs.: Birtustig RPM-ljósa á mælaborði.
+Brightness of the dash flag LEDs.: Birtustig fánaljósa á mælaborði.
+Brightness of the older wheel's RPM LEDs.: Birtustig RPM-ljósa á eldri stýrum.
+Brightness of the sequential shifter LEDs.: Birtustig LED-ljósa á raðgírstöng.
+Enable for cars without auto-blip if you heel-and-toe manually.: Virkjaðu fyrir bíla án sjálfvirkrar millisigjafar.
+Enable for games that have only a simple headlight on/off control.: Virkjaðu fyrir leiki með einfaldri kveikt/slökkt ljósastýringu.
+Enable for games that only support a single headlight toggle.: Virkjaðu fyrir leiki sem styðja aðeins einn víxlrofa fyrir aðalljós.
+Enable for games that only support a single wiper toggle.: Virkjaðu fyrir leiki sem styðja aðeins einn víxlrofa fyrir þurrkur.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Virkjaðu ef afturþurrkumerki er notað sem kveikjurofi.
+Enable for powerful bases if the wheel oscillates when released.: Virkjaðu fyrir öfluga grunna ef stýrið sveiflast þegar því er sleppt.
+Enable if the preset targets a car driven with a sequential shifter.: Virkjaðu ef forstillingin er fyrir bíl með raðgírstöng.
+Enable if the preset targets a car driven with an H-pattern shifter.: Virkjaðu ef forstillingin er fyrir bíl með H-gírstöng.
+Enable if the preset targets a car driven with multifunction stalks.: Virkjaðu ef forstillingin er fyrir bíl með stýristangarrofum.
+Enable if the preset targets a car that uses the handbrake.: Virkjaðu ef forstillingin er fyrir bíl sem notar handbremsu.
+Enable if you want the sequential module and paddles to share bindings.: Virkjaðu ef raðgírstöng og gírspaðar eiga að deila hnöppum.
+Enable if you want to retain road feel at the limit.: Virkjaðu til að halda vegtilfinningu við mörkin.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Virkjaðu ef þarf stutta þurrkun áður en valinn hamur tekur við.
+Enable if your game expects a held input for turn signals.: Virkjaðu ef leikurinn krefst þess að stefnuvísahnappi sé haldið inni.
+Enable if your game expects a toggle input for turn signals.: Virkjaðu ef leikurinn krefst víxlrofa fyrir stefnuvísa.
+Enable only the combinations you use frequently to avoid accidental triggers.: Virkjaðu aðeins samsetningar sem þú notar oft til að forðast slys.
+Enable or disable wheel button combinations for quick settings changes.: Virkja eða slökkva á hnappasamsetningum á stýri fyrir flýtibreytingar.
+Flags for game telemetry; On for a static display; Off to disable.: Fánar fyrir fjarmælingar; Kveikt fyrir stöðugt ljós; Slökkt til að afvirkja.
+Games usually provide their own centering spring; set this low.: Leikir sjá yfirleitt um eigin miðjufjöður; stilltu þetta lágt.
+General simulated rotational inertia added to all wheel movement.: Almenn hermduð snúningstregða sem bætist við alla stýrishreyfingu.
+Handbrake range end (maximum value).: Endi handbremsusviðs (hámarksgildi).
+Handbrake range start (minimum value).: Upphaf handbremsusviðs (lágmarksgildi).
+Hold the turn signal button for as long as the signal should stay active.: Haltu stefnuvísahnappnum inni eins lengi og stefnuvísir á að vera virkur.
+How long the throttle blip lasts.: Hversu lengi millisigjöfin varir.
+Include H-pattern shifter settings in this preset.: Taka stillingar H-gírstangar með í þessa forstillingu.
+Include base (wheelbase) settings in this preset.: Taka stillingar stýrisgrunns með í þessa forstillingu.
+Include dash LED colors in this preset.: Taka LED-liti mælaborðs með í þessa forstillingu.
+Include dash indicator settings in this preset.: Taka gaumljósastillingar mælaborðs með í þessa forstillingu.
+Include handbrake settings in this preset.: Taka handbremsustillingar með í þessa forstillingu.
+Include multifunction stalk settings in this preset.: Taka stillingar stýristangarrofa með í þessa forstillingu.
+Include pedal settings in this preset.: Taka pedalastillingar með í þessa forstillingu.
+Include sequential shifter settings in this preset.: Taka stillingar raðgírstangar með í þessa forstillingu.
+Include wheel LED colors in this preset.: Taka LED-liti stýris með í þessa forstillingu.
+Include wheel settings in this preset.: Taka stýrisstillingar með í þessa forstillingu.
+Inertia applied by hands-off protection when you release the wheel.: Tregða sem handlaus vörn beitir þegar þú sleppir stýrinu.
+LED animation played on the RGB buttons when telemetry shows idle.: LED-hreyfimynd á RGB-hnöppum þegar fjarmælingar sýna aðgerðaleysi.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED-hreyfimynd á RPM-ljósum þegar fjarmælingar sýna aðgerðaleysi.
+LED animation played when the wheel is idle.: LED-hreyfimynd spiluð þegar stýrið er aðgerðalaust.
+Low values add realism; high values can mask details.: Lág gildi auka raunveruleika; há gildi geta falið smáatriði.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Láta raðgírstöng nota sömu hnappainntök og gírspaðar stýrisins.
+Make turn signals toggle on/off with each press instead of being held.: Láta stefnuvísa kveikjast/slökkvast við hvern smell í stað þess að halda inni.
+Middle for most users; Soft for quieter operation.: Miðlungs fyrir flesta; Mjúkt fyrir hljóðlátari notkun.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Mínútur af aðgerðaleysi áður en aðgerðaleysisbirta hefst. 0 slekkur á tímatakmörkun.
+Off by default; enable only if you want per-preset wheel colors.: Slökkt sjálfgefið; virkjaðu aðeins ef þú vilt stýrisliti fyrir hverja forstillingu.
+Off to disable idle lighting; Breathing for a subtle effect.: Slökkt til að afvirkja aðgerðaleysisbirtu; Öndun fyrir mild áhrif.
+Off to disable; Color cycle for a rainbow effect.: Slökkt til að afvirkja; Litahringrás fyrir regnbogaáhrif.
+Off to disable; Color cycle to match the RPM LEDs.: Slökkt til að afvirkja; Litahringrás til að passa við RPM-ljósin.
+Offset the first curve point to the left or right.: Hliðra fyrsta punkti kúrfunnar til vinstri eða hægri.
+On for a complete car-specific setup.: Kveikt fyrir heildstæða uppsetningu fyrir ákveðinn bíl.
+On if the preset should restore dash LED behavior.: Kveikt ef forstillingin á að endurheimta hegðun mælaborðsljósa.
+On if the preset should restore dash color settings.: Kveikt ef forstillingin á að endurheimta litastillingar mælaborðs.
+On if your base has the LED.: Kveikt ef grunnurinn þinn er með þetta LED-ljós.
+Percent is easier to transfer between cars; RPM is more precise.: Prósenta er auðveldari á milli bíla; RPM er nákvæmara.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM fyrir leikstýrðan snúningshraða; Slökkt til að afvirkja; Kveikt fyrir stöðugt ljós.
+Select the RPM LED display layout on older wheels.: Veldu uppsetningu RPM-ljósa á eldri stýrum.
+Select the RPM LED display layout.: Veldu uppsetningu RPM-ljósa.
+Select the hands-off protection algorithm.: Veldu reiknirit fyrir handlausa vörn.
+Set according to your car's power band.: Stilltu í samræmi við aflsvið bílsins þíns.
+Set the left analog stick to behave as buttons or as a D-pad.: Stilltu vinstri hliðstæða pinnann sem hnappa eða krossrofa.
+Set the rotary encoder to behave as buttons or as a knob.: Stilltu snúningskóðarann sem hnappa eða snúningshnapp.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Stilltu fyrst í leiknum; 540–900 ° er dæmigert fyrir götubíla.
+Skip positional headlight states and use only on/off.: Sleppa millistigum aðalljósa og nota aðeins kveikt/slökkt.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Skipt fyrir sjálfstæðan snertipunkt; Samsett fyrir eina hliðstæða kúplingu.
+Start around 50 % and adjust until downshifts are smooth.: Byrjaðu um 50 % og stilltu þar til niðurgírun er mjúk.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Fjarmælingar fyrir leikstýrðan snúningshraða; Stöðugt fyrir fastan lit; Slökkt til að afvirkja.
+Throttle output level used for the auto blip.: Styrkur inngjafar sem notaður er fyrir sjálfvirka millisigjöf.
+Try both modes to see which matches your dash hardware.: Prófaðu báða hamina til að sjá hvor passar við þitt mælaborð.
+Try both modes to see which matches your wheel hardware.: Prófaðu báða hamina til að sjá hvor passar við þitt stýri.
+Try this alternative if the standard wiper compatibility does not work.: Prófaðu þennan valkost ef venjuleg þurrkusamhæfni virkar ekki.
+Use only when the in-game wheel does not match your physical wheel.: Notaðu aðeins þegar stýrið í leiknum passar ekki við raunverulega stýrið.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Notaðu prósentu af hámarkssnúningshraða eða nákvæm RPM-gildi fyrir eldri stýri.
+Use percentage of max RPM or exact RPM values for timing points.: Notaðu prósentu af hámarkssnúningshraða eða nákvæm RPM-gildi fyrir tímapunkta.
+Use the rear wiper stalk input as an ignition/start button.: Notaðu inntak afturþurrku sem kveikju-/ræsitakka.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Notaðu upp/niður veltihreyfingu fyrir þurrkur í stað stakra hnappa.
+Key Combination Settings: Stillingar hnappasamsetninga
+Include Devices: Taka tæki með
+Limit = {limit}°: Mörk = {limit}°
+Fully depress throttle once: Stígðu inngjafarpedalann alveg niður einu sinni
+Fully depress brake once: Stígðu bremsupedalann alveg niður einu sinni
+Fully depress clutch once: Stígðu kúplingspedalann alveg niður einu sinni
+Fully depress the pedal once, then press Calibrate.: Stígðu pedalann alveg niður einu sinni og ýttu svo á Kvarða.
+If you don't have ES wheel, please update it to the newest firmware: Ef þú ert ekki með ES-stýri skaltu uppfæra í nýjasta fastbúnað
+These colors are not saved to the dash: Þessir litir eru ekki vistaðir í mælaborðið
+More to come...: Meira væntanlegt...
+Doesn't overwrite unavailable devices: Yfirskrifar ekki ótengd tæki
+These colors are not saved to the wheel: Þessir litir eru ekki vistaðir í stýrið
+'Default: {name}': 'Sjálfgefið: {name}'
+Rotary {n} mode: Snúningsrofi {n} hamur
+Device disconnected...: Tæki aftengt...
+'Device disconnected. Trying wheel id: {id}...': 'Tæki aftengt. Reyni stýrisauðkenni: {id}...'
+Preset settings: Forstillingarstillingar
+Preset name: Heiti forstillingar
+Automatic activation: Sjálfvirk virkjun
+Apply automatically: Virkja sjálfkrafa
+Apply when selected process is running: Virkja þegar valið ferli er í gangi
+Process name: Heiti ferlis
+Select running process: Velja keyrandi ferli
+Default preset: Sjálfgefin forstilling
+Activate if no other automatic preset applies: Virkja ef engin önnur sjálfvirk forstilling á við
+Delete: Eyða
+Back: Til baka
+Process name filter: Sía fyrir heiti ferlis
+Process list: Ferlalisti
+Enter at least three letters: Sláðu inn að minnsta kosti þrjá stafi
+Map game force feedback strength to wheel base output strength at different input levels.: Varpar styrk leikja-FFB á úttaksstyrk stýrisgrunns á mismunandi inntaksstigum.
+Reset all base settings to their default values.: Endurstilla allar stillingar grunns á sjálfgefin gildi.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Byrjaðu með Línuleg; notaðu aðrar forstillingar aðeins fyrir ólínulega svörun.
+Use this if the wheel base behaves unexpectedly after tuning.: Notaðu þetta ef stýrisgrunnurinn hegðar sér óvænt eftir stillingar.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Litir RPM-gaumljósa mælaborðs frá lágum til hás snúningshraða.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Litir notaðir í prófunarblikki mælaborðs. Ekki vistaðir í mælaborðið.
+Default colors for the telemetry flag LEDs on the dash.: Sjálfgefnir litir fyrir fánaljós fjarmælinga á mælaborði.
+Green (low), Red (mid), Magenta (high): Grænt (lágt), Rautt (mið), Fjólublátt (hátt)
+Only visible in RPM mode; tune per car and track.: Aðeins sýnilegt í RPM-ham; stilltu eftir bíl og braut.
+RPM LED activation points as exact RPM values.: Virkjunarpunktar RPM-ljósa sem nákvæm RPM-gildi.
+RPM LED activation points as percentages of max RPM.: Virkjunarpunktar RPM-ljósa sem prósenta af hámarkssnúningshraða.
+Reset all dash indicator settings to their default values.: Endurstilla allar gaumljósastillingar mælaborðs á sjálfgefin gildi.
+Run a preview of the dash RPM and flag indicator patterns.: Keyra forskoðun á RPM- og fánamynstrum mælaborðsins.
+Set colors that match your preferred flag meanings.: Veldu liti sem passa við merkingu fánanna hjá þér.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Notaðu greinilega liti fyrir hvert RPM-svið svo auðvelt sé að lesa í fljótu bragði.
+Use the Early/Normal/Late presets as a starting point.: Notaðu Snemma/Venjulegt/Seint forstillingarnar sem upphafspunkt.
+Use this if LED timing or colors become inconsistent.: Notaðu þetta ef tímasetning eða litir LED-ljósa verða ósamræmdir.
+Use to verify LED placement and colors without launching a game.: Notaðu til að athuga staðsetningu og liti LED-ljósa án þess að ræsa leik.
+Used only for the Test button preview.: Aðeins notað fyrir forskoðun með Prófa-hnappnum.
+No generic devices have been added to the detection fix list yet.: Engum almennum tækjum hefur verið bætt við greiningarlagfæringarlistann enn.
+No suitable generic joysticks were found to add to the detection fix list.: Engir hentugir almennir stýripinnar fundust til að bæta við listann.
+Return to the list of configured generic devices.: Fara aftur á listann yfir stillt almenn tæki.
+Use after reviewing available joysticks to add to the detection fix list.: Notaðu eftir að hafa skoðað tiltæka stýripinna til að bæta þeim við listann.
+Calibrate the H-pattern shifter gate positions.: Kvarða gírstöður H-gírstangarinnar.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Fylgdu röðinni sem birtist: R, 7., R, Hlutlaus.'
+Reset the H-pattern auto-blip settings to their default values.: Endurstilla stillingar sjálfvirkrar millisigjafar á sjálfgefin gildi.
+Use this if throttle blip behavior becomes inconsistent.: Notaðu þetta ef millisigjöfin bregst óreglulega við.
+Calibrate the handbrake input range.: Kvarða inntakssvið handbremsunnar.
+Handbrake response curve from raw input to game output.: Svörunarkúrfa handbremsu frá hráu inntaki til úttaks í leik.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Línuleg fyrir 1:1 svörun; notaðu aðrar forstillingar aðeins fyrir sérstaka tilfinningu.
+Pull the handbrake fully once when prompted.: Togaðu handbremsuna alveg einu sinni þegar beðið er um það.
+Reset the handbrake settings to their default values.: Endurstilla handbremsustillingar á sjálfgefin gildi.
+Use this if the handbrake response feels wrong after tuning.: Notaðu þetta ef handbremsusvörunin virðist röng eftir stillingar.
+Show information about the Boxflat application and version.: Sýna upplýsingar um forritið og útgáfu þess.
+Use to check the installed version and project links.: Notaðu til að athuga uppsetta útgáfu og verkefnatengla.
+Apply workarounds so some games detect MOZA devices correctly.: Beita lagfæringum svo sumir leikir greini MOZA-tæki rétt.
+Automatically load the default preset when Boxflat starts.: Hlaða sjálfgefinni forstillingu sjálfkrafa við ræsingu.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Slökktu með Proton 10+ eða Wine 10+; virkjaðu aðeins ef leikur greinir enn ekki stýrið.
+Enable if you want Boxflat available without manually launching it.: Virkjaðu ef þú vilt að qBoxflat sé tiltækt án þess að ræsa það handvirkt.
+Enable if you want your default preset applied at startup.: Virkjaðu ef þú vilt að sjálfgefin forstilling sé virkjuð við ræsingu.
+Enable only when running on startup with background mode active.: Virkjaðu aðeins þegar keyrt er við ræsingu með bakgrunnsham virkan.
+Enable to keep presets and device handling active.: Virkjaðu til að halda forstillingum og tækjastjórnun virkri.
+Enter a number; click Read first to see the current value.: Sláðu inn tölu; smelltu fyrst á Lesa til að sjá núverandi gildi.
+Expose brake calibration controls in the Pedals panel.: Sýna stillingar bremsukvörðunar í pedalaspjaldinu.
+Keep Boxflat running in the background after the window is closed.: Halda forritinu keyrandi í bakgrunni eftir að glugganum er lokað.
+Only enable if you need to recalibrate brake limits; use with care.: Virkjaðu aðeins ef þú þarft að endurkvarða bremsumörk; notaðu með varúð.
+Read the current value, write a new value, or open the command database.: Lesa núverandi gildi, skrifa nýtt gildi eða opna skipanagagnagrunninn.
+Serial command name to read or write.: Heiti raðskipunar til að lesa eða skrifa.
+Start Boxflat automatically when you log in.: Ræsa forritið sjálfkrafa þegar þú skráir þig inn.
+Start Boxflat without showing the main window.: Ræsa forritið án þess að sýna aðalgluggann.
+Use names from the serial command database.: Notaðu heiti úr raðskipanagagnagrunninum.
+Use only if you know what the command does.: Notaðu aðeins ef þú veist hvað skipunin gerir.
+Value to send with the write command.: Gildi sem á að senda með skrifskipuninni.
+Use this if the pedal response feels wrong after tuning.: Notaðu þetta ef pedalasvörunin virðist röng eftir stillingar.
+Choose which device settings are included when saving or loading this preset.: Veldu hvaða tækjastillingar eru teknar með við vistun eða hleðslu þessarar forstillingar.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Flyttu inn .yml forstillingarskrá hvar sem er úr tölvunni eða opnaðu forstillingamöppuna.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Flyttu inn deilda .yml skrá og smelltu svo á Hlaða til að virkja hana á Moza-búnaðinum.
+Include only the devices you want the preset to control.: Taktu aðeins með þau tæki sem forstillingin á að stjórna.
+Make sure the desired devices are included before saving.: Gakktu úr skugga um að æskileg tæki séu valin áður en vistað er.
+Name for the preset being saved.: Heiti fyrir forstillinguna sem á að vista.
+Save the current device settings as a preset with the given name.: Vista núverandi tækjastillingar sem forstillingu með gefna heitinu.
+Use a descriptive name that identifies the car or game.: Notaðu lýsandi heiti sem auðkennir bílinn eða leikinn.
+Color of the first sequential shifter LED.: Litur fyrsta LED-ljóssins á raðgírstönginni.
+Color of the second sequential shifter LED.: Litur annars LED-ljóssins á raðgírstönginni.
+Reset the sequential shifter settings to their default values.: Endurstilla stillingar raðgírstangar á sjálfgefin gildi.
+Use this if shift direction or LED behavior becomes inconsistent.: Notaðu þetta ef gírskiptistefna eða LED-hegðun verður ósamræmd.
+Reset all multifunction stalk compatibility settings to their default values.: Endurstilla allar samhæfnistillingar stýristangarrofa á sjálfgefin gildi.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Notaðu þetta ef stefnuvísar, aðalljós eða þurrkur hegða sér óvænt.
+Calibrate the analog clutch paddle range.: Kvarða svið hliðstæðu kúplingsspaðanna.
+Color of the idle LED effect on the wheel.: Litur aðgerðaleysis-LED áhrifa á stýrinu.
+Colors of the RGB buttons on the wheel.: Litir RGB-hnappanna á stýrinu.
+Colors of the RPM indicator LEDs from low to high engine speed.: Litir RPM-gaumljósa frá lágum til hás snúningshraða.
+Colors of the additional TSW/Racing-style button cluster.: Litir auka TSW/Racing-hnappahópsins.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Litir notaðir í prófunarblikki fjarmælinga. Ekki vistaðir í stýrið.
+Copy the current telemetry idle effect and interval to the button idle settings.: Afrita núverandi aðgerðaleysisáhrif og blikktíðni fjarmælinga yfir á hnappastillingar.
+Follow the on-screen instructions and fully depress both paddles.: Fylgdu leiðbeiningunum á skjánum og ýttu báðum spöðum alveg inn.
+Green (low), Red (mid), Blue (high): Grænt (lágt), Rautt (mið), Blátt (hátt)
+Only visible on wheels that have the extra TSW buttons.: Aðeins sýnilegt á stýrum sem hafa auka TSW-hnappa.
+Reset all wheel settings to their default values.: Endurstilla allar stýrisstillingar á sjálfgefin gildi.
+Run a preview of the RPM and button LED telemetry patterns.: Keyra forskoðun á fjarmælingamynstrum RPM- og hnappaljósa.
+Set per-button colors to help identify controls in the dark.: Stilltu liti fyrir hvern hnapp til að auðvelda auðkenningu í myrkri.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Notaðu þetta ef LED-ljós, spaðar eða hnappar hegða sér óreglulega.
+Use this to keep button and RPM idle animations consistent.: Notaðu þetta til að halda aðgerðaleysis-hreyfimyndum hnappa og RPM samræmdum.
+White: Hvítt
+White or any dim color to avoid distraction.: Hvítt eða einhver daufur litur til að forðast truflun.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kvarða svið hliðstæðu kúplingsspaðanna fyrir eldri fastbúnað stýris.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Litir RPM-gaumljósa á eldri stýrum frá lágum til hás snúningshraða.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Litir notaðir í prófunarblikki stýris. Ekki vistaðir í stýrið.
+Reset all old-wheel settings to their default values.: Endurstilla allar stillingar eldri stýris á sjálfgefin gildi.
+Run a preview of the older wheel's RPM LED patterns.: Keyra forskoðun á RPM-ljósamynstrum eldri stýris.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Notaðu þetta ef LED-ljós, spaðar eða hnappar hegða sér óreglulega á eldra stýri.
+Language changed: Tungumáli breytt
+Restart qBoxflat now to apply the selected language?: Endurræsa qBoxflat núna til að virkja valið tungumál?
+You can keep using qBoxflat and restart later.: Þú getur haldið áfram að nota qBoxflat og endurræst síðar.
+Restart now: Endurræsa núna
+Later: Síðar
+Restart failed: Endurræsing mistókst
+qBoxflat could not be restarted. Please start it again manually.: Ekki tókst að endurræsa qBoxflat. Vinsamlegast ræstu það aftur handvirkt.
+Apply the selected language now?: Virkja valið tungumál núna?
+Apply now: Virkja núna

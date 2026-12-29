@@ -1,0 +1,703 @@
+Home: ホーム
+Base: ベース
+Dash: ダッシュ
+Wheel: ホイール
+Wheel Old: ホイール（旧型）
+Pedals: ペダル
+H-Pattern Shifter: Hパターンシフター
+Sequential Shifter: シーケンシャルシフター
+Handbrake: ハンドブレーキ
+Multifunction Stalks: マルチファンクションストーク
+Universal Hub: ユニバーサルハブ
+Presets: プリセット
+Generic Devices: 汎用デバイス
+Other: その他
+About: バージョン情報
+Effects: エフェクト
+EQ: EQ
+Curve: カーブ
+Misc: その他
+Colors: カラー
+General: 一般
+RPM: RPM
+Buttons: ボタン
+Throttle: スロットル
+Brake: ブレーキ
+Clutch: クラッチ
+Info: 情報
+Settings: 設定
+Center: センター設定
+Calibration: キャリブレーション
+Calibrate: キャリブレーション
+Reset: リセット
+Save: 保存
+Load: 読み込み
+Import: インポート
+Open Folder: フォルダーを開く
+Remove: 削除
+Go back: 戻る
+Test: テスト
+Play: 再生
+Read: 読み取り
+Write: 書き込み
+Database: データベース
+Close: 閉じる
+Connected: 接続済み
+Connecting...: 接続中...
+Disconnected: 未接続
+Enabled: 有効
+Disabled: 無効
+Device disconnected: デバイスが切断されました
+Show Window: ウィンドウを表示
+Hide Window: ウィンドウを非表示
+Quit: 終了
+Preset loaded: プリセットを読み込みました
+'Active preset: {preset}': '有効なプリセット: {preset}'
+Running in the background: バックグラウンドで実行中
+You can disable this behavior in Other settings: この動作は「その他」の設定で無効にできます
+Moza Racing software suite — Qt6/KDE edition: Moza Racing ソフトウェアスイート — Qt6/KDE エディション
+'Qt/KDE port: {author}': 'Qt/KDE 移植: {author}'
+'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
+'License: {license}': 'ライセンス: {license}'
+Links: リンク
+'{app} repository': '{app} リポジトリ'
+Report a Qt/KDE issue: Qt/KDE 版の問題を報告
+Upstream Boxflat: Upstream Boxflat
+FFB Driver (universal-pidff): FFB ドライバー (universal-pidff)
+udev rules guide: udev ルールガイド
+Request a feature: 機能をリクエスト
+Range: 範囲
+Default: デフォルト
+Recommended: 推奨
+Wheelbase: ホイールベース
+Steering position: ステアリング位置
+Adjust center point: センター位置を調整
+E-Stop status: 非常停止ステータス
+Throttle input: スロットル入力
+Brake input: ブレーキ入力
+Clutch input: クラッチ入力
+Input: 入力
+Core settings: 基本設定
+Basic settings: 基本設定
+Protection: 保護
+High Speed Damping: 高速ダンピング
+Steering input: ステアリング入力
+Wheel Rotation Angle: ステアリング回転角
+Round and round: ぐるぐる回転
+Standby mode: スタンバイモード
+Force Feedback: フォースフィードバック
+E-Stop override: 非常停止オーバーライド
+Base torque output: ベース最大トルク出力
+Game FFB strength: ゲーム FFB 強度
+Maximum Wheel Speed: 最大ステアリング回転速度
+Hands-Off Protection: ハンズオフ保護
+Protection Mode: 保護モード
+Mode 1: モード 1
+Mode 2: モード 2
+Steering Wheel Inertia: ステアリング慣性
+Damping Level: ダンピングレベル
+Trigger Speed: 作動速度
+Wheelbase Effects: ホイールベースエフェクト
+Natural Inertia: 自然慣性
+Wheel Friction: ホイール摩擦
+Wheel Damper: ホイールダンパー
+Wheel Spring: ホイールスプリング
+Game Effects: ゲームエフェクト
+Game Spring: ゲームスプリング
+Game Damper: ゲームダンパー
+Game Friction: ゲーム摩擦
+Game Inertia: ゲーム慣性
+Soft limit: ソフトリミット
+Soft Limit Stiffness: ソフトリミット硬さ
+Soft Limit Strength: ソフトリミット強度
+Soft Limit Retain Game FFB: ソフトリミット時にゲーム FFB を維持
+Temperature Control Strategy: 温度制御方式
+Conservative: 安定重視
+Radical: 性能重視
+Conservative = 50°C, Radical = 60°C: 安定重視 = 50°C、性能重視 = 60°C
+Force Feedback Reversal: フォースフィードバック反転
+FFB interpolation: FFB 補間
+Road Sensitivity: 路面感度
+Base Status Indicator: ベースステータスインジケーター
+Temperatures: 温度
+Motor Temperature: モーター温度
+MOSFET Temperature: MOSFET 温度
+MCU Temperature: MCU 温度
+Compatibility modes: 互換モード
+Restore default settings: デフォルト設定に戻す
+Other settings: その他の設定
+Application settings: アプリケーション設定
+Background settings: バックグラウンド設定
+Base Bluetooth: ベース Bluetooth
+For the mobile app: モバイルアプリ用
+Base FH5 compatibility mode: ベース FH5 互換モード
+Pedals FH5 compatibility mode: ペダル FH5 互換モード
+Please, disable this on Linux: Linux では無効にしてください
+Load default preset on application startup: 起動時にデフォルトプリセットを読み込む
+Enable Brake Calibration: ブレーキキャリブレーションを有効化
+Do it at your own risk: 自己責任で実行してください
+Enable Moza detection fixes: Moza 検出修正を有効化
+Not needed with Proton 10+: Proton 10+ では不要です
+Run in the background: バックグラウンドで実行
+Run on startup: システム起動時に実行
+Start hidden: 非表示で起動
+Language: 言語
+Restart qBoxflat to apply language changes: 言語変更を適用するには qBoxflat を再起動してください
+Automatic (system): 自動（システム）
+Select the interface language.: インターフェースの言語を選択します。
+Use Automatic to follow your system locale, or choose a specific language.: 「自動」でシステムのロケールに従うか、特定の言語を選択してください。
+Tray icon: トレイアイコン
+Match system theme or pick a specific icon: システムテーマに合わせるか、特定のアイコンを選択
+Automatic (follow theme): 自動（テーマに追従）
+Monochrome light: モノクロ（明）
+Monochrome dark: モノクロ（暗）
+Full color (app icon): フルカラー（アプリアイコン）
+Select the system tray icon style.: システムトレイアイコンのスタイルを選択します。
+Use Automatic to match light and dark panels, or pick a fixed icon.: 「自動」で明暗のパネルに合わせるか、固定のアイコンを選択してください。
+Custom command: カスタムコマンド
+Command name: コマンド名
+Value: 値
+Execute command: コマンドを実行
+Linear: リニア
+S Curve: S字カーブ
+Exponential: 指数
+Parabolic: 放物線
+Inverted S: 逆S字
+Range Start: 範囲開始
+Range End: 範囲終了
+Reverse Direction: 方向を反転
+Sensor ratio: センサー比率
+Handbrake settings: ハンドブレーキ設定
+Handbrake Mode: ハンドブレーキモード
+Handbrake Range: ハンドブレーキ範囲
+Handbrake Curve: ハンドブレーキカーブ
+Handbrake Calibration: ハンドブレーキキャリブレーション
+Axis: 軸
+Button: ボタン
+Button threshold: ボタンしきい値
+Pull handbrake fully once: ハンドブレーキを一度最後まで引いてください
+Save preset: プリセットを保存
+Preset Name: プリセット名
+Preset files: プリセットファイル
+Preset list: プリセット一覧
+No presets saved yet: 保存されたプリセットはまだありません
+Import a .yml preset from disk or open the presets folder: ディスクから .yml プリセットをインポートするか、プリセットフォルダーを開きます
+Save your current settings above or import a .yml preset: 上のフォームで現在の設定を保存するか、.yml プリセットをインポートしてください
+Indicator modes: インジケーターモード
+RPM settings: RPM 設定
+Timings: タイミング
+Dash Colors: ダッシュカラー
+RPM Colors: RPM カラー
+Wheel Colors: ホイールカラー
+Brightness: 明るさ
+RPM Brightness: RPM 明るさ
+Buttons Brightness: ボタン明るさ
+Flag Brightness: フラッグ明るさ
+'Off': オフ
+'On ': 'オン '
+Early: 早め
+Normal: 標準
+Late: 遅め
+Soft: 弱
+Middle: 中
+Hard: 強
+Left: 左
+Right: 右
+None: なし
+Static: 固定
+Breathing: ブリージング
+Combined: 結合
+Split: 分割
+Shift Settings: シフト設定
+Reverse Shift Direction: シフト方向を反転
+Auto Downshift Throttle Blip: シフトダウン時オートブリッピング
+Auto Blip Output: オートブリップ出力量
+Auto Blip Duration: オートブリップ持続時間
+Device Calibration: デバイスキャリブレーション
+Connected joysticks: 接続中のジョイスティック
+No configured devices: 設定済みデバイスなし
+Fix Detection: 検出修正
+Ignore Axes: 軸を無視
+Ignore Buttons: ボタンを無視
+Headlights: ヘッドライト
+Wipers: ワイパー
+Lights: ライト
+Turn Signals toggle: ウインカー（トグル）
+Turn Signals hold: ウインカー（長押し）
+Base Port: ベースポート
+Pedals Port: ペダルポート
+Telemetry: テレメトリ
+Telemetry Mode: テレメトリモード
+Startup music: 起動音
+Volume: 音量
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = 角度センサーのみ
+
+  100% = ロードセルのみ'
+Accessories: アクセサリー
+Blink interval (ms): 点滅間隔 (ms)
+Blinking Interval: 点滅間隔
+Calibrate Paddles: パドルをキャリブレーション
+Clutch Paddles: クラッチパドル
+Clutch Split Point: クラッチミートポイント
+Current Gear: 現在のギア
+Cycling instead of discrete buttons: 個別ボタンではなく循環切り替え
+D-Pad: 方向キー
+Dash indicator test: ダッシュインジケーターテスト
+Default = 100%: デフォルト = 100%
+Default = 50%: デフォルト = 50%
+Devices with detection fix: 検出修正済みデバイス
+Does nothing if your base doesn't have it: ベースに機能がない場合は無効です
+Dual Clutch Paddles Mode: デュアルクラッチパドルモード
+Easy rev match: 簡単レブマッチ
+FFB Curve: FFB カーブ
+FFB Equalizer: FFB イコライザー
+Flag Default Colors: フラッグデフォルトカラー
+Flags: フラッグ
+Flags Indicator: フラッグインジケーター
+Follow instructions here: こちらの手順に従ってください
+For games that only have on/off headlights: オン/オフのみのヘッドライト対応ゲーム用
+Game FFB to Output FFB ratio: ゲーム FFB と出力 FFB の比率
+General mode: 一般モード
+Hold button as long as signal is active: 信号が有効な間ボタンを押し続ける
+Idle: 待機中
+Idle effect: アイドルエフェクト
+Indicator settings: インジケーター設定
+Is it my turn now?: 今が私の番？
+Knob (+/-): ノブ (+/-)
+Left Stick Mode: 左スティックモード
+Match: 一致させる
+Match with telemetry: テレメトリと一致させる
+Miliseconds: ミリ秒
+Mode: モード
+Mostly causes issues: ほとんどの場合問題の原因になります
+No promising devices: 該当するデバイスがありません
+Offsets first curve point to the left: 最初のカーブポイントを左にオフセット
+One and done: 一度きり
+Paddle Shifter Synchronization: パドルシフター同期
+Percent: パーセント
+Perfectly balanced, as all things should be: すべてが完璧なバランスに
+Port 1: ポート 1
+Port 2: ポート 2
+Port 3: ポート 3
+Press button again when canceling: キャンセル時にもう一度ボタンを押す
+Pretty immersive: 高い没入感
+Preview: プレビュー
+Quick wipe emulation: クイックワイプエミュレーション
+RPM Blinking: RPM 点滅
+RPM Indicator Display Mode: RPM インジケーター表示モード
+RPM Indicator Mode: RPM インジケーターモード
+RPM Indicator Timing: RPM インジケータータイミング
+RPM Mode: RPM モード
+Rear wiper as ignition: リアワイパーをイグニッションに使用
+Repaired non-monotonic handbrake response curve: 単調でないハンドブレーキ応答カーブを修復しました
+Rotary Encoder Mode: ロータリーエンコーダーモード
+S1 Color: S1 カラー
+S2 Color: S2 カラー
+Saving: 保存中
+Select music: 音楽を選択
+Shift into R > 7th > R > Neutral: R > 7速 > R > ニュートラルの順にシフト
+Skip positional: ポジションをスキップ
+Startup music enabled: 起動音を有効化
+Stick D-Pad Mode: スティック方向キーモード
+Stronger around center: センター付近を強化
+Telemetry test: テレメトリテスト
+Throttle blip: スロットルブリップ
+Timeout minutes: タイムアウト（分）
+Unsupported in firmware: ファームウェアで未対応
+Up/Down instead of discrete buttons: 個別ボタンではなく上下切り替え
+Use the same buttons as paddle shifters. Works with USB now!: パドルシフターと同じボタンを使用します。USB 接続でも動作します！
+Very loud over 20: 20 を超えると非常に大音量になります
+We are so in sync!: 完璧に同期しています！
+Wheel indicator test: ホイールインジケーターテスト
+Wipers alternative: ワイパー代替モード
+'"Improves" FFB by interpolating between values.': 値の間を補間して FFB を「改善」します。
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = 角度センサーのみ、100 % = ロードセルのみ。ロードセルキット装着時は 100 % に設定してください。
+0 – 30 min: 0 – 30 分
+10 for a centered curve.: 中央寄りのカーブには 10 を設定します。
+10 for daytime; lower in a dark room.: 日中は 10、暗い部屋では下げてください。
+10 min: 10 分
+10 min, or 0 to keep idle lighting always off.: 10 分、または 0 で待機中のイルミネーションを常にオフにします。
+100 % for a linear brake curve.: リニアなブレーキカーブには 100 % を設定します。
+100 % for a linear clutch curve.: リニアなクラッチカーブには 100 % を設定します。
+100 % for a linear curve.: リニアなカーブには 100 % を設定します。
+100 % for a linear throttle curve.: リニアなスロットルカーブには 100 % を設定します。
+100 % for daytime; lower at night.: 日中は 100 %、夜間は下げてください。
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 通常は 100 %。強すぎる場合のみ下げてください。FFB が効かない場合は 95 % を試してください。
+100 % if the game uses a centering spring; lower otherwise.: ゲームがセンタースプリングを使う場合は 100 %、それ以外は下げてください。
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms が一般的です。高速なギアボックスでは短く設定します。
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS ホイールでは 1100。ご使用のホイールの推奨値に合わせてください。
+120 kph is a safe starting point.: 120 km/h が安全な基準値です。
+15 for daytime; lower at night.: 日中は 15、夜間は下げてください。
+20 % for a linear brake curve.: リニアなブレーキカーブには 20 % を設定します。
+20 % for a linear clutch curve.: リニアなクラッチカーブには 20 % を設定します。
+20 % for a linear curve.: リニアなカーブには 20 % を設定します。
+20 % for a linear throttle curve.: リニアなスロットルカーブには 20 % を設定します。
+20 or lower; the base speaker can be very loud above 20.: 20 以下を推奨。ベース内蔵スピーカーは 20 を超えると非常に大きな音が出ます。
+250 is a balanced starting point.: 250 がバランスの良い基準値です。
+250 ms for a clear but not distracting blink.: 視認しやすく邪魔にならない点滅には 250 ms を設定します。
+2500 ms for a gentle effect.: 穏やかなエフェクトには 2500 ms を設定します。
+2500 ms for a gentle pulse.: 穏やかな脈動には 2500 ms を設定します。
+40 % for a linear brake curve.: リニアなブレーキカーブには 40 % を設定します。
+40 % for a linear clutch curve.: リニアなクラッチカーブには 40 % を設定します。
+40 % for a linear curve.: リニアなカーブには 40 % を設定します。
+40 % for a linear throttle curve.: リニアなスロットルカーブには 40 % を設定します。
+5 is balanced; lower for smoother feel, higher for more detail.: 5 が標準です。下げると滑らかに、上げると路面の情報量が増えます。
+50 % is a balanced starting point.: 50 % がバランスの良い基準値です。
+50 %; adjust to taste.: 50 %、好みに応じて調整してください。
+50 %; increase for more tire scrub feel.: 50 %、タイヤの接地感を強めたい場合は上げてください。
+50 %; reduce if effects feel exaggerated.: 50 %、エフェクトが過剰に感じる場合は下げてください。
+6 provides a clear but not harsh limit.: 6 で明確かつ違和感のないリミットになります。
+60 % for a linear brake curve.: リニアなブレーキカーブには 60 % を設定します。
+60 % for a linear clutch curve.: リニアなクラッチカーブには 60 % を設定します。
+60 % for a linear curve.: リニアなカーブには 60 % を設定します。
+60 % for a linear throttle curve.: リニアなスロットルカーブには 60 % を設定します。
+80 % for a linear brake curve.: リニアなブレーキカーブには 80 % を設定します。
+80 % for a linear clutch curve.: リニアなクラッチカーブには 80 % を設定します。
+80 % for a linear curve.: リニアなカーブには 80 % を設定します。
+80 % for a linear throttle curve.: リニアなスロットルカーブには 80 % を設定します。
+Activation threshold when the handbrake is in Button mode.: ハンドブレーキがボタンモードのときの作動しきい値です。
+Adjust the strength of each force feedback frequency band.: フォースフィードバックの各周波数帯域の強度を調整します。
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: 路面感度スライダーでプリセットを適用し、その後各帯域を微調整します。
+Adjust to match your car's clutch engagement point.: 車両のクラッチミートポイントに合わせて調整します。
+All off: すべてオフ
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Hパターンシフターでのシフトダウン時に自動でブリッピングを行います。
+Axis for analog control; Button if your game only supports digital handbrake input.: アナログ操作には「軸」、デジタル入力のみ対応のゲームでは「ボタン」を選択します。
+Bite point for the split clutch paddles.: 分割クラッチパドルのバイトポイント（半クラッチ位置）です。
+Blend between angle sensor and load cell for brake input.: ブレーキ入力における角度センサーとロードセルの配合比率です。
+Blink interval for the RPM indicator in milliseconds.: RPM インジケーターの点滅間隔（ミリ秒）です。
+Blink interval for the button idle LED effect.: ボタン待機中 LED エフェクトの点滅間隔です。
+Blink interval for the idle LED effect.: 待機中 LED エフェクトの点滅間隔です。
+Blink interval for the older wheel's RPM indicator in milliseconds.: 旧型ホイールの RPM インジケーター点滅間隔（ミリ秒）です。
+Blink interval for the telemetry idle LED effect.: テレメトリ待機中 LED エフェクトの点滅間隔です。
+Calibrate automatically using the Calibration button.: キャリブレーションボタンを使用して自動調整します。
+Choose by ear; preview with the Play button.: 聴きながら選択し、再生ボタンでプレビューできます。
+Choose how the RPM LEDs are controlled.: RPM LED の制御方法を選択します。
+Choose how the clutch paddles behave.: クラッチパドルの動作モードを選択します。
+Choose how the dash RPM LEDs are controlled.: ダッシュ RPM LED の制御方法を選択します。
+Choose how the dash flag LEDs are controlled.: ダッシュフラッグ LED の制御方法を選択します。
+Choose how the older wheel's RPM LEDs are controlled.: 旧型ホイールの RPM LED 制御方法を選択します。
+Choose whether the handbrake is read as an analog axis or a digital button.: ハンドブレーキをアナログ軸として読み取るか、デジタルボタンとして扱うかを選択します。
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: 安定重視（目標 50 °C）は静音優先、性能重視（60 °C）は持続的な出力優先です。
+Constant: 常時
+Buttons for most sims; Knob if the game supports encoder input.: ほとんどのシムでは「ボタン」、エンコーダー入力対応ゲームでは「ノブ」を選択します。
+Cycle through headlight modes instead of using discrete buttons.: 個別ボタンではなくヘッドライトモードを順番に切り替えます。
+Cycle through wiper modes instead of using discrete buttons.: 個別ボタンではなくワイパーモードを順番に切り替えます。
+D-Pad for menu navigation; Buttons for extra inputs.: メニュー操作には「方向キー」、追加の入力割り当てには「ボタン」を選択します。
+Damping applied at high wheel speeds.: ステアリング高速回転時に適用されるダンピングです。
+Damping effect generated by the wheel base.: ホイールベースが生成するダンピングエフェクトです。
+Disable if you do not use the MOZA mobile app.: MOZA モバイルアプリを使用しない場合は無効にしてください。
+Disable on Linux; only enable if FH5 fails to detect the base.: Linux では無効にしてください。FH5 がベースを認識しない場合のみ有効にします。
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux では無効にしてください。FH5 がペダルを認識しない場合のみ有効にします。
+Emulate a single quick wipe when a wiper mode is activated.: ワイパーモード有効化時に 1 回だけ素早くワイプする操作をエミュレートします。
+Enable Bluetooth on the wheel base for the mobile app.: モバイルアプリ用にホイールベースの Bluetooth を有効にします。
+Enable Forza Horizon 5 compatibility mode on the pedals.: ペダルの Forza Horizon 5 互換モードを有効にします。
+Enable Forza Horizon 5 compatibility mode on the wheel base.: ホイールベースの Forza Horizon 5 互換モードを有効にします。
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': フォースフィードバック出力を有効にします。（オンで FFB が有効になります。）
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: 手を離した際の意図しないステアリングの暴れを抑えるハンズオフ保護を有効にします。
+Enable the base status LED.: ベースのステータス LED を有効にします。
+Fan and thermal control strategy.: 冷却ファンと温度制御の方針です。
+Friction effect generated by the wheel base.: ホイールベースが生成する摩擦エフェクトです。
+Gain for game-generated damper effects.: ゲームが生成するダンパーエフェクトのゲインです。
+Gain for game-generated friction effects.: ゲームが生成する摩擦エフェクトのゲインです。
+Gain for game-generated inertia effects.: ゲームが生成する慣性エフェクトのゲインです。
+Gain for game-generated spring effects.: ゲームが生成するスプリングエフェクトのゲインです。
+Global road texture and detail sensitivity.: 路面の凹凸やディテール全体の感度です。
+Keep game FFB active when the soft limit is engaged.: ソフトリミット作動中もゲームの FFB を有効に保ちます。
+Maximum rotational speed of the wheel.: ステアリングの最大回転速度です。
+Maximum torque output delivered by the wheel base.: ホイールベースが出力する最大トルクです。
+NEVER use it. It actually breaks FFB in a lot of games: 絶対に使用しないでください。多くのゲームで FFB が正常に動作しなくなります
+Overall strength of game force feedback.: ゲームからのフォースフィードバック全体の強さです。
+Put the wheel base into standby mode.: ホイールベースをスタンバイモードに移行します。
+Reverse the direction of force feedback.: フォースフィードバックの方向を反転します。
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: ステアリングのセンター位置を設定します。ホイールを中央に合わせてから「センター設定」を押してください。
+Total rotation angle from lock to lock.: ロック・トゥ・ロックの総回転角度です。
+Speed at which high-speed damping begins to apply.: 高速ダンピングが作動し始める回転速度です。
+Spring effect pulling the wheel to center.: ホイールを中央に戻そうとするスプリングエフェクトです。
+Stiffness of the soft limit at the rotation boundary.: 回転角限界におけるソフトリミットの硬さです。
+Strength of the soft limit effect.: ソフトリミットエフェクトの強さです。
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: まずモード 1 を試し、振動が収まらない場合はモード 2 に切り替えてください。
+Use sparingly; too much damping makes the wheel feel muddy.: 控えめに使用してください。過剰なダンピングはステアリングの感触を鈍らせます。
+Leave at 0 % unless high-speed rotation feels unstable.: 高速回転時に不安定さを感じない限り 0 % のままにしてください。
+Leave at 100 % unless you need to limit wheel spin.: ホイールの回転速度を制限する必要がない限り 100 % のままにしてください。
+Start at 100 %.: 100 % から始めてください。
+Start at 100 %; cut rumble by lowering this band.: 100 % から始め、こもり音を抑えるにはこの帯域を下げてください。
+Start at 100 %; raise slightly for more high-frequency detail.: 100 % から始め、高周波のディテールを増やすには少し上げてください。
+Start at 80 % and adjust per game.: 80 % から始め、ゲームごとに調整してください。
+Keep on unless debugging or using an E-Stop.: デバッグ時や非常停止装置使用時以外はオンのままにしてください。
+Keep off during normal use.: 通常使用時はオフのままにしてください。
+Off; enable only if a specific game inverts FFB.: オフ。特定のゲームで FFB が反転する場合のみ有効にしてください。
+Off for normal operation; enable only if the pedal input is inverted.: 通常はオフ。ペダル入力が反転している場合のみ有効にしてください。
+Off for normal operation; enable only if the input is inverted.: 通常はオフ。入力が反転している場合のみ有効にしてください。
+Off for normal operation; enable only if upshift/downshift are swapped.: 通常はオフ。シフトアップとシフトダウンが逆の場合のみ有効にしてください。
+Reverse the brake pedal direction.: ブレーキペダルの入力方向を反転します。
+Reverse the clutch pedal direction.: クラッチペダルの入力方向を反転します。
+Reverse the throttle pedal direction.: スロットルペダルの入力方向を反転します。
+Reverse the handbrake input direction.: ハンドブレーキの入力方向を反転します。
+Reverse the shift direction of the sequential shifter.: シーケンシャルシフターのシフト方向を反転します。
+'On': オン
+Play a startup sound when the base powers on.: ベース電源投入時に起動音を再生します。
+Play the selected startup music track now.: 選択した起動音を今すぐ再生します。
+Select the startup music track.: 起動音のトラックを選択します。
+Startup music volume.: 起動音の音量です。
+Use to preview the selected track and volume.: 選択したトラックと音量の試聴に使用します。
+Off if you prefer a silent startup.: 無音で起動したい場合はオフにします。
+FFB equalizer band at 10 Hz.: 10 Hz の FFB イコライザー帯域です。
+FFB equalizer band at 15 Hz.: 15 Hz の FFB イコライザー帯域です。
+FFB equalizer band at 25 Hz.: 25 Hz の FFB イコライザー帯域です。
+FFB equalizer band at 40 Hz.: 40 Hz の FFB イコライザー帯域です。
+FFB equalizer band at 60 Hz.: 60 Hz の FFB イコライザー帯域です。
+FFB equalizer band at 100 Hz.: 100 Hz の FFB イコライザー帯域です。
+FFB curve output at 20 % game FFB input.: ゲーム FFB 入力 20 % 時の FFB カーブ出力です。
+FFB curve output at 40 % game FFB input.: ゲーム FFB 入力 40 % 時の FFB カーブ出力です。
+FFB curve output at 60 % game FFB input.: ゲーム FFB 入力 60 % 時の FFB カーブ出力です。
+FFB curve output at 80 % game FFB input.: ゲーム FFB 入力 80 % 時の FFB カーブ出力です。
+FFB curve output at 100 % game FFB input.: ゲーム FFB 入力 100 % 時の FFB カーブ出力です。
+Brake curve output at 20 % raw input.: 生入力 20 % 時のブレーキカーブ出力です。
+Brake curve output at 40 % raw input.: 生入力 40 % 時のブレーキカーブ出力です。
+Brake curve output at 60 % raw input.: 生入力 60 % 時のブレーキカーブ出力です。
+Brake curve output at 80 % raw input.: 生入力 80 % 時のブレーキカーブ出力です。
+Brake curve output at 100 % raw input.: 生入力 100 % 時のブレーキカーブ出力です。
+Throttle curve output at 20 % raw input.: 生入力 20 % 時のスロットルカーブ出力です。
+Throttle curve output at 40 % raw input.: 生入力 40 % 時のスロットルカーブ出力です。
+Throttle curve output at 60 % raw input.: 生入力 60 % 時のスロットルカーブ出力です。
+Throttle curve output at 80 % raw input.: 生入力 80 % 時のスロットルカーブ出力です。
+Throttle curve output at 100 % raw input.: 生入力 100 % 時のスロットルカーブ出力です。
+Clutch curve output at 20 % raw input.: 生入力 20 % 時のクラッチカーブ出力です。
+Clutch curve output at 40 % raw input.: 生入力 40 % 時のクラッチカーブ出力です。
+Clutch curve output at 60 % raw input.: 生入力 60 % 時のクラッチカーブ出力です。
+Clutch curve output at 80 % raw input.: 生入力 80 % 時のクラッチカーブ出力です。
+Clutch curve output at 100 % raw input.: 生入力 100 % 時のクラッチカーブ出力です。
+Handbrake curve output at 20 % raw input.: 生入力 20 % 時のハンドブレーキカーブ出力です。
+Handbrake curve output at 40 % raw input.: 生入力 40 % 時のハンドブレーキカーブ出力です。
+Handbrake curve output at 60 % raw input.: 生入力 60 % 時のハンドブレーキカーブ出力です。
+Handbrake curve output at 80 % raw input.: 生入力 80 % 時のハンドブレーキカーブ出力です。
+Handbrake curve output at 100 % raw input.: 生入力 100 % 時のハンドブレーキカーブ出力です。
+Throttle pedal minimum raw value.: スロットルペダルの最小生値です。
+Throttle pedal maximum raw value.: スロットルペダルの最大生値です。
+Brake pedal minimum raw value.: ブレーキペダルの最小生値です。
+Brake pedal maximum raw value.: ブレーキペダルの最大生値です。
+Clutch pedal minimum raw value.: クラッチペダルの最小生値です。
+Clutch pedal maximum raw value.: クラッチペダルの最大生値です。
+RPM at which the first (lowest) LED turns on.: 1 番目（最低）の LED が点灯する回転数です。
+RPM at which the second LED turns on.: 2 番目の LED が点灯する回転数です。
+RPM at which the third LED turns on.: 3 番目の LED が点灯する回転数です。
+RPM at which the fourth LED turns on.: 4 番目の LED が点灯する回転数です。
+RPM at which the fifth LED turns on.: 5 番目の LED が点灯する回転数です。
+RPM at which the sixth LED turns on.: 6 番目の LED が点灯する回転数です。
+RPM at which the seventh LED turns on.: 7 番目の LED が点灯する回転数です。
+RPM at which the eighth LED turns on.: 8 番目の LED が点灯する回転数です。
+RPM at which the ninth LED turns on.: 9 番目の LED が点灯する回転数です。
+RPM at which the tenth (highest) LED turns on.: 10 番目（最高）の LED が点灯する回転数です。
+Brightness of the RGB buttons.: RGB ボタンの明るさです。
+Brightness of the RPM LEDs.: RPM LED の明るさです。
+Brightness of the dash RPM LEDs.: ダッシュ RPM LED の明るさです。
+Brightness of the dash flag LEDs.: ダッシュフラッグ LED の明るさです。
+Brightness of the older wheel's RPM LEDs.: 旧型ホイールの RPM LED の明るさです。
+Brightness of the sequential shifter LEDs.: シーケンシャルシフター LED の明るさです。
+Enable for cars without auto-blip if you heel-and-toe manually.: オートブリップのない車でヒール・アンド・トゥを行わない場合に有効にします。
+Enable for games that have only a simple headlight on/off control.: 単純なヘッドライトのオン/オフ操作のみ対応するゲームで有効にします。
+Enable for games that only support a single headlight toggle.: ヘッドライトのトグル切り替えのみ対応するゲームで有効にします。
+Enable for games that only support a single wiper toggle.: ワイパーのトグル切り替えのみ対応するゲームで有効にします。
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: リアワイパー入力をイグニッションに割り当てて没入感を高めたい場合に有効にします。
+Enable for powerful bases if the wheel oscillates when released.: 高トルクベースで手を離した際にステアリングが振動する場合に有効にします。
+Enable if the preset targets a car driven with a sequential shifter.: シーケンシャルシフターを使用する車両向けのプリセットの場合に有効にします。
+Enable if the preset targets a car driven with an H-pattern shifter.: Hパターンシフターを使用する車両向けのプリセットの場合に有効にします。
+Enable if the preset targets a car driven with multifunction stalks.: マルチファンクションストークを使用する車両向けのプリセットの場合に有効にします。
+Enable if the preset targets a car that uses the handbrake.: ハンドブレーキを使用する車両向けのプリセットの場合に有効にします。
+Enable if you want the sequential module and paddles to share bindings.: シーケンシャルシフターとパドルシフターで同じキー割り当てを共有する場合に有効にします。
+Enable if you want to retain road feel at the limit.: ステアリング切れ角の限界付近でも路面感覚を残したい場合に有効にします。
+Enable if your car requires a brief wipe input before the selected mode takes over.: 選択したモードが反映される前に短いワイプ入力が必要な車両の場合に有効にします。
+Enable if your game expects a held input for turn signals.: ゲーム側がウインカーの長押し入力を想定している場合に有効にします。
+Enable if your game expects a toggle input for turn signals.: ゲーム側がウインカーのトグル入力を想定している場合に有効にします。
+Enable only the combinations you use frequently to avoid accidental triggers.: 誤操作を防ぐため、頻繁に使う組み合わせのみ有効にしてください。
+Enable or disable wheel button combinations for quick settings changes.: 素早く設定を変更するためのホイールボタンの組み合わせを有効/無効にします。
+Flags for game telemetry; On for a static display; Off to disable.: 「フラッグ」はゲームテレメトリ連動、「オン」は固定表示、「オフ」は無効です。
+Games usually provide their own centering spring; set this low.: 通常はゲーム側がセンタースプリングを提供するため、低めに設定してください。
+General simulated rotational inertia added to all wheel movement.: すべてのステアリング操作に加わる全体的な仮想回転慣性です。
+Handbrake range end (maximum value).: ハンドブレーキ範囲の終了値（最大値）です。
+Handbrake range start (minimum value).: ハンドブレーキ範囲の開始値（最小値）です。
+Hold the turn signal button for as long as the signal should stay active.: ウインカーを点灯させたい間、ボタンを押し続けます。
+How long the throttle blip lasts.: スロットルブリップの持続時間です。
+Include H-pattern shifter settings in this preset.: このプリセットに Hパターンシフターの設定を含めます。
+Include base (wheelbase) settings in this preset.: このプリセットにベース（ホイールベース）の設定を含めます。
+Include dash LED colors in this preset.: このプリセットにダッシュ LED カラーを含めます。
+Include dash indicator settings in this preset.: このプリセットにダッシュインジケーター設定を含めます。
+Include handbrake settings in this preset.: このプリセットにハンドブレーキ設定を含めます。
+Include multifunction stalk settings in this preset.: このプリセットにマルチファンクションストーク設定を含めます。
+Include pedal settings in this preset.: このプリセットにペダル設定を含めます。
+Include sequential shifter settings in this preset.: このプリセットにシーケンシャルシフター設定を含めます。
+Include wheel LED colors in this preset.: このプリセットにホイール LED カラーを含めます。
+Include wheel settings in this preset.: このプリセットにホイール設定を含めます。
+Inertia applied by hands-off protection when you release the wheel.: ステアリングから手を離した際にハンズオフ保護によって加わる慣性です。
+LED animation played on the RGB buttons when telemetry shows idle.: テレメトリが待機状態のときに RGB ボタンで再生される LED アニメーションです。
+LED animation played on the RPM LEDs when telemetry shows idle.: テレメトリが待機状態のときに RPM LED で再生される LED アニメーションです。
+LED animation played when the wheel is idle.: ホイールが待機状態のときに再生される LED アニメーションです。
+Low values add realism; high values can mask details.: 低い値はリアリティを増し、高い値は細かな感覚を覆い隠すことがあります。
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: シーケンシャルシフターでホイールのパドルシフターと同じボタン入力を使用します。
+Make turn signals toggle on/off with each press instead of being held.: 長押しではなく、ボタンを押すたびにウインカーのオン/オフを切り替えます。
+Middle for most users; Soft for quieter operation.: ほとんどのユーザーには「中」、静音性を重視する場合は「弱」が適しています。
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: 待機中イルミネーションが開始するまでの無操作時間（分）です。0 でタイムアウトを無効にします。
+Off by default; enable only if you want per-preset wheel colors.: デフォルトではオフです。プリセットごとにホイールカラーを保存したい場合のみ有効にしてください。
+Off to disable idle lighting; Breathing for a subtle effect.: 「オフ」で待機中イルミネーションを無効、「ブリージング」で控えめな演出になります。
+Off to disable; Color cycle for a rainbow effect.: 「オフ」で無効、「カラーサイクル」でレインボー演出になります。
+Off to disable; Color cycle to match the RPM LEDs.: 「オフ」で無効、「カラーサイクル」で RPM LED と連動します。
+Offset the first curve point to the left or right.: 最初のカーブポイントを左右にオフセットします。
+On for a complete car-specific setup.: 車両ごとの完全なセットアップを保存する場合にオンにします。
+On if the preset should restore dash LED behavior.: プリセットでダッシュ LED の動作を復元する場合にオンにします。
+On if the preset should restore dash color settings.: プリセットでダッシュカラー設定を復元する場合にオンにします。
+On if your base has the LED.: ベースに LED が搭載されている場合にオンにします。
+Percent is easier to transfer between cars; RPM is more precise.: 「パーセント」は車両間の流用が容易で、「RPM」はより精密です。
+RPM for game-driven RPM; Off to disable; On for a static display.: 「RPM」はゲーム連動、「オフ」は無効、「オン」は固定表示です。
+Select the RPM LED display layout on older wheels.: 旧型ホイールの RPM LED 表示レイアウトを選択します。
+Select the RPM LED display layout.: RPM LED の表示レイアウトを選択します。
+Select the hands-off protection algorithm.: ハンズオフ保護のアルゴリズムを選択します。
+Set according to your car's power band.: 車両のパワーバンドに合わせて設定してください。
+Set the left analog stick to behave as buttons or as a D-pad.: 左アナログスティックをボタンまたは方向キーのどちらとして動作させるか設定します。
+Set the rotary encoder to behave as buttons or as a knob.: ロータリーエンコーダーをボタンまたはノブのどちらとして動作させるか設定します。
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: まずゲーム内のステアリング比率を設定してください。市販車では 540–900 ° が一般的です。
+Skip positional headlight states and use only on/off.: ポジションライトの段階をスキップし、オン/オフのみを使用します。
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: 「分割」は独立したクラッチ/バイトポイント制御、「結合」は単一のアナログクラッチとして動作します。
+Start around 50 % and adjust until downshifts are smooth.: 50 % 程度から始め、シフトダウンが滑らかになるまで調整してください。
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: 「テレメトリ」はゲーム連動、「固定」は単色固定、「オフ」は無効です。
+Throttle output level used for the auto blip.: オートブリップ時に使用するスロットル出力量です。
+Try both modes to see which matches your dash hardware.: 両方のモードを試し、ご使用のダッシュハードウェアに合う方を選択してください。
+Try both modes to see which matches your wheel hardware.: 両方のモードを試し、ご使用のホイールハードウェアに合う方を選択してください。
+Try this alternative if the standard wiper compatibility does not work.: 標準のワイパー互換モードが機能しない場合にこの代替モードをお試しください。
+Use only when the in-game wheel does not match your physical wheel.: ゲーム内のステアリングが実物と逆方向に動く場合のみ使用してください。
+Use percentage of max RPM or exact RPM values for older wheel timing points.: 旧型ホイールの点灯タイミングに最大 RPM の割合（%）または正確な RPM 値のどちらを使うか設定します。
+Use percentage of max RPM or exact RPM values for timing points.: 点灯タイミングに最大 RPM の割合（%）または正確な RPM 値のどちらを使うか設定します。
+Use the rear wiper stalk input as an ignition/start button.: リアワイパーのストーク入力をイグニッション/スタートボタンとして使用します。
+Use up/down rocker motion for wiper control instead of discrete buttons.: 個別ボタンではなく上下のロッカー操作でワイパーを制御します。
+Key Combination Settings: キー組み合わせ設定
+Include Devices: 対象デバイス
+Limit = {limit}°: リミット = {limit}°
+Fully depress throttle once: スロットルを一度最後まで踏み込んでください
+Fully depress brake once: ブレーキを一度最後まで踏み込んでください
+Fully depress clutch once: クラッチを一度最後まで踏み込んでください
+Fully depress the pedal once, then press Calibrate.: ペダルを一度最後まで踏み込んでから「キャリブレーション」を押してください。
+If you don't have ES wheel, please update it to the newest firmware: ES ホイールをお持ちでない場合は、最新のファームウェアにアップデートしてください
+These colors are not saved to the dash: これらのカラーはダッシュ本体には保存されません
+More to come...: 今後も追加予定...
+Doesn't overwrite unavailable devices: 接続されていないデバイスは上書きしません
+These colors are not saved to the wheel: これらのカラーはホイール本体には保存されません
+'Default: {name}': 'デフォルト: {name}'
+Rotary {n} mode: ロータリー {n} モード
+Device disconnected...: デバイスが切断されました...
+'Device disconnected. Trying wheel id: {id}...': デバイスが切断されました。ホイール ID {id} を試行中...
+Preset settings: プリセット設定
+Preset name: プリセット名
+Automatic activation: 自動適用
+Apply automatically: 自動的に適用する
+Apply when selected process is running: 選択したプロセスが実行中のときに適用
+Process name: プロセス名
+Select running process: 実行中のプロセスを選択
+Default preset: デフォルトプリセット
+Activate if no other automatic preset applies: 他の自動プリセットが該当しない場合に適用
+Delete: 削除
+Back: 戻る
+Process name filter: プロセス名フィルター
+Process list: プロセス一覧
+Enter at least three letters: 3 文字以上入力してください
+Map game force feedback strength to wheel base output strength at different input levels.: 各入力レベルにおけるゲームのフォースフィードバック強度をホイールベースの出力強度にマッピングします。
+Reset all base settings to their default values.: すべてのベース設定をデフォルト値にリセットします。
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: まずは「リニア」プリセットから始め、非線形な応答が必要な場合のみ他のプリセットを使用してください。
+Use this if the wheel base behaves unexpectedly after tuning.: 調整後にホイールベースの動作がおかしくなった場合に使用してください。
+Colors of the dash RPM indicator LEDs from low to high engine speed.: 低回転から高回転までのダッシュ RPM インジケーター LED のカラーです。
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: ダッシュインジケーターテストの点滅シーケンスで使用されるカラーです。ダッシュ本体には保存されません。
+Default colors for the telemetry flag LEDs on the dash.: ダッシュ上のテレメトリフラッグ LED のデフォルトカラーです。
+Green (low), Red (mid), Magenta (high): 緑（低）、赤（中）、マゼンタ（高）
+Only visible in RPM mode; tune per car and track.: RPM モード時のみ表示されます。車両やコースごとに調整してください。
+RPM LED activation points as exact RPM values.: RPM LED の点灯ポイントを正確な RPM 値で指定します。
+RPM LED activation points as percentages of max RPM.: RPM LED の点灯ポイントを最大 RPM に対する割合（%）で指定します。
+Reset all dash indicator settings to their default values.: すべてのダッシュインジケーター設定をデフォルト値にリセットします。
+Run a preview of the dash RPM and flag indicator patterns.: ダッシュの RPM およびフラッグインジケーターのパターンをプレビュー実行します。
+Set colors that match your preferred flag meanings.: お好みのフラッグの意味に合わせたカラーを設定してください。
+Use distinct colors for each RPM range so they are easy to read at a glance.: 一目で判別しやすいよう、各 RPM 域に明確に異なる色を設定してください。
+Use the Early/Normal/Late presets as a starting point.: 「早め」「標準」「遅め」プリセットを基準として使用してください。
+Use this if LED timing or colors become inconsistent.: LED のタイミングや色が不安定になった場合に使用してください。
+Use to verify LED placement and colors without launching a game.: ゲームを起動せずに LED の配置や発色を確認するために使用します。
+Used only for the Test button preview.: テストボタンのプレビュー専用です。
+No generic devices have been added to the detection fix list yet.: 検出修正リストに汎用デバイスはまだ追加されていません。
+No suitable generic joysticks were found to add to the detection fix list.: 検出修正リストに追加できる適切な汎用ジョイスティックが見つかりませんでした。
+Return to the list of configured generic devices.: 設定済み汎用デバイスの一覧に戻ります。
+Use after reviewing available joysticks to add to the detection fix list.: 利用可能なジョイスティックを確認した後、検出修正リストに追加するために使用します。
+Calibrate the H-pattern shifter gate positions.: Hパターンシフターのシフトゲート位置をキャリブレーションします。
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': '表示された手順に従ってください: R → 7速 → R → ニュートラル。'
+Reset the H-pattern auto-blip settings to their default values.: Hパターンのオートブリップ設定をデフォルト値にリセットします。
+Use this if throttle blip behavior becomes inconsistent.: スロットルブリップの動作が不安定になった場合に使用してください。
+Calibrate the handbrake input range.: ハンドブレーキの入力範囲をキャリブレーションします。
+Handbrake response curve from raw input to game output.: 生入力からゲーム出力へのハンドブレーキ応答カーブです。
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 の応答には「リニア」、特定の操作感が必要な場合のみ他のプリセットを使用してください。
+Pull the handbrake fully once when prompted.: 指示が出たらハンドブレーキを一度最後まで引いてください。
+Reset the handbrake settings to their default values.: ハンドブレーキ設定をデフォルト値にリセットします。
+Use this if the handbrake response feels wrong after tuning.: 調整後にハンドブレーキの反応が不自然に感じる場合に使用してください。
+Show information about the Boxflat application and version.: Boxflat アプリケーションとバージョンに関する情報を表示します。
+Use to check the installed version and project links.: インストールされているバージョンやプロジェクトリンクの確認に使用します。
+Apply workarounds so some games detect MOZA devices correctly.: 一部のゲームで MOZA デバイスが正しく認識されるよう回避策を適用します。
+Automatically load the default preset when Boxflat starts.: Boxflat 起動時にデフォルトプリセットを自動的に読み込みます。
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ や Wine 10+ では無効にしてください。それでもゲームがホイールを認識しない場合のみ有効にします。
+Enable if you want Boxflat available without manually launching it.: 手動で起動せずに Boxflat を利用可能にしたい場合に有効にします。
+Enable if you want your default preset applied at startup.: 起動時にデフォルトプリセットを適用したい場合に有効にします。
+Enable only when running on startup with background mode active.: バックグラウンドモード有効で自動起動する場合のみ有効にしてください。
+Enable to keep presets and device handling active.: プリセットやデバイス制御を有効なまま維持するために有効にします。
+Enter a number; click Read first to see the current value.: 数値を入力してください。現在の値を確認するには先に「読み取り」をクリックします。
+Expose brake calibration controls in the Pedals panel.: ペダルパネルにブレーキキャリブレーションの操作を表示します。
+Keep Boxflat running in the background after the window is closed.: ウィンドウを閉じた後も Boxflat をバックグラウンドで実行し続けます。
+Only enable if you need to recalibrate brake limits; use with care.: ブレーキの上下限を再キャリブレーションする必要がある場合のみ、注意して有効にしてください。
+Read the current value, write a new value, or open the command database.: 現在の値の読み取り、新しい値の書き込み、またはコマンドデータベースの表示を行います。
+Serial command name to read or write.: 読み書きするシリアルコマンド名です。
+Start Boxflat automatically when you log in.: ログイン時に Boxflat を自動的に起動します。
+Start Boxflat without showing the main window.: メインウィンドウを表示せずに Boxflat を起動します。
+Use names from the serial command database.: シリアルコマンドデータベースに記載された名前を使用してください。
+Use only if you know what the command does.: コマンドの動作を理解している場合のみ使用してください。
+Value to send with the write command.: 書き込みコマンドで送信する値です。
+Use this if the pedal response feels wrong after tuning.: 調整後にペダルの反応が不自然に感じる場合に使用してください。
+Choose which device settings are included when saving or loading this preset.: このプリセットの保存・読み込み時に含めるデバイス設定を選択します。
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: PC 内の任意の場所から Boxflat の .yml プリセットファイルをインポートするか、プリセットフォルダーを開きます。
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: 共有された .yml プリセットファイルをインポートし、「読み込み」をクリックして Moza ハードウェアに適用します。
+Include only the devices you want the preset to control.: プリセットで制御したいデバイスのみを含めてください。
+Make sure the desired devices are included before saving.: 保存する前に目的のデバイスが含まれているか確認してください。
+Name for the preset being saved.: 保存するプリセットの名前です。
+Save the current device settings as a preset with the given name.: 現在のデバイス設定を指定した名前でプリセットとして保存します。
+Use a descriptive name that identifies the car or game.: 車両やゲームが判別しやすい名前を付けてください。
+Color of the first sequential shifter LED.: シーケンシャルシフターの 1 番目の LED カラーです。
+Color of the second sequential shifter LED.: シーケンシャルシフターの 2 番目の LED カラーです。
+Reset the sequential shifter settings to their default values.: シーケンシャルシフターの設定をデフォルト値にリセットします。
+Use this if shift direction or LED behavior becomes inconsistent.: シフト方向や LED の動作が不安定になった場合に使用してください。
+Reset all multifunction stalk compatibility settings to their default values.: マルチファンクションストークのすべての互換性設定をデフォルト値にリセットします。
+Use this if turn signals, headlights, or wipers behave unexpectedly.: ウインカー、ヘッドライト、またはワイパーの動作がおかしくなった場合に使用してください。
+Calibrate the analog clutch paddle range.: アナログクラッチパドルの範囲をキャリブレーションします。
+Color of the idle LED effect on the wheel.: ホイール上の待機中 LED エフェクトのカラーです。
+Colors of the RGB buttons on the wheel.: ホイール上の RGB ボタンのカラーです。
+Colors of the RPM indicator LEDs from low to high engine speed.: 低回転から高回転までの RPM インジケーター LED のカラーです。
+Colors of the additional TSW/Racing-style button cluster.: 追加の TSW/レーシングスタイルボタングループのカラーです。
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: テレメトリテストの点滅シーケンスで使用されるカラーです。ホイール本体には保存されません。
+Copy the current telemetry idle effect and interval to the button idle settings.: 現在のテレメトリ待機エフェクトと間隔をボタン待機設定にコピーします。
+Follow the on-screen instructions and fully depress both paddles.: 画面の指示に従い、両方のパドルを最後まで引き切ってください。
+Green (low), Red (mid), Blue (high): 緑（低）、赤（中）、青（高）
+Only visible on wheels that have the extra TSW buttons.: 追加の TSW ボタンを備えたホイールでのみ表示されます。
+Reset all wheel settings to their default values.: すべてのホイール設定をデフォルト値にリセットします。
+Run a preview of the RPM and button LED telemetry patterns.: RPM およびボタン LED のテレメトリパターンをプレビュー実行します。
+Set per-button colors to help identify controls in the dark.: 暗い場所でも操作を識別しやすいようにボタンごとのカラーを設定します。
+Use this if LED, paddle, or button behavior becomes inconsistent.: LED、パドル、またはボタンの動作が不安定になった場合に使用してください。
+Use this to keep button and RPM idle animations consistent.: ボタンと RPM の待機アニメーションを統一したい場合に使用します。
+White: 白
+White or any dim color to avoid distraction.: 白、または視界の邪魔にならない控えめな色をおすすめします。
+Calibrate the analog clutch paddle range for older wheel firmware.: 旧型ホイールファームウェア向けにアナログクラッチパドルの範囲をキャリブレーションします。
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: 旧型ホイールの低回転から高回転までの RPM インジケーター LED のカラーです。
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: ホイールインジケーターテストの点滅シーケンスで使用されるカラーです。ホイール本体には保存されません。
+Reset all old-wheel settings to their default values.: 旧型ホイールのすべての設定をデフォルト値にリセットします。
+Run a preview of the older wheel's RPM LED patterns.: 旧型ホイールの RPM LED パターンをプレビュー実行します。
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: 旧型ホイールで LED、パドル、またはボタンの動作が不安定になった場合に使用してください。
+Language changed: 言語が変更されました
+Restart qBoxflat now to apply the selected language?: 選択した言語を適用するため、今すぐ qBoxflat を再起動しますか？
+You can keep using qBoxflat and restart later.: そのまま qBoxflat を使用し続け、後で再起動することもできます。
+Restart now: 今すぐ再起動
+Later: 後で
+Restart failed: 再起動に失敗しました
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat を再起動できませんでした。手動で再起動してください。
+Apply the selected language now?: 選択した言語を今すぐ適用しますか？
+Apply now: 今すぐ適用

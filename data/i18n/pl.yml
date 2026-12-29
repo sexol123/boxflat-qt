@@ -1,0 +1,703 @@
+Home: Strona główna
+Base: Baza
+Dash: Wyświetlacz
+Wheel: Kierownica
+Wheel Old: Starsza kierownica
+Pedals: Pedały
+H-Pattern Shifter: Zmieniacz typu H
+Sequential Shifter: Zmieniacz sekwencyjny
+Handbrake: Hamulec ręczny
+Multifunction Stalks: Wielofunkcyjne manetki
+Universal Hub: Uniwersalny hub
+Presets: Profile
+Generic Devices: Urządzenia generyczne
+Other: Inne
+About: O programie
+Effects: Efekty
+EQ: EQ
+Curve: Krzywa
+Misc: Różne
+Colors: Kolory
+General: Ogólne
+RPM: Obroty
+Buttons: Przyciski
+Throttle: Przepustnica
+Brake: Hamulec
+Clutch: Sprzęgło
+Info: Informacje
+Settings: Ustawienia
+Center: Wyśrodkuj
+Calibration: Kalibracja
+Calibrate: Kalibruj
+Reset: Resetuj
+Save: Zapisz
+Load: Wczytaj
+Import: Importuj
+Open Folder: Otwórz folder
+Remove: Usuń
+Go back: Wróć
+Test: Test
+Play: Odtwórz
+Read: Odczytaj
+Write: Zapisz
+Database: Baza danych
+Close: Zamknij
+Connected: Połączono
+Connecting...: Łączenie...
+Disconnected: Rozłączono
+Enabled: Włączone
+Disabled: Wyłączone
+Device disconnected: Urządzenie rozłączone
+Show Window: Pokaż okno
+Hide Window: Ukryj okno
+Quit: Zakończ
+Preset loaded: Wczytano profil
+'Active preset: {preset}': 'Aktywny profil: {preset}'
+Running in the background: Działa w tle
+You can disable this behavior in Other settings: Możesz wyłączyć to zachowanie w ustawieniach Inne
+Moza Racing software suite — Qt6/KDE edition: Pakiet oprogramowania Moza Racing — edycja Qt6/KDE
+'Qt/KDE port: {author}': 'Port Qt/KDE: {author}'
+'Upstream Boxflat: {author}': 'Boxflat upstream: {author}'
+'License: {license}': 'Licencja: {license}'
+Links: Linki
+'{app} repository': Repozytorium {app}
+Report a Qt/KDE issue: Zgłoś problem z Qt/KDE
+Upstream Boxflat: Boxflat upstream
+FFB Driver (universal-pidff): Sterownik FFB (universal-pidff)
+udev rules guide: Poradnik reguł udev
+Request a feature: Zaproponuj funkcję
+Range: Zakres
+Default: Domyślne
+Recommended: Zalecane
+Wheelbase: Baza kierownicy
+Steering position: Położenie kierownicy
+Adjust center point: Dostosuj punkt środkowy
+E-Stop status: Stan E-Stop
+Throttle input: Wejście przepustnicy
+Brake input: Wejście hamulca
+Clutch input: Wejście sprzęgła
+Input: Wejście
+Core settings: Ustawienia podstawowe
+Basic settings: Ustawienia podstawowe
+Protection: Ochrona
+High Speed Damping: Tłumienie przy dużej prędkości
+Steering input: Wejście skrętu
+Wheel Rotation Angle: Kąt skrętu kierownicy
+Round and round: W kółko
+Standby mode: Tryb czuwania
+Force Feedback: Force Feedback
+E-Stop override: Obejście E-Stop
+Base torque output: Moment obrotowy bazy
+Game FFB strength: Siła FFB w grze
+Maximum Wheel Speed: Maksymalna prędkość obrotowa kierownicy
+Hands-Off Protection: Ochrona Hands-Off
+Protection Mode: Tryb ochrony
+Mode 1: Tryb 1
+Mode 2: Tryb 2
+Steering Wheel Inertia: Bezwładność kierownicy
+Damping Level: Poziom tłumienia
+Trigger Speed: Prędkość wyzwalania
+Wheelbase Effects: Efekty bazy
+Natural Inertia: Naturalna bezwładność
+Wheel Friction: Tarcie kierownicy
+Wheel Damper: Tłumienie kierownicy
+Wheel Spring: Sprężyna kierownicy
+Game Effects: Efekty gry
+Game Spring: Sprężyna gry
+Game Damper: Tłumienie gry
+Game Friction: Tarcie gry
+Game Inertia: Bezwładność gry
+Soft limit: Miękki ogranicznik
+Soft Limit Stiffness: Sztywność miękkiego ogranicznika
+Soft Limit Strength: Siła miękkiego ogranicznika
+Soft Limit Retain Game FFB: Zachowaj FFB gry na miękkim ograniczniku
+Temperature Control Strategy: Strategia kontroli temperatury
+Conservative: Konserwatywna
+Radical: Radykalna
+Conservative = 50°C, Radical = 60°C: Konserwatywna = 50°C, Radykalna = 60°C
+Force Feedback Reversal: Odwrócenie Force Feedback
+FFB interpolation: Interpolacja FFB
+Road Sensitivity: Czułość nawierzchni
+Base Status Indicator: Wskaźnik statusu bazy
+Temperatures: Temperatury
+Motor Temperature: Temperatura silnika
+MOSFET Temperature: Temperatura MOSFET
+MCU Temperature: Temperatura MCU
+Compatibility modes: Tryby zgodności
+Restore default settings: Przywróć ustawienia domyślne
+Other settings: Inne ustawienia
+Application settings: Ustawienia aplikacji
+Background settings: Ustawienia działania w tle
+Base Bluetooth: Bluetooth bazy
+For the mobile app: Dla aplikacji mobilnej
+Base FH5 compatibility mode: Tryb zgodności FH5 dla bazy
+Pedals FH5 compatibility mode: Tryb zgodności FH5 dla pedałów
+Please, disable this on Linux: Wyłącz to w systemie Linux
+Load default preset on application startup: Wczytuj domyślny profil przy starcie aplikacji
+Enable Brake Calibration: Włącz kalibrację hamulca
+Do it at your own risk: Rób to na własne ryzyko
+Enable Moza detection fixes: Włącz poprawki wykrywania Moza
+Not needed with Proton 10+: Nie jest potrzebne z Proton 10+
+Run in the background: Działaj w tle
+Run on startup: Uruchamiaj przy starcie systemu
+Start hidden: Uruchamiaj ukryte
+Language: Język
+Restart qBoxflat to apply language changes: Uruchom ponownie qBoxflat, aby zastosować zmiany języka
+Automatic (system): Automatycznie (system)
+Select the interface language.: Wybierz język interfejsu.
+Use Automatic to follow your system locale, or choose a specific language.: Użyj opcji Automatycznie, aby podążać za ustawieniami regionalnymi systemu, lub wybierz konkretny język.
+Tray icon: Ikona zasobnika systemowego
+Match system theme or pick a specific icon: Dopasuj do motywu systemu lub wybierz konkretną ikonę
+Automatic (follow theme): Automatycznie (zgodnie z motywem)
+Monochrome light: Monochromatyczna jasna
+Monochrome dark: Monochromatyczna ciemna
+Full color (app icon): Pełny kolor (ikona aplikacji)
+Select the system tray icon style.: Wybierz styl ikony w zasobniku systemowym.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Użyj opcji Automatycznie, aby dopasować do jasnych i ciemnych paneli, lub wybierz stałą ikonę.
+Custom command: Polecenie niestandardowe
+Command name: Nazwa polecenia
+Value: Wartość
+Execute command: Wykonaj polecenie
+Linear: Liniowa
+S Curve: Krzywa S
+Exponential: Wykładnicza
+Parabolic: Paraboliczna
+Inverted S: Odwrócona S
+Range Start: Początek zakresu
+Range End: Koniec zakresu
+Reverse Direction: Odwróć kierunek
+Sensor ratio: Stosunek czujników
+Handbrake settings: Ustawienia hamulca ręcznego
+Handbrake Mode: Tryb hamulca ręcznego
+Handbrake Range: Zakres hamulca ręcznego
+Handbrake Curve: Krzywa hamulca ręcznego
+Handbrake Calibration: Kalibracja hamulca ręcznego
+Axis: Oś
+Button: Przycisk
+Button threshold: Próg przycisku
+Pull handbrake fully once: Pociągnij raz hamulec ręczny do oporu
+Save preset: Zapisz profil
+Preset Name: Nazwa profilu
+Preset files: Pliki profili
+Preset list: Lista profili
+No presets saved yet: Brak zapisanych profili
+Import a .yml preset from disk or open the presets folder: Zaimportuj profil .yml z dysku lub otwórz folder profili
+Save your current settings above or import a .yml preset: Zapisz bieżące ustawienia powyżej lub zaimportuj profil .yml
+Indicator modes: Tryby wskaźników
+RPM settings: Ustawienia obrotów
+Timings: Progi
+Dash Colors: Kolory wyświetlacza
+RPM Colors: Kolory obrotów
+Wheel Colors: Kolory kierownicy
+Brightness: Jasność
+RPM Brightness: Jasność obrotów
+Buttons Brightness: Jasność przycisków
+Flag Brightness: Jasność flag
+'Off': Wyłączone
+'On ': Włączone
+Early: Wcześnie
+Normal: Normalnie
+Late: Późno
+Soft: Miękko
+Middle: Średnio
+Hard: Twardo
+Left: Lewo
+Right: Prawo
+None: Brak
+Static: Statyczny
+Breathing: Oddychanie
+Combined: Połączone
+Split: Rozdzielone
+Shift Settings: Ustawienia zmiany biegów
+Reverse Shift Direction: Odwróć kierunek zmiany biegów
+Auto Downshift Throttle Blip: Automatyczne międzygazowanie przy redukcji
+Auto Blip Output: Siła międzygazowania
+Auto Blip Duration: Czas trwania międzygazowania
+Device Calibration: Kalibracja urządzeń
+Connected joysticks: Połączone joysticki
+No configured devices: Brak skonfigurowanych urządzeń
+Fix Detection: Popraw wykrywanie
+Ignore Axes: Ignoruj osie
+Ignore Buttons: Ignoruj przyciski
+Headlights: Reflektory
+Wipers: Wycieraczki
+Lights: Światła
+Turn Signals toggle: Kierunkowskazy (przełącznik)
+Turn Signals hold: Kierunkowskazy (przytrzymanie)
+Base Port: Port bazy
+Pedals Port: Port pedałów
+Telemetry: Telemetria
+Telemetry Mode: Tryb telemetrii
+Startup music: Muzyka startowa
+Volume: Głośność
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Tylko czujnik kąta
+
+  100% = Tylko czujnik tensometryczny'
+Accessories: Akcesoria
+Blink interval (ms): Interwał migania (ms)
+Blinking Interval: Interwał migania
+Calibrate Paddles: Kalibruj łopatki
+Clutch Paddles: Łopatki sprzęgła
+Clutch Split Point: Punkt podziału sprzęgła
+Current Gear: Aktualny bieg
+Cycling instead of discrete buttons: Przełączanie cykliczne zamiast osobnych przycisków
+D-Pad: D-pad
+Dash indicator test: Test wskaźników wyświetlacza
+Default = 100%: Domyślnie = 100%
+Default = 50%: Domyślnie = 50%
+Devices with detection fix: Urządzenia z poprawką wykrywania
+Does nothing if your base doesn't have it: Nie działa, jeśli Twoja baza tego nie ma
+Dual Clutch Paddles Mode: Tryb podwójnych łopatek sprzęgła
+Easy rev match: Łatwe dopasowanie obrotów
+FFB Curve: Krzywa FFB
+FFB Equalizer: Korektor FFB
+Flag Default Colors: Domyślne kolory flag
+Flags: Flagi
+Flags Indicator: Wskaźnik flag
+Follow instructions here: Postępuj zgodnie z instrukcjami tutaj
+For games that only have on/off headlights: Dla gier z reflektorami tylko włącz/wyłącz
+Game FFB to Output FFB ratio: Stosunek FFB gry do FFB wyjściowego
+General mode: Tryb ogólny
+Hold button as long as signal is active: Przytrzymuj przycisk, dopóki sygnał jest aktywny
+Idle: Bezczynność
+Idle effect: Efekt bezczynności
+Indicator settings: Ustawienia wskaźników
+Is it my turn now?: Czy to już moja kolej?
+Knob (+/-): Pokrętło (+/-)
+Left Stick Mode: Tryb lewego drążka
+Match: Dopasuj
+Match with telemetry: Dopasuj do telemetrii
+Miliseconds: Milisekundy
+Mode: Tryb
+Mostly causes issues: Zwykle powoduje problemy
+No promising devices: Brak odpowiednich urządzeń
+Offsets first curve point to the left: Przesuwa pierwszy punkt krzywej w lewo
+One and done: Raz i gotowe
+Paddle Shifter Synchronization: Synchronizacja łopatek zmiany biegów
+Percent: Procent
+Perfectly balanced, as all things should be: Idealnie zbalansowane, jak wszystko powinno być
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Naciśnij przycisk ponownie, aby anulować
+Pretty immersive: Całkiem wciągające
+Preview: Podgląd
+Quick wipe emulation: Emulacja pojedynczego szybkiego wytarcia
+RPM Blinking: Miganie obrotów
+RPM Indicator Display Mode: Tryb wyświetlania wskaźnika obrotów
+RPM Indicator Mode: Tryb wskaźnika obrotów
+RPM Indicator Timing: Progi wskaźnika obrotów
+RPM Mode: Tryb obrotów
+Rear wiper as ignition: Tylna wycieraczka jako zapłon
+Repaired non-monotonic handbrake response curve: Naprawiono niemontoniczną krzywą odpowiedzi hamulca ręcznego
+Rotary Encoder Mode: Tryb enkodera obrotowego
+S1 Color: Kolor S1
+S2 Color: Kolor S2
+Saving: Zapisywanie
+Select music: Wybierz muzykę
+Shift into R > 7th > R > Neutral: 'Wrzuć biegi: R > 7. > R > Luz'
+Skip positional: Pomiń pozycyjne
+Startup music enabled: Muzyka startowa włączona
+Stick D-Pad Mode: Tryb D-pad na drążku
+Stronger around center: Mocniejsze w okolicy środka
+Telemetry test: Test telemetrii
+Throttle blip: Międzygazowanie
+Timeout minutes: Czas bezczynności (minuty)
+Unsupported in firmware: Nieobsługiwane przez firmware
+Up/Down instead of discrete buttons: Góra/dół zamiast osobnych przycisków
+Use the same buttons as paddle shifters. Works with USB now!: Używa tych samych przycisków co łopatki zmiany biegów. Działa teraz przez USB!
+Very loud over 20: Bardzo głośne powyżej 20
+We are so in sync!: Jesteśmy tak zsynchronizowani!
+Wheel indicator test: Test wskaźników kierownicy
+Wipers alternative: Alternatywne sterowanie wycieraczkami
+'"Improves" FFB by interpolating between values.': „Poprawia” FFB poprzez interpolację między wartościami.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = tylko czujnik kąta; 100 % = tylko czujnik tensometryczny. Ustaw 100 %, jeśli masz zestaw czujnika tensometrycznego.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 dla wyśrodkowanej krzywej.
+10 for daytime; lower in a dark room.: 10 w ciągu dnia; mniej w ciemnym pomieszczeniu.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min lub 0, aby oświetlenie bezczynności było zawsze wyłączone.
+100 % for a linear brake curve.: 100 % dla liniowej krzywej hamulca.
+100 % for a linear clutch curve.: 100 % dla liniowej krzywej sprzęgła.
+100 % for a linear curve.: 100 % dla liniowej krzywej.
+100 % for a linear throttle curve.: 100 % dla liniowej krzywej przepustnicy.
+100 % for daytime; lower at night.: 100 % w ciągu dnia; mniej w nocy.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % dla większości użytkowników; obniż tylko wtedy, gdy kierownica wydaje się zbyt mocna. Wypróbuj 95 %, jeśli FFB u Ciebie nie działa.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, jeśli gra używa sprężyny centrującej; w przeciwnym razie mniej.
+100–300 ms is typical; shorter for fast gearboxes.: Typowo 100–300 ms; krócej dla szybkich skrzyń biegów.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 dla kierownic KS/GS; dopasuj do sugerowanego oznaczenia dla swojej kierownicy.
+120 kph is a safe starting point.: 120 km/h to bezpieczny punkt wyjścia.
+15 for daytime; lower at night.: 15 w ciągu dnia; mniej w nocy.
+20 % for a linear brake curve.: 20 % dla liniowej krzywej hamulca.
+20 % for a linear clutch curve.: 20 % dla liniowej krzywej sprzęgła.
+20 % for a linear curve.: 20 % dla liniowej krzywej.
+20 % for a linear throttle curve.: 20 % dla liniowej krzywej przepustnicy.
+20 or lower; the base speaker can be very loud above 20.: 20 lub mniej; głośnik bazy może być bardzo głośny powyżej 20.
+250 is a balanced starting point.: 250 to zrównoważony punkt wyjścia.
+250 ms for a clear but not distracting blink.: 250 ms dla wyraźnego, ale nierozpraszającego migania.
+2500 ms for a gentle effect.: 2500 ms dla delikatnego efektu.
+2500 ms for a gentle pulse.: 2500 ms dla delikatnego pulsowania.
+40 % for a linear brake curve.: 40 % dla liniowej krzywej hamulca.
+40 % for a linear clutch curve.: 40 % dla liniowej krzywej sprzęgła.
+40 % for a linear curve.: 40 % dla liniowej krzywej.
+40 % for a linear throttle curve.: 40 % dla liniowej krzywej przepustnicy.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 jest zrównoważone; mniej dla płynniejszego odczucia, więcej dla większej ilości szczegółów.
+50 % is a balanced starting point.: 50 % to zrównoważony punkt wyjścia.
+50 %; adjust to taste.: 50 %; dostosuj do własnych preferencji.
+50 %; increase for more tire scrub feel.: 50 %; zwiększ, aby lepiej czuć ścieranie opon.
+50 %; reduce if effects feel exaggerated.: 50 %; zmniejsz, jeśli efekty wydają się przesadzone.
+6 provides a clear but not harsh limit.: 6 zapewnia wyraźny, ale niezbyt ostry ogranicznik.
+60 % for a linear brake curve.: 60 % dla liniowej krzywej hamulca.
+60 % for a linear clutch curve.: 60 % dla liniowej krzywej sprzęgła.
+60 % for a linear curve.: 60 % dla liniowej krzywej.
+60 % for a linear throttle curve.: 60 % dla liniowej krzywej przepustnicy.
+80 % for a linear brake curve.: 80 % dla liniowej krzywej hamulca.
+80 % for a linear clutch curve.: 80 % dla liniowej krzywej sprzęgła.
+80 % for a linear curve.: 80 % dla liniowej krzywej.
+80 % for a linear throttle curve.: 80 % dla liniowej krzywej przepustnicy.
+Activation threshold when the handbrake is in Button mode.: Próg aktywacji, gdy hamulec ręczny działa w trybie przycisku.
+Adjust the strength of each force feedback frequency band.: Dostosuj siłę każdego pasma częstotliwości Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Użyj suwaka Czułość nawierzchni, aby zastosować profil, a następnie dostrój poszczególne pasma.
+Adjust to match your car's clutch engagement point.: Dostosuj do punktu brania sprzęgła w Twoim samochodzie.
+All off: Wszystko wyłączone
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Automatycznie dodawaj międzygaz przy redukcji biegów zmieniaczem typu H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Oś do sterowania analogowego; Przycisk, jeśli gra obsługuje tylko cyfrowe wejście hamulca ręcznego.
+Bite point for the split clutch paddles.: Punkt brania dla rozdzielonych łopatek sprzęgła.
+Blend between angle sensor and load cell for brake input.: Mieszanka czujnika kąta i czujnika tensometrycznego dla wejścia hamulca.
+Blink interval for the RPM indicator in milliseconds.: Interwał migania wskaźnika obrotów w milisekundach.
+Blink interval for the button idle LED effect.: Interwał migania efektu bezczynności LED przycisków.
+Blink interval for the idle LED effect.: Interwał migania efektu bezczynności LED.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Interwał migania wskaźnika obrotów starszej kierownicy w milisekundach.
+Blink interval for the telemetry idle LED effect.: Interwał migania efektu bezczynności LED telemetrii.
+Calibrate automatically using the Calibration button.: Kalibruj automatycznie przyciskiem Kalibracja.
+Choose by ear; preview with the Play button.: Wybierz na słuch; odsłuchaj przyciskiem Odtwórz.
+Choose how the RPM LEDs are controlled.: Wybierz sposób sterowania diodami LED obrotów.
+Choose how the clutch paddles behave.: Wybierz działanie łopatek sprzęgła.
+Choose how the dash RPM LEDs are controlled.: Wybierz sposób sterowania diodami LED obrotów na wyświetlaczu.
+Choose how the dash flag LEDs are controlled.: Wybierz sposób sterowania diodami LED flag na wyświetlaczu.
+Choose how the older wheel's RPM LEDs are controlled.: Wybierz sposób sterowania diodami LED obrotów starszej kierownicy.
+Choose whether the handbrake is read as an analog axis or a digital button.: Wybierz, czy hamulec ręczny ma być odczytywany jako analogowa oś czy cyfrowy przycisk.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konserwatywna (cel 50 °C) dla cichszej pracy; Radykalna (60 °C) dla stałej wydajności.
+Constant: Stały
+Buttons for most sims; Knob if the game supports encoder input.: Przyciski dla większości symulatorów; Pokrętło, jeśli gra obsługuje wejście enkodera.
+Cycle through headlight modes instead of using discrete buttons.: Przełączaj tryby reflektorów zamiast używać osobnych przycisków.
+Cycle through wiper modes instead of using discrete buttons.: Przełączaj tryby wycieraczek zamiast używać osobnych przycisków.
+D-Pad for menu navigation; Buttons for extra inputs.: D-pad do nawigacji w menu; Przyciski dla dodatkowych wejść.
+Damping applied at high wheel speeds.: Tłumienie stosowane przy dużej prędkości obrotowej kierownicy.
+Damping effect generated by the wheel base.: Efekt tłumienia generowany przez bazę kierownicy.
+Disable if you do not use the MOZA mobile app.: Wyłącz, jeśli nie korzystasz z aplikacji mobilnej MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Wyłącz w systemie Linux; włącz tylko, jeśli FH5 nie wykrywa bazy.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Wyłącz w systemie Linux; włącz tylko, jeśli FH5 nie wykrywa pedałów.
+Emulate a single quick wipe when a wiper mode is activated.: Emuluj pojedyncze szybkie wytarcie po aktywacji trybu wycieraczek.
+Enable Bluetooth on the wheel base for the mobile app.: Włącz Bluetooth w bazie kierownicy dla aplikacji mobilnej.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Włącz tryb zgodności z Forza Horizon 5 dla pedałów.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Włącz tryb zgodności z Forza Horizon 5 dla bazy kierownicy.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Włącz wyjście Force Feedback. (Stan przełącznika jest wewnętrznie odwrócony: WŁ. oznacza aktywne FFB.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Włącz ochronę Hands-Off, aby ograniczyć niepożądany ruch kierownicy po puszczeniu.
+Enable the base status LED.: Włącz diodę LED statusu bazy.
+Fan and thermal control strategy.: Strategia sterowania wentylatorem i temperaturą.
+Friction effect generated by the wheel base.: Efekt tarcia generowany przez bazę kierownicy.
+Gain for game-generated damper effects.: Wzmocnienie dla efektów tłumienia generowanych przez grę.
+Gain for game-generated friction effects.: Wzmocnienie dla efektów tarcia generowanych przez grę.
+Gain for game-generated inertia effects.: Wzmocnienie dla efektów bezwładności generowanych przez grę.
+Gain for game-generated spring effects.: Wzmocnienie dla efektów sprężyny generowanych przez grę.
+Global road texture and detail sensitivity.: Globalna czułość na teksturę i szczegóły nawierzchni.
+Keep game FFB active when the soft limit is engaged.: Utrzymuj aktywne FFB gry po zadziałaniu miękkiego ogranicznika.
+Maximum rotational speed of the wheel.: Maksymalna prędkość obrotowa kierownicy.
+Maximum torque output delivered by the wheel base.: Maksymalny moment obrotowy dostarczany przez bazę kierownicy.
+NEVER use it. It actually breaks FFB in a lot of games: NIGDY go nie używaj. W wielu grach faktycznie psuje FFB
+Overall strength of game force feedback.: Ogólna siła Force Feedback z gry.
+Put the wheel base into standby mode.: Przełącz bazę kierownicy w tryb czuwania.
+Reverse the direction of force feedback.: Odwróć kierunek Force Feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Ustaw punkt środkowy kierownicy. Obróć kierownicę do żądanego środka i naciśnij Wyśrodkuj.
+Total rotation angle from lock to lock.: Całkowity kąt obrotu od skrajnego położenia do skrajnego.
+Speed at which high-speed damping begins to apply.: Prędkość, przy której zaczyna działać tłumienie przy dużej prędkości.
+Spring effect pulling the wheel to center.: Efekt sprężyny ściągający kierownicę do środka.
+Stiffness of the soft limit at the rotation boundary.: Sztywność miękkiego ogranicznika na granicy obrotu.
+Strength of the soft limit effect.: Siła efektu miękkiego ogranicznika.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Najpierw wypróbuj Tryb 1; przełącz na Tryb 2, jeśli oscylacje nadal występują.
+Use sparingly; too much damping makes the wheel feel muddy.: Stosuj oszczędnie; zbyt duże tłumienie sprawia, że kierownica wydaje się ociężała.
+Leave at 0 % unless high-speed rotation feels unstable.: Zostaw 0 %, chyba że szybki obrót wydaje się niestabilny.
+Leave at 100 % unless you need to limit wheel spin.: Zostaw 100 %, chyba że musisz ograniczyć prędkość obrotową kierownicy.
+Start at 100 %.: Zacznij od 100 %.
+Start at 100 %; cut rumble by lowering this band.: Zacznij od 100 %; zmniejsz dudnienie, obniżając to pasmo.
+Start at 100 %; raise slightly for more high-frequency detail.: Zacznij od 100 %; lekko podnieś, aby uzyskać więcej szczegółów wysokich częstotliwości.
+Start at 80 % and adjust per game.: Zacznij od 80 % i dostosowuj w każdej grze.
+Keep on unless debugging or using an E-Stop.: Zostaw włączone, chyba że debugujesz lub używasz E-Stop.
+Keep off during normal use.: Podczas normalnego użytkowania zostaw wyłączone.
+Off; enable only if a specific game inverts FFB.: Wyłączone; włącz tylko, jeśli konkretna gra odwraca FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Wyłączone podczas normalnej pracy; włącz tylko, jeśli wejście pedału jest odwrócone.
+Off for normal operation; enable only if the input is inverted.: Wyłączone podczas normalnej pracy; włącz tylko, jeśli wejście jest odwrócone.
+Off for normal operation; enable only if upshift/downshift are swapped.: Wyłączone podczas normalnej pracy; włącz tylko, jeśli zmiana w górę/w dół są zamienione.
+Reverse the brake pedal direction.: Odwróć kierunek pedału hamulca.
+Reverse the clutch pedal direction.: Odwróć kierunek pedału sprzęgła.
+Reverse the throttle pedal direction.: Odwróć kierunek pedału przepustnicy.
+Reverse the handbrake input direction.: Odwróć kierunek wejścia hamulca ręcznego.
+Reverse the shift direction of the sequential shifter.: Odwróć kierunek zmiany biegów zmieniacza sekwencyjnego.
+'On': Włączone
+Play a startup sound when the base powers on.: Odtwórz dźwięk startowy po włączeniu bazy.
+Play the selected startup music track now.: Odtwórz teraz wybrany utwór startowy.
+Select the startup music track.: Wybierz utwór muzyki startowej.
+Startup music volume.: Głośność muzyki startowej.
+Use to preview the selected track and volume.: Służy do odsłuchania wybranego utworu i głośności.
+Off if you prefer a silent startup.: Wyłącz, jeśli wolisz ciche uruchamianie.
+FFB equalizer band at 10 Hz.: Pasmo korektora FFB przy 10 Hz.
+FFB equalizer band at 15 Hz.: Pasmo korektora FFB przy 15 Hz.
+FFB equalizer band at 25 Hz.: Pasmo korektora FFB przy 25 Hz.
+FFB equalizer band at 40 Hz.: Pasmo korektora FFB przy 40 Hz.
+FFB equalizer band at 60 Hz.: Pasmo korektora FFB przy 60 Hz.
+FFB equalizer band at 100 Hz.: Pasmo korektora FFB przy 100 Hz.
+FFB curve output at 20 % game FFB input.: Wyjście krzywej FFB przy 20 % wejścia FFB z gry.
+FFB curve output at 40 % game FFB input.: Wyjście krzywej FFB przy 40 % wejścia FFB z gry.
+FFB curve output at 60 % game FFB input.: Wyjście krzywej FFB przy 60 % wejścia FFB z gry.
+FFB curve output at 80 % game FFB input.: Wyjście krzywej FFB przy 80 % wejścia FFB z gry.
+FFB curve output at 100 % game FFB input.: Wyjście krzywej FFB przy 100 % wejścia FFB z gry.
+Brake curve output at 20 % raw input.: Wyjście krzywej hamulca przy 20 % surowego wejścia.
+Brake curve output at 40 % raw input.: Wyjście krzywej hamulca przy 40 % surowego wejścia.
+Brake curve output at 60 % raw input.: Wyjście krzywej hamulca przy 60 % surowego wejścia.
+Brake curve output at 80 % raw input.: Wyjście krzywej hamulca przy 80 % surowego wejścia.
+Brake curve output at 100 % raw input.: Wyjście krzywej hamulca przy 100 % surowego wejścia.
+Throttle curve output at 20 % raw input.: Wyjście krzywej przepustnicy przy 20 % surowego wejścia.
+Throttle curve output at 40 % raw input.: Wyjście krzywej przepustnicy przy 40 % surowego wejścia.
+Throttle curve output at 60 % raw input.: Wyjście krzywej przepustnicy przy 60 % surowego wejścia.
+Throttle curve output at 80 % raw input.: Wyjście krzywej przepustnicy przy 80 % surowego wejścia.
+Throttle curve output at 100 % raw input.: Wyjście krzywej przepustnicy przy 100 % surowego wejścia.
+Clutch curve output at 20 % raw input.: Wyjście krzywej sprzęgła przy 20 % surowego wejścia.
+Clutch curve output at 40 % raw input.: Wyjście krzywej sprzęgła przy 40 % surowego wejścia.
+Clutch curve output at 60 % raw input.: Wyjście krzywej sprzęgła przy 60 % surowego wejścia.
+Clutch curve output at 80 % raw input.: Wyjście krzywej sprzęgła przy 80 % surowego wejścia.
+Clutch curve output at 100 % raw input.: Wyjście krzywej sprzęgła przy 100 % surowego wejścia.
+Handbrake curve output at 20 % raw input.: Wyjście krzywej hamulca ręcznego przy 20 % surowego wejścia.
+Handbrake curve output at 40 % raw input.: Wyjście krzywej hamulca ręcznego przy 40 % surowego wejścia.
+Handbrake curve output at 60 % raw input.: Wyjście krzywej hamulca ręcznego przy 60 % surowego wejścia.
+Handbrake curve output at 80 % raw input.: Wyjście krzywej hamulca ręcznego przy 80 % surowego wejścia.
+Handbrake curve output at 100 % raw input.: Wyjście krzywej hamulca ręcznego przy 100 % surowego wejścia.
+Throttle pedal minimum raw value.: Minimalna surowa wartość pedału przepustnicy.
+Throttle pedal maximum raw value.: Maksymalna surowa wartość pedału przepustnicy.
+Brake pedal minimum raw value.: Minimalna surowa wartość pedału hamulca.
+Brake pedal maximum raw value.: Maksymalna surowa wartość pedału hamulca.
+Clutch pedal minimum raw value.: Minimalna surowa wartość pedału sprzęgła.
+Clutch pedal maximum raw value.: Maksymalna surowa wartość pedału sprzęgła.
+RPM at which the first (lowest) LED turns on.: Obroty, przy których zapala się pierwsza (najniższa) dioda LED.
+RPM at which the second LED turns on.: Obroty, przy których zapala się druga dioda LED.
+RPM at which the third LED turns on.: Obroty, przy których zapala się trzecia dioda LED.
+RPM at which the fourth LED turns on.: Obroty, przy których zapala się czwarta dioda LED.
+RPM at which the fifth LED turns on.: Obroty, przy których zapala się piąta dioda LED.
+RPM at which the sixth LED turns on.: Obroty, przy których zapala się szósta dioda LED.
+RPM at which the seventh LED turns on.: Obroty, przy których zapala się siódma dioda LED.
+RPM at which the eighth LED turns on.: Obroty, przy których zapala się ósma dioda LED.
+RPM at which the ninth LED turns on.: Obroty, przy których zapala się dziewiąta dioda LED.
+RPM at which the tenth (highest) LED turns on.: Obroty, przy których zapala się dziesiąta (najwyższa) dioda LED.
+Brightness of the RGB buttons.: Jasność przycisków RGB.
+Brightness of the RPM LEDs.: Jasność diod LED obrotów.
+Brightness of the dash RPM LEDs.: Jasność diod LED obrotów wyświetlacza.
+Brightness of the dash flag LEDs.: Jasność diod LED flag wyświetlacza.
+Brightness of the older wheel's RPM LEDs.: Jasność diod LED obrotów starszej kierownicy.
+Brightness of the sequential shifter LEDs.: Jasność diod LED zmieniacza sekwencyjnego.
+Enable for cars without auto-blip if you heel-and-toe manually.: Włącz dla samochodów bez automatycznego międzygazowania, jeśli ręcznie wykonujesz heel-and-toe.
+Enable for games that have only a simple headlight on/off control.: Włącz dla gier z prostym sterowaniem reflektorami tylko włącz/wyłącz.
+Enable for games that only support a single headlight toggle.: Włącz dla gier obsługujących tylko pojedynczy przełącznik reflektorów.
+Enable for games that only support a single wiper toggle.: Włącz dla gier obsługujących tylko pojedynczy przełącznik wycieraczek.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Włącz dla immersji, jeśli Twoja konfiguracja kierownicy/manetek przypisuje wejście tylnej wycieraczki do zapłonu.
+Enable for powerful bases if the wheel oscillates when released.: Włącz dla mocnych baz, jeśli kierownica oscyluje po puszczeniu.
+Enable if the preset targets a car driven with a sequential shifter.: Włącz, jeśli profil dotyczy samochodu ze zmieniaczem sekwencyjnym.
+Enable if the preset targets a car driven with an H-pattern shifter.: Włącz, jeśli profil dotyczy samochodu ze zmieniaczem typu H.
+Enable if the preset targets a car driven with multifunction stalks.: Włącz, jeśli profil dotyczy samochodu z wielofunkcyjnymi manetkami.
+Enable if the preset targets a car that uses the handbrake.: Włącz, jeśli profil dotyczy samochodu korzystającego z hamulca ręcznego.
+Enable if you want the sequential module and paddles to share bindings.: Włącz, jeśli chcesz, aby moduł sekwencyjny i łopatki współdzieliły przypisania.
+Enable if you want to retain road feel at the limit.: Włącz, jeśli chcesz zachować wyczucie nawierzchni na granicy przyczepności.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Włącz, jeśli Twój samochód wymaga krótkiego wytarcia, zanim wybrany tryb zacznie działać.
+Enable if your game expects a held input for turn signals.: Włącz, jeśli gra wymaga przytrzymania kierunkowskazów.
+Enable if your game expects a toggle input for turn signals.: Włącz, jeśli gra wymaga przełączania kierunkowskazów.
+Enable only the combinations you use frequently to avoid accidental triggers.: Włącz tylko często używane kombinacje, aby uniknąć przypadkowego wywołania.
+Enable or disable wheel button combinations for quick settings changes.: Włączaj lub wyłączaj kombinacje przycisków kierownicy do szybkiej zmiany ustawień.
+Flags for game telemetry; On for a static display; Off to disable.: Flagi dla telemetrii gry; Włączone dla stałego wyświetlania; Wyłączone, aby wyłączyć.
+Games usually provide their own centering spring; set this low.: Gry zwykle mają własną sprężynę centrującą; ustaw nisko.
+General simulated rotational inertia added to all wheel movement.: Ogólna symulowana bezwładność obrotowa dodawana do wszystkich ruchów kierownicy.
+Handbrake range end (maximum value).: Koniec zakresu hamulca ręcznego (wartość maksymalna).
+Handbrake range start (minimum value).: Początek zakresu hamulca ręcznego (wartość minimalna).
+Hold the turn signal button for as long as the signal should stay active.: Przytrzymuj przycisk kierunkowskazu przez cały czas, gdy sygnał ma być aktywny.
+How long the throttle blip lasts.: Czas trwania międzygazowania.
+Include H-pattern shifter settings in this preset.: Uwzględnij ustawienia zmieniacza typu H w tym profilu.
+Include base (wheelbase) settings in this preset.: Uwzględnij ustawienia bazy (kierownicy) w tym profilu.
+Include dash LED colors in this preset.: Uwzględnij kolory diod LED wyświetlacza w tym profilu.
+Include dash indicator settings in this preset.: Uwzględnij ustawienia wskaźników wyświetlacza w tym profilu.
+Include handbrake settings in this preset.: Uwzględnij ustawienia hamulca ręcznego w tym profilu.
+Include multifunction stalk settings in this preset.: Uwzględnij ustawienia wielofunkcyjnych manetek w tym profilu.
+Include pedal settings in this preset.: Uwzględnij ustawienia pedałów w tym profilu.
+Include sequential shifter settings in this preset.: Uwzględnij ustawienia zmieniacza sekwencyjnego w tym profilu.
+Include wheel LED colors in this preset.: Uwzględnij kolory diod LED kierownicy w tym profilu.
+Include wheel settings in this preset.: Uwzględnij ustawienia kierownicy w tym profilu.
+Inertia applied by hands-off protection when you release the wheel.: Bezwładność stosowana przez ochronę Hands-Off po puszczeniu kierownicy.
+LED animation played on the RGB buttons when telemetry shows idle.: Animacja LED przycisków RGB odtwarzana, gdy telemetria pokazuje bezczynność.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animacja LED diod obrotów odtwarzana, gdy telemetria pokazuje bezczynność.
+LED animation played when the wheel is idle.: Animacja LED odtwarzana, gdy kierownica jest nieużywana.
+Low values add realism; high values can mask details.: Niskie wartości dodają realizmu; wysokie mogą maskować szczegóły.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Spraw, aby zmieniacz sekwencyjny używał tych samych przycisków co łopatki zmiany biegów.
+Make turn signals toggle on/off with each press instead of being held.: Spraw, aby kierunkowskazy włączały się/wyłączały po każdym naciśnięciu, zamiast wymagać przytrzymania.
+Middle for most users; Soft for quieter operation.: Średnio dla większości użytkowników; Miękko dla cichszej pracy.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuty bezczynności przed rozpoczęciem oświetlenia bezczynności. 0 wyłącza limit czasu.
+Off by default; enable only if you want per-preset wheel colors.: Domyślnie wyłączone; włącz tylko, jeśli chcesz kolory kierownicy dla każdego profilu.
+Off to disable idle lighting; Breathing for a subtle effect.: Wyłączone, aby wyłączyć oświetlenie bezczynności; Oddychanie dla subtelnego efektu.
+Off to disable; Color cycle for a rainbow effect.: Wyłączone, aby wyłączyć; Cykl kolorów dla efektu tęczy.
+Off to disable; Color cycle to match the RPM LEDs.: Wyłączone, aby wyłączyć; Cykl kolorów dopasowany do diod obrotów.
+Offset the first curve point to the left or right.: Przesuń pierwszy punkt krzywej w lewo lub w prawo.
+On for a complete car-specific setup.: Włączone dla pełnej konfiguracji dopasowanej do samochodu.
+On if the preset should restore dash LED behavior.: Włączone, jeśli profil ma przywracać działanie diod LED wyświetlacza.
+On if the preset should restore dash color settings.: Włączone, jeśli profil ma przywracać ustawienia kolorów wyświetlacza.
+On if your base has the LED.: Włączone, jeśli Twoja baza ma tę diodę LED.
+Percent is easier to transfer between cars; RPM is more precise.: Procent łatwiej przenosić między samochodami; RPM jest dokładniejsze.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM dla obrotów z gry; Wyłączone, aby wyłączyć; Włączone dla stałego wyświetlania.
+Select the RPM LED display layout on older wheels.: Wybierz układ wyświetlania diod LED obrotów starszej kierownicy.
+Select the RPM LED display layout.: Wybierz układ wyświetlania diod LED obrotów.
+Select the hands-off protection algorithm.: Wybierz algorytm ochrony Hands-Off.
+Set according to your car's power band.: Ustaw zgodnie z zakresem obrotów mocy Twojego samochodu.
+Set the left analog stick to behave as buttons or as a D-pad.: Ustaw lewy drążek analogowy, aby działał jak przyciski lub D-pad.
+Set the rotary encoder to behave as buttons or as a knob.: Ustaw enkoder obrotowy, aby działał jak przyciski lub pokrętło.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Najpierw ustaw w grze przełożenie kierownicy; 540–900° to typowy zakres dla samochodów drogowych.
+Skip positional headlight states and use only on/off.: Pomiń pozycyjne stany reflektorów i używaj tylko włącz/wyłącz.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Rozdzielone dla niezależnego sterowania sprzęgłem/punktem brania; Połączone dla jednego analogowego sprzęgła.
+Start around 50 % and adjust until downshifts are smooth.: Zacznij od około 50 % i dostosuj, aż redukcje będą płynne.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria dla obrotów z gry; Statyczny dla stałego koloru; Wyłączone, aby wyłączyć.
+Throttle output level used for the auto blip.: Poziom przepustnicy używany przy automatycznym międzygazowaniu.
+Try both modes to see which matches your dash hardware.: Wypróbuj oba tryby, aby sprawdzić, który pasuje do Twojego wyświetlacza.
+Try both modes to see which matches your wheel hardware.: Wypróbuj oba tryby, aby sprawdzić, który pasuje do Twojej kierownicy.
+Try this alternative if the standard wiper compatibility does not work.: Wypróbuj tę alternatywę, jeśli standardowa zgodność wycieraczek nie działa.
+Use only when the in-game wheel does not match your physical wheel.: Używaj tylko, gdy wirtualna kierownica w grze nie zgadza się z Twoją fizyczną kierownicą.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Użyj procentu maksymalnych obrotów lub dokładnych wartości RPM dla progów starszej kierownicy.
+Use percentage of max RPM or exact RPM values for timing points.: Użyj procentu maksymalnych obrotów lub dokładnych wartości RPM dla progów.
+Use the rear wiper stalk input as an ignition/start button.: Użyj wejścia dźwigni tylnej wycieraczki jako przycisku zapłonu/startu.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Używaj ruchu wahadłowego góra/dół do sterowania wycieraczkami zamiast osobnych przycisków.
+Key Combination Settings: Ustawienia kombinacji przycisków
+Include Devices: Uwzględniane urządzenia
+Limit = {limit}°: Limit = {limit}°
+Fully depress throttle once: Wciśnij raz przepustnicę do końca
+Fully depress brake once: Wciśnij raz hamulec do końca
+Fully depress clutch once: Wciśnij raz sprzęgło do końca
+Fully depress the pedal once, then press Calibrate.: Wciśnij raz pedał do końca, a następnie naciśnij Kalibruj.
+If you don't have ES wheel, please update it to the newest firmware: Jeśli nie masz kierownicy ES, zaktualizuj ją do najnowszego firmware
+These colors are not saved to the dash: Te kolory nie są zapisywane na wyświetlaczu
+More to come...: Więcej wkrótce...
+Doesn't overwrite unavailable devices: Nie nadpisuje niedostępnych urządzeń
+These colors are not saved to the wheel: Te kolory nie są zapisywane w kierownicy
+'Default: {name}': 'Domyślnie: {name}'
+Rotary {n} mode: Tryb pokrętła {n}
+Device disconnected...: Urządzenie rozłączone...
+'Device disconnected. Trying wheel id: {id}...': 'Urządzenie rozłączone. Próbowanie identyfikatora kierownicy: {id}...'
+Preset settings: Ustawienia profilu
+Preset name: Nazwa profilu
+Automatic activation: Automatyczna aktywacja
+Apply automatically: Zastosuj automatycznie
+Apply when selected process is running: Zastosuj, gdy wybrany proces jest uruchomiony
+Process name: Nazwa procesu
+Select running process: Wybierz uruchomiony proces
+Default preset: Domyślny profil
+Activate if no other automatic preset applies: Aktywuj, jeśli żaden inny automatyczny profil nie pasuje
+Delete: Usuń
+Back: Wstecz
+Process name filter: Filtr nazwy procesu
+Process list: Lista procesów
+Enter at least three letters: Wpisz co najmniej trzy litery
+Map game force feedback strength to wheel base output strength at different input levels.: Mapuje siłę Force Feedback z gry na siłę wyjściową bazy kierownicy przy różnych poziomach wejścia.
+Reset all base settings to their default values.: Resetuj wszystkie ustawienia bazy do wartości domyślnych.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Zacznij od profilu Liniowa; używaj innych profili tylko, jeśli chcesz uzyskać określoną nieliniową odpowiedź.
+Use this if the wheel base behaves unexpectedly after tuning.: Użyj tego, jeśli baza kierownicy zachowuje się nieoczekiwanie po dostrojeniu.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Kolory diod LED wskaźnika obrotów na wyświetlaczu od niskich do wysokich obrotów silnika.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Kolory używane w sekwencji testowego migania wskaźników wyświetlacza. Nie są zapisywane na wyświetlaczu.
+Default colors for the telemetry flag LEDs on the dash.: Domyślne kolory diod LED flag telemetrii na wyświetlaczu.
+Green (low), Red (mid), Magenta (high): Zielony (niski), Czerwony (średni), Magenta (wysoki)
+Only visible in RPM mode; tune per car and track.: Widoczne tylko w trybie obrotów; dostosuj dla każdego samochodu i toru.
+RPM LED activation points as exact RPM values.: Punkty zapalania diod LED obrotów jako dokładne wartości RPM.
+RPM LED activation points as percentages of max RPM.: Punkty zapalania diod LED obrotów jako procent maksymalnych obrotów.
+Reset all dash indicator settings to their default values.: Resetuj wszystkie ustawienia wskaźników wyświetlacza do wartości domyślnych.
+Run a preview of the dash RPM and flag indicator patterns.: Uruchom podgląd wzorów wskaźników obrotów i flag na wyświetlaczu.
+Set colors that match your preferred flag meanings.: Ustaw kolory odpowiadające preferowanym znaczeniom flag.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Używaj wyraźnych kolorów dla każdego zakresu obrotów, aby były łatwe do odczytania na pierwszy rzut oka.
+Use the Early/Normal/Late presets as a starting point.: Użyj profili Wcześnie/Normalnie/Późno jako punktu wyjścia.
+Use this if LED timing or colors become inconsistent.: Użyj tego, jeśli progi lub kolory LED stają się niespójne.
+Use to verify LED placement and colors without launching a game.: Służy do sprawdzenia rozmieszczenia i kolorów diod LED bez uruchamiania gry.
+Used only for the Test button preview.: Używane tylko do podglądu przycisku Test.
+No generic devices have been added to the detection fix list yet.: Nie dodano jeszcze żadnych urządzeń generycznych do listy poprawek wykrywania.
+No suitable generic joysticks were found to add to the detection fix list.: Nie znaleziono odpowiednich joysticków generycznych do dodania do listy poprawek wykrywania.
+Return to the list of configured generic devices.: Wróć do listy skonfigurowanych urządzeń generycznych.
+Use after reviewing available joysticks to add to the detection fix list.: Użyj po przejrzeniu dostępnych joysticków, aby dodać je do listy poprawek wykrywania.
+Calibrate the H-pattern shifter gate positions.: Kalibruj położenia bramek zmieniacza typu H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Postępuj zgodnie z sekwencją pokazaną w rzędzie: R, 7., R, Luz.'
+Reset the H-pattern auto-blip settings to their default values.: Resetuj ustawienia automatycznego międzygazowania zmieniacza typu H do wartości domyślnych.
+Use this if throttle blip behavior becomes inconsistent.: Użyj tego, jeśli międzygazowanie zacznie działać nieregularnie.
+Calibrate the handbrake input range.: Kalibruj zakres wejścia hamulca ręcznego.
+Handbrake response curve from raw input to game output.: Krzywa odpowiedzi hamulca ręcznego od surowego wejścia do wyjścia gry.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Liniowa dla odpowiedzi 1:1; używaj innych profili tylko, jeśli potrzebujesz określonego odczucia.
+Pull the handbrake fully once when prompted.: Gdy pojawi się monit, pociągnij raz hamulec ręczny do oporu.
+Reset the handbrake settings to their default values.: Resetuj ustawienia hamulca ręcznego do wartości domyślnych.
+Use this if the handbrake response feels wrong after tuning.: Użyj tego, jeśli po dostrojeniu odpowiedź hamulca ręcznego wydaje się nieprawidłowa.
+Show information about the Boxflat application and version.: Pokaż informacje o aplikacji Boxflat i jej wersji.
+Use to check the installed version and project links.: Służy do sprawdzenia zainstalowanej wersji i linków do projektu.
+Apply workarounds so some games detect MOZA devices correctly.: Zastosuj obejścia, aby niektóre gry poprawnie wykrywały urządzenia MOZA.
+Automatically load the default preset when Boxflat starts.: Automatycznie wczytuj domyślny profil przy starcie Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Wyłącz przy Proton 10+ lub Wine 10+; włącz tylko, jeśli gra nadal nie wykrywa kierownicy.
+Enable if you want Boxflat available without manually launching it.: Włącz, jeśli chcesz, aby Boxflat był dostępny bez ręcznego uruchamiania.
+Enable if you want your default preset applied at startup.: Włącz, jeśli chcesz, aby domyślny profil był stosowany przy starcie.
+Enable only when running on startup with background mode active.: Włącz tylko wtedy, gdy aplikacja jest uruchamiana przy starcie z aktywnym trybem tła.
+Enable to keep presets and device handling active.: Włącz, aby utrzymać aktywne profile i obsługę urządzeń.
+Enter a number; click Read first to see the current value.: Wpisz liczbę; najpierw kliknij Odczytaj, aby zobaczyć bieżącą wartość.
+Expose brake calibration controls in the Pedals panel.: Pokazuj elementy kalibracji hamulca w panelu Pedały.
+Keep Boxflat running in the background after the window is closed.: Pozostaw Boxflat działający w tle po zamknięciu okna.
+Only enable if you need to recalibrate brake limits; use with care.: Włącz tylko, jeśli musisz ponownie skalibrować limity hamulca; używaj ostrożnie.
+Read the current value, write a new value, or open the command database.: Odczytaj bieżącą wartość, zapisz nową wartość lub otwórz bazę danych poleceń.
+Serial command name to read or write.: Nazwa polecenia szeregowego do odczytu lub zapisu.
+Start Boxflat automatically when you log in.: Uruchamiaj Boxflat automatycznie po zalogowaniu.
+Start Boxflat without showing the main window.: Uruchamiaj Boxflat bez wyświetlania głównego okna.
+Use names from the serial command database.: Używaj nazw z bazy danych poleceń szeregowych.
+Use only if you know what the command does.: Używaj tylko, jeśli wiesz, co robi polecenie.
+Value to send with the write command.: Wartość do wysłania poleceniem zapisu.
+Use this if the pedal response feels wrong after tuning.: Użyj tego, jeśli po dostrojeniu odpowiedź pedału wydaje się nieprawidłowa.
+Choose which device settings are included when saving or loading this preset.: Wybierz, które ustawienia urządzeń są uwzględniane podczas zapisywania lub wczytywania tego profilu.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Zaimportuj plik profilu .yml Boxflat z dowolnego miejsca na komputerze lub otwórz folder profili.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Zaimportuj udostępniony plik profilu .yml, a następnie kliknij Wczytaj, aby zastosować go w swoim sprzęcie Moza.
+Include only the devices you want the preset to control.: Uwzględnij tylko urządzenia, którymi ma sterować profil.
+Make sure the desired devices are included before saving.: Przed zapisaniem upewnij się, że żądane urządzenia są uwzględnione.
+Name for the preset being saved.: Nazwa zapisywanego profilu.
+Save the current device settings as a preset with the given name.: Zapisz bieżące ustawienia urządzeń jako profil o podanej nazwie.
+Use a descriptive name that identifies the car or game.: Użyj opisowej nazwy identyfikującej samochód lub grę.
+Color of the first sequential shifter LED.: Kolor pierwszej diody LED zmieniacza sekwencyjnego.
+Color of the second sequential shifter LED.: Kolor drugiej diody LED zmieniacza sekwencyjnego.
+Reset the sequential shifter settings to their default values.: Resetuj ustawienia zmieniacza sekwencyjnego do wartości domyślnych.
+Use this if shift direction or LED behavior becomes inconsistent.: Użyj tego, jeśli kierunek zmiany biegów lub działanie diod LED staną się niespójne.
+Reset all multifunction stalk compatibility settings to their default values.: Resetuj wszystkie ustawienia zgodności wielofunkcyjnych manetek do wartości domyślnych.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Użyj tego, jeśli kierunkowskazy, reflektory lub wycieraczki zachowują się nieoczekiwanie.
+Calibrate the analog clutch paddle range.: Kalibruj zakres analogowych łopatek sprzęgła.
+Color of the idle LED effect on the wheel.: Kolor efektu LED bezczynności na kierownicy.
+Colors of the RGB buttons on the wheel.: Kolory przycisków RGB na kierownicy.
+Colors of the RPM indicator LEDs from low to high engine speed.: Kolory diod LED wskaźnika obrotów od niskich do wysokich obrotów silnika.
+Colors of the additional TSW/Racing-style button cluster.: Kolory dodatkowego zestawu przycisków w stylu TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Kolory używane w sekwencji testowego migania telemetrii. Nie są zapisywane w kierownicy.
+Copy the current telemetry idle effect and interval to the button idle settings.: Skopiuj bieżący efekt i interwał bezczynności telemetrii do ustawień bezczynności przycisków.
+Follow the on-screen instructions and fully depress both paddles.: Postępuj zgodnie z instrukcjami na ekranie i wciśnij do końca obie łopatki.
+Green (low), Red (mid), Blue (high): Zielony (niski), Czerwony (średni), Niebieski (wysoki)
+Only visible on wheels that have the extra TSW buttons.: Widoczne tylko w kierownicach z dodatkowymi przyciskami TSW.
+Reset all wheel settings to their default values.: Resetuj wszystkie ustawienia kierownicy do wartości domyślnych.
+Run a preview of the RPM and button LED telemetry patterns.: Uruchom podgląd wzorów telemetrii diod LED obrotów i przycisków.
+Set per-button colors to help identify controls in the dark.: Ustaw kolory poszczególnych przycisków, aby ułatwić rozpoznawanie elementów sterowania w ciemności.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Użyj tego, jeśli działanie diod LED, łopatek lub przycisków staje się niespójne.
+Use this to keep button and RPM idle animations consistent.: Użyj tego, aby zachować spójne animacje bezczynności przycisków i obrotów.
+White: Biały
+White or any dim color to avoid distraction.: Biały lub dowolny przygaszony kolor, aby uniknąć rozpraszania uwagi.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibruj zakres analogowych łopatek sprzęgła dla starszego firmware kierownicy.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Kolory diod LED wskaźnika obrotów starszej kierownicy od niskich do wysokich obrotów silnika.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Kolory używane w sekwencji testowego migania wskaźników kierownicy. Nie są zapisywane w kierownicy.
+Reset all old-wheel settings to their default values.: Resetuj wszystkie ustawienia starszej kierownicy do wartości domyślnych.
+Run a preview of the older wheel's RPM LED patterns.: Uruchom podgląd wzorów diod LED obrotów starszej kierownicy.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Użyj tego, jeśli działanie diod LED, łopatek lub przycisków staje się niespójne w starszej kierownicy.
+Language changed: Język zmieniony
+Restart qBoxflat now to apply the selected language?: Uruchomić teraz ponownie qBoxflat, aby zastosować wybrany język?
+You can keep using qBoxflat and restart later.: Możesz dalej używać qBoxflat i uruchomić go ponownie później.
+Restart now: Uruchom ponownie teraz
+Later: Później
+Restart failed: Nie udało się uruchomić ponownie
+qBoxflat could not be restarted. Please start it again manually.: Nie udało się ponownie uruchomić qBoxflat. Uruchom go ręcznie.
+Apply the selected language now?: Zastosować teraz wybrany język?
+Apply now: Zastosuj teraz

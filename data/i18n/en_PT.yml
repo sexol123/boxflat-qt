@@ -1,0 +1,703 @@
+Home: Quarterdeck
+Base: Hull
+Dash: Spyglass
+Wheel: Helm
+Wheel Old: Old Helm
+Pedals: Foot Riggin'
+H-Pattern Shifter: H-Pattern Sea-Shifter
+Sequential Shifter: Sequential Sea-Shifter
+Handbrake: Anchor Brake
+Multifunction Stalks: Signal Levers
+Universal Hub: Grand Galley Hub
+Presets: Treasure Maps
+Generic Devices: Stray Vessels
+Other: Bilge & Sundries
+About: Ship's Lore
+Effects: Sea Swells
+EQ: Cannon EQ
+Curve: Course Curve
+Misc: Odds & Ends
+Colors: Ship's Colors
+General: Deckhands
+RPM: RPM
+Buttons: Bells & Triggers
+Throttle: Full Sail
+Brake: Drop Anchor
+Clutch: Slip Anchor
+Info: Logbook
+Settings: Riggin'
+Center: Dead Ahead
+Calibration: Chartin'
+Calibrate: Chart It
+Reset: Scuttle & Reset
+Save: Stash
+Load: Haul Aboard
+Import: Plunder In
+Open Folder: Open Chest
+Remove: Walk the Plank
+Go back: Turn About
+Test: Fire a Shot
+Play: Strike Up
+Read: Read the Log
+Write: Carve In
+Database: Vault o' Scrolls
+Close: Batten Down
+Connected: Docked
+Connecting...: Droppin' anchor...
+Disconnected: Adrift
+Enabled: Aye
+Disabled: Nay
+Device disconnected: Vessel lost at sea
+Show Window: Hoist the Window
+Hide Window: Stow the Window
+Quit: Abandon Ship
+Preset loaded: Treasure map unfurled
+'Active preset: {preset}': 'Active map: {preset}'
+Running in the background: Sailin' below decks
+You can disable this behavior in Other settings: Ye can scuttle this in Bilge & Sundries riggin'
+Moza Racing software suite — Qt6/KDE edition: Moza Racing sea-faring suite — Qt6/KDE edition
+'Qt/KDE port: {author}': 'Qt/KDE Quartermaster: {author}'
+'Upstream Boxflat: {author}': 'Upstream Boxflat Cap''n: {author}'
+'License: {license}': 'Charter: {license}'
+Links: Sea Routes
+'{app} repository': '{app} Shipyard'
+Report a Qt/KDE issue: Report a Qt/KDE Kraken
+Upstream Boxflat: Upstream Boxflat
+FFB Driver (universal-pidff): FFB Wind Driver (universal-pidff)
+udev rules guide: udev sea-laws scroll
+Request a feature: Demand new booty
+Range: Reach
+Default: Standard Issue
+Recommended: Cap'n's Pick
+Wheelbase: Helm Pedestal
+Steering position: Rudder bearing
+Adjust center point: True the helm
+E-Stop status: Emergency Anchor status
+Throttle input: Full Sail input
+Brake input: Drop Anchor input
+Clutch input: Slip Anchor input
+Input: Input
+Core settings: Keel Riggin'
+Basic settings: Deck Riggin'
+Protection: Hull Armor
+High Speed Damping: Gale-Force Dampin'
+Steering input: Helm input
+Wheel Rotation Angle: Helm Spin Reach
+Round and round: Round 'n round like a whirlpool
+Standby mode: Anchor Watch
+Force Feedback: Force Feedback
+E-Stop override: Override Emergency Anchor
+Base torque output: Hull torque power
+Game FFB strength: Sea-game FFB might
+Maximum Wheel Speed: Top Helm Spin
+Hands-Off Protection: Ghost-Helm Guard
+Protection Mode: Guard Mode
+Mode 1: Way 1
+Mode 2: Way 2
+Steering Wheel Inertia: Helm Weight
+Damping Level: Dampin' Depth
+Trigger Speed: Trip Speed
+Wheelbase Effects: Hull Swells
+Natural Inertia: Natural Heavy Timber
+Wheel Friction: Helm Rub
+Wheel Damper: Helm Drag
+Wheel Spring: Helm Snap-Back
+Game Effects: Sea-Game Swells
+Game Spring: Game Snap-Back
+Game Damper: Game Drag
+Game Friction: Game Rub
+Game Inertia: Game Weight
+Soft limit: Soft Reef
+Soft Limit Stiffness: Soft Reef Stiffness
+Soft Limit Strength: Soft Reef Might
+Soft Limit Retain Game FFB: Keep Game FFB at Soft Reef
+Temperature Control Strategy: Boiler Coolin' Plan
+Conservative: Cautious Sailor
+Radical: Reckless Buccaneer
+Conservative = 50°C, Radical = 60°C: Cautious = 50°C, Reckless = 60°C
+Force Feedback Reversal: Flip Force Feedback
+FFB interpolation: FFB smooth-sailin'
+Road Sensitivity: Wave & Cobble Feel
+Base Status Indicator: Hull Lantern
+Temperatures: Boiler Heat
+Motor Temperature: Engine Heat
+MOSFET Temperature: MOSFET Heat
+MCU Temperature: MCU Heat
+Compatibility modes: Truce Modes
+Restore default settings: Restore standard riggin'
+Other settings: Bilge & Sundries
+Application settings: Ship's Riggin'
+Background settings: Below-Decks Riggin'
+Base Bluetooth: Hull Bluetooth
+For the mobile app: For the pocket spyglass app
+Base FH5 compatibility mode: Hull FH5 truce mode
+Pedals FH5 compatibility mode: Foot Riggin' FH5 truce mode
+Please, disable this on Linux: Belay this on Linux, savvy?
+Load default preset on application startup: Haul default map when settin' sail
+Enable Brake Calibration: Allow Anchor Brake Chartin'
+Do it at your own risk: At yer own peril, matey
+Enable Moza detection fixes: Enable Moza spyglass fixes
+Not needed with Proton 10+: Needless with Proton 10+
+Run in the background: Sail below decks
+Run on startup: Set sail at dawn
+Start hidden: Launch in stealth
+Language: Tongue
+Restart qBoxflat to apply language changes: Re-launch qBoxflat to speak the new tongue
+Automatic (system): Automatic (ship's log)
+Select the interface language.: Pick the tongue o' the deck.
+Use Automatic to follow your system locale, or choose a specific language.: Use Automatic to follow yer ship's locale, or pick a tongue.
+Tray icon: Crow's nest flag
+Match system theme or pick a specific icon: Match the sky or hoist a fixed flag
+Automatic (follow theme): Automatic (follow the sky)
+Monochrome light: Pale skull
+Monochrome dark: Dark skull
+Full color (app icon): Full colors (Jolly Roger)
+Select the system tray icon style.: Pick yer crow's nest flag style.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Use Automatic to match bright or dark skies, or hoist one flag.
+Custom command: Cap'n's Order
+Command name: Order name
+Value: Doubloons
+Execute command: Give the Order
+Linear: Straight Course
+S Curve: Serpent's Wake
+Exponential: Gale Surge
+Parabolic: Cannonball Arc
+Inverted S: Flipped Serpent
+Range Start: Voyage Start
+Range End: Voyage End
+Reverse Direction: Flip Course
+Sensor ratio: Spyglass blend
+Handbrake settings: Anchor Brake Riggin'
+Handbrake Mode: Anchor Brake Mode
+Handbrake Range: Anchor Brake Reach
+Handbrake Curve: Anchor Brake Curve
+Handbrake Calibration: Anchor Brake Chartin'
+Axis: Tiller Axis
+Button: Trigger
+Button threshold: Trigger trip-point
+Pull handbrake fully once: Heave the anchor brake all the way back once
+Save preset: Stash Treasure Map
+Preset Name: Map Name
+Preset files: Map Scrolls
+Preset list: Map Chest
+No presets saved yet: No treasure maps stashed yet
+Import a .yml preset from disk or open the presets folder: Plunder a .yml map from yer hold or open the map chest
+Save your current settings above or import a .yml preset: Stash yer current riggin' above or plunder a .yml map
+Indicator modes: Lantern Modes
+RPM settings: RPM Riggin'
+Timings: Bell Timings
+Dash Colors: Spyglass Colors
+RPM Colors: RPM Colors
+Wheel Colors: Helm Colors
+Brightness: Lantern Glow
+RPM Brightness: RPM Glow
+Buttons Brightness: Trigger Glow
+Flag Brightness: Signal Flag Glow
+'Off': Doused
+'On ': 'Lit '
+Early: First Watch
+Normal: Steady
+Late: Last Bell
+Soft: Gentle Breeze
+Middle: Fair Wind
+Hard: Fierce Gale
+Left: Port
+Right: Starboard
+None: Naught
+Static: Steady Lantern
+Breathing: Tidal Breath
+Combined: Lashed Together
+Split: Split Watch
+Shift Settings: Gear-Shift Riggin'
+Reverse Shift Direction: Flip Shift Direction
+Auto Downshift Throttle Blip: Auto Downshift Sail Snap
+Auto Blip Output: Auto Snap Might
+Auto Blip Duration: Auto Snap Length
+Device Calibration: Vessel Chartin'
+Connected joysticks: Docked Tillers
+No configured devices: No vessels rigged
+Fix Detection: Mend Spyglass
+Ignore Axes: Ignore Tillers
+Ignore Buttons: Ignore Triggers
+Headlights: Bow Lanterns
+Wipers: Deck Swabbers
+Lights: Ship Lanterns
+Turn Signals toggle: Turn Lanterns (toggle)
+Turn Signals hold: Turn Lanterns (hold)
+Base Port: Hull Port
+Pedals Port: Foot Riggin' Port
+Telemetry: Crow's Nest Telemetry
+Telemetry Mode: Telemetry Mode
+Startup music: Sea Shanty on Launch
+Volume: Shanty Loudness
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Only Angle Spyglass
+
+  100% = Only Load Cell'
+Accessories: Ship's Gear
+Blink interval (ms): Flash tempo (ms)
+Blinking Interval: Flash Tempo
+Calibrate Paddles: Chart the Paddles
+Clutch Paddles: Slip-Anchor Paddles
+Clutch Split Point: Bite Point
+Current Gear: Current Sail
+Cycling instead of discrete buttons: Cycle through instead o' separate triggers
+D-Pad: Compass Rose
+Dash indicator test: Spyglass lantern test
+Default = 100%: Standard = 100%
+Default = 50%: Standard = 50%
+Devices with detection fix: Vessels with mended spyglass
+Does nothing if your base doesn't have it: Does naught if yer hull lacks it
+Dual Clutch Paddles Mode: Twin-Paddle Clutch Mode
+Easy rev match: Easy sail-matchin'
+FFB Curve: FFB Course Curve
+FFB Equalizer: FFB Cannon EQ
+Flag Default Colors: Default Signal Flag Colors
+Flags: Signal Flags
+Flags Indicator: Signal Flag Lantern
+Follow instructions here: Heed the orders here
+For games that only have on/off headlights: For sea-games with only lit/doused bow lanterns
+Game FFB to Output FFB ratio: Game FFB to Hull FFB share
+General mode: General Way
+Hold button as long as signal is active: Hold trigger as long as the signal flies
+Idle: Becalmed
+Idle effect: Becalmed glow
+Indicator settings: Lantern Riggin'
+Is it my turn now?: Be it me turn to tack?
+Knob (+/-): Capstan (+/-)
+Left Stick Mode: Port Stick Mode
+Match: Sync
+Match with telemetry: Sync with telemetry
+Miliseconds: Milliseconds
+Mode: Way
+Mostly causes issues: Mostly summons gremlins
+No promising devices: No worthy vessels spotted
+Offsets first curve point to the left: Shifts first course point to port
+One and done: One swipe 'n done
+Paddle Shifter Synchronization: Paddle Shifter Sync
+Percent: Percent
+Perfectly balanced, as all things should be: Balanced true, as every ship's keel ought to be
+Port 1: Port 1
+Port 2: Port 2
+Port 3: Port 3
+Press button again when canceling: Strike trigger again to belay
+Pretty immersive: Proper immersive, aye
+Preview: Spy Preview
+Quick wipe emulation: Quick deck-swab trick
+RPM Blinking: RPM Flashin'
+RPM Indicator Display Mode: RPM Lantern Display Mode
+RPM Indicator Mode: RPM Lantern Mode
+RPM Indicator Timing: RPM Lantern Timing
+RPM Mode: RPM Mode
+Rear wiper as ignition: Stern swabber as spark
+Repaired non-monotonic handbrake response curve: Mended wonky anchor-brake course curve
+Rotary Encoder Mode: Capstan Dial Mode
+S1 Color: S1 Color
+S2 Color: S2 Color
+Saving: Stashin'
+Select music: Pick Sea Shanty
+Shift into R > 7th > R > Neutral: Shift into R > 7th > R > Neutral
+Skip positional: Skip lantern steps
+Startup music enabled: Launch sea shanty lit
+Stick D-Pad Mode: Stick Compass-Rose Mode
+Stronger around center: Fiercer dead ahead
+Telemetry test: Telemetry Cannon Test
+Throttle blip: Sail snap
+Timeout minutes: Becalmed minutes
+Unsupported in firmware: Not supported in ship's firmware
+Up/Down instead of discrete buttons: Hoist/Lower instead o' separate triggers
+Use the same buttons as paddle shifters. Works with USB now!: Use the same triggers as helm paddles. Works o'er USB now!
+Very loud over 20: Thunderous above 20
+We are so in sync!: Rowin' in perfect time, matey!
+Wheel indicator test: Helm lantern test
+Wipers alternative: Other swabber trick
+'"Improves" FFB by interpolating between values.': '"Improves" FFB by guessin'' between waves.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = angle only; 100 % = load cell only. Set 100 % if ye sport a load cell kit.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 for a dead-center course.
+10 for daytime; lower in a dark room.: 10 for high noon; dim it in a dark cabin.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, or 0 to keep becalmed lanterns doused.
+100 % for a linear brake curve.: 100 % for a straight anchor-brake course.
+100 % for a linear clutch curve.: 100 % for a straight slip-anchor course.
+100 % for a linear curve.: 100 % for a straight course.
+100 % for a linear throttle curve.: 100 % for a straight full-sail course.
+100 % for daytime; lower at night.: 100 % for high noon; dim at night watch.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % for most sailors; lower only if the helm fights too hard. Try 95 % if FFB plays dead.
+100 % if the game uses a centering spring; lower otherwise.: 100 % if the game uses a centerin' spring; lower otherwise.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms be typical; shorter for nimble gearboxes.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 for KS/GS helms; match the mark for yer helm.
+120 kph is a safe starting point.: 120 kph be a safe harbor to start from.
+15 for daytime; lower at night.: 15 for high noon; dim at night watch.
+20 % for a linear brake curve.: 20 % for a straight anchor-brake course.
+20 % for a linear clutch curve.: 20 % for a straight slip-anchor course.
+20 % for a linear curve.: 20 % for a straight course.
+20 % for a linear throttle curve.: 20 % for a straight full-sail course.
+20 or lower; the base speaker can be very loud above 20.: 20 or less; the hull horn bellows loud above 20.
+250 is a balanced starting point.: 250 be a steady startin' point.
+250 ms for a clear but not distracting blink.: 250 ms for a crisp flash that won't blind the helmsman.
+2500 ms for a gentle effect.: 2500 ms for a gentle swell.
+2500 ms for a gentle pulse.: 2500 ms for a gentle tide.
+40 % for a linear brake curve.: 40 % for a straight anchor-brake course.
+40 % for a linear clutch curve.: 40 % for a straight slip-anchor course.
+40 % for a linear curve.: 40 % for a straight course.
+40 % for a linear throttle curve.: 40 % for a straight full-sail course.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 be balanced; lower for smoother seas, higher for every ripple.
+50 % is a balanced starting point.: 50 % be a steady startin' point.
+50 %; adjust to taste.: 50 %; trim to yer likin'.
+50 %; increase for more tire scrub feel.: 50 %; raise for more keel-scrub feel.
+50 %; reduce if effects feel exaggerated.: 50 %; lower if swells feel too wild.
+6 provides a clear but not harsh limit.: 6 gives a firm reef without smashin' the bow.
+60 % for a linear brake curve.: 60 % for a straight anchor-brake course.
+60 % for a linear clutch curve.: 60 % for a straight slip-anchor course.
+60 % for a linear curve.: 60 % for a straight course.
+60 % for a linear throttle curve.: 60 % for a straight full-sail course.
+80 % for a linear brake curve.: 80 % for a straight anchor-brake course.
+80 % for a linear clutch curve.: 80 % for a straight slip-anchor course.
+80 % for a linear curve.: 80 % for a straight course.
+80 % for a linear throttle curve.: 80 % for a straight full-sail course.
+Activation threshold when the handbrake is in Button mode.: Trip-point when the anchor brake be in Trigger mode.
+Adjust the strength of each force feedback frequency band.: Tune the might o' each force feedback wave band.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Slide Wave & Cobble Feel to pick a map, then fine-tune each band.
+Adjust to match your car's clutch engagement point.: Trim to match yer vessel's clutch bite point.
+All off: All doused
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Auto-snap the sails on downshifts with an H-pattern sea-shifter.
+Axis for analog control; Button if your game only supports digital handbrake input.: Tiller Axis for smooth pull; Trigger if yer game only takes digital anchor brake.
+Bite point for the split clutch paddles.: Bite point for split slip-anchor paddles.
+Blend between angle sensor and load cell for brake input.: Mix angle spyglass and load cell for anchor-brake input.
+Blink interval for the RPM indicator in milliseconds.: Flash tempo for the RPM lantern in milliseconds.
+Blink interval for the button idle LED effect.: Flash tempo for the trigger becalmed LED glow.
+Blink interval for the idle LED effect.: Flash tempo for the becalmed LED glow.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Flash tempo for the old helm's RPM lantern in milliseconds.
+Blink interval for the telemetry idle LED effect.: Flash tempo for the telemetry becalmed LED glow.
+Calibrate automatically using the Calibration button.: Chart automatically usin' the Chartin' button.
+Choose by ear; preview with the Play button.: Pick by ear; test with Strike Up.
+Choose how the RPM LEDs are controlled.: Pick how the RPM LEDs be commanded.
+Choose how the clutch paddles behave.: Pick how the slip-anchor paddles behave.
+Choose how the dash RPM LEDs are controlled.: Pick how the spyglass RPM LEDs be commanded.
+Choose how the dash flag LEDs are controlled.: Pick how the spyglass signal flag LEDs be commanded.
+Choose how the older wheel's RPM LEDs are controlled.: Pick how the old helm's RPM LEDs be commanded.
+Choose whether the handbrake is read as an analog axis or a digital button.: Pick whether the anchor brake reads as an analog tiller or digital trigger.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Cautious (50 °C) for quiet sailin'; Reckless (60 °C) for full-battle power.
+Constant: Steady
+Buttons for most sims; Knob if the game supports encoder input.: Triggers for most sims; Capstan if the game knows encoder input.
+Cycle through headlight modes instead of using discrete buttons.: Cycle bow lantern modes instead o' separate triggers.
+Cycle through wiper modes instead of using discrete buttons.: Cycle deck-swabber modes instead o' separate triggers.
+D-Pad for menu navigation; Buttons for extra inputs.: Compass Rose for chart navigatin'; Triggers for extra orders.
+Damping applied at high wheel speeds.: Drag applied when the helm spins like a hurricane.
+Damping effect generated by the wheel base.: Drag swell brewed by the hull pedestal.
+Disable if you do not use the MOZA mobile app.: Douse if ye don't use the MOZA pocket app.
+Disable on Linux; only enable if FH5 fails to detect the base.: Douse on Linux; only light if FH5 can't spot the hull.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Douse on Linux; only light if FH5 can't spot the foot riggin'.
+Emulate a single quick wipe when a wiper mode is activated.: Fake a single quick deck-swab when a swabber mode turns on.
+Enable Bluetooth on the wheel base for the mobile app.: Light Bluetooth on the hull for the pocket app.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Light Forza Horizon 5 truce mode on the foot riggin'.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Light Forza Horizon 5 truce mode on the hull.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Light force feedback output. (Aye means FFB be roarin'.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Light Ghost-Helm Guard to tame wild spins when ye let go.
+Enable the base status LED.: Light the hull status lantern.
+Fan and thermal control strategy.: Bellows and boiler coolin' plan.
+Friction effect generated by the wheel base.: Rubbin' feel brewed by the hull.
+Gain for game-generated damper effects.: Might for game-brewed drag swells.
+Gain for game-generated friction effects.: Might for game-brewed rubbin' swells.
+Gain for game-generated inertia effects.: Might for game-brewed heavy-timber swells.
+Gain for game-generated spring effects.: Might for game-brewed snap-back swells.
+Global road texture and detail sensitivity.: Overall sea-cobble and wave detail feel.
+Keep game FFB active when the soft limit is engaged.: Keep game FFB alive when hittin' the soft reef.
+Maximum rotational speed of the wheel.: Top spin speed o' the helm.
+Maximum torque output delivered by the wheel base.: Max muscle delivered by the hull.
+NEVER use it. It actually breaks FFB in a lot of games: NEVER touch it! It sinks FFB in heaps o' games
+Overall strength of game force feedback.: Overall might o' game force feedback.
+Put the wheel base into standby mode.: Put the hull on anchor watch.
+Reverse the direction of force feedback.: Flip the direction o' force feedback.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Set dead ahead: steer the helm true, then hit Dead Ahead.'
+Total rotation angle from lock to lock.: Full spin reach from port lock to starboard lock.
+Speed at which high-speed damping begins to apply.: Speed where gale-force dampin' kicks in.
+Spring effect pulling the wheel to center.: Snap-back pullin' the helm dead ahead.
+Stiffness of the soft limit at the rotation boundary.: Stiffness o' the soft reef at the spin edge.
+Strength of the soft limit effect.: Might o' the soft reef swell.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Try Way 1 first; swap to Way 2 if the helm keeps wobblin'.
+Use sparingly; too much damping makes the wheel feel muddy.: Use lightly; too much drag makes the helm feel stuck in mud.
+Leave at 0 % unless high-speed rotation feels unstable.: Leave at 0 % unless fast spins feel wild.
+Leave at 100 % unless you need to limit wheel spin.: Leave at 100 % unless ye must chain the helm spin.
+Start at 100 %.: Start at 100 %.
+Start at 100 %; cut rumble by lowering this band.: Start at 100 %; tame thunder by lowerin' this band.
+Start at 100 %; raise slightly for more high-frequency detail.: Start at 100 %; nudge up for sharper wave-crest detail.
+Start at 80 % and adjust per game.: Start at 80 % and trim for each voyage.
+Keep on unless debugging or using an E-Stop.: Keep lit unless huntin' bugs or pullin' Emergency Anchor.
+Keep off during normal use.: Keep doused on normal voyages.
+Off; enable only if a specific game inverts FFB.: Doused; light only if a cursed game flips FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Doused normally; light only if the pedal reads backwards.
+Off for normal operation; enable only if the input is inverted.: Doused normally; light only if the input reads backwards.
+Off for normal operation; enable only if upshift/downshift are swapped.: Doused normally; light only if upshift and downshift be swapped.
+Reverse the brake pedal direction.: Flip the anchor-brake pedal course.
+Reverse the clutch pedal direction.: Flip the slip-anchor pedal course.
+Reverse the throttle pedal direction.: Flip the full-sail pedal course.
+Reverse the handbrake input direction.: Flip the anchor-brake input course.
+Reverse the shift direction of the sequential shifter.: Flip the shift course o' the sequential sea-shifter.
+'On': Lit
+Play a startup sound when the base powers on.: Strike up a shanty when the hull wakes.
+Play the selected startup music track now.: Strike up the chosen launch shanty right now.
+Select the startup music track.: Pick the launch sea shanty.
+Startup music volume.: Launch shanty loudness.
+Use to preview the selected track and volume.: Use to test the chosen shanty and loudness.
+Off if you prefer a silent startup.: Doused if ye favor a stealthy launch.
+FFB equalizer band at 10 Hz.: FFB cannon band at 10 Hz.
+FFB equalizer band at 15 Hz.: FFB cannon band at 15 Hz.
+FFB equalizer band at 25 Hz.: FFB cannon band at 25 Hz.
+FFB equalizer band at 40 Hz.: FFB cannon band at 40 Hz.
+FFB equalizer band at 60 Hz.: FFB cannon band at 60 Hz.
+FFB equalizer band at 100 Hz.: FFB cannon band at 100 Hz.
+FFB curve output at 20 % game FFB input.: FFB course output at 20 % game FFB.
+FFB curve output at 40 % game FFB input.: FFB course output at 40 % game FFB.
+FFB curve output at 60 % game FFB input.: FFB course output at 60 % game FFB.
+FFB curve output at 80 % game FFB input.: FFB course output at 80 % game FFB.
+FFB curve output at 100 % game FFB input.: FFB course output at 100 % game FFB.
+Brake curve output at 20 % raw input.: Anchor-brake curve at 20 % raw input.
+Brake curve output at 40 % raw input.: Anchor-brake curve at 40 % raw input.
+Brake curve output at 60 % raw input.: Anchor-brake curve at 60 % raw input.
+Brake curve output at 80 % raw input.: Anchor-brake curve at 80 % raw input.
+Brake curve output at 100 % raw input.: Anchor-brake curve at 100 % raw input.
+Throttle curve output at 20 % raw input.: Full-sail curve at 20 % raw input.
+Throttle curve output at 40 % raw input.: Full-sail curve at 40 % raw input.
+Throttle curve output at 60 % raw input.: Full-sail curve at 60 % raw input.
+Throttle curve output at 80 % raw input.: Full-sail curve at 80 % raw input.
+Throttle curve output at 100 % raw input.: Full-sail curve at 100 % raw input.
+Clutch curve output at 20 % raw input.: Slip-anchor curve at 20 % raw input.
+Clutch curve output at 40 % raw input.: Slip-anchor curve at 40 % raw input.
+Clutch curve output at 60 % raw input.: Slip-anchor curve at 60 % raw input.
+Clutch curve output at 80 % raw input.: Slip-anchor curve at 80 % raw input.
+Clutch curve output at 100 % raw input.: Slip-anchor curve at 100 % raw input.
+Handbrake curve output at 20 % raw input.: Handbrake curve at 20 % raw input.
+Handbrake curve output at 40 % raw input.: Handbrake curve at 40 % raw input.
+Handbrake curve output at 60 % raw input.: Handbrake curve at 60 % raw input.
+Handbrake curve output at 80 % raw input.: Handbrake curve at 80 % raw input.
+Handbrake curve output at 100 % raw input.: Handbrake curve at 100 % raw input.
+Throttle pedal minimum raw value.: Full-sail pedal lowest raw mark.
+Throttle pedal maximum raw value.: Full-sail pedal highest raw mark.
+Brake pedal minimum raw value.: Anchor-brake pedal lowest raw mark.
+Brake pedal maximum raw value.: Anchor-brake pedal highest raw mark.
+Clutch pedal minimum raw value.: Slip-anchor pedal lowest raw mark.
+Clutch pedal maximum raw value.: Slip-anchor pedal highest raw mark.
+RPM at which the first (lowest) LED turns on.: RPM where the first (lowest) lantern lights.
+RPM at which the second LED turns on.: RPM where the second lantern lights.
+RPM at which the third LED turns on.: RPM where the third lantern lights.
+RPM at which the fourth LED turns on.: RPM where the fourth lantern lights.
+RPM at which the fifth LED turns on.: RPM where the fifth lantern lights.
+RPM at which the sixth LED turns on.: RPM where the sixth lantern lights.
+RPM at which the seventh LED turns on.: RPM where the seventh lantern lights.
+RPM at which the eighth LED turns on.: RPM where the eighth lantern lights.
+RPM at which the ninth LED turns on.: RPM where the ninth lantern lights.
+RPM at which the tenth (highest) LED turns on.: RPM where the tenth (highest) lantern lights.
+Brightness of the RGB buttons.: Glow o' the RGB triggers.
+Brightness of the RPM LEDs.: Glow o' the RPM lanterns.
+Brightness of the dash RPM LEDs.: Glow o' the spyglass RPM lanterns.
+Brightness of the dash flag LEDs.: Glow o' the spyglass signal flag lanterns.
+Brightness of the older wheel's RPM LEDs.: Glow o' the old helm's RPM lanterns.
+Brightness of the sequential shifter LEDs.: Glow o' the sequential sea-shifter lanterns.
+Enable for cars without auto-blip if you heel-and-toe manually.: Light for vessels without auto-snap if ye heel-and-toe by hand.
+Enable for games that have only a simple headlight on/off control.: Light for games with only simple bow lantern lit/doused control.
+Enable for games that only support a single headlight toggle.: Light for games that only know a single bow lantern toggle.
+Enable for games that only support a single wiper toggle.: Light for games that only know a single swabber toggle.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Light for immersion if yer helm/lever maps stern swabber to spark.
+Enable for powerful bases if the wheel oscillates when released.: Light for mighty hulls if the helm wobbles when ye let go.
+Enable if the preset targets a car driven with a sequential shifter.: Light if this map be for a vessel sailed with a sequential sea-shifter.
+Enable if the preset targets a car driven with an H-pattern shifter.: Light if this map be for a vessel sailed with an H-pattern sea-shifter.
+Enable if the preset targets a car driven with multifunction stalks.: Light if this map be for a vessel sailed with signal levers.
+Enable if the preset targets a car that uses the handbrake.: Light if this map be for a vessel that drops the anchor brake.
+Enable if you want the sequential module and paddles to share bindings.: Light if ye want sequential shifter and paddles to share triggers.
+Enable if you want to retain road feel at the limit.: Light if ye want to keep wave feel at the soft reef.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Light if yer vessel needs a quick swab before the chosen mode takes hold.
+Enable if your game expects a held input for turn signals.: Light if yer game expects a held trigger for turn lanterns.
+Enable if your game expects a toggle input for turn signals.: Light if yer game expects a toggled trigger for turn lanterns.
+Enable only the combinations you use frequently to avoid accidental triggers.: Light only the combos ye use often so ye don't misfire.
+Enable or disable wheel button combinations for quick settings changes.: Light or douse helm trigger combos for swift riggin' swaps.
+Flags for game telemetry; On for a static display; Off to disable.: Flags for game telemetry; Lit for steady display; Doused to turn off.
+Games usually provide their own centering spring; set this low.: Games usually bring their own centerin' spring; keep this low.
+General simulated rotational inertia added to all wheel movement.: General simulated heavy-timber feel added to all helm turns.
+Handbrake range end (maximum value).: Anchor-brake reach end (max mark).
+Handbrake range start (minimum value).: Anchor-brake reach start (min mark).
+Hold the turn signal button for as long as the signal should stay active.: Hold the turn-lantern trigger as long as the signal should fly.
+How long the throttle blip lasts.: How long the sail snap lasts.
+Include H-pattern shifter settings in this preset.: Pack H-pattern sea-shifter riggin' into this map.
+Include base (wheelbase) settings in this preset.: Pack hull (wheelbase) riggin' into this map.
+Include dash LED colors in this preset.: Pack spyglass LED colors into this map.
+Include dash indicator settings in this preset.: Pack spyglass lantern riggin' into this map.
+Include handbrake settings in this preset.: Pack anchor-brake riggin' into this map.
+Include multifunction stalk settings in this preset.: Pack signal-lever riggin' into this map.
+Include pedal settings in this preset.: Pack foot riggin' into this map.
+Include sequential shifter settings in this preset.: Pack sequential sea-shifter riggin' into this map.
+Include wheel LED colors in this preset.: Pack helm LED colors into this map.
+Include wheel settings in this preset.: Pack helm riggin' into this map.
+Inertia applied by hands-off protection when you release the wheel.: Heavy-timber drag applied by Ghost-Helm Guard when ye let go.
+LED animation played on the RGB buttons when telemetry shows idle.: LED dance played on RGB triggers when telemetry shows becalmed.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED dance played on RPM lanterns when telemetry shows becalmed.
+LED animation played when the wheel is idle.: LED dance played when the helm sits becalmed.
+Low values add realism; high values can mask details.: Low marks add sea-realism; high marks can hide fine ripples.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Make the sequential sea-shifter share triggers with the helm paddles.
+Make turn signals toggle on/off with each press instead of being held.: Make turn lanterns toggle lit/doused on each press instead o' holdin'.
+Middle for most users; Soft for quieter operation.: Fair Wind for most sailors; Gentle Breeze for quiet sailin'.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minutes o' calm before becalmed lanterns glow. 0 douses the timer.
+Off by default; enable only if you want per-preset wheel colors.: Doused by default; light only if ye want helm colors per map.
+Off to disable idle lighting; Breathing for a subtle effect.: Doused to turn off becalmed glow; Tidal Breath for a gentle pulse.
+Off to disable; Color cycle for a rainbow effect.: Doused to turn off; Color cycle for a rainbow wake.
+Off to disable; Color cycle to match the RPM LEDs.: Doused to turn off; Color cycle to match the RPM lanterns.
+Offset the first curve point to the left or right.: Shift the first course point to port or starboard.
+On for a complete car-specific setup.: Lit for a full vessel-specific riggin'.
+On if the preset should restore dash LED behavior.: Lit if the map should restore spyglass LED behavior.
+On if the preset should restore dash color settings.: Lit if the map should restore spyglass color riggin'.
+On if your base has the LED.: Lit if yer hull sports the lantern.
+Percent is easier to transfer between cars; RPM is more precise.: Percent sails easier between vessels; RPM be sharper.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM for game-driven RPM; Doused to turn off; Lit for steady glow.
+Select the RPM LED display layout on older wheels.: Pick the RPM lantern layout on old helms.
+Select the RPM LED display layout.: Pick the RPM lantern layout.
+Select the hands-off protection algorithm.: Pick the Ghost-Helm Guard scheme.
+Set according to your car's power band.: Set to match yer vessel's wind band.
+Set the left analog stick to behave as buttons or as a D-pad.: Set the port stick to act as triggers or Compass Rose.
+Set the rotary encoder to behave as buttons or as a knob.: Set the capstan dial to act as triggers or a turn-knob.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Set in-game helm ratio first; 540–900 ° be typical for road galleons.
+Skip positional headlight states and use only on/off.: Skip stepped bow-lantern states and use lit/doused only.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Split Watch for separate bite-point control; Lashed Together for one analog clutch.
+Start around 50 % and adjust until downshifts are smooth.: Start nigh 50 % and trim till downshifts sail smooth.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetry for game-driven RPM; Steady Lantern for fixed color; Doused to turn off.
+Throttle output level used for the auto blip.: Full-sail power used for the auto snap.
+Try both modes to see which matches your dash hardware.: Test both ways to see which fits yer spyglass gear.
+Try both modes to see which matches your wheel hardware.: Test both ways to see which fits yer helm gear.
+Try this alternative if the standard wiper compatibility does not work.: Try this other way if standard swabber truce fails.
+Use only when the in-game wheel does not match your physical wheel.: Use only when the game's helm disagrees with yer wooden helm.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Use percent o' max RPM or exact RPM marks for old helm bell points.
+Use percentage of max RPM or exact RPM values for timing points.: Use percent o' max RPM or exact RPM marks for bell points.
+Use the rear wiper stalk input as an ignition/start button.: Use the stern-swabber lever as an ignition/launch trigger.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Use hoist/lower rocker motion for swabbers instead o' separate triggers.
+Key Combination Settings: Trigger Combo Riggin'
+Include Devices: Pack Vessels
+Limit = {limit}°: Reef = {limit}°
+Fully depress throttle once: Stomp full sail all the way once
+Fully depress brake once: Stomp anchor brake all the way once
+Fully depress clutch once: Stomp slip anchor all the way once
+Fully depress the pedal once, then press Calibrate.: Stomp the pedal all the way once, then hit Chart It.
+If you don't have ES wheel, please update it to the newest firmware: If ye don't own an ES helm, update to the freshest firmware, matey
+These colors are not saved to the dash: These colors aren't carved into the spyglass
+More to come...: More booty on the horizon...
+Doesn't overwrite unavailable devices: Won't overwrite vessels out at sea
+These colors are not saved to the wheel: These colors aren't carved into the helm
+'Default: {name}': 'Standard: {name}'
+Rotary {n} mode: Capstan {n} mode
+Device disconnected...: Vessel adrift...
+'Device disconnected. Trying wheel id: {id}...': 'Vessel lost. Hailin'' helm ID: {id}...'
+Preset settings: Treasure Map Riggin'
+Preset name: Map name
+Automatic activation: Auto-unfurl
+Apply automatically: Unfurl automatically
+Apply when selected process is running: Unfurl when chosen ship's process sails
+Process name: Process name
+Select running process: Pick sailin' process
+Default preset: Default map
+Activate if no other automatic preset applies: Unfurl if no other auto map fits
+Delete: Scuttle
+Back: Astern
+Process name filter: Process spyglass filter
+Process list: Fleet o' Processes
+Enter at least three letters: Scratch at least three letters
+Map game force feedback strength to wheel base output strength at different input levels.: Chart game force feedback might to hull output might across input levels.
+Reset all base settings to their default values.: Scuttle all hull riggin' back to standard issue.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Start with Straight Course; use other maps only for wild non-linear feel.
+Use this if the wheel base behaves unexpectedly after tuning.: Use this if the hull acts haunted after tinkerin'.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Colors o' the spyglass RPM lanterns from low tide to redline.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Colors used during the spyglass test flash. Not carved into the spyglass.
+Default colors for the telemetry flag LEDs on the dash.: Standard colors for telemetry signal flag lanterns on the spyglass.
+Green (low), Red (mid), Magenta (high): Emerald (low), Crimson (mid), Royal Magenta (high)
+Only visible in RPM mode; tune per car and track.: Only seen in RPM mode; trim per vessel and sea-track.
+RPM LED activation points as exact RPM values.: RPM lantern light-up points as exact RPM marks.
+RPM LED activation points as percentages of max RPM.: RPM lantern light-up points as percent o' max RPM.
+Reset all dash indicator settings to their default values.: Scuttle all spyglass lantern riggin' back to standard issue.
+Run a preview of the dash RPM and flag indicator patterns.: Fire a preview o' the spyglass RPM and signal flag patterns.
+Set colors that match your preferred flag meanings.: Pick colors matchin' yer favorite signal flag lore.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Pick bold colors for each RPM band so ye spot 'em in a blink.
+Use the Early/Normal/Late presets as a starting point.: Use First Watch / Steady / Last Bell maps as yer startin' chart.
+Use this if LED timing or colors become inconsistent.: Use this if lantern timin' or colors go scurvy.
+Use to verify LED placement and colors without launching a game.: Use to inspect lantern spots and colors without settin' sail.
+Used only for the Test button preview.: Used only for the Fire a Shot preview.
+No generic devices have been added to the detection fix list yet.: No stray vessels added to the spyglass-mend list yet.
+No suitable generic joysticks were found to add to the detection fix list.: No worthy stray tillers spotted to add to the spyglass-mend list.
+Return to the list of configured generic devices.: Sail back to the list o' rigged stray vessels.
+Use after reviewing available joysticks to add to the detection fix list.: Use after eyin' available tillers to add to the spyglass-mend list.
+Calibrate the H-pattern shifter gate positions.: Chart the H-pattern sea-shifter gate slots.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Follow the order on the plank: R, 7th, R, Neutral.'
+Reset the H-pattern auto-blip settings to their default values.: Scuttle H-pattern auto-snap riggin' back to standard issue.
+Use this if throttle blip behavior becomes inconsistent.: Use this if sail-snap starts actin' tipsy.
+Calibrate the handbrake input range.: Chart the anchor-brake input reach.
+Handbrake response curve from raw input to game output.: Anchor-brake course curve from raw pull to game output.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Straight Course for 1:1 pull; use other maps only for a special feel.
+Pull the handbrake fully once when prompted.: Heave the anchor brake all the way back once when hailed.
+Reset the handbrake settings to their default values.: Scuttle anchor-brake riggin' back to standard issue.
+Use this if the handbrake response feels wrong after tuning.: Use this if the anchor brake feels cursed after tinkerin'.
+Show information about the Boxflat application and version.: Show lore 'bout the Boxflat ship and version.
+Use to check the installed version and project links.: Use to check yer installed version and sea routes.
+Apply workarounds so some games detect MOZA devices correctly.: Apply clever tricks so stubborn games spot MOZA gear.
+Automatically load the default preset when Boxflat starts.: Auto-haul the default map when Boxflat sets sail.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Douse with Proton 10+ or Wine 10+; light only if a game still misses the helm.
+Enable if you want Boxflat available without manually launching it.: Light if ye want Boxflat ready at the helm without hailin' it.
+Enable if you want your default preset applied at startup.: Light if ye want yer default map unfurled at launch.
+Enable only when running on startup with background mode active.: Light only when settin' sail at dawn with below-decks mode active.
+Enable to keep presets and device handling active.: Light to keep treasure maps and vessel riggin' alive.
+Enter a number; click Read first to see the current value.: Enter a number; hit Read the Log first to spy the current mark.
+Expose brake calibration controls in the Pedals panel.: Reveal anchor-brake chartin' controls on the Foot Riggin' deck.
+Keep Boxflat running in the background after the window is closed.: Keep Boxflat sailin' below decks after battening down the window.
+Only enable if you need to recalibrate brake limits; use with care.: Light only if ye must re-chart brake reefs; handle with care!
+Read the current value, write a new value, or open the command database.: Read the current mark, carve a new one, or open the Vault o' Scrolls.
+Serial command name to read or write.: Serial order name to read or carve.
+Start Boxflat automatically when you log in.: Set Boxflat to sail automatically when ye board.
+Start Boxflat without showing the main window.: Launch Boxflat without hoistin' the main window.
+Use names from the serial command database.: Use names from the serial Vault o' Scrolls.
+Use only if you know what the command does.: Use only if ye know what cannons that order fires!
+Value to send with the write command.: Doubloon value to send with the carve order.
+Use this if the pedal response feels wrong after tuning.: Use this if the foot riggin' feels cursed after tinkerin'.
+Choose which device settings are included when saving or loading this preset.: Pick which vessel riggin' gets packed when stashin' or haulin' this map.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Plunder a Boxflat .yml map from anywhere in yer hold or open the map chest.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Plunder a shared .yml map, then hit Haul Aboard to rig yer Moza gear.
+Include only the devices you want the preset to control.: Pack only the vessels ye want this map to command.
+Make sure the desired devices are included before saving.: Check that yer chosen vessels be packed before stashin'.
+Name for the preset being saved.: Name for the treasure map bein' stashed.
+Save the current device settings as a preset with the given name.: Stash current vessel riggin' as a map under this name.
+Use a descriptive name that identifies the car or game.: Pick a clear name that marks the vessel or voyage.
+Color of the first sequential shifter LED.: Color o' the first sequential sea-shifter lantern.
+Color of the second sequential shifter LED.: Color o' the second sequential sea-shifter lantern.
+Reset the sequential shifter settings to their default values.: Scuttle sequential sea-shifter riggin' back to standard issue.
+Use this if shift direction or LED behavior becomes inconsistent.: Use this if shiftin' or lanterns go haywire.
+Reset all multifunction stalk compatibility settings to their default values.: Scuttle all signal-lever truce riggin' back to standard issue.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Use this if turn lanterns, bow lights, or swabbers act mutinous.
+Calibrate the analog clutch paddle range.: Chart the analog slip-anchor paddle reach.
+Color of the idle LED effect on the wheel.: Color o' the becalmed lantern glow on the helm.
+Colors of the RGB buttons on the wheel.: Colors o' the RGB triggers on the helm.
+Colors of the RPM indicator LEDs from low to high engine speed.: Colors o' the RPM lanterns from low tide to redline.
+Colors of the additional TSW/Racing-style button cluster.: Colors o' the extra TSW/Racing trigger cluster.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Colors used during the telemetry test flash. Not carved into the helm.
+Copy the current telemetry idle effect and interval to the button idle settings.: Copy current telemetry becalmed glow and tempo to trigger becalmed riggin'.
+Follow the on-screen instructions and fully depress both paddles.: Heed the orders on deck and squeeze both paddles all the way.
+Green (low), Red (mid), Blue (high): Emerald (low), Crimson (mid), Deep Sea Blue (high)
+Only visible on wheels that have the extra TSW buttons.: Only seen on helms sportin' the extra TSW triggers.
+Reset all wheel settings to their default values.: Scuttle all helm riggin' back to standard issue.
+Run a preview of the RPM and button LED telemetry patterns.: Fire a preview o' the RPM and trigger lantern patterns.
+Set per-button colors to help identify controls in the dark.: Paint each trigger so ye find yer bearings in the dark.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Use this if lanterns, paddles, or triggers act scurvy.
+Use this to keep button and RPM idle animations consistent.: Use this to keep trigger and RPM becalmed dances in step.
+White: Pearl White
+White or any dim color to avoid distraction.: Pearl White or a dim hue so ye keep yer eyes on the horizon.
+Calibrate the analog clutch paddle range for older wheel firmware.: Chart the analog slip-anchor paddle reach for old helm firmware.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Colors o' the old helm's RPM lanterns from low tide to redline.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Colors used during the helm test flash. Not carved into the helm.
+Reset all old-wheel settings to their default values.: Scuttle all old-helm riggin' back to standard issue.
+Run a preview of the older wheel's RPM LED patterns.: Fire a preview o' the old helm's RPM lantern patterns.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Use this if lanterns, paddles, or triggers act scurvy on an old helm.
+Language changed: Tongue Swapped
+Restart qBoxflat now to apply the selected language?: Re-launch qBoxflat now to speak the chosen tongue?
+You can keep using qBoxflat and restart later.: Ye can keep sailin' with qBoxflat and re-launch later.
+Restart now: Re-launch Now
+Later: Later, Matey
+Restart failed: Re-launch Ran Aground
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat couldn't re-launch itself. Hoist it again by hand, Cap'n.
+Apply the selected language now?: Speak the chosen tongue right now?
+Apply now: Aye, Apply Now

@@ -104,7 +104,15 @@
   <update_contact>serhii.maleev@gmail.com</update_contact>
 
   <releases>
-    <release version="0.2.0" date="2026-12-27">
+        <release version="0.2.1" date="2026-12-29">
+      <description>
+        <ul>
+          <li>Add bundled Moza R3/R5/R9/R12/R16/R21 and SR-P Lite presets (including ETS2/ATS 2026)</li>
+          <li>Add Base and Game filters to the Presets list</li>
+        </ul>
+      </description>
+    </release>
+<release version="0.2.0" date="2026-12-27">
       <description>
         <ul>
           <li>First standalone Qt-only qBoxflat distribution release</li>

@@ -1,0 +1,703 @@
+Home: Басты бет
+Base: База
+Dash: Дисплей
+Wheel: Рөл
+Wheel Old: Рөл (ескі)
+Pedals: Педальдар
+H-Pattern Shifter: H-үлгілі ауыстырғыш
+Sequential Shifter: Секвенталды ауыстырғыш
+Handbrake: Қол тежегіші
+Multifunction Stalks: Рөл асты иінтіректері
+Universal Hub: Әмбебап хаб
+Presets: Алдын ала баптаулар
+Generic Devices: Жалпы құрылғылар
+Other: Басқа
+About: Бағдарлама туралы
+Effects: Эффектілер
+EQ: Эквалайзер
+Curve: Қисық
+Misc: Әртүрлі
+Colors: Түстер
+General: Жалпы
+RPM: Айналым (RPM)
+Buttons: Батырмалар
+Throttle: Газ
+Brake: Тежегіш
+Clutch: Ілініс
+Info: Ақпарат
+Settings: Баптаулар
+Center: Орталау
+Calibration: Калибрлеу
+Calibrate: Калибрлеу
+Reset: Қалпына келтіру
+Save: Сақтау
+Load: Жүктеу
+Import: Импорттау
+Open Folder: Қалтаны ашу
+Remove: Өшіру
+Go back: Артқа қайту
+Test: Тест
+Play: Ойнату
+Read: Оқу
+Write: Жазу
+Database: Дерекқор
+Close: Жабу
+Connected: Қосылды
+Connecting...: Қосылуда...
+Disconnected: Ажыратылды
+Enabled: Қосылған
+Disabled: Өшірілген
+Device disconnected: Құрылғы ажыратылды
+Show Window: Терезені көрсету
+Hide Window: Терезені жасыру
+Quit: Шығу
+Preset loaded: Алдын ала баптау жүктелді
+'Active preset: {preset}': 'Белсенді баптау: {preset}'
+Running in the background: Фондық режимде жұмыс істеуде
+You can disable this behavior in Other settings: Мұны «Басқа» баптауларында өшіруге болады
+Moza Racing software suite — Qt6/KDE edition: Moza Racing бағдарламалық жасақтамасы — Qt6/KDE нұсқасы
+'Qt/KDE port: {author}': 'Qt/KDE порты: {author}'
+'Upstream Boxflat: {author}': 'Негізгі Boxflat: {author}'
+'License: {license}': 'Лицензия: {license}'
+Links: Сілтемелер
+'{app} repository': '{app} репозиторийі'
+Report a Qt/KDE issue: Qt/KDE ақауы туралы хабарлау
+Upstream Boxflat: Негізгі Boxflat
+FFB Driver (universal-pidff): FFB драйвері (universal-pidff)
+udev rules guide: udev ережелері бойынша нұсқаулық
+Request a feature: Функция сұрау
+Range: Диапазон
+Default: Әдепкі
+Recommended: Ұсынылады
+Wheelbase: Рөл базасы
+Steering position: Рөл күйі
+Adjust center point: Орта нүктесін реттеу
+E-Stop status: Авариялық тоқтату күйі
+Throttle input: Газ сигналы
+Brake input: Тежегіш сигналы
+Clutch input: Ілініс сигналы
+Input: Кіріс
+Core settings: Негізгі баптаулар
+Basic settings: Базалық баптаулар
+Protection: Қорғаныс
+High Speed Damping: Жоғары жылдамдықтағы демпферлеу
+Steering input: Рөл сигналы
+Wheel Rotation Angle: Рөлдің бұрылу бұрышы
+Round and round: Шексіз айналу
+Standby mode: Күту режимі
+Force Feedback: Кері байланыс (FFB)
+E-Stop override: Авариялық тоқтатуды елемеу
+Base torque output: Базаның айналу моменті
+Game FFB strength: Ойынның FFB күші
+Maximum Wheel Speed: Рөлдің ең жоғары жылдамдығы
+Hands-Off Protection: Қолды жіберуден қорғау
+Protection Mode: Қорғаныс режимі
+Mode 1: 1-режим
+Mode 2: 2-режим
+Steering Wheel Inertia: Рөл инерциясы
+Damping Level: Демпферлеу деңгейі
+Trigger Speed: Іске қосылу жылдамдығы
+Wheelbase Effects: Рөл базасының эффектілері
+Natural Inertia: Табиғи инерция
+Wheel Friction: Рөл үйкелісі
+Wheel Damper: Рөл демпфері
+Wheel Spring: Рөл серіппесі
+Game Effects: Ойын эффектілері
+Game Spring: Ойын серіппесі
+Game Damper: Ойын демпфері
+Game Friction: Ойын үйкелісі
+Game Inertia: Ойын инерциясы
+Soft limit: Жұмсақ шектегіш
+Soft Limit Stiffness: Жұмсақ шектегіш қаттылығы
+Soft Limit Strength: Жұмсақ шектегіш күші
+Soft Limit Retain Game FFB: Шектегіште ойын FFB-ін сақтау
+Temperature Control Strategy: Температураны бақылау стратегиясы
+Conservative: Консервативті
+Radical: Радикалды
+Conservative = 50°C, Radical = 60°C: Консервативті = 50°C, Радикалды = 60°C
+Force Feedback Reversal: Кері байланысты аудару (FFB)
+FFB interpolation: FFB интерполяциясы
+Road Sensitivity: Жол сезімталдығы
+Base Status Indicator: База күйінің индикаторы
+Temperatures: Температуралар
+Motor Temperature: Қозғалтқыш температурасы
+MOSFET Temperature: MOSFET температурасы
+MCU Temperature: MCU температурасы
+Compatibility modes: Үйлесімділік режимдері
+Restore default settings: Әдепкі баптауларды қалпына келтіру
+Other settings: Басқа баптаулар
+Application settings: Қолданба баптаулары
+Background settings: Фондық режим баптаулары
+Base Bluetooth: База Bluetooth-ы
+For the mobile app: Мобильді қолданба үшін
+Base FH5 compatibility mode: Базаның FH5 үйлесімділік режимі
+Pedals FH5 compatibility mode: Педальдардың FH5 үйлесімділік режимі
+Please, disable this on Linux: Linux жүйесінде мұны өшіріңіз
+Load default preset on application startup: Қолданба іске қосылғанда әдепкі баптауды жүктеу
+Enable Brake Calibration: Тежегішті калибрлеуді қосу
+Do it at your own risk: Өз тәуекеліңізбен орындаңыз
+Enable Moza detection fixes: Moza анықтау түзетулерін қосу
+Not needed with Proton 10+: Proton 10+ нұсқасында қажет емес
+Run in the background: Фондық режимде орындау
+Run on startup: Жүйемен бірге іске қосу
+Start hidden: Жасырын түрде бастау
+Language: Тіл
+Restart qBoxflat to apply language changes: Тіл өзгерістерін қолдану үшін qBoxflat-ты қайта іске қосыңыз
+Automatic (system): Автоматты (жүйелік)
+Select the interface language.: Интерфейс тілін таңдаңыз.
+Use Automatic to follow your system locale, or choose a specific language.: Жүйе тілін пайдалану үшін «Автоматты» таңдаңыз немесе нақты тілді көрсетіңіз.
+Tray icon: Жүйелік науа белгішесі
+Match system theme or pick a specific icon: Жүйе тақырыбына сәйкестендіру немесе нақты белгішені таңдау
+Automatic (follow theme): Автоматты (тақырып бойынша)
+Monochrome light: Монохромды ашық
+Monochrome dark: Монохромды қараңғы
+Full color (app icon): Толық түсті (қолданба белгішесі)
+Select the system tray icon style.: Жүйелік науа белгішесінің стилін таңдаңыз.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Ашық және қараңғы панельдерге сәйкестендіру үшін «Автоматты» таңдаңыз немесе тұрақты белгішені қойыңыз.
+Custom command: Пайдаланушы командасы
+Command name: Команда атауы
+Value: Мән
+Execute command: Команданы орындау
+Linear: Сызықтық
+S Curve: S-қисық
+Exponential: Экспоненциалды
+Parabolic: Параболалық
+Inverted S: Төңкерілген S
+Range Start: Диапазон басы
+Range End: Диапазон соңы
+Reverse Direction: Бағытты аудару
+Sensor ratio: Датчик арақатынасы
+Handbrake settings: Қол тежегіші баптаулары
+Handbrake Mode: Қол тежегіші режимі
+Handbrake Range: Қол тежегіші диапазоны
+Handbrake Curve: Қол тежегіші қисығы
+Handbrake Calibration: Қол тежегішін калибрлеу
+Axis: Ось
+Button: Батырма
+Button threshold: Батырма шегі
+Pull handbrake fully once: Қол тежегішін бір рет толық тартыңыз
+Save preset: Баптауды сақтау
+Preset Name: Баптау атауы
+Preset files: Баптау файлдары
+Preset list: Баптаулар тізімі
+No presets saved yet: Әзірге сақталған баптаулар жоқ
+Import a .yml preset from disk or open the presets folder: Дискіден .yml баптауын импорттаңыз немесе баптаулар қалтасын ашыңыз
+Save your current settings above or import a .yml preset: Жоғарыда ағымдағы баптауларды сақтаңыз немесе .yml импорттаңыз
+Indicator modes: Индикатор режимдері
+RPM settings: RPM баптаулары
+Timings: Таймингтер
+Dash Colors: Дисплей түстері
+RPM Colors: RPM түстері
+Wheel Colors: Рөл түстері
+Brightness: Жарықтық
+RPM Brightness: RPM жарықтығы
+Buttons Brightness: Батырмалар жарықтығы
+Flag Brightness: Жалауша жарықтығы
+'Off': Өшірулі
+'On ': 'Қосулы '
+Early: Ерте
+Normal: Қалыпты
+Late: Кеш
+Soft: Жұмсақ
+Middle: Орташа
+Hard: Қатты
+Left: Сол жақ
+Right: Оң жақ
+None: Жоқ
+Static: Статикалық
+Breathing: Тыныс алу
+Combined: Біріктірілген
+Split: Бөлінген
+Shift Settings: Беріліс ауыстыру баптаулары
+Reverse Shift Direction: Ауыстыру бағытын аудару
+Auto Downshift Throttle Blip: Төмендетуде автоматты газ беру
+Auto Blip Output: Автоматты газ беру деңгейі
+Auto Blip Duration: Автоматты газ беру ұзақтығы
+Device Calibration: Құрылғыны калибрлеу
+Connected joysticks: Қосылған джойстиктер
+No configured devices: Бапталған құрылғылар жоқ
+Fix Detection: Анықтауды түзету
+Ignore Axes: Осьтерді елемеу
+Ignore Buttons: Батырмаларды елемеу
+Headlights: Фаралар
+Wipers: Әйнек тазалағыштар
+Lights: Жарықтар
+Turn Signals toggle: Бұрылыс сигналдары (ауыстыру)
+Turn Signals hold: Бұрылыс сигналдары (ұстап тұру)
+Base Port: База порты
+Pedals Port: Педальдар порты
+Telemetry: Телеметрия
+Telemetry Mode: Телеметрия режимі
+Startup music: Іске қосылу әуені
+Volume: Дыбыс деңгейі
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Тек бұрыш датчигі
+
+  100% = Тек тензодатчик'
+Accessories: Аксессуарлар
+Blink interval (ms): Жыпылықтау аралығы (мс)
+Blinking Interval: Жыпылықтау аралығы
+Calibrate Paddles: Қалақшаларды калибрлеу
+Clutch Paddles: Ілініс қалақшалары
+Clutch Split Point: Ілініс ілігу нүктесі
+Current Gear: Ағымдағы беріліс
+Cycling instead of discrete buttons: Жеке батырмалар орнына кезекпен ауыстыру
+D-Pad: D-Pad (айқастырма)
+Dash indicator test: Дисплей индикаторын тестілеу
+Default = 100%: Әдепкі = 100%
+Default = 50%: Әдепкі = 50%
+Devices with detection fix: Анықтау түзетуі бар құрылғылар
+Does nothing if your base doesn't have it: Базаңызда болмаса, әсер етпейді
+Dual Clutch Paddles Mode: Қос ілініс қалақшалары режимі
+Easy rev match: Жеңіл айналым сәйкестендіру
+FFB Curve: FFB қисығы
+FFB Equalizer: FFB эквалайзері
+Flag Default Colors: Жалаушалардың әдепкі түстері
+Flags: Жалаушалар
+Flags Indicator: Жалаушалар индикаторы
+Follow instructions here: Осындағы нұсқауларды орындаңыз
+For games that only have on/off headlights: Тек қосу/өшіру фаралары бар ойындар үшін
+Game FFB to Output FFB ratio: Ойын FFB мен шығыс FFB арақатынасы
+General mode: Жалпы режим
+Hold button as long as signal is active: Сигнал белсенді болғанша батырманы ұстап тұру
+Idle: Бос жүріс
+Idle effect: Бос жүріс эффектісі
+Indicator settings: Индикатор баптаулары
+Is it my turn now?: Енді менің кезегім бе?
+Knob (+/-): Бұрағыш (+/-)
+Left Stick Mode: Сол жақ стик режимі
+Match: Сәйкестендіру
+Match with telemetry: Телеметриямен сәйкестендіру
+Miliseconds: Миллисекундтар
+Mode: Режим
+Mostly causes issues: Көбінесе ақау тудырады
+No promising devices: Сәйкес құрылғылар жоқ
+Offsets first curve point to the left: Қисықтың бірінші нүктесін солға жылжытады
+One and done: Бір рет басып өту
+Paddle Shifter Synchronization: Қалақшалы ауыстырғышты синхрондау
+Percent: Пайыз
+Perfectly balanced, as all things should be: Бәрі мінсіз теңдестірілген
+Port 1: Порт 1
+Port 2: Порт 2
+Port 3: Порт 3
+Press button again when canceling: Бас тартқанда батырманы қайта басу
+Pretty immersive: Өте шынайы әсер береді
+Preview: Алдын ала қарау
+Quick wipe emulation: Жылдам сүрту эмуляциясы
+RPM Blinking: RPM жыпылықтауы
+RPM Indicator Display Mode: RPM индикаторын көрсету режимі
+RPM Indicator Mode: RPM индикаторы режимі
+RPM Indicator Timing: RPM индикаторы таймингі
+RPM Mode: RPM режимі
+Rear wiper as ignition: Артқы тазалағыш — оталдыру ретінде
+Repaired non-monotonic handbrake response curve: Монотонды емес қол тежегіші қисығы түзетілді
+Rotary Encoder Mode: Айналмалы энкодер режимі
+S1 Color: S1 түсі
+S2 Color: S2 түсі
+Saving: Сақталуда
+Select music: Әуенді таңдау
+Shift into R > 7th > R > Neutral: 'Ауыстырыңыз: R > 7 > R > Бейтарап'
+Skip positional: Позициялық күйлерді өткізу
+Startup music enabled: Іске қосылу әуені қосулы
+Stick D-Pad Mode: Стик D-Pad режимі
+Stronger around center: Ортасында күштірек
+Telemetry test: Телеметрия тесті
+Throttle blip: Газ беру (блип)
+Timeout minutes: Күту уақыты (минут)
+Unsupported in firmware: Микробағдарламада қолдау көрсетілмейді
+Up/Down instead of discrete buttons: Жеке батырмалар орнына Жоғары/Төмен
+Use the same buttons as paddle shifters. Works with USB now!: Рөл қалақшаларымен бірдей батырмаларды пайдалану. Енді USB арқылы да жұмыс істейді!
+Very loud over 20: 20-дан жоғары өте қатты
+We are so in sync!: Толық синхрондалдық!
+Wheel indicator test: Рөл индикаторы тесті
+Wipers alternative: Балама әйнек тазалағыштар
+'"Improves" FFB by interpolating between values.': Мәндер арасында интерполяция жасау арқылы FFB-ді «жақсартады».
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = тек бұрыш датчигі; 100 % = тек тензодатчик. Егер Load Cell жинағы болса, 100 % қойыңыз.
+0 – 30 min: 0 – 30 мин
+10 for a centered curve.: Орталанған қисық үшін 10.
+10 for daytime; lower in a dark room.: Күндіз 10; қараңғы бөлмеде азайтыңыз.
+10 min: 10 мин
+10 min, or 0 to keep idle lighting always off.: 10 мин, немесе бос жүріс жарығын өшірулі ұстау үшін 0.
+100 % for a linear brake curve.: Сызықтық тежегіш қисығы үшін 100 %.
+100 % for a linear clutch curve.: Сызықтық ілініс қисығы үшін 100 %.
+100 % for a linear curve.: Сызықтық қисық үшін 100 %.
+100 % for a linear throttle curve.: Сызықтық газ қисығы үшін 100 %.
+100 % for daytime; lower at night.: Күндіз 100 %; түнде азайтыңыз.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Көпшілік үшін 100 %; рөл тым ауыр болса ғана азайтыңыз. FFB жұмыс істемесе 95 % байқап көріңіз.
+100 % if the game uses a centering spring; lower otherwise.: Ойын орталау серіппесін қолданса 100 %; әйтпесе төмендетіңіз.
+100–300 ms is typical; shorter for fast gearboxes.: Әдетте 100–300 мс; жылдам қораптар үшін қысқарақ.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS рөлдері үшін 1100; рөліңізге сәйкес белгіні таңдаңыз.
+120 kph is a safe starting point.: 120 км/сағ — сенімді бастапқы мән.
+15 for daytime; lower at night.: Күндіз 15; түнде азайтыңыз.
+20 % for a linear brake curve.: Сызықтық тежегіш қисығы үшін 20 %.
+20 % for a linear clutch curve.: Сызықтық ілініс қисығы үшін 20 %.
+20 % for a linear curve.: Сызықтық қисық үшін 20 %.
+20 % for a linear throttle curve.: Сызықтық газ қисығы үшін 20 %.
+20 or lower; the base speaker can be very loud above 20.: 20 немесе одан төмен; база динамигі 20-дан жоғарыда өте қатты болуы мүмкін.
+250 is a balanced starting point.: 250 — теңдестірілген бастапқы мән.
+250 ms for a clear but not distracting blink.: Анық, бірақ алаңдатпайтын жыпылықтау үшін 250 мс.
+2500 ms for a gentle effect.: Жұмсақ эффект үшін 2500 мс.
+2500 ms for a gentle pulse.: Бірқалыпты пульс үшін 2500 мс.
+40 % for a linear brake curve.: Сызықтық тежегіш қисығы үшін 40 %.
+40 % for a linear clutch curve.: Сызықтық ілініс қисығы үшін 40 %.
+40 % for a linear curve.: Сызықтық қисық үшін 40 %.
+40 % for a linear throttle curve.: Сызықтық газ қисығы үшін 40 %.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 — теңдестірілген; тегістік үшін төмендетіңіз, егжей-тегжейлілік үшін көтеріңіз.
+50 % is a balanced starting point.: 50 % — теңдестірілген бастапқы мән.
+50 %; adjust to taste.: 50 %; қалауыңызша реттеңіз.
+50 %; increase for more tire scrub feel.: 50 %; шинаның жолмен ілінісін көбірек сезіну үшін көтеріңіз.
+50 %; reduce if effects feel exaggerated.: 50 %; эффектілер тым күшті сезілсе азайтыңыз.
+6 provides a clear but not harsh limit.: 6 анық, бірақ дөрекі емес шектеу береді.
+60 % for a linear brake curve.: Сызықтық тежегіш қисығы үшін 60 %.
+60 % for a linear clutch curve.: Сызықтық ілініс қисығы үшін 60 %.
+60 % for a linear curve.: Сызықтық қисық үшін 60 %.
+60 % for a linear throttle curve.: Сызықтық газ қисығы үшін 60 %.
+80 % for a linear brake curve.: Сызықтық тежегіш қисығы үшін 80 %.
+80 % for a linear clutch curve.: Сызықтық ілініс қисығы үшін 80 %.
+80 % for a linear curve.: Сызықтық қисық үшін 80 %.
+80 % for a linear throttle curve.: Сызықтық газ қисығы үшін 80 %.
+Activation threshold when the handbrake is in Button mode.: Қол тежегіші «Батырма» режимінде болғанда іске қосылу шегі.
+Adjust the strength of each force feedback frequency band.: Кері байланыстың әр жиілік жолағының күшін реттеңіз.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Алдын ала баптауды қолдану үшін «Жол сезімталдығы» жүгірткісін пайдаланыңыз, содан кейін жеке жолақтарды дәлдеңіз.
+Adjust to match your car's clutch engagement point.: Көлігіңіздің ілініс ілігу нүктесіне сәйкес реттеңіз.
+All off: Бәрі өшірулі
+Automatically blip the throttle on downshifts with an H-pattern shifter.: H-үлгілі ауыстырғышпен төменгі беріліске түскенде автоматты түрде газ беру.
+Axis for analog control; Button if your game only supports digital handbrake input.: Аналогты басқару үшін «Ось»; ойын тек цифрлық қол тежегішін қолдаса «Батырма».
+Bite point for the split clutch paddles.: Бөлінген ілініс қалақшаларының ілігу нүктесі.
+Blend between angle sensor and load cell for brake input.: Тежегіш сигналы үшін бұрыш датчигі мен тензодатчикті араластыру.
+Blink interval for the RPM indicator in milliseconds.: RPM индикаторының жыпылықтау аралығы (миллисекундпен).
+Blink interval for the button idle LED effect.: Батырмалардың бос жүріс LED эффектісінің жыпылықтау аралығы.
+Blink interval for the idle LED effect.: Бос жүріс LED эффектісінің жыпылықтау аралығы.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Ескі рөлдің RPM индикаторының жыпылықтау аралығы (мс).
+Blink interval for the telemetry idle LED effect.: Телеметрия бос жүріс LED эффектісінің жыпылықтау аралығы.
+Calibrate automatically using the Calibration button.: «Калибрлеу» батырмасы арқылы автоматты түрде калибрлеңіз.
+Choose by ear; preview with the Play button.: Құлақпен таңдаңыз; «Ойнату» батырмасымен тыңдап көріңіз.
+Choose how the RPM LEDs are controlled.: RPM жарықдиодтарын басқару тәсілін таңдаңыз.
+Choose how the clutch paddles behave.: Ілініс қалақшаларының жұмыс тәртібін таңдаңыз.
+Choose how the dash RPM LEDs are controlled.: Дисплейдің RPM жарықдиодтарын басқару тәсілін таңдаңыз.
+Choose how the dash flag LEDs are controlled.: Дисплейдің жалауша жарықдиодтарын басқару тәсілін таңдаңыз.
+Choose how the older wheel's RPM LEDs are controlled.: Ескі рөлдің RPM жарықдиодтарын басқару тәсілін таңдаңыз.
+Choose whether the handbrake is read as an analog axis or a digital button.: Қол тежегішінің аналогты ось немесе цифрлық батырма ретінде оқылуын таңдаңыз.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Тыныш жұмыс үшін Консервативті (50 °C); тұрақты өнімділік үшін Радикалды (60 °C).
+Constant: Тұрақты
+Buttons for most sims; Knob if the game supports encoder input.: Көптеген симуляторлар үшін «Батырмалар»; ойын энкодерді қолдаса «Бұрағыш».
+Cycle through headlight modes instead of using discrete buttons.: Жеке батырмалар орнына фара режимдерін кезекпен ауыстыру.
+Cycle through wiper modes instead of using discrete buttons.: Жеке батырмалар орнына әйнек тазалағыш режимдерін кезекпен ауыстыру.
+D-Pad for menu navigation; Buttons for extra inputs.: Мәзірде шарлау үшін D-Pad; қосымша командалар үшін «Батырмалар».
+Damping applied at high wheel speeds.: Рөлдің жоғары айналу жылдамдығында қолданылатын демпферлеу.
+Damping effect generated by the wheel base.: Рөл базасы жасайтын демпферлеу эффектісі.
+Disable if you do not use the MOZA mobile app.: MOZA мобильді қолданбасын пайдаланбасаңыз, өшіріңіз.
+Disable on Linux; only enable if FH5 fails to detect the base.: Linux-та өшіріңіз; FH5 базаны танымаса ғана қосыңыз.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux-та өшіріңіз; FH5 педальдарды танымаса ғана қосыңыз.
+Emulate a single quick wipe when a wiper mode is activated.: Тазалағыш режимі қосылғанда бір реттік жылдам сүртуді эмуляциялау.
+Enable Bluetooth on the wheel base for the mobile app.: Мобильді қолданба үшін рөл базасында Bluetooth-ды қосу.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Педальдарда Forza Horizon 5 үйлесімділік режимін қосу.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Рөл базасында Forza Horizon 5 үйлесімділік режимін қосу.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Кері байланыс (FFB) шығысын қосу. (ҚОСУЛЫ күйі FFB белсенді екенін білдіреді.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Рөлді жібергенде қажетсіз тербелістерді азайту үшін қолды жіберуден қорғауды қосыңыз.
+Enable the base status LED.: База күйінің жарықдиодын қосу.
+Fan and thermal control strategy.: Желдеткіш және жылуды басқару стратегиясы.
+Friction effect generated by the wheel base.: Рөл базасы жасайтын үйкеліс эффектісі.
+Gain for game-generated damper effects.: Ойын жасайтын демпфер эффектілерінің күшеюі.
+Gain for game-generated friction effects.: Ойын жасайтын үйкеліс эффектілерінің күшеюі.
+Gain for game-generated inertia effects.: Ойын жасайтын инерция эффектілерінің күшеюі.
+Gain for game-generated spring effects.: Ойын жасайтын серіппе эффектілерінің күшеюі.
+Global road texture and detail sensitivity.: Жол бедері мен ұсақ бөлшектерге жалпы сезімталдық.
+Keep game FFB active when the soft limit is engaged.: Жұмсақ шектегіш іске қосылғанда ойын FFB-ін белсенді күйде сақтау.
+Maximum rotational speed of the wheel.: Рөлдің ең жоғары айналу жылдамдығы.
+Maximum torque output delivered by the wheel base.: Рөл базасы беретін ең жоғары айналу моменті.
+NEVER use it. It actually breaks FFB in a lot of games: ЕШҚАШАН қолданбаңыз. Бұл көптеген ойындарда FFB-ді бұзады
+Overall strength of game force feedback.: Ойынның жалпы кері байланыс (FFB) күші.
+Put the wheel base into standby mode.: Рөл базасын күту режиміне ауыстыру.
+Reverse the direction of force feedback.: Кері байланыс бағытын аудару.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Рөлдің орта нүктесін орнату. Рөлді түзу қойып, «Орталау» батырмасын басыңыз.
+Total rotation angle from lock to lock.: Бір шеттен екінші шетке дейінгі жалпы бұрылу бұрышы.
+Speed at which high-speed damping begins to apply.: Жоғары жылдамдықты демпферлеу іске қосылатын жылдамдық.
+Spring effect pulling the wheel to center.: Рөлді ортаға тартатын серіппе эффектісі.
+Stiffness of the soft limit at the rotation boundary.: Айналу шегіндегі жұмсақ шектегіштің қаттылығы.
+Strength of the soft limit effect.: Жұмсақ шектегіш эффектісінің күші.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Алдымен 1-режимді байқап көріңіз; тербеліс қалса, 2-режимге ауысыңыз.
+Use sparingly; too much damping makes the wheel feel muddy.: Абайлап қолданыңыз; тым көп демпферлеу рөлді ауыр әрі бұлыңғыр етеді.
+Leave at 0 % unless high-speed rotation feels unstable.: Жоғары жылдамдықтағы айналу тұрақсыз болмаса, 0 % күйінде қалдырыңыз.
+Leave at 100 % unless you need to limit wheel spin.: Рөл айналуын шектеу қажет болмаса, 100 % күйінде қалдырыңыз.
+Start at 100 %.: 100 %-дан бастаңыз.
+Start at 100 %; cut rumble by lowering this band.: 100 %-дан бастаңыз; дірілді азайту үшін осы жолақты төмендетіңіз.
+Start at 100 %; raise slightly for more high-frequency detail.: 100 %-дан бастаңыз; жоғары жиілікті бөлшектерді арттыру үшін сәл көтеріңіз.
+Start at 80 % and adjust per game.: 80 %-дан бастап, әр ойынға қарай реттеңіз.
+Keep on unless debugging or using an E-Stop.: Ақау іздеу немесе авариялық тоқтату қолданылмаса, қосулы қалдырыңыз.
+Keep off during normal use.: Қалыпты жұмыста өшірулі қалдырыңыз.
+Off; enable only if a specific game inverts FFB.: Өшірулі; ойын FFB-ді аударып жіберсе ғана қосыңыз.
+Off for normal operation; enable only if the pedal input is inverted.: Қалыпты жұмыста өшірулі; педаль сигналы аударылған болса ғана қосыңыз.
+Off for normal operation; enable only if the input is inverted.: Қалыпты жұмыста өшірулі; сигнал аударылған болса ғана қосыңыз.
+Off for normal operation; enable only if upshift/downshift are swapped.: Қалыпты жұмыста өшірулі; жоғары/төмен ауыстыру орындары ауысса ғана қосыңыз.
+Reverse the brake pedal direction.: Тежегіш педалінің бағытын аудару.
+Reverse the clutch pedal direction.: Ілініс педалінің бағытын аудару.
+Reverse the throttle pedal direction.: Газ педалінің бағытын аудару.
+Reverse the handbrake input direction.: Қол тежегіші сигналының бағытын аудару.
+Reverse the shift direction of the sequential shifter.: Секвенталды ауыстырғыштың ауыстыру бағытын аудару.
+'On': Қосулы
+Play a startup sound when the base powers on.: База қосылғанда іске қосылу дыбысын ойнату.
+Play the selected startup music track now.: Таңдалған іске қосылу әуенін қазір ойнату.
+Select the startup music track.: Іске қосылу әуенін таңдау.
+Startup music volume.: Іске қосылу әуенінің дыбыс деңгейі.
+Use to preview the selected track and volume.: Таңдалған әуен мен дыбыс деңгейін алдын ала тыңдау үшін пайдаланыңыз.
+Off if you prefer a silent startup.: Дыбыссыз іске қосылуды қаласаңыз, өшіріңіз.
+FFB equalizer band at 10 Hz.: 10 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB equalizer band at 15 Hz.: 15 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB equalizer band at 25 Hz.: 25 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB equalizer band at 40 Hz.: 40 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB equalizer band at 60 Hz.: 60 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB equalizer band at 100 Hz.: 100 Гц жиіліктегі FFB эквалайзер жолағы.
+FFB curve output at 20 % game FFB input.: 20 % ойын FFB кірісіндегі FFB қисығының шығысы.
+FFB curve output at 40 % game FFB input.: 40 % ойын FFB кірісіндегі FFB қисығының шығысы.
+FFB curve output at 60 % game FFB input.: 60 % ойын FFB кірісіндегі FFB қисығының шығысы.
+FFB curve output at 80 % game FFB input.: 80 % ойын FFB кірісіндегі FFB қисығының шығысы.
+FFB curve output at 100 % game FFB input.: 100 % ойын FFB кірісіндегі FFB қисығының шығысы.
+Brake curve output at 20 % raw input.: 20 % бастапқы кірістегі тежегіш қисығының шығысы.
+Brake curve output at 40 % raw input.: 40 % бастапқы кірістегі тежегіш қисығының шығысы.
+Brake curve output at 60 % raw input.: 60 % бастапқы кірістегі тежегіш қисығының шығысы.
+Brake curve output at 80 % raw input.: 80 % бастапқы кірістегі тежегіш қисығының шығысы.
+Brake curve output at 100 % raw input.: 100 % бастапқы кірістегі тежегіш қисығының шығысы.
+Throttle curve output at 20 % raw input.: 20 % бастапқы кірістегі газ қисығының шығысы.
+Throttle curve output at 40 % raw input.: 40 % бастапқы кірістегі газ қисығының шығысы.
+Throttle curve output at 60 % raw input.: 60 % бастапқы кірістегі газ қисығының шығысы.
+Throttle curve output at 80 % raw input.: 80 % бастапқы кірістегі газ қисығының шығысы.
+Throttle curve output at 100 % raw input.: 100 % бастапқы кірістегі газ қисығының шығысы.
+Clutch curve output at 20 % raw input.: 20 % бастапқы кірістегі ілініс қисығының шығысы.
+Clutch curve output at 40 % raw input.: 40 % бастапқы кірістегі ілініс қисығының шығысы.
+Clutch curve output at 60 % raw input.: 60 % бастапқы кірістегі ілініс қисығының шығысы.
+Clutch curve output at 80 % raw input.: 80 % бастапқы кірістегі ілініс қисығының шығысы.
+Clutch curve output at 100 % raw input.: 100 % бастапқы кірістегі ілініс қисығының шығысы.
+Handbrake curve output at 20 % raw input.: 20 % бастапқы кірістегі қол тежегіші қисығының шығысы.
+Handbrake curve output at 40 % raw input.: 40 % бастапқы кірістегі қол тежегіші қисығының шығысы.
+Handbrake curve output at 60 % raw input.: 60 % бастапқы кірістегі қол тежегіші қисығының шығысы.
+Handbrake curve output at 80 % raw input.: 80 % бастапқы кірістегі қол тежегіші қисығының шығысы.
+Handbrake curve output at 100 % raw input.: 100 % бастапқы кірістегі қол тежегіші қисығының шығысы.
+Throttle pedal minimum raw value.: Газ педалінің ең төменгі бастапқы мәні.
+Throttle pedal maximum raw value.: Газ педалінің ең жоғары бастапқы мәні.
+Brake pedal minimum raw value.: Тежегіш педалінің ең төменгі бастапқы мәні.
+Brake pedal maximum raw value.: Тежегіш педалінің ең жоғары бастапқы мәні.
+Clutch pedal minimum raw value.: Ілініс педалінің ең төменгі бастапқы мәні.
+Clutch pedal maximum raw value.: Ілініс педалінің ең жоғары бастапқы мәні.
+RPM at which the first (lowest) LED turns on.: Бірінші (ең төменгі) жарықдиод жанатын RPM мәні.
+RPM at which the second LED turns on.: Екінші жарықдиод жанатын RPM мәні.
+RPM at which the third LED turns on.: Үшінші жарықдиод жанатын RPM мәні.
+RPM at which the fourth LED turns on.: Төртінші жарықдиод жанатын RPM мәні.
+RPM at which the fifth LED turns on.: Бесінші жарықдиод жанатын RPM мәні.
+RPM at which the sixth LED turns on.: Алтыншы жарықдиод жанатын RPM мәні.
+RPM at which the seventh LED turns on.: Жетінші жарықдиод жанатын RPM мәні.
+RPM at which the eighth LED turns on.: Сегізінші жарықдиод жанатын RPM мәні.
+RPM at which the ninth LED turns on.: Тоғызыншы жарықдиод жанатын RPM мәні.
+RPM at which the tenth (highest) LED turns on.: Оныншы (ең жоғары) жарықдиод жанатын RPM мәні.
+Brightness of the RGB buttons.: RGB батырмаларының жарықтығы.
+Brightness of the RPM LEDs.: RPM жарықдиодтарының жарықтығы.
+Brightness of the dash RPM LEDs.: Дисплейдің RPM жарықдиодтарының жарықтығы.
+Brightness of the dash flag LEDs.: Дисплейдің жалауша жарықдиодтарының жарықтығы.
+Brightness of the older wheel's RPM LEDs.: Ескі рөлдің RPM жарықдиодтарының жарықтығы.
+Brightness of the sequential shifter LEDs.: Секвенталды ауыстырғыш жарықдиодтарының жарықтығы.
+Enable for cars without auto-blip if you heel-and-toe manually.: Автоматты газ беруі жоқ көліктер үшін қосыңыз.
+Enable for games that have only a simple headlight on/off control.: Фараны тек қосу/өшіру басқаруы бар ойындар үшін қосыңыз.
+Enable for games that only support a single headlight toggle.: Тек бір фара ауыстырғышын қолдайтын ойындар үшін қосыңыз.
+Enable for games that only support a single wiper toggle.: Тек бір әйнек тазалағыш ауыстырғышын қолдайтын ойындар үшін қосыңыз.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Артқы әйнек тазалағышты оталдыру ретінде пайдалану үшін қосыңыз.
+Enable for powerful bases if the wheel oscillates when released.: Қуатты базаларда рөлді жібергенде тербеліс болса қосыңыз.
+Enable if the preset targets a car driven with a sequential shifter.: Баптау секвенталды ауыстырғышы бар көлікке арналса қосыңыз.
+Enable if the preset targets a car driven with an H-pattern shifter.: Баптау H-үлгілі ауыстырғышы бар көлікке арналса қосыңыз.
+Enable if the preset targets a car driven with multifunction stalks.: Баптау рөл асты иінтіректері бар көлікке арналса қосыңыз.
+Enable if the preset targets a car that uses the handbrake.: Баптау қол тежегішін қолданатын көлікке арналса қосыңыз.
+Enable if you want the sequential module and paddles to share bindings.: Секвенталды модуль мен қалақшалар ортақ батырмаларды қолдануы үшін қосыңыз.
+Enable if you want to retain road feel at the limit.: Шектегіште жолды сезінуді сақтау үшін қосыңыз.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Режим ауыспас бұрын қысқа сүрту сигналы қажет болса қосыңыз.
+Enable if your game expects a held input for turn signals.: Ойын бұрылыс сигналдары үшін батырманы ұстап тұруды талап етсе қосыңыз.
+Enable if your game expects a toggle input for turn signals.: Ойын бұрылыс сигналдары үшін бір рет басып ауыстыруды талап етсе қосыңыз.
+Enable only the combinations you use frequently to avoid accidental triggers.: Кездейсоқ басылуды болдырмау үшін тек жиі қолданатын тіркесімдерді қосыңыз.
+Enable or disable wheel button combinations for quick settings changes.: Жылдам баптау үшін рөл батырмаларының тіркесімдерін қосу немесе өшіру.
+Flags for game telemetry; On for a static display; Off to disable.: Ойын телеметриясы үшін «Жалаушалар»; статикалық көрсету үшін «Қосулы»; өшіру үшін «Өшірулі».
+Games usually provide their own centering spring; set this low.: Ойындар әдетте өз орталау серіппесін береді; бұл мәнді төмендетіңіз.
+General simulated rotational inertia added to all wheel movement.: Барлық рөл қозғалысына қосылатын жалпы модельденген айналу инерциясы.
+Handbrake range end (maximum value).: Қол тежегіші диапазонының соңы (ең жоғары мән).
+Handbrake range start (minimum value).: Қол тежегіші диапазонының басы (ең төменгі мән).
+Hold the turn signal button for as long as the signal should stay active.: Сигнал белсенді болуы тиіс уақыт бойы бұрылыс сигналы батырмасын ұстап тұрыңыз.
+How long the throttle blip lasts.: Газ беру (блип) ұзақтығы.
+Include H-pattern shifter settings in this preset.: Осы баптауға H-үлгілі ауыстырғыш баптауларын қосу.
+Include base (wheelbase) settings in this preset.: Осы баптауға рөл базасының баптауларын қосу.
+Include dash LED colors in this preset.: Осы баптауға дисплей LED түстерін қосу.
+Include dash indicator settings in this preset.: Осы баптауға дисплей индикатор баптауларын қосу.
+Include handbrake settings in this preset.: Осы баптауға қол тежегіші баптауларын қосу.
+Include multifunction stalk settings in this preset.: Осы баптауға рөл асты иінтіректері баптауларын қосу.
+Include pedal settings in this preset.: Осы баптауға педаль баптауларын қосу.
+Include sequential shifter settings in this preset.: Осы баптауға секвенталды ауыстырғыш баптауларын қосу.
+Include wheel LED colors in this preset.: Осы баптауға рөл LED түстерін қосу.
+Include wheel settings in this preset.: Осы баптауға рөл баптауларын қосу.
+Inertia applied by hands-off protection when you release the wheel.: Рөлді жібергенде қолды жіберуден қорғау қолданатын инерция.
+LED animation played on the RGB buttons when telemetry shows idle.: Телеметрия бос жүрісті көрсеткенде RGB батырмаларында ойнатылатын LED анимациясы.
+LED animation played on the RPM LEDs when telemetry shows idle.: Телеметрия бос жүрісті көрсеткенде RPM жарықдиодтарында ойнатылатын LED анимациясы.
+LED animation played when the wheel is idle.: Рөл бос тұрғанда ойнатылатын LED анимациясы.
+Low values add realism; high values can mask details.: Төмен мәндер шынайылық қосады; жоғары мәндер ұсақ бөлшектерді басып тастауы мүмкін.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Секвенталды ауыстырғыш рөл қалақшаларымен бірдей батырмаларды қолданады.
+Make turn signals toggle on/off with each press instead of being held.: Бұрылыс сигналдарын ұстап тұру орнына әр басқан сайын қосып/өшіру.
+Middle for most users; Soft for quieter operation.: Көпшілік үшін «Орташа»; тыныш жұмыс үшін «Жұмсақ».
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Бос жүріс жарығы қосылғанға дейінгі әрекетсіздік минуттары. 0 — өшіру.
+Off by default; enable only if you want per-preset wheel colors.: Әдепкі бойынша өшірулі; тек баптауға сай рөл түстері қажет болса қосыңыз.
+Off to disable idle lighting; Breathing for a subtle effect.: Бос жүріс жарығын өшіру үшін «Өшірулі»; жұмсақ эффект үшін «Тыныс алу».
+Off to disable; Color cycle for a rainbow effect.: Өшіру үшін «Өшірулі»; кемпірқосақ эффектісі үшін түс циклі.
+Off to disable; Color cycle to match the RPM LEDs.: Өшіру үшін «Өшірулі»; RPM жарықдиодтарына сәйкес түс циклі.
+Offset the first curve point to the left or right.: Қисықтың бірінші нүктесін солға немесе оңға жылжыту.
+On for a complete car-specific setup.: Көлікке арналған толық баптау үшін «Қосулы».
+On if the preset should restore dash LED behavior.: Баптау дисплей LED күйін қалпына келтіруі тиіс болса «Қосулы».
+On if the preset should restore dash color settings.: Баптау дисплей түстерін қалпына келтіруі тиіс болса «Қосулы».
+On if your base has the LED.: Базаңызда осы жарықдиод болса «Қосулы».
+Percent is easier to transfer between cars; RPM is more precise.: Пайызды көліктер арасында тасымалдау оңай; RPM дәлірек.
+RPM for game-driven RPM; Off to disable; On for a static display.: Ойын айналымы үшін «RPM»; өшіру үшін «Өшірулі»; статикалық көрсету үшін «Қосулы».
+Select the RPM LED display layout on older wheels.: Ескі рөлдерде RPM жарықдиодтарының көрсету сұлбасын таңдаңыз.
+Select the RPM LED display layout.: RPM жарықдиодтарының көрсету сұлбасын таңдаңыз.
+Select the hands-off protection algorithm.: Қолды жіберуден қорғау алгоритмін таңдаңыз.
+Set according to your car's power band.: Көлігіңіздің қуат диапазонына сәйкес орнатыңыз.
+Set the left analog stick to behave as buttons or as a D-pad.: Сол жақ аналогты стикті батырмалар немесе D-Pad ретінде орнатыңыз.
+Set the rotary encoder to behave as buttons or as a knob.: Айналмалы энкодерді батырмалар немесе бұрағыш ретінде орнатыңыз.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Алдымен ойын ішіндегі рөл бұрышын реттеңіз; жол көліктері үшін әдетте 540–900 °.
+Skip positional headlight states and use only on/off.: Фаралардың позициялық күйлерін өткізіп, тек қосу/өшіруді қолдану.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Ілігу нүктесін басқару үшін «Бөлінген»; біртұтас аналогты ілініс үшін «Біріктірілген».
+Start around 50 % and adjust until downshifts are smooth.: Шамамен 50 %-дан бастап, төмендету тегіс болғанша реттеңіз.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Ойын айналымы үшін «Телеметрия»; тұрақты түс үшін «Статикалық»; өшіру үшін «Өшірулі».
+Throttle output level used for the auto blip.: Автоматты газ беру үшін қолданылатын газ деңгейі.
+Try both modes to see which matches your dash hardware.: Дисплей жабдығыңызға қайсысы сәйкес келетінін көру үшін екі режимді де байқап көріңіз.
+Try both modes to see which matches your wheel hardware.: Рөл жабдығыңызға қайсысы сәйкес келетінін көру үшін екі режимді де байқап көріңіз.
+Try this alternative if the standard wiper compatibility does not work.: Қалыпты тазалағыш режимі жұмыс істемесе, осы баламаны байқап көріңіз.
+Use only when the in-game wheel does not match your physical wheel.: Тек ойындағы рөл нақты рөліңізге сәйкес келмегенде ғана қолданыңыз.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Ескі рөл тайминг нүктелері үшін ең жоғары RPM пайызын немесе нақты RPM мәндерін пайдаланыңыз.
+Use percentage of max RPM or exact RPM values for timing points.: Тайминг нүктелері үшін ең жоғары RPM пайызын немесе нақты RPM мәндерін пайдаланыңыз.
+Use the rear wiper stalk input as an ignition/start button.: Артқы тазалағыш иінтірегін оталдыру/іске қосу батырмасы ретінде пайдалану.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Әйнек тазалағышты басқару үшін жеке батырмалар орнына жоғары/төмен тербеу қозғалысын қолдану.
+Key Combination Settings: Батырма тіркесімдері
+Include Devices: Құрылғыларды қосу
+Limit = {limit}°: Шек = {limit}°
+Fully depress throttle once: Газ педалін бір рет толық басыңыз
+Fully depress brake once: Тежегіш педалін бір рет толық басыңыз
+Fully depress clutch once: Ілініс педалін бір рет толық басыңыз
+Fully depress the pedal once, then press Calibrate.: Педальді бір рет толық басып, содан кейін «Калибрлеу» түймесін басыңыз.
+If you don't have ES wheel, please update it to the newest firmware: Егер ES рөлі болмаса, ең жаңа микробағдарламаға жаңартыңыз
+These colors are not saved to the dash: Бұл түстер дисплейде сақталмайды
+More to come...: Алда тағы да болады...
+Doesn't overwrite unavailable devices: Қолжетімсіз құрылғыларды қайта жазбайды
+These colors are not saved to the wheel: Бұл түстер рөлде сақталмайды
+'Default: {name}': 'Әдепкі: {name}'
+Rotary {n} mode: Энкодер {n} режимі
+Device disconnected...: Құрылғы ажыратылды...
+'Device disconnected. Trying wheel id: {id}...': 'Құрылғы ажыратылды. Рөл ID тексерілуде: {id}...'
+Preset settings: Алдын ала баптау параметрлері
+Preset name: Баптау атауы
+Automatic activation: Автоматты белсендіру
+Apply automatically: Автоматты түрде қолдану
+Apply when selected process is running: Таңдалған үдеріс іске қосылғанда қолдану
+Process name: Үдеріс атауы
+Select running process: Іске қосылған үдерісті таңдау
+Default preset: Әдепкі баптау
+Activate if no other automatic preset applies: Басқа автоматты баптау сәйкес келмесе белсендіру
+Delete: Жою
+Back: Артқа
+Process name filter: Үдеріс атауы сүзгісі
+Process list: Үдерістер тізімі
+Enter at least three letters: Кемінде үш әріп енгізіңіз
+Map game force feedback strength to wheel base output strength at different input levels.: Әртүрлі кіріс деңгейлерінде ойынның FFB күшін рөл базасының шығыс күшіне сәйкестендіреді.
+Reset all base settings to their default values.: Барлық база баптауларын әдепкі мәндерге қалпына келтіру.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: «Сызықтық» баптауынан бастаңыз; басқасын тек арнайы сызықтық емес жауап қажет болса таңдаңыз.
+Use this if the wheel base behaves unexpectedly after tuning.: Реттеуден кейін рөл базасы дұрыс жұмыс істемесе пайдаланыңыз.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Төменнен жоғары айналымға дейінгі дисплей RPM жарықдиодтарының түстері.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Дисплей индикаторын тестілеу кезіндегі түстер. Бұлар дисплейде сақталмайды.
+Default colors for the telemetry flag LEDs on the dash.: Дисплейдегі телеметрия жалауша жарықдиодтарының әдепкі түстері.
+Green (low), Red (mid), Magenta (high): Жасыл (төмен), Қызыл (орташа), Күлгін (жоғары)
+Only visible in RPM mode; tune per car and track.: Тек RPM режимінде көрінеді; әр көлік пен трассаға қарай реттеңіз.
+RPM LED activation points as exact RPM values.: Нақты RPM мәндері ретіндегі RPM жарықдиодтарының жану нүктелері.
+RPM LED activation points as percentages of max RPM.: Ең жоғары RPM пайызы ретіндегі RPM жарықдиодтарының жану нүктелері.
+Reset all dash indicator settings to their default values.: Барлық дисплей индикаторы баптауларын әдепкі мәндерге қалпына келтіру.
+Run a preview of the dash RPM and flag indicator patterns.: Дисплейдің RPM және жалауша индикаторы үлгілерін алдын ала қарауды іске қосу.
+Set colors that match your preferred flag meanings.: Қалаған жалауша мәндеріне сәйкес түстерді орнатыңыз.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Жылдам оқу үшін әр RPM диапазонына айқын түстерді таңдаңыз.
+Use the Early/Normal/Late presets as a starting point.: Бастапқы нүкте ретінде Ерте/Қалыпты/Кеш баптауларын пайдаланыңыз.
+Use this if LED timing or colors become inconsistent.: Жарықдиод таймингі немесе түстері бұзылса пайдаланыңыз.
+Use to verify LED placement and colors without launching a game.: Ойынды іске қоспай жарықдиодтардың орналасуы мен түстерін тексеру үшін пайдаланыңыз.
+Used only for the Test button preview.: Тек «Тест» батырмасының алдын ала қарауы үшін қолданылады.
+No generic devices have been added to the detection fix list yet.: Анықтауды түзету тізіміне әлі ешқандай жалпы құрылғы қосылмаған.
+No suitable generic joysticks were found to add to the detection fix list.: Анықтауды түзету тізіміне қосуға жарамды жалпы джойстиктер табылмады.
+Return to the list of configured generic devices.: Бапталған жалпы құрылғылар тізіміне оралу.
+Use after reviewing available joysticks to add to the detection fix list.: Қолжетімді джойстиктерді қарап шыққаннан кейін тізімге қосу үшін пайдаланыңыз.
+Calibrate the H-pattern shifter gate positions.: H-үлгілі ауыстырғыштың беріліс ұяшықтарын калибрлеу.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Жолда көрсетілген реттілікті орындаңыз: R, 7, R, Бейтарап.'
+Reset the H-pattern auto-blip settings to their default values.: H-үлгілі ауыстырғыштың автоматты газ беру баптауларын қалпына келтіру.
+Use this if throttle blip behavior becomes inconsistent.: Автоматты газ беру тұрақсыз жұмыс істесе пайдаланыңыз.
+Calibrate the handbrake input range.: Қол тежегішінің кіріс диапазонын калибрлеу.
+Handbrake response curve from raw input to game output.: Бастапқы сигналдан ойын шығысына дейінгі қол тежегішінің жауап қисығы.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 жауап үшін «Сызықтық»; басқасын тек арнайы сезім қажет болса пайдаланыңыз.
+Pull the handbrake fully once when prompted.: Сұралған кезде қол тежегішін бір рет толық тартыңыз.
+Reset the handbrake settings to their default values.: Қол тежегіші баптауларын әдепкі мәндерге қалпына келтіру.
+Use this if the handbrake response feels wrong after tuning.: Реттеуден кейін қол тежегіші дұрыс сезілмесе пайдаланыңыз.
+Show information about the Boxflat application and version.: Қолданба және оның нұсқасы туралы ақпаратты көрсету.
+Use to check the installed version and project links.: Орнатылған нұсқа мен жоба сілтемелерін тексеру үшін пайдаланыңыз.
+Apply workarounds so some games detect MOZA devices correctly.: Кейбір ойындар MOZA құрылғыларын дұрыс тануы үшін түзетулерді қолдану.
+Automatically load the default preset when Boxflat starts.: Қолданба іске қосылғанда әдепкі баптауды автоматты түрде жүктеу.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+/Wine 10+ жүйесінде өшіріңіз; ойын рөлді танымаса ғана қосыңыз.
+Enable if you want Boxflat available without manually launching it.: qBoxflat қолмен ашпай-ақ дайын тұруы үшін қосыңыз.
+Enable if you want your default preset applied at startup.: Іске қосылғанда әдепкі баптау қолданылуы үшін қосыңыз.
+Enable only when running on startup with background mode active.: Тек фондық режим белсенді кезде автоіске қосумен бірге қосыңыз.
+Enable to keep presets and device handling active.: Баптаулар мен құрылғыларды басқаруды белсенді сақтау үшін қосыңыз.
+Enter a number; click Read first to see the current value.: Сан енгізіңіз; ағымдағы мәнді көру үшін алдымен «Оқу» түймесін басыңыз.
+Expose brake calibration controls in the Pedals panel.: «Педальдар» панелінде тежегішті калибрлеу элементтерін көрсету.
+Keep Boxflat running in the background after the window is closed.: Терезе жабылғаннан кейін қолданбаны фондық режимде қалдыру.
+Only enable if you need to recalibrate brake limits; use with care.: Тек тежегіш шектерін қайта калибрлеу қажет болса қосыңыз; сақ болыңыз.
+Read the current value, write a new value, or open the command database.: Ағымдағы мәнді оқу, жаңа мән жазу немесе командалар дерекқорын ашу.
+Serial command name to read or write.: Оқуға немесе жазуға арналған сериялық команда атауы.
+Start Boxflat automatically when you log in.: Жүйеге кірген кезде қолданбаны автоматты түрде іске қосу.
+Start Boxflat without showing the main window.: Қолданбаны негізгі терезені көрсетпей іске қосу.
+Use names from the serial command database.: Сериялық командалар дерекқорындағы атауларды пайдаланыңыз.
+Use only if you know what the command does.: Тек команданың не істейтінін білсеңіз ғана қолданыңыз.
+Value to send with the write command.: Жазу командасымен жіберілетін мән.
+Use this if the pedal response feels wrong after tuning.: Реттеуден кейін педаль жауабы дұрыс болмаса пайдаланыңыз.
+Choose which device settings are included when saving or loading this preset.: Осы баптауды сақтау немесе жүктеу кезінде қай құрылғылар қамтылатынын таңдаңыз.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Компьютердің кез келген жерінен .yml баптау файлын импорттаңыз немесе баптаулар қалтасын ашыңыз.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Бөлісілген .yml файлын импорттап, Moza жабдығына қолдану үшін «Жүктеу» түймесін басыңыз.
+Include only the devices you want the preset to control.: Тек осы баптау басқаруы тиіс құрылғыларды қосыңыз.
+Make sure the desired devices are included before saving.: Сақтамас бұрын қажетті құрылғылардың қосылғанына көз жеткізіңіз.
+Name for the preset being saved.: Сақталатын баптаудың атауы.
+Save the current device settings as a preset with the given name.: Ағымдағы құрылғы баптауларын көрсетілген атаумен сақтау.
+Use a descriptive name that identifies the car or game.: Көлікті немесе ойынды анықтайтын түсінікті атау таңдаңыз.
+Color of the first sequential shifter LED.: Секвенталды ауыстырғыштың бірінші жарықдиодының түсі.
+Color of the second sequential shifter LED.: Секвенталды ауыстырғыштың екінші жарықдиодының түсі.
+Reset the sequential shifter settings to their default values.: Секвенталды ауыстырғыш баптауларын әдепкі мәндерге қалпына келтіру.
+Use this if shift direction or LED behavior becomes inconsistent.: Ауыстыру бағыты немесе жарықдиодтар дұрыс жұмыс істемесе пайдаланыңыз.
+Reset all multifunction stalk compatibility settings to their default values.: Рөл асты иінтіректерінің барлық үйлесімділік баптауларын қалпына келтіру.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Бұрылыс сигналдары, фаралар немесе тазалағыштар күтпегендей жұмыс істесе пайдаланыңыз.
+Calibrate the analog clutch paddle range.: Аналогты ілініс қалақшаларының диапазонын калибрлеу.
+Color of the idle LED effect on the wheel.: Рөлдегі бос жүріс LED эффектісінің түсі.
+Colors of the RGB buttons on the wheel.: Рөлдегі RGB батырмаларының түстері.
+Colors of the RPM indicator LEDs from low to high engine speed.: Төменнен жоғары айналымға дейінгі RPM жарықдиодтарының түстері.
+Colors of the additional TSW/Racing-style button cluster.: Қосымша TSW/Racing батырмалар тобының түстері.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Телеметрия тесті кезіндегі түстер. Бұлар рөлде сақталмайды.
+Copy the current telemetry idle effect and interval to the button idle settings.: Ағымдағы телеметрия бос жүріс эффектісі мен аралығын батырмалар баптауына көшіру.
+Follow the on-screen instructions and fully depress both paddles.: Экрандағы нұсқауларды орындап, екі қалақшаны да толық басыңыз.
+Green (low), Red (mid), Blue (high): Жасыл (төмен), Қызыл (орташа), Көк (жоғары)
+Only visible on wheels that have the extra TSW buttons.: Тек қосымша TSW батырмалары бар рөлдерде көрінеді.
+Reset all wheel settings to their default values.: Барлық рөл баптауларын әдепкі мәндерге қалпына келтіру.
+Run a preview of the RPM and button LED telemetry patterns.: RPM және батырма жарықдиодтарының телеметрия үлгілерін алдын ала қарауды іске қосу.
+Set per-button colors to help identify controls in the dark.: Қараңғыда басқару элементтерін ажырату үшін әр батырмаға түс орнатыңыз.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Жарықдиодтар, қалақшалар немесе батырмалар дұрыс жұмыс істемесе пайдаланыңыз.
+Use this to keep button and RPM idle animations consistent.: Батырмалар мен RPM бос жүріс анимацияларын бірыңғай ұстау үшін пайдаланыңыз.
+White: Ақ
+White or any dim color to avoid distraction.: Алаңдатпау үшін ақ немесе кез келген күңгірт түс.
+Calibrate the analog clutch paddle range for older wheel firmware.: Ескі рөл микробағдарламасы үшін аналогты ілініс қалақшаларының диапазонын калибрлеу.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Ескі рөлдің төменнен жоғары айналымға дейінгі RPM жарықдиодтарының түстері.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Рөл индикаторын тестілеу кезіндегі түстер. Бұлар сақталмайды.
+Reset all old-wheel settings to their default values.: Ескі рөлдің барлық баптауларын әдепкі мәндерге қалпына келтіру.
+Run a preview of the older wheel's RPM LED patterns.: Ескі рөлдің RPM жарықдиод үлгілерін алдын ала қарауды іске қосу.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Ескі рөлде жарықдиодтар, қалақшалар немесе батырмалар дұрыс жұмыс істемесе пайдаланыңыз.
+Language changed: Тіл өзгертілді
+Restart qBoxflat now to apply the selected language?: Таңдалған тілді қолдану үшін qBoxflat-ты қазір қайта іске қосу керек пе?
+You can keep using qBoxflat and restart later.: qBoxflat-ты пайдалануды жалғастырып, кейінірек қайта іске қосуға болады.
+Restart now: Қазір қайта іске қосу
+Later: Кейінірек
+Restart failed: Қайта іске қосу сәтсіз аяқталды
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat-ты қайта іске қосу мүмкін болмады. Қолмен қайта ашыңыз.
+Apply the selected language now?: Таңдалған тілді қазір қолдану керек пе?
+Apply now: Қазір қолдану

@@ -1,0 +1,703 @@
+Home: Startpagina
+Base: Basis
+Dash: Display
+Wheel: Stuurwiel
+Wheel Old: Ouder stuurwiel
+Pedals: Pedalen
+H-Pattern Shifter: H-patroonschakelaar (H-shifter)
+Sequential Shifter: Sequentiële schakelaar
+Handbrake: Handrem
+Multifunction Stalks: Multifunctionele stuurwielhendels
+Universal Hub: Universele hub
+Presets: Voorinstellingen
+Generic Devices: Generieke apparaten
+Other: Overig
+About: Over
+Effects: Effecten
+EQ: EQ
+Curve: Curve
+Misc: Diversen
+Colors: Kleuren
+General: Algemeen
+RPM: RPM
+Buttons: Knoppen
+Throttle: Gaspedaal
+Brake: Rem
+Clutch: Koppeling
+Info: Info
+Settings: Instellingen
+Center: Centreren
+Calibration: Kalibratie
+Calibrate: Kalibreren
+Reset: Opnieuw instellen
+Save: Opslaan
+Load: Laden
+Import: Importeren
+Open Folder: Map openen
+Remove: Verwijderen
+Go back: Terug
+Test: Test
+Play: Afspelen
+Read: Lezen
+Write: Schrijven
+Database: Database
+Close: Sluiten
+Connected: Verbonden
+Connecting...: Verbinden...
+Disconnected: Verbinding verbroken
+Enabled: Ingeschakeld
+Disabled: Uitgeschakeld
+Device disconnected: Apparaat losgekoppeld
+Show Window: Venster tonen
+Hide Window: Venster verbergen
+Quit: Afsluiten
+Preset loaded: Voorinstelling geladen
+'Active preset: {preset}': 'Actieve voorinstelling: {preset}'
+Running in the background: Draait op de achtergrond
+You can disable this behavior in Other settings: Je kunt dit gedrag uitschakelen bij Overige instellingen
+Moza Racing software suite — Qt6/KDE edition: Moza Racing-softwaresuite — Qt6/KDE-editie
+'Qt/KDE port: {author}': 'Qt/KDE-port: {author}'
+'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
+'License: {license}': 'Licentie: {license}'
+Links: Links
+'{app} repository': '{app}-repository'
+Report a Qt/KDE issue: Meld een probleem met Qt/KDE
+Upstream Boxflat: Upstream Boxflat
+FFB Driver (universal-pidff): FFB-stuurprogramma (universal-pidff)
+udev rules guide: Handleiding voor udev-regels
+Request a feature: Functie aanvragen
+Range: Bereik
+Default: Standaard
+Recommended: Aanbevolen
+Wheelbase: Stuurbasis
+Steering position: Stuurpositie
+Adjust center point: Middelpunt aanpassen
+E-Stop status: E-Stop-status (noodstop)
+Throttle input: Gasingang
+Brake input: Remingang
+Clutch input: Koppelingsingang
+Input: Invoer
+Core settings: Kerninstellingen
+Basic settings: Basisinstellingen
+Protection: Bescherming
+High Speed Damping: Demping bij hoge snelheid
+Steering input: Stuurinvoer
+Wheel Rotation Angle: Draaihoek van het stuurwiel
+Round and round: Rond en rond
+Standby mode: Standby-modus
+Force Feedback: Force Feedback
+E-Stop override: E-Stop-overbrugging (noodstop)
+Base torque output: Uitgaand koppel van de basis
+Game FFB strength: FFB-sterkte van het spel
+Maximum Wheel Speed: Maximale stuurwielsnelheid
+Hands-Off Protection: Hands-off-beveiliging
+Protection Mode: Beschermingsmodus
+Mode 1: Modus 1
+Mode 2: Modus 2
+Steering Wheel Inertia: Traagheid van het stuurwiel
+Damping Level: Dempingsniveau
+Trigger Speed: Inschakelsnelheid
+Wheelbase Effects: Effecten van de stuurbasis
+Natural Inertia: Natuurlijke traagheid
+Wheel Friction: Wrijving van het stuurwiel
+Wheel Damper: Demper van het stuurwiel
+Wheel Spring: Veer van het stuurwiel
+Game Effects: Effecten van het spel
+Game Spring: Veer van het spel
+Game Damper: Demper van het spel
+Game Friction: Wrijving van het spel
+Game Inertia: Traagheid van het spel
+Soft limit: Zachte limiet
+Soft Limit Stiffness: Stijfheid van de zachte limiet
+Soft Limit Strength: Sterkte van de zachte limiet
+Soft Limit Retain Game FFB: FFB van het spel behouden bij zachte limiet
+Temperature Control Strategy: Temperatuurregelstrategie
+Conservative: Conservatief
+Radical: Radicaal
+Conservative = 50°C, Radical = 60°C: Conservatief = 50°C, Radicaal = 60°C
+Force Feedback Reversal: Omkering van Force Feedback
+FFB interpolation: FFB-interpolatie
+Road Sensitivity: Weggevoeligheid
+Base Status Indicator: Basisstatusindicator
+Temperatures: Temperaturen
+Motor Temperature: Motortemperatuur
+MOSFET Temperature: MOSFET-temperatuur
+MCU Temperature: MCU-temperatuur
+Compatibility modes: Compatibiliteitsmodi
+Restore default settings: Standaardinstellingen herstellen
+Other settings: Overige instellingen
+Application settings: Applicatie-instellingen
+Background settings: Achtergrondinstellingen
+Base Bluetooth: Basis-Bluetooth
+For the mobile app: Voor de mobiele app
+Base FH5 compatibility mode: FH5-compatibiliteitsmodus van de basis
+Pedals FH5 compatibility mode: FH5-compatibiliteitsmodus van de pedalen
+Please, disable this on Linux: Schakel dit uit op Linux
+Load default preset on application startup: Standaardvoorinstelling laden bij het opstarten van de applicatie
+Enable Brake Calibration: Remkalibratie inschakelen
+Do it at your own risk: Op eigen risico
+Enable Moza detection fixes: Moza-detectiecorrecties inschakelen
+Not needed with Proton 10+: Niet nodig met Proton 10+
+Run in the background: Op de achtergrond draaien
+Run on startup: Starten bij opstarten
+Start hidden: Verborgen starten
+Language: Taal
+Restart qBoxflat to apply language changes: Start qBoxflat opnieuw om taalwijzigingen toe te passen
+Automatic (system): Automatisch (systeem)
+Select the interface language.: Selecteer de interfacetaal.
+Use Automatic to follow your system locale, or choose a specific language.: Gebruik Automatisch om de systeemtaal te volgen, of kies een specifieke taal.
+Tray icon: Systeemvakpictogram
+Match system theme or pick a specific icon: Afstemmen op systeemthema of een specifiek pictogram kiezen
+Automatic (follow theme): Automatisch (thema volgen)
+Monochrome light: Monochroom licht
+Monochrome dark: Monochroom donker
+Full color (app icon): In kleur (app-pictogram)
+Select the system tray icon style.: Selecteer de stijl van het systeemvakpictogram.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Gebruik Automatisch om lichte en donkere panelen te volgen, of kies een vast pictogram.
+Custom command: Aangepaste opdracht
+Command name: Opdrachtnaam
+Value: Waarde
+Execute command: Opdracht uitvoeren
+Linear: Lineair
+S Curve: S-curve
+Exponential: Exponentieel
+Parabolic: Parabolisch
+Inverted S: Omgekeerde S
+Range Start: Begin bereik
+Range End: Einde bereik
+Reverse Direction: Richting omkeren
+Sensor ratio: Sensorverhouding
+Handbrake settings: Handreminstellingen
+Handbrake Mode: Handremmodus
+Handbrake Range: Handrembereik
+Handbrake Curve: Handremcurve
+Handbrake Calibration: Handremkalibratie
+Axis: As
+Button: Knop
+Button threshold: Knopdrempel
+Pull handbrake fully once: Trek de handrem één keer volledig aan
+Save preset: Voorinstelling opslaan
+Preset Name: Naam van voorinstelling
+Preset files: Bestanden van voorinstellingen
+Preset list: Lijst met voorinstellingen
+No presets saved yet: Nog geen voorinstellingen opgeslagen
+Import a .yml preset from disk or open the presets folder: Importeer een .yml-voorinstelling van schijf of open de map met voorinstellingen
+Save your current settings above or import a .yml preset: Sla je huidige instellingen hierboven op of importeer een .yml-voorinstelling
+Indicator modes: Indicatormodi
+RPM settings: RPM-instellingen
+Timings: Timing
+Dash Colors: Displaykleuren
+RPM Colors: RPM-kleuren
+Wheel Colors: Stuurwielkleuren
+Brightness: Helderheid
+RPM Brightness: RPM-helderheid
+Buttons Brightness: Knoppenhelderheid
+Flag Brightness: Vlaggenhelderheid
+'Off': Uit
+'On ': 'Aan '
+Early: Vroeg
+Normal: Normaal
+Late: Laat
+Soft: Zacht
+Middle: Middel
+Hard: Hard
+Left: Links
+Right: Rechts
+None: Geen
+Static: Statisch
+Breathing: Ademend
+Combined: Gecombineerd
+Split: Gesplitst
+Shift Settings: Schakelinstellingen
+Reverse Shift Direction: Schakelrichting omkeren
+Auto Downshift Throttle Blip: Automatisch tussengas bij terugschakelen
+Auto Blip Output: Tussengas-uitvoer
+Auto Blip Duration: Tussengasduur
+Device Calibration: Apparaatkalibratie
+Connected joysticks: Verbonden joysticks
+No configured devices: Geen geconfigureerde apparaten
+Fix Detection: Detectie repareren
+Ignore Axes: Assen negeren
+Ignore Buttons: Knoppen negeren
+Headlights: Koplampen
+Wipers: Ruitenwissers
+Lights: Verlichting
+Turn Signals toggle: Richtingaanwijzers schakelen
+Turn Signals hold: Richtingaanwijzers vasthouden
+Base Port: Basisaansluiting
+Pedals Port: Pedaalaansluiting
+Telemetry: Telemetrie
+Telemetry Mode: Telemetriemodus
+Startup music: Opstartmuziek
+Volume: Volume
+? '0% = Only Angle Sensor
+
+  100% = Only Load Cell'
+: '0% = Alleen hoeksensor
+
+  100% = Alleen loadcel'
+Accessories: Accessoires
+Blink interval (ms): Knipperinterval (ms)
+Blinking Interval: Knipperinterval
+Calibrate Paddles: Schakelflippers kalibreren
+Clutch Paddles: Koppelingsflippers
+Clutch Split Point: Splitpunt van de koppeling
+Current Gear: Huidige versnelling
+Cycling instead of discrete buttons: Doorschakelen in plaats van losse knoppen
+D-Pad: D-pad
+Dash indicator test: Display-indicatortest
+Default = 100%: Standaard = 100%
+Default = 50%: Standaard = 50%
+Devices with detection fix: Apparaten met detectiecorrectie
+Does nothing if your base doesn't have it: Heeft geen effect als je basis dit niet heeft
+Dual Clutch Paddles Mode: Modus dubbele koppelingsflippers
+Easy rev match: Eenvoudig tussengas
+FFB Curve: FFB-curve
+FFB Equalizer: FFB-equalizer
+Flag Default Colors: Standaard vlagkleuren
+Flags: Vlaggen
+Flags Indicator: Vlaggenindicator
+Follow instructions here: Volg hier de instructies
+For games that only have on/off headlights: Voor games met alleen aan/uit-koplampen
+Game FFB to Output FFB ratio: Verhouding spel-FFB tot uitvoer-FFB
+General mode: Algemene modus
+Hold button as long as signal is active: Houd de knop ingedrukt zolang het signaal actief is
+Idle: Inactief
+Idle effect: Effect bij inactiviteit
+Indicator settings: Indicatorinstellingen
+Is it my turn now?: Ben ik nu aan de beurt?
+Knob (+/-): Draaiknop (+/-)
+Left Stick Mode: Modus linkerstick
+Match: Afstemmen
+Match with telemetry: Afstemmen op telemetrie
+Miliseconds: Milliseconden
+Mode: Modus
+Mostly causes issues: Veroorzaakt meestal problemen
+No promising devices: Geen geschikte apparaten
+Offsets first curve point to the left: Verschuift het eerste curvepunt naar links
+One and done: In één keer klaar
+Paddle Shifter Synchronization: Synchronisatie schakelflippers
+Percent: Procent
+Perfectly balanced, as all things should be: Perfect in balans, zoals alles zou moeten zijn
+Port 1: Poort 1
+Port 2: Poort 2
+Port 3: Poort 3
+Press button again when canceling: Druk nogmaals op de knop om te annuleren
+Pretty immersive: Erg meeslepend
+Preview: Voorvertoning
+Quick wipe emulation: Snelle veeg-emulatie
+RPM Blinking: RPM-knipperen
+RPM Indicator Display Mode: Weergavemodus RPM-indicator
+RPM Indicator Mode: RPM-indicatormodus
+RPM Indicator Timing: Timing RPM-indicator
+RPM Mode: RPM-modus
+Rear wiper as ignition: Achterruitenwisser als ontsteking
+Repaired non-monotonic handbrake response curve: Niet-monotone reactiecurve van de handrem gerepareerd
+Rotary Encoder Mode: Modus draaiencoder
+S1 Color: S1-kleur
+S2 Color: S2-kleur
+Saving: Opslaan
+Select music: Muziek selecteren
+Shift into R > 7th > R > Neutral: Schakel naar R > 7e > R > Neutraal
+Skip positional: Positiestand overslaan
+Startup music enabled: Opstartmuziek ingeschakeld
+Stick D-Pad Mode: Modus stick als D-pad
+Stronger around center: Sterker rond het midden
+Telemetry test: Telemetrietest
+Throttle blip: Tussengas
+Timeout minutes: Time-out (minuten)
+Unsupported in firmware: Niet ondersteund in firmware
+Up/Down instead of discrete buttons: Omhoog/omlaag in plaats van afzonderlijke knoppen
+Use the same buttons as paddle shifters. Works with USB now!: Gebruik dezelfde knoppen als de schakelflippers. Werkt nu ook via USB!
+Very loud over 20: Zeer luid boven 20
+We are so in sync!: We zijn zo synchroon!
+Wheel indicator test: Stuurwiel-indicatortest
+Wipers alternative: Alternatief voor ruitenwissers
+'"Improves" FFB by interpolating between values.': '"Verbetert" FFB door tussen waarden te interpoleren.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = alleen hoeksensor; 100 % = alleen loadcel. Stel in op 100 % als je een loadcel-kit hebt.
+0 – 30 min: 0 – 30 min
+10 for a centered curve.: 10 voor een gecentreerde curve.
+10 for daytime; lower in a dark room.: 10 voor overdag; lager in een donkere kamer.
+10 min: 10 min
+10 min, or 0 to keep idle lighting always off.: 10 min, of 0 om de verlichting bij inactiviteit altijd uit te laten.
+100 % for a linear brake curve.: 100 % voor een lineaire remcurve.
+100 % for a linear clutch curve.: 100 % voor een lineaire koppelingscurve.
+100 % for a linear curve.: 100 % voor een lineaire curve.
+100 % for a linear throttle curve.: 100 % voor een lineaire gascurve.
+100 % for daytime; lower at night.: 100 % voor overdag; 's nachts lager.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % voor de meeste gebruikers; verlaag alleen als het stuurwiel te zwaar aanvoelt. Probeer 95 % als FFB niet werkt.
+100 % if the game uses a centering spring; lower otherwise.: 100 % als het spel een centreringsveer gebruikt; anders lager.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms is gebruikelijk; korter voor snelle versnellingsbakken.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 voor KS/GS-stuurwielen; stem af op de aanbevolen markering voor je stuurwiel.
+120 kph is a safe starting point.: 120 km/u is een veilig uitgangspunt.
+15 for daytime; lower at night.: 15 voor overdag; 's nachts lager.
+20 % for a linear brake curve.: 20 % voor een lineaire remcurve.
+20 % for a linear clutch curve.: 20 % voor een lineaire koppelingscurve.
+20 % for a linear curve.: 20 % voor een lineaire curve.
+20 % for a linear throttle curve.: 20 % voor een lineaire gascurve.
+20 or lower; the base speaker can be very loud above 20.: 20 of lager; de luidspreker van de basis kan boven 20 zeer luid zijn.
+250 is a balanced starting point.: 250 is een evenwichtig uitgangspunt.
+250 ms for a clear but not distracting blink.: 250 ms voor een duidelijk maar niet storend knipperen.
+2500 ms for a gentle effect.: 2500 ms voor een zacht effect.
+2500 ms for a gentle pulse.: 2500 ms voor een zachte puls.
+40 % for a linear brake curve.: 40 % voor een lineaire remcurve.
+40 % for a linear clutch curve.: 40 % voor een lineaire koppelingscurve.
+40 % for a linear curve.: 40 % voor een lineaire curve.
+40 % for a linear throttle curve.: 40 % voor een lineaire gascurve.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 is evenwichtig; lager voor een soepeler gevoel, hoger voor meer detail.
+50 % is a balanced starting point.: 50 % is een evenwichtig uitgangspunt.
+50 %; adjust to taste.: 50 %; aanpassen naar wens.
+50 %; increase for more tire scrub feel.: 50 %; verhoog voor meer gevoel van het schrapen van de banden.
+50 %; reduce if effects feel exaggerated.: 50 %; verlaag als effecten overdreven aanvoelen.
+6 provides a clear but not harsh limit.: 6 biedt een duidelijke maar niet harde limiet.
+60 % for a linear brake curve.: 60 % voor een lineaire remcurve.
+60 % for a linear clutch curve.: 60 % voor een lineaire koppelingscurve.
+60 % for a linear curve.: 60 % voor een lineaire curve.
+60 % for a linear throttle curve.: 60 % voor een lineaire gascurve.
+80 % for a linear brake curve.: 80 % voor een lineaire remcurve.
+80 % for a linear clutch curve.: 80 % voor een lineaire koppelingscurve.
+80 % for a linear curve.: 80 % voor een lineaire curve.
+80 % for a linear throttle curve.: 80 % voor een lineaire gascurve.
+Activation threshold when the handbrake is in Button mode.: Activeeringsdrempel wanneer de handrem in de knopmodus staat.
+Adjust the strength of each force feedback frequency band.: Pas de sterkte van elke frequentieband van de Force Feedback aan.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Gebruik de schuifregelaar Weggevoeligheid om een voorinstelling toe te passen en stem daarna de afzonderlijke banden fijn af.
+Adjust to match your car's clutch engagement point.: Stel af op het aangrijpingspunt van de koppeling van je auto.
+All off: Alles uit
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Geef automatisch tussengas bij terugschakelen met een H-patroonschakelaar.
+Axis for analog control; Button if your game only supports digital handbrake input.: As voor analoge bediening; Knop als je game alleen digitale handreminvoer ondersteunt.
+Bite point for the split clutch paddles.: Aangrijpingspunt voor de gesplitste koppelingsflippers.
+Blend between angle sensor and load cell for brake input.: Mengverhouding tussen hoeksensor en loadcel voor remingang.
+Blink interval for the RPM indicator in milliseconds.: Knipperinterval voor de RPM-indicator in milliseconden.
+Blink interval for the button idle LED effect.: Knipperinterval voor het LED-effect van de knoppen bij inactiviteit.
+Blink interval for the idle LED effect.: Knipperinterval voor het LED-effect bij inactiviteit.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Knipperinterval voor de RPM-indicator van het oudere stuurwiel in milliseconden.
+Blink interval for the telemetry idle LED effect.: Knipperinterval voor het LED-effect van telemetrie bij inactiviteit.
+Calibrate automatically using the Calibration button.: Kalibreer automatisch met de knop Kalibreren.
+Choose by ear; preview with the Play button.: Kies op gehoor; beluister een voorbeeld met de knop Afspelen.
+Choose how the RPM LEDs are controlled.: Kies hoe de RPM-LED's worden aangestuurd.
+Choose how the clutch paddles behave.: Kies hoe de koppelingsflippers zich gedragen.
+Choose how the dash RPM LEDs are controlled.: Kies hoe de RPM-LED's van het display worden aangestuurd.
+Choose how the dash flag LEDs are controlled.: Kies hoe de vlag-LED's van het display worden aangestuurd.
+Choose how the older wheel's RPM LEDs are controlled.: Kies hoe de RPM-LED's van het oudere stuurwiel worden aangestuurd.
+Choose whether the handbrake is read as an analog axis or a digital button.: Kies of de handrem als analoge as of als digitale knop wordt gelezen.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservatief (doel 50 °C) voor een stillere werking; Radicaal (60 °C) voor aanhoudende prestaties.
+Constant: Constant
+Buttons for most sims; Knob if the game supports encoder input.: Knoppen voor de meeste sims; Draaiknop als het spel encoderinvoer ondersteunt.
+Cycle through headlight modes instead of using discrete buttons.: Doorloop de koplampmodi in plaats van afzonderlijke knoppen te gebruiken.
+Cycle through wiper modes instead of using discrete buttons.: Doorloop de ruitenwissermodi in plaats van afzonderlijke knoppen te gebruiken.
+D-Pad for menu navigation; Buttons for extra inputs.: D-pad voor menunavigatie; Knoppen voor extra invoer.
+Damping applied at high wheel speeds.: Demping toegepast bij hoge stuurwielsnelheden.
+Damping effect generated by the wheel base.: Dempingseffect gegenereerd door de stuurbasis.
+Disable if you do not use the MOZA mobile app.: Schakel dit uit als je de mobiele MOZA-app niet gebruikt.
+Disable on Linux; only enable if FH5 fails to detect the base.: Schakel dit uit op Linux; schakel het alleen in als FH5 de basis niet detecteert.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Schakel dit uit op Linux; schakel het alleen in als FH5 de pedalen niet detecteert.
+Emulate a single quick wipe when a wiper mode is activated.: Emuleer één snelle veeg wanneer een ruitenwissermodus wordt geactiveerd.
+Enable Bluetooth on the wheel base for the mobile app.: Schakel Bluetooth op de stuurbasis in voor de mobiele app.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Schakel de FH5-compatibiliteitsmodus in voor de pedalen.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Schakel de FH5-compatibiliteitsmodus in voor de stuurbasis.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Schakel de uitvoer van Force Feedback in. (De schakeltoestand is intern omgekeerd: AAN betekent dat FFB actief is.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Schakel hands-off-beveiliging in om ongewenste bewegingen van het stuurwiel te beperken wanneer je het loslaat.
+Enable the base status LED.: Schakel de status-LED van de stuurbasis in.
+Fan and thermal control strategy.: Strategie voor ventilator en temperatuurregeling.
+Friction effect generated by the wheel base.: Wrijvingseffect gegenereerd door de stuurbasis.
+Gain for game-generated damper effects.: Versterking voor door het spel gegenereerde dempereffecten.
+Gain for game-generated friction effects.: Versterking voor door het spel gegenereerde wrijvingseffecten.
+Gain for game-generated inertia effects.: Versterking voor door het spel gegenereerde traagheidseffecten.
+Gain for game-generated spring effects.: Versterking voor door het spel gegenereerde veereffecten.
+Global road texture and detail sensitivity.: Algemene gevoeligheid voor wegtextuur en details.
+Keep game FFB active when the soft limit is engaged.: Houd de FFB van het spel actief wanneer de zachte limiet ingrijpt.
+Maximum rotational speed of the wheel.: Maximale rotatiesnelheid van het stuurwiel.
+Maximum torque output delivered by the wheel base.: Maximaal uitgaand koppel van de stuurbasis.
+NEVER use it. It actually breaks FFB in a lot of games: GEBRUIK DIT NOOIT. Het breekt FFB in veel games.
+Overall strength of game force feedback.: Algemene sterkte van de Force Feedback van het spel.
+Put the wheel base into standby mode.: Zet de stuurbasis in de standby-modus.
+Reverse the direction of force feedback.: Keer de richting van de Force Feedback om.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Stel het middelpunt van het stuurwiel in. Draai het stuurwiel naar het gewenste midden en druk vervolgens op Centreren.
+Total rotation angle from lock to lock.: Totale draaihoek van aanslag tot aanslag.
+Speed at which high-speed damping begins to apply.: Snelheid waarbij demping op hoge snelheid begint in te grijpen.
+Spring effect pulling the wheel to center.: Veereffect dat het stuurwiel naar het midden trekt.
+Stiffness of the soft limit at the rotation boundary.: Stijfheid van de zachte limiet aan de uiterste draaihoek.
+Strength of the soft limit effect.: Sterkte van het effect van de zachte limiet.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Probeer eerst Modus 1; schakel over naar Modus 2 als het oscilleren aanhoudt.
+Use sparingly; too much damping makes the wheel feel muddy.: Gebruik spaarzaam; te veel demping maakt het stuurwiel vaag en zwaar.
+Leave at 0 % unless high-speed rotation feels unstable.: Laat op 0 % staan, tenzij snelle draaibewegingen onstabiel aanvoelen.
+Leave at 100 % unless you need to limit wheel spin.: Laat op 100 % staan, tenzij je de draaisnelheid van het stuurwiel wilt beperken.
+Start at 100 %.: Begin op 100 %.
+Start at 100 %; cut rumble by lowering this band.: Begin op 100 %; verminder dreuning door deze band te verlagen.
+Start at 100 %; raise slightly for more high-frequency detail.: Begin op 100 %; verhoog iets voor meer hoogfrequent detail.
+Start at 80 % and adjust per game.: Begin op 80 % en pas per spel aan.
+Keep on unless debugging or using an E-Stop.: Laat dit ingeschakeld, tenzij je aan het debuggen bent of een E-Stop gebruikt.
+Keep off during normal use.: Laat dit uitgeschakeld tijdens normaal gebruik.
+Off; enable only if a specific game inverts FFB.: Uit; schakel alleen in als een specifiek spel FFB omkeert.
+Off for normal operation; enable only if the pedal input is inverted.: Uit voor normaal gebruik; schakel alleen in als de pedaalinvoer is omgekeerd.
+Off for normal operation; enable only if the input is inverted.: Uit voor normaal gebruik; schakel alleen in als de invoer is omgekeerd.
+Off for normal operation; enable only if upshift/downshift are swapped.: Uit voor normaal gebruik; schakel alleen in als opschakelen/terugschakelen zijn verwisseld.
+Reverse the brake pedal direction.: Keer de richting van het rempedaal om.
+Reverse the clutch pedal direction.: Keer de richting van het koppelingspedaal om.
+Reverse the throttle pedal direction.: Keer de richting van het gaspedaal om.
+Reverse the handbrake input direction.: Keer de invoerrichting van de handrem om.
+Reverse the shift direction of the sequential shifter.: Keer de schakelrichting van de sequentiële schakelaar om.
+'On': Aan
+Play a startup sound when the base powers on.: Speel een opstartgeluid af wanneer de basis wordt ingeschakeld.
+Play the selected startup music track now.: Speel nu het geselecteerde opstartmuzieknummer af.
+Select the startup music track.: Selecteer het nummer voor de opstartmuziek.
+Startup music volume.: Volume van de opstartmuziek.
+Use to preview the selected track and volume.: Gebruik dit om het geselecteerde nummer en het volume te beluisteren.
+Off if you prefer a silent startup.: Uit als je een stille start verkiest.
+FFB equalizer band at 10 Hz.: FFB-equalizerband bij 10 Hz.
+FFB equalizer band at 15 Hz.: FFB-equalizerband bij 15 Hz.
+FFB equalizer band at 25 Hz.: FFB-equalizerband bij 25 Hz.
+FFB equalizer band at 40 Hz.: FFB-equalizerband bij 40 Hz.
+FFB equalizer band at 60 Hz.: FFB-equalizerband bij 60 Hz.
+FFB equalizer band at 100 Hz.: FFB-equalizerband bij 100 Hz.
+FFB curve output at 20 % game FFB input.: FFB-curve-uitvoer bij 20 % FFB-invoer van het spel.
+FFB curve output at 40 % game FFB input.: FFB-curve-uitvoer bij 40 % FFB-invoer van het spel.
+FFB curve output at 60 % game FFB input.: FFB-curve-uitvoer bij 60 % FFB-invoer van het spel.
+FFB curve output at 80 % game FFB input.: FFB-curve-uitvoer bij 80 % FFB-invoer van het spel.
+FFB curve output at 100 % game FFB input.: FFB-curve-uitvoer bij 100 % FFB-invoer van het spel.
+Brake curve output at 20 % raw input.: Remcurve-uitvoer bij 20 % ruwe invoer.
+Brake curve output at 40 % raw input.: Remcurve-uitvoer bij 40 % ruwe invoer.
+Brake curve output at 60 % raw input.: Remcurve-uitvoer bij 60 % ruwe invoer.
+Brake curve output at 80 % raw input.: Remcurve-uitvoer bij 80 % ruwe invoer.
+Brake curve output at 100 % raw input.: Remcurve-uitvoer bij 100 % ruwe invoer.
+Throttle curve output at 20 % raw input.: Gascurve-uitvoer bij 20 % ruwe invoer.
+Throttle curve output at 40 % raw input.: Gascurve-uitvoer bij 40 % ruwe invoer.
+Throttle curve output at 60 % raw input.: Gascurve-uitvoer bij 60 % ruwe invoer.
+Throttle curve output at 80 % raw input.: Gascurve-uitvoer bij 80 % ruwe invoer.
+Throttle curve output at 100 % raw input.: Gascurve-uitvoer bij 100 % ruwe invoer.
+Clutch curve output at 20 % raw input.: Koppelingscurve-uitvoer bij 20 % ruwe invoer.
+Clutch curve output at 40 % raw input.: Koppelingscurve-uitvoer bij 40 % ruwe invoer.
+Clutch curve output at 60 % raw input.: Koppelingscurve-uitvoer bij 60 % ruwe invoer.
+Clutch curve output at 80 % raw input.: Koppelingscurve-uitvoer bij 80 % ruwe invoer.
+Clutch curve output at 100 % raw input.: Koppelingscurve-uitvoer bij 100 % ruwe invoer.
+Handbrake curve output at 20 % raw input.: Handremcurve-uitvoer bij 20 % ruwe invoer.
+Handbrake curve output at 40 % raw input.: Handremcurve-uitvoer bij 40 % ruwe invoer.
+Handbrake curve output at 60 % raw input.: Handremcurve-uitvoer bij 60 % ruwe invoer.
+Handbrake curve output at 80 % raw input.: Handremcurve-uitvoer bij 80 % ruwe invoer.
+Handbrake curve output at 100 % raw input.: Handremcurve-uitvoer bij 100 % ruwe invoer.
+Throttle pedal minimum raw value.: Minimale ruwe waarde van het gaspedaal.
+Throttle pedal maximum raw value.: Maximale ruwe waarde van het gaspedaal.
+Brake pedal minimum raw value.: Minimale ruwe waarde van het rempedaal.
+Brake pedal maximum raw value.: Maximale ruwe waarde van het rempedaal.
+Clutch pedal minimum raw value.: Minimale ruwe waarde van het koppelingspedaal.
+Clutch pedal maximum raw value.: Maximale ruwe waarde van het koppelingspedaal.
+RPM at which the first (lowest) LED turns on.: RPM waarbij de eerste (laagste) LED gaat branden.
+RPM at which the second LED turns on.: RPM waarbij de tweede LED gaat branden.
+RPM at which the third LED turns on.: RPM waarbij de derde LED gaat branden.
+RPM at which the fourth LED turns on.: RPM waarbij de vierde LED gaat branden.
+RPM at which the fifth LED turns on.: RPM waarbij de vijfde LED gaat branden.
+RPM at which the sixth LED turns on.: RPM waarbij de zesde LED gaat branden.
+RPM at which the seventh LED turns on.: RPM waarbij de zevende LED gaat branden.
+RPM at which the eighth LED turns on.: RPM waarbij de achtste LED gaat branden.
+RPM at which the ninth LED turns on.: RPM waarbij de negende LED gaat branden.
+RPM at which the tenth (highest) LED turns on.: RPM waarbij de tiende (hoogste) LED gaat branden.
+Brightness of the RGB buttons.: Helderheid van de RGB-knoppen.
+Brightness of the RPM LEDs.: Helderheid van de RPM-LED's.
+Brightness of the dash RPM LEDs.: Helderheid van de RPM-LED's van het display.
+Brightness of the dash flag LEDs.: Helderheid van de vlag-LED's van het display.
+Brightness of the older wheel's RPM LEDs.: Helderheid van de RPM-LED's van het oudere stuurwiel.
+Brightness of the sequential shifter LEDs.: Helderheid van de LED's van de sequentiële schakelaar.
+Enable for cars without auto-blip if you heel-and-toe manually.: Schakel in voor auto's zonder automatisch tussengas als je handmatig hak-teen rijdt.
+Enable for games that have only a simple headlight on/off control.: Schakel in voor games met alleen een eenvoudige aan/uit-bediening van de koplampen.
+Enable for games that only support a single headlight toggle.: Schakel in voor games die slechts één schakelaar voor de koplampen ondersteunen.
+Enable for games that only support a single wiper toggle.: Schakel in voor games die slechts één schakelaar voor de ruitenwissers ondersteunen.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Schakel in voor meer beleving als je stuurwiel- en hendelopstelling de ingang voor de achterruitenwisser aan de ontsteking koppelt.
+Enable for powerful bases if the wheel oscillates when released.: Schakel in voor krachtige stuurbases als het stuurwiel oscilleert wanneer je het loslaat.
+Enable if the preset targets a car driven with a sequential shifter.: Schakel in als de voorinstelling bedoeld is voor een auto die met een sequentiële schakelaar wordt geschakeld.
+Enable if the preset targets a car driven with an H-pattern shifter.: Schakel in als de voorinstelling bedoeld is voor een auto die met een H-patroonschakelaar wordt geschakeld.
+Enable if the preset targets a car driven with multifunction stalks.: Schakel in als de voorinstelling bedoeld is voor een auto die multifunctionele stuurwielhendels gebruikt.
+Enable if the preset targets a car that uses the handbrake.: Schakel in als de voorinstelling bedoeld is voor een auto die de handrem gebruikt.
+Enable if you want the sequential module and paddles to share bindings.: Schakel in als je wilt dat de sequentiële module en de flippers dezelfde toewijzingen delen.
+Enable if you want to retain road feel at the limit.: Schakel in als je het weggevoel op de limiet wilt behouden.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Schakel in als je auto een korte veegopdracht nodig heeft voordat de geselecteerde modus overneemt.
+Enable if your game expects a held input for turn signals.: Schakel in als je game verwacht dat de richtingaanwijzer ingedrukt wordt gehouden.
+Enable if your game expects a toggle input for turn signals.: Schakel in als je game verwacht dat de richtingaanwijzer per druk aan/uit schakelt.
+Enable only the combinations you use frequently to avoid accidental triggers.: Schakel alleen combinaties in die je vaak gebruikt om onbedoelde activering te voorkomen.
+Enable or disable wheel button combinations for quick settings changes.: Schakel knoppencombinaties op het stuurwiel in of uit voor snelle wijzigingen van instellingen.
+Flags for game telemetry; On for a static display; Off to disable.: Vlaggen voor game-telemetrie; Aan voor een statische weergave; Uit om uit te schakelen.
+Games usually provide their own centering spring; set this low.: Games leveren meestal hun eigen centreringsveer; zet dit laag.
+General simulated rotational inertia added to all wheel movement.: Algemene gesimuleerde rotatietraagheid toegevoegd aan alle stuurwielbewegingen.
+Handbrake range end (maximum value).: Einde van het handrembereik (maximale waarde).
+Handbrake range start (minimum value).: Begin van het handrembereik (minimale waarde).
+Hold the turn signal button for as long as the signal should stay active.: Houd de richtingaanwijzerknop ingedrukt zolang het signaal actief moet blijven.
+How long the throttle blip lasts.: Hoe lang het tussengas duurt.
+Include H-pattern shifter settings in this preset.: Neem instellingen van de H-patroonschakelaar op in deze voorinstelling.
+Include base (wheelbase) settings in this preset.: Neem instellingen van de basis (stuurbasis) op in deze voorinstelling.
+Include dash LED colors in this preset.: Neem display-LED-kleuren op in deze voorinstelling.
+Include dash indicator settings in this preset.: Neem display-indicatorinstellingen op in deze voorinstelling.
+Include handbrake settings in this preset.: Neem handreminstellingen op in deze voorinstelling.
+Include multifunction stalk settings in this preset.: Neem instellingen van de multifunctionele stuurwielhendels op in deze voorinstelling.
+Include pedal settings in this preset.: Neem pedaalinstellingen op in deze voorinstelling.
+Include sequential shifter settings in this preset.: Neem instellingen van de sequentiële schakelaar op in deze voorinstelling.
+Include wheel LED colors in this preset.: Neem LED-kleuren van het stuurwiel op in deze voorinstelling.
+Include wheel settings in this preset.: Neem stuurwielinstellingen op in deze voorinstelling.
+Inertia applied by hands-off protection when you release the wheel.: Traagheid toegepast door de hands-off-beveiliging wanneer je het stuurwiel loslaat.
+LED animation played on the RGB buttons when telemetry shows idle.: LED-animatie op de RGB-knoppen wanneer telemetrie inactiviteit meldt.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED-animatie op de RPM-LED's wanneer telemetrie inactiviteit meldt.
+LED animation played when the wheel is idle.: LED-animatie wanneer het stuurwiel inactief is.
+Low values add realism; high values can mask details.: Lage waarden verhogen het realisme; hoge waarden kunnen details maskeren.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Laat de sequentiële schakelaar dezelfde knopinvoer gebruiken als de schakelflippers van het stuurwiel.
+Make turn signals toggle on/off with each press instead of being held.: Laat de richtingaanwijzers bij elke druk aan/uit schakelen in plaats van ingedrukt te blijven.
+Middle for most users; Soft for quieter operation.: Middel voor de meeste gebruikers; Zacht voor een stillere werking.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuten van inactiviteit voordat de verlichting bij inactiviteit begint. 0 schakelt de time-out uit.
+Off by default; enable only if you want per-preset wheel colors.: Standaard uit; schakel alleen in als je stuurwielkleuren per voorinstelling wilt.
+Off to disable idle lighting; Breathing for a subtle effect.: Uit om de verlichting bij inactiviteit uit te schakelen; Ademend voor een subtiel effect.
+Off to disable; Color cycle for a rainbow effect.: Uit om uit te schakelen; Kleurcyclus voor een regenboogeffect.
+Off to disable; Color cycle to match the RPM LEDs.: Uit om uit te schakelen; Kleurcyclus afgestemd op de RPM-LED's.
+Offset the first curve point to the left or right.: Verschuif het eerste curvepunt naar links of rechts.
+On for a complete car-specific setup.: Aan voor een volledige, autospecifieke afstelling.
+On if the preset should restore dash LED behavior.: Aan als de voorinstelling het gedrag van de display-LED's moet herstellen.
+On if the preset should restore dash color settings.: Aan als de voorinstelling de kleurinstellingen van het display moet herstellen.
+On if your base has the LED.: Aan als je basis deze LED heeft.
+Percent is easier to transfer between cars; RPM is more precise.: Procenten zijn makkelijker over te zetten tussen auto's; RPM is nauwkeuriger.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM voor door het spel aangestuurd toerental; Uit om uit te schakelen; Aan voor een statische weergave.
+Select the RPM LED display layout on older wheels.: Selecteer de weergave-indeling van de RPM-LED's op oudere stuurwielen.
+Select the RPM LED display layout.: Selecteer de weergave-indeling van de RPM-LED's.
+Select the hands-off protection algorithm.: Selecteer het algoritme voor hands-off-beveiliging.
+Set according to your car's power band.: Stel in op het vermogensbereik van je auto.
+Set the left analog stick to behave as buttons or as a D-pad.: Stel de linker analoge stick in als knoppen of als D-pad.
+Set the rotary encoder to behave as buttons or as a knob.: Stel de draaiencoder in als knoppen of als draaiknop.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Stel dit eerst in via de stuurverhouding in het spel; 540–900° is gebruikelijk voor straatauto's.
+Skip positional headlight states and use only on/off.: Sla de positiestanden van de koplampen over en gebruik alleen aan/uit.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Gesplitst voor onafhankelijke bediening van koppeling en aangrijpingspunt; Gecombineerd voor één analoge koppeling.
+Start around 50 % and adjust until downshifts are smooth.: Begin rond 50 % en pas aan totdat terugschakelen soepel verloopt.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrie voor door het spel aangestuurd toerental; Statisch voor een vaste kleur; Uit om uit te schakelen.
+Throttle output level used for the auto blip.: Gasuitvoerniveau voor automatisch tussengas.
+Try both modes to see which matches your dash hardware.: Probeer beide modi om te zien welke bij je display-hardware past.
+Try both modes to see which matches your wheel hardware.: Probeer beide modi om te zien welke bij je stuurwielhardware past.
+Try this alternative if the standard wiper compatibility does not work.: Probeer dit alternatief als de standaard ruitenwissercompatibiliteit niet werkt.
+Use only when the in-game wheel does not match your physical wheel.: Gebruik dit alleen als het stuurwiel in de game niet overeenkomt met je fysieke stuurwiel.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Gebruik een percentage van het maximale toerental of exacte RPM-waarden voor de timingpunten van oudere stuurwielen.
+Use percentage of max RPM or exact RPM values for timing points.: Gebruik een percentage van het maximale toerental of exacte RPM-waarden voor de timingpunten.
+Use the rear wiper stalk input as an ignition/start button.: Gebruik de ingang van de achterruitenwisserhendel als ontstekings-/startknop.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Gebruik de op/neer-kantelbeweging voor de ruitenwisserbediening in plaats van afzonderlijke knoppen.
+Key Combination Settings: Knoppencombinatie-instellingen
+Include Devices: Apparaten opnemen
+Limit = {limit}°: Limiet = {limit}°
+Fully depress throttle once: Trap het gaspedaal één keer volledig in
+Fully depress brake once: Trap het rempedaal één keer volledig in
+Fully depress clutch once: Trap het koppelingspedaal één keer volledig in
+Fully depress the pedal once, then press Calibrate.: Trap het pedaal één keer volledig in en druk vervolgens op Kalibreren.
+If you don't have ES wheel, please update it to the newest firmware: Als je geen ES-stuurwiel hebt, werk het dan bij naar de nieuwste firmware.
+These colors are not saved to the dash: Deze kleuren worden niet in het display opgeslagen
+More to come...: Binnenkort meer...
+Doesn't overwrite unavailable devices: Overschrijft geen niet-beschikbare apparaten
+These colors are not saved to the wheel: Deze kleuren worden niet in het stuurwiel opgeslagen
+'Default: {name}': 'Standaard: {name}'
+Rotary {n} mode: Modus draaiencoder {n}
+Device disconnected...: Apparaat losgekoppeld...
+'Device disconnected. Trying wheel id: {id}...': 'Apparaat losgekoppeld. Stuurwiel-ID proberen: {id}...'
+Preset settings: Instellingen van de voorinstelling
+Preset name: Naam van de voorinstelling
+Automatic activation: Automatische activering
+Apply automatically: Automatisch toepassen
+Apply when selected process is running: Toepassen wanneer het geselecteerde proces actief is
+Process name: Procesnaam
+Select running process: Lopend proces selecteren
+Default preset: Standaardvoorinstelling
+Activate if no other automatic preset applies: Activeren als geen andere automatische voorinstelling van toepassing is
+Delete: Verwijderen
+Back: Terug
+Process name filter: Procesnaamfilter
+Process list: Processenlijst
+Enter at least three letters: Voer minstens drie letters in
+Map game force feedback strength to wheel base output strength at different input levels.: Koppelt de sterkte van de Force Feedback van het spel aan de uitvoersterkte van de stuurbasis bij verschillende invoerniveaus.
+Reset all base settings to their default values.: Stel alle basisinstellingen opnieuw in op hun standaardwaarden.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Begin met de voorinstelling Lineair; gebruik andere voorinstellingen alleen als je een specifieke niet-lineaire respons wilt.
+Use this if the wheel base behaves unexpectedly after tuning.: Gebruik dit als de stuurbasis zich na het afstellen onverwacht gedraagt.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Kleuren van de RPM-indicator-LED's van het display van laag naar hoog motortoerental.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Kleuren voor de knippersequentie van de display-indicatortest. Deze worden niet in het display opgeslagen.
+Default colors for the telemetry flag LEDs on the dash.: Standaardkleuren voor de telemetrie-vlag-LED's op het display.
+Green (low), Red (mid), Magenta (high): Groen (laag), Rood (midden), Magenta (hoog)
+Only visible in RPM mode; tune per car and track.: Alleen zichtbaar in RPM-modus; stem af per auto en circuit.
+RPM LED activation points as exact RPM values.: Activeringspunten van de RPM-LED's als exacte RPM-waarden.
+RPM LED activation points as percentages of max RPM.: Activeringspunten van de RPM-LED's als percentages van het maximale toerental.
+Reset all dash indicator settings to their default values.: Stel alle display-indicatorinstellingen opnieuw in op hun standaardwaarden.
+Run a preview of the dash RPM and flag indicator patterns.: Start een voorvertoning van de RPM- en vlagindicatorpatronen van het display.
+Set colors that match your preferred flag meanings.: Stel kleuren in die overeenkomen met de gewenste betekenis van de vlaggen.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Gebruik duidelijke kleuren per toerentalbereik zodat ze in één oogopslag afleesbaar zijn.
+Use the Early/Normal/Late presets as a starting point.: Gebruik de voorinstellingen Vroeg/Normaal/Laat als uitgangspunt.
+Use this if LED timing or colors become inconsistent.: Gebruik dit als de LED-timing of kleuren inconsistent worden.
+Use to verify LED placement and colors without launching a game.: Gebruik dit om de plaatsing en kleuren van de LED's te controleren zonder een game te starten.
+Used only for the Test button preview.: Wordt alleen gebruikt voor de voorvertoning via de knop Test.
+No generic devices have been added to the detection fix list yet.: Er zijn nog geen generieke apparaten toegevoegd aan de lijst met detectiecorrecties.
+No suitable generic joysticks were found to add to the detection fix list.: Er zijn geen geschikte generieke joysticks gevonden om aan de lijst met detectiecorrecties toe te voegen.
+Return to the list of configured generic devices.: Terug naar de lijst met geconfigureerde generieke apparaten.
+Use after reviewing available joysticks to add to the detection fix list.: Gebruik dit nadat je de beschikbare joysticks hebt bekeken om ze aan de lijst met detectiecorrecties toe te voegen.
+Calibrate the H-pattern shifter gate positions.: Kalibreer de posities van de schakelpoorten van de H-patroonschakelaar.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Volg de weergegeven volgorde in de rij: R, 7e, R, Neutraal.'
+Reset the H-pattern auto-blip settings to their default values.: Stel de instellingen voor automatisch tussengas van de H-patroonschakelaar opnieuw in op hun standaardwaarden.
+Use this if throttle blip behavior becomes inconsistent.: Gebruik dit als het tussengasgedrag onregelmatig wordt.
+Calibrate the handbrake input range.: Kalibreer het invoerbereik van de handrem.
+Handbrake response curve from raw input to game output.: Handremresponscurve van ruwe invoer tot uitvoer in het spel.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineair voor een 1:1-respons; gebruik andere voorinstellingen alleen als je een specifiek gevoel nodig hebt.
+Pull the handbrake fully once when prompted.: Trek de handrem één keer volledig aan wanneer daarom wordt gevraagd.
+Reset the handbrake settings to their default values.: Stel de handreminstellingen opnieuw in op hun standaardwaarden.
+Use this if the handbrake response feels wrong after tuning.: Gebruik dit als de handremrespons na het afstellen verkeerd aanvoelt.
+Show information about the Boxflat application and version.: Toon informatie over de Boxflat-applicatie en -versie.
+Use to check the installed version and project links.: Gebruik dit om de geïnstalleerde versie en projectlinks te controleren.
+Apply workarounds so some games detect MOZA devices correctly.: Pas tijdelijke oplossingen toe zodat sommige games MOZA-apparaten correct detecteren.
+Automatically load the default preset when Boxflat starts.: Laad automatisch de standaardvoorinstelling wanneer Boxflat start.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Schakel uit met Proton 10+ of Wine 10+; schakel alleen in als een game het stuurwiel nog steeds niet detecteert.
+Enable if you want Boxflat available without manually launching it.: Schakel in als je wilt dat Boxflat beschikbaar is zonder het handmatig te starten.
+Enable if you want your default preset applied at startup.: Schakel in als je je standaardvoorinstelling bij het opstarten wilt toepassen.
+Enable only when running on startup with background mode active.: Schakel alleen in wanneer de app bij het opstarten start en de achtergrondmodus actief is.
+Enable to keep presets and device handling active.: Schakel in om voorinstellingen en apparaatbediening actief te houden.
+Enter a number; click Read first to see the current value.: Voer een getal in; klik eerst op Lezen om de huidige waarde te zien.
+Expose brake calibration controls in the Pedals panel.: Maak de bedieningselementen voor remkalibratie zichtbaar in het paneel Pedalen.
+Keep Boxflat running in the background after the window is closed.: Laat Boxflat op de achtergrond draaien nadat het venster is gesloten.
+Only enable if you need to recalibrate brake limits; use with care.: Schakel alleen in als je de remlimieten opnieuw moet kalibreren; gebruik met zorg.
+Read the current value, write a new value, or open the command database.: Lees de huidige waarde, schrijf een nieuwe waarde of open de opdrachtendatabase.
+Serial command name to read or write.: Naam van de seriële opdracht om te lezen of te schrijven.
+Start Boxflat automatically when you log in.: Start Boxflat automatisch wanneer je inlogt.
+Start Boxflat without showing the main window.: Start Boxflat zonder het hoofdvenster te tonen.
+Use names from the serial command database.: Gebruik namen uit de seriële opdrachtendatabase.
+Use only if you know what the command does.: Gebruik alleen als je weet wat de opdracht doet.
+Value to send with the write command.: Waarde die met de schrijfopdracht wordt verzonden.
+Use this if the pedal response feels wrong after tuning.: Gebruik dit als de pedaalrespons na het afstellen verkeerd aanvoelt.
+Choose which device settings are included when saving or loading this preset.: Kies welke apparaatinstellingen worden meegenomen bij het opslaan of laden van deze voorinstelling.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importeer een Boxflat .yml-voorinstellingsbestand van elke locatie op je computer of open de map met voorinstellingen.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importeer een gedeeld .yml-voorinstellingsbestand en klik vervolgens op Laden om het op je Moza-hardware toe te passen.
+Include only the devices you want the preset to control.: Neem alleen de apparaten op die je met de voorinstelling wilt bedienen.
+Make sure the desired devices are included before saving.: Controleer voor het opslaan of de gewenste apparaten zijn opgenomen.
+Name for the preset being saved.: Naam voor de voorinstelling die wordt opgeslagen.
+Save the current device settings as a preset with the given name.: Sla de huidige apparaatinstellingen op als voorinstelling met de opgegeven naam.
+Use a descriptive name that identifies the car or game.: Gebruik een beschrijvende naam die de auto of het spel aanduidt.
+Color of the first sequential shifter LED.: Kleur van de eerste LED van de sequentiële schakelaar.
+Color of the second sequential shifter LED.: Kleur van de tweede LED van de sequentiële schakelaar.
+Reset the sequential shifter settings to their default values.: Stel de instellingen van de sequentiële schakelaar opnieuw in op hun standaardwaarden.
+Use this if shift direction or LED behavior becomes inconsistent.: Gebruik dit als de schakelrichting of het LED-gedrag inconsistent wordt.
+Reset all multifunction stalk compatibility settings to their default values.: Stel alle compatibiliteitsinstellingen van de multifunctionele stuurwielhendels opnieuw in op hun standaardwaarden.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Gebruik dit als richtingaanwijzers, koplampen of ruitenwissers onverwacht reageren.
+Calibrate the analog clutch paddle range.: Kalibreer het bereik van de analoge koppelingsflippers.
+Color of the idle LED effect on the wheel.: Kleur van het LED-effect bij inactiviteit op het stuurwiel.
+Colors of the RGB buttons on the wheel.: Kleuren van de RGB-knoppen op het stuurwiel.
+Colors of the RPM indicator LEDs from low to high engine speed.: Kleuren van de RPM-indicator-LED's van laag naar hoog motortoerental.
+Colors of the additional TSW/Racing-style button cluster.: Kleuren van de extra TSW-/racing-knoppengroep.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Kleuren voor de knippersequentie van de telemetrietest. Deze worden niet in het stuurwiel opgeslagen.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopieer het huidige effect en interval voor telemetrie-inactiviteit naar de instellingen voor inactiviteit van de knoppen.
+Follow the on-screen instructions and fully depress both paddles.: Volg de instructies op het scherm en druk beide flippers volledig in.
+Green (low), Red (mid), Blue (high): Groen (laag), Rood (midden), Blauw (hoog)
+Only visible on wheels that have the extra TSW buttons.: Alleen zichtbaar op stuurwielen met extra TSW-knoppen.
+Reset all wheel settings to their default values.: Stel alle stuurwielinstellingen opnieuw in op hun standaardwaarden.
+Run a preview of the RPM and button LED telemetry patterns.: Start een voorvertoning van de RPM- en knop-LED-telemetriepatronen.
+Set per-button colors to help identify controls in the dark.: Stel kleuren per knop in om de bediening in het donker gemakkelijker te herkennen.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Gebruik dit als het gedrag van LED's, flippers of knoppen inconsistent wordt.
+Use this to keep button and RPM idle animations consistent.: Gebruik dit om de animaties bij inactiviteit voor knoppen en RPM consistent te houden.
+White: Wit
+White or any dim color to avoid distraction.: Wit of een andere gedempte kleur om afleiding te voorkomen.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibreer het bereik van de analoge koppelingsflippers voor oudere stuurwielfirmware.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Kleuren van de RPM-indicator-LED's van het oudere stuurwiel van laag naar hoog motortoerental.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Kleuren voor de knippersequentie van de stuurwiel-indicatortest. Deze worden niet in het stuurwiel opgeslagen.
+Reset all old-wheel settings to their default values.: Stel alle instellingen van het oudere stuurwiel opnieuw in op hun standaardwaarden.
+Run a preview of the older wheel's RPM LED patterns.: Start een voorvertoning van de RPM-LED-patronen van het oudere stuurwiel.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Gebruik dit als het gedrag van LED's, flippers of knoppen op een ouder stuurwiel inconsistent wordt.
+Language changed: Taal gewijzigd
+Restart qBoxflat now to apply the selected language?: qBoxflat nu opnieuw opstarten om de geselecteerde taal toe te passen?
+You can keep using qBoxflat and restart later.: Je kunt qBoxflat blijven gebruiken en later opnieuw opstarten.
+Restart now: Nu opnieuw opstarten
+Later: Later
+Restart failed: Opnieuw opstarten mislukt
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat kon niet opnieuw worden opgestart. Start het alsjeblieft handmatig opnieuw.
+Apply the selected language now?: Geselecteerde taal nu toepassen?
+Apply now: Nu toepassen

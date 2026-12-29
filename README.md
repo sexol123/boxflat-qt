@@ -11,7 +11,7 @@ See [GitHub Releases](https://github.com/sexol123/qBoxflat/releases) for the cur
 - **Native KDE Plasma 6 / Breeze UI:** Builds on system Qt6 Widgets (`QPalette`, Breeze `QStyle`, `QIcon.fromTheme`) and automatically follows Breeze Light, Breeze Dark, and custom KDE colour schemes and accent colours.
 - **Native tray and Wayland integration:** Uses `QSystemTrayIcon` (KDE StatusNotifierItem) and the `io.github.sexol123.qBoxflat` desktop identity for proper Wayland taskbar icons, notifications, and a right-click preset switcher.
 - **Full Moza hardware support:** All 14 upstream panels are included — Home, Base, Dash, Wheel, Wheel Old, Pedals, H-Pattern Shifter, Sequential Shifter, Handbrake, Multifunction Stalks, Universal Hub, Presets, Generic Devices, and Other settings.
-- **Presets:** Bundled `Default` and `Moza R3 - ETS2` presets, automatic per-game preset switching, and preset import from `.yml`/`.yaml` files.
+- **Presets:** Bundled `Default`, `Moza R3 - ETS2`, and 30+ Moza R3/R5/R9/R12/R16/R21 game presets (including ETS2/ATS 2026), Base and Game filters in the preset list, automatic per-game preset switching, and preset import from `.yml`/`.yaml` files.
 - **Qt-only installation:** The installer and Flatpak bundle ship only the Qt/KDE frontend, with no upstream UI toolkit dependencies installed or required.
 - **Existing settings are preserved:** The native configuration path remains `~/.config/boxflat`, so existing settings and user presets carry over without migration.
 - **Conflict-safe coexistence:** qBoxflat checks for running classic upstream Boxflat processes, its `io.github.lawstorant.boxflat` D-Bus name, and conflicting autostart entries. Native installs offer one-click cleanup; inside Flatpak it only warns, since host cleanup is disabled there.
@@ -64,6 +64,8 @@ curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-instal
 
 It supports Debian/Ubuntu/PikaOS (`apt`), Fedora (`dnf`), and Arch Linux (`pacman`). It asks for `sudo` when system packages or qBoxflat itself need installation.
 
+The interface is fully translated into English, German, French, Spanish, Italian, Russian, Ukrainian, Polish, Brazilian Portuguese, Dutch, Romanian, Greek, Simplified Chinese, Traditional Chinese, Japanese, Korean, Tatar, Kazakh, Belarusian, Moldovan, Turkish, Czech, Slovak, Hungarian, Swedish, Danish, Finnish, Norwegian Bokmål, Bulgarian, Croatian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Indonesian, Vietnamese, Thai, Hindi, Azerbaijani, Uzbek, Georgian, Armenian, Kyrgyz, Catalan, Albanian, Icelandic, Macedonian, Arabic, Hebrew, Persian, Pre-revolutionary Russian, Classical Latin, Swabian, and Pirate English.
+
 ### Debian package
 
 GitHub Releases include an architecture-independent `.deb` package for Debian-based distributions, including Debian Sid, PikaOS, and Ubuntu. Download the package, then install it with Discover or run:
@@ -73,6 +75,34 @@ sudo apt install ./qboxflat_*_all.deb
 ```
 
 APT installs the required Qt and Python packages and sets up the launcher, desktop entry, AppStream metadata, and udev rule. The package is smoke-tested in CI on Debian Sid, Ubuntu 26.04 LTS, and Ubuntu 26.10; PikaOS uses a Debian Sid base.
+
+### Fedora and openSUSE RPM
+
+Release assets include RPM packages built and smoke-tested on Fedora and openSUSE Tumbleweed. Install the downloaded package with your distro's package manager, for example:
+
+```bash
+sudo dnf install ./qboxflat-*.rpm
+# or on openSUSE
+sudo zypper install ./qboxflat-*.rpm
+```
+
+The release RPMs are signed; the public key is attached as `RPM-GPG-KEY-QBOXFLAT`.
+
+### Arch Linux / AUR
+
+The `qboxflat-git` AUR `PKGBUILD` is included in this repository and is tested in an Arch Linux container in CI. Once the package is published to AUR, install it with an AUR helper such as:
+
+```bash
+yay -S qboxflat-git
+```
+
+### Snap
+
+GitHub Releases include a classic Snap package. Install the downloaded asset with:
+
+```bash
+sudo snap install --dangerous --classic ./qboxflat-<version>.snap
+```
 
 ### Native installation with `install.sh`
 

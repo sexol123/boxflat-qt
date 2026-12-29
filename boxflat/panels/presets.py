@@ -31,6 +31,15 @@ class PresetSettings(SettingsPanel):
         self._presets_list_group = None
         self._presets = []
         self._default_preset = None
+        self._last_logged_default = None
+        self._active_preset_name = None
+        self._preset_load_buttons = []
+        self._filter_base = str(self._settings.read_setting("presets-filter-base") or "All")
+        self._filter_game = str(self._settings.read_setting("presets-filter-game") or "All")
+        self._preset_filter_rows = []
+        self._empty_filter_row = None
+        self._base_filter_options = ["All"]
+        self._game_filter_options = ["All"]
         super().__init__("Presets", button_callback, connection_manager, description_handler=description_handler)
         self.list_presets()
 
@@ -217,6 +226,9 @@ class PresetSettings(SettingsPanel):
 
         if self._application is not None and hasattr(self._application, "set_active_preset"):
             self._application.set_active_preset(preset_name)
+        if os.environ.get("BOXFLAT_UI") == "qt":
+            self._active_preset_name = preset_name
+            GLib.idle_add(self._update_active_preset_buttons)
 
         if not automatic and not default:
             if os.environ.get("BOXFLAT_UI") == "qt":
@@ -267,6 +279,12 @@ class PresetSettings(SettingsPanel):
         refresh.connect("clicked", lambda *_: self.list_presets())
         self._presets_list_group.set_header_suffix(refresh)
 
+        base_filter_row = None
+        game_filter_row = None
+        self._preset_filter_rows = []
+        self._preset_load_buttons = []
+        self._empty_filter_row = None
+
         if os.environ.get("BOXFLAT_UI") == "qt":
             import_row = BoxflatButtonRow("Preset files", subtitle="Import a .yml preset from disk or open the presets folder")
             import_row.add_button("Import", self._import_preset_dialog, False)
@@ -277,8 +295,25 @@ class PresetSettings(SettingsPanel):
                     "recommended": "Import a shared .yml preset file and then click Load to apply it to your Moza hardware."
                 })
 
+            base_filter_row = BoxflatComboRow("Filter by Base", "Show presets for a specific wheelbase")
+            self._add_row(base_filter_row,
+                description={
+                    "description": "Filter the preset list by wheel base or device family.",
+                    "recommended": "Select your wheel base to hide unrelated presets."
+                })
+
+            game_filter_row = BoxflatComboRow("Filter by Game", "Show presets for a specific game")
+            self._add_row(game_filter_row,
+                description={
+                    "description": "Filter the preset list by game or simulator.",
+                    "recommended": "Select a game to quickly find matching presets."
+                })
+
         self._observer.deregister_all_processes()
         self._default_preset = None
+        self._last_logged_default = None
+        self._active_preset_name = None
+        self._preset_load_buttons = []
 
         if not os.path.exists(self._presets_path):
             if os.environ.get("BOXFLAT_UI") == "qt":
@@ -290,6 +325,11 @@ class PresetSettings(SettingsPanel):
 
         pm = MozaPresetHandler(None)
         pm.set_path(self._presets_path)
+
+        base_tags = set()
+        game_tags = set()
+        if os.environ.get("BOXFLAT_UI") == "qt":
+            from boxflat.ui_qt.presets_io import classify_preset_tags, sort_base_tags
 
         preset_count = 0
         for file in files:
@@ -307,6 +347,7 @@ class PresetSettings(SettingsPanel):
             load_btn = row.add_button("Load", self._load_preset, file)
             if os.environ.get("BOXFLAT_UI") == "qt":
                 load_btn.add_css_class("suggested-action")
+                self._preset_load_buttons.append((preset_name, load_btn))
             row.add_button("Settings", self._show_preset_dialog, file)
             # row.add_button("Delete", self._delete_preset, file).add_css_class("destructive-action")
             self._add_row(row)
@@ -316,16 +357,83 @@ class PresetSettings(SettingsPanel):
             self._observer.register_process(process)
             self._observer.subscribe(process, self._load_preset, preset_name, True)
 
+            if os.environ.get("BOXFLAT_UI") == "qt":
+                pdata = pm._get_preset_data()
+                sections = set(pdata.keys()) if isinstance(pdata, dict) else None
+                base_tag, game_tag = classify_preset_tags(preset_name, process, sections)
+                base_tags.add(base_tag)
+                game_tags.add(game_tag)
+                self._preset_filter_rows.append((row, base_tag, game_tag))
+
             if pm.is_default():
-                print(f"Found default preset: {preset_name}")
+                if self._last_logged_default != preset_name:
+                    print(f"Default preset: {preset_name}")
+                    self._last_logged_default = preset_name
                 self._default_preset = preset_name
                 self._presets_list_group.set_description(f"Default: {preset_name}")
 
+        if os.environ.get("BOXFLAT_UI") == "qt" and base_filter_row is not None and game_filter_row is not None:
+            self._base_filter_options = ["All", *sort_base_tags(base_tags)]
+            self._game_filter_options = ["All", *sorted(game_tags)]
+            base_filter_row.add_entries(*self._base_filter_options)
+            game_filter_row.add_entries(*self._game_filter_options)
+            if self._filter_base not in self._base_filter_options:
+                self._filter_base = "All"
+            if self._filter_game not in self._game_filter_options:
+                self._filter_game = "All"
+            base_filter_row.set_value(self._base_filter_options.index(self._filter_base))
+            game_filter_row.set_value(self._game_filter_options.index(self._filter_game))
+            base_filter_row.subscribe(self._on_base_filter_changed)
+            game_filter_row.subscribe(self._on_game_filter_changed)
+            self._empty_filter_row = BoxflatLabelRow(
+                "No matching presets",
+                "Try changing the base or game filter",
+            )
+            self._add_row(self._empty_filter_row)
+            self._apply_preset_filter()
+
         if preset_count == 0 and os.environ.get("BOXFLAT_UI") == "qt":
+            base_filter_row.set_present(0)
+            game_filter_row.set_present(0)
+            self._empty_filter_row.set_present(0)
             self._add_row(BoxflatLabelRow("No presets saved yet", "Save your current settings above or import a .yml preset"))
 
         if self._application is not None and hasattr(self._application, "refresh_tray_presets"):
             GLib.idle_add(self._application.refresh_tray_presets)
+        if os.environ.get("BOXFLAT_UI") == "qt":
+            self._update_active_preset_buttons()
+
+    def _update_active_preset_buttons(self):
+        for preset_name, load_btn in self._preset_load_buttons:
+            load_btn.set_sensitive(preset_name != self._active_preset_name)
+
+    def _on_base_filter_changed(self, index: int):
+        if 0 <= index < len(self._base_filter_options):
+            self._filter_base = self._base_filter_options[index]
+        else:
+            self._filter_base = "All"
+        self._settings.write_setting(self._filter_base, "presets-filter-base")
+        self._apply_preset_filter()
+
+    def _on_game_filter_changed(self, index: int):
+        if 0 <= index < len(self._game_filter_options):
+            self._filter_game = self._game_filter_options[index]
+        else:
+            self._filter_game = "All"
+        self._settings.write_setting(self._filter_game, "presets-filter-game")
+        self._apply_preset_filter()
+
+    def _apply_preset_filter(self):
+        visible = 0
+        for row, base_tag, game_tag in self._preset_filter_rows:
+            match_base = self._filter_base == "All" or base_tag == self._filter_base
+            match_game = self._filter_game == "All" or game_tag == self._filter_game
+            show = match_base and match_game
+            row.set_present(1 if show else 0)
+            if show:
+                visible += 1
+        if self._empty_filter_row is not None:
+            self._empty_filter_row.set_present(1 if (self._preset_filter_rows and visible == 0) else 0)
 
     def _import_preset_dialog(self, load_after: bool = False):
         from PyQt6.QtWidgets import QFileDialog

@@ -701,3 +701,14 @@ Restart failed: Falha ao reiniciar
 qBoxflat could not be restarted. Please start it again manually.: O qBoxflat não pôde ser reiniciado. Inicie-o novamente manualmente.
 Apply the selected language now?: Aplicar o idioma selecionado agora?
 Apply now: Aplicar agora
+"Filter by Base": "Filtrar por base"
+"Show presets for a specific wheelbase": "Mostrar predefinições para uma base específica"
+"Filter by Game": "Filtrar por jogo"
+"Show presets for a specific game": "Mostrar predefinições para um jogo específico"
+"Filter the preset list by wheel base or device family.": "Filtrar a lista de predefinições por base de volante ou família de dispositivos."
+"Select your wheel base to hide unrelated presets.": "Selecione sua base de volante para ocultar predefinições não relacionadas."
+"Filter the preset list by game or simulator.": "Filtrar a lista de predefinições por jogo ou simulador."
+"Select a game to quickly find matching presets.": "Selecione um jogo para encontrar rapidamente as predefinições correspondentes."
+"All": "Todos"
+"Load or configure the '{name}' preset.": "Carregar ou configurar a predefinição '{name}'."
+"Load applies settings immediately; Settings changes the preset metadata.": "Carregar aplica as configurações imediatamente; Configurações altera os metadados da predefinição."

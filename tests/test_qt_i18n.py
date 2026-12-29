@@ -85,7 +85,7 @@ class TestQtI18n(unittest.TestCase):
                 continue
             with self.subTest(lang=lang):
                 loaded = load_translations(lang, DATA_PATH)
-                self.assertEqual(len(loaded), 698)
+                self.assertEqual(len(loaded), 709)
                 self.assertTrue(all(value.strip() for value in loaded.values()))
                 self.assertTrue(translation_available(lang, DATA_PATH))
         self.assertEqual(normalize_language_code("zh_CN.UTF-8"), "zh")
@@ -123,6 +123,14 @@ class TestQtI18n(unittest.TestCase):
         self.assertEqual(normalize_language_code("hy_AM"), "hy")
         self.assertEqual(normalize_language_code("ky_KG"), "ky")
         self.assertEqual(normalize_language_code("ca_ES"), "ca")
+        set_active_language("ru", DATA_PATH)
+        self.assertEqual(tr("Filter by Base"), "Фильтр по базе")
+        self.assertEqual(tr("All"), "Все")
+        self.assertEqual(
+            tr("Load or configure the 'Moza R3 - ETS2' preset."),
+            "Загрузить или настроить пресет «Moza R3 - ETS2».",
+        )
+        set_active_language("en", DATA_PATH)
         self.assertEqual(normalize_language_code("sq_AL"), "sq")
         self.assertEqual(normalize_language_code("is_IS"), "is")
         self.assertEqual(normalize_language_code("mk_MK"), "mk")

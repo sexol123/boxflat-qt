@@ -23,3 +23,7 @@
    - Run `python3 tools/check_project.py` and confirm exit code `0` before finishing any task or preparing a commit.
    - Validate AppStream metadata with `appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml`.
    - Do not create release tags or publish GitHub Releases without explicit confirmation.
+7. **Git Flow & lightweight branching (solo-dev friendly):**
+   - `main` holds stable releases (`v*` tags); `dev` is the integration branch.
+   - Before editing code for a new feature or bugfix, if the current branch is `main` or `dev`, automatically create/switch to a `feat/<topic>` or `fix/<topic>` branch from `dev` (or `hotfix/<version>` from `main` for urgent stable fixes) — never commit new features directly to `main`.
+   - Do not bump `FORK_VERSION` during `feat/*`/`fix/*` work; only bump versions via `python3 tools/bump_release.py` on `release/*` or `hotfix/*` branches before merging into `main` and tagging `v{FORK_VERSION}` (then merge back into `dev`).

@@ -183,6 +183,10 @@ class MainWindow(QMainWindow):
         brand_text.setContentsMargins(0, 0, 0, 0)
         brand_text.setSpacing(0)
         title_lbl = QLabel(f"<b>{APP_NAME}</b>", sidebar)
+        title_font = title_lbl.font()
+        base_pt = title_font.pointSizeF()
+        title_font.setPointSizeF(max(13.5, (base_pt if base_pt > 0 else 10.0) + 3.5))
+        title_lbl.setFont(title_font)
         brand_text.addWidget(title_lbl)
         packaging_label = get_packaging_edition()
         if packaging_label:

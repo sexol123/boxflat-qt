@@ -67,6 +67,7 @@ from boxflat.ui_qt.conflicts import (
     cleanup_conflicting_autostart_files,
     find_conflicting_autostart_files,
     find_conflicting_gtk_processes,
+    get_packaging_edition,
     is_flatpak_environment,
     is_gtk_boxflat_dbus_running,
     is_snap_environment,
@@ -190,11 +191,7 @@ class MainWindow(QMainWindow):
         subtitle_lbl.setObjectName("BoxflatSubtitle")
         brand_text.addWidget(title_lbl)
         brand_text.addWidget(subtitle_lbl)
-        packaging_label = (
-            "snap edition"
-            if is_snap_environment()
-            else ("flatpak edition" if is_flatpak_environment() else "")
-        )
+        packaging_label = get_packaging_edition()
         if packaging_label:
             env_lbl = QLabel(packaging_label, sidebar)
             env_lbl.setObjectName("BoxflatSubtitle")

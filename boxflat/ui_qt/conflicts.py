@@ -57,6 +57,15 @@ def is_snap_environment(env: dict[str, str] | None = None) -> bool:
     return bool(values.get("SNAP", "").strip()) or bool(values.get("SNAP_NAME", "").strip())
 
 
+def get_packaging_edition(env: dict[str, str] | None = None) -> str:
+    """Return the sandbox packaging edition label ('snap edition', 'flatpak edition', or '')."""
+    if is_snap_environment(env):
+        return "snap edition"
+    if is_flatpak_environment(env):
+        return "flatpak edition"
+    return ""
+
+
 def is_dbus_name_owned(
     name: str = UPSTREAM_APP_ID,
     *,

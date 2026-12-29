@@ -81,6 +81,9 @@ jobs:
             python3 tools/build_rpm.py --output-dir dist/rpm-opensuse
           '
 
+      - name: Normalize RPM package ownership
+        run: sudo chown -R "$(id -u):$(id -g)" dist/rpm-fedora dist/rpm-opensuse
+
       - name: Build Snap
         run: |
           sudo snap install snapcraft --classic

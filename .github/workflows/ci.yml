@@ -4,12 +4,20 @@ on:
   push:
     branches:
       - main
+      - dev
       - qt
+      - 'feat/**'
+      - 'fix/**'
+      - 'hotfix/**'
       - 'release/**'
   pull_request:
     branches:
       - main
+      - dev
       - qt
+      - 'feat/**'
+      - 'fix/**'
+      - 'hotfix/**'
       - 'release/**'
 
 jobs:

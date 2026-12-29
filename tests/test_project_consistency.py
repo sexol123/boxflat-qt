@@ -85,6 +85,7 @@ class TestProjectConsistency(unittest.TestCase):
         rules = (ROOT / "udev" / "99-boxflat.rules").read_text(encoding="utf-8")
         self.assertIn('ATTRS{idVendor}=="346e"', rules)
         self.assertIn("ttyACM*", rules)
+        self.assertIn('ACTION=="add|change"', rules)
         self.assertIn('KERNEL=="uinput"', rules)
 
     def test_metainfo_id_matches_desktop_launchable(self):
@@ -368,6 +369,16 @@ class TestProjectConsistency(unittest.TestCase):
         url_count, errors = check_project.audit_urls()
         self.assertGreater(url_count, 0)
         self.assertEqual(errors, [])
+
+    def test_arch_pkgbuild_and_srcinfo_are_consistent(self) -> None:
+        pkgbuild = (ROOT / "PKGBUILD").read_text(encoding="utf-8")
+        srcinfo = (ROOT / ".SRCINFO").read_text(encoding="utf-8")
+        for pkg in ("python-pyqt6", "qt6-svg", "python-pyserial", "python-yaml", "python-evdev", "python-psutil", "hicolor-icon-theme"):
+            self.assertIn(f"'{pkg}'", pkgbuild)
+            self.assertIn(f"depends = {pkg}", srcinfo)
+        self.assertIn("pkgbase = qboxflat-git", srcinfo)
+        self.assertIn("pkgname = qboxflat-git", srcinfo)
+        self.assertIn("bash install.sh add-prefix", pkgbuild)
 
 
 if __name__ == "__main__":

@@ -3,7 +3,9 @@
 # Add uaccess tag to every Moza (Gudsen) ttyACM device so a user can easily access it
 # without being added to the uucp group. This in turn will make it so EVERY user
 # can access these devices
-SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", MODE="0666", TAG+="uaccess"
+# qBoxflat fork note: include "change" so `udevadm trigger` (pacman/dpkg/rpm/install.sh)
+# applies permissions immediately to already-connected Moza devices; check this line on upstream merges.
+SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add|change", MODE="0666", TAG+="uaccess"
 
 # Add uaccess tag to uinput devices to create virtual joysticks
 SUBSYSTEM=="misc", KERNEL=="uinput", OPTIONS+="static_node=uinput", TAG+="uaccess"

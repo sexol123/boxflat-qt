@@ -41,7 +41,7 @@ sudo apt install python3-pyqt6 python3-pyqt6.qtsvg python3-serial python3-yaml p
 ### Arch Linux
 
 ```bash
-sudo pacman -S python-pyqt6 python-pyserial python-yaml python-evdev python-psutil
+sudo pacman -S python-pyqt6 qt6-svg python-pyserial python-yaml python-evdev python-psutil
 ```
 
 ### Fedora

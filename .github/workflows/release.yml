@@ -88,8 +88,17 @@ jobs:
           sudo snapcraft --destructive-mode
           mv qboxflat_*.snap ../dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
+      - name: Check Snap Store credentials
+        id: snap-store-credentials
+        env:
+          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
+        run: |
+          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Publish Snap to Snap Store
-        if: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}
+        if: steps.snap-store-credentials.outputs.configured == 'true'
         env:
           SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
         run: snapcraft upload --release=edge dist/qboxflat-*.snap

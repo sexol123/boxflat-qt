@@ -95,7 +95,7 @@ def run_git(
     check: bool = True,
 ) -> subprocess.CompletedProcess[str]:
     proc = subprocess.run(
-        ["git", *args],
+        ["git", "-c", "core.quotePath=false", *args],
         cwd=str(root),
         capture_output=True,
         text=True,

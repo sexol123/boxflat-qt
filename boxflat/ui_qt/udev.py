@@ -5,8 +5,10 @@ from __future__ import annotations
 
 import glob
 import os
+import shutil
+import subprocess
 from pathlib import Path
-from typing import Callable, Iterable
+from typing import Any, Callable, Iterable
 
 MOZA_USB_VENDOR_ID = "346e"
 UINPUT_PATH = "/dev/uinput"
@@ -14,7 +16,7 @@ TTY_DEVICE_GLOB = "/dev/ttyACM*"
 SYSFS_TTY_ROOT = "/sys/class/tty"
 HOST_UDEV_RULES_PATH = "/etc/udev/rules.d/99-boxflat.rules"
 SNAP_DEFAULT_NAME = "qboxflat"
-SNAP_REQUIRED_PLUGS = ("raw-usb", "serial-port", "hardware-observe")
+SNAP_REQUIRED_PLUGS = ("raw-usb", "hardware-observe", "joystick")
 
 DEFAULT_UDEV_RULES_TEXT = (
     'SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", '
@@ -93,17 +95,67 @@ def build_flatpak_udev_command(rules_text: str = DEFAULT_UDEV_RULES_TEXT) -> str
     )
 
 
+def find_disconnected_snap_plugs(
+    plugs: Iterable[str] = SNAP_REQUIRED_PLUGS,
+    *,
+    which: Callable[[str], str | None] | None = None,
+    runner: Callable[..., Any] | None = None,
+) -> list[str]:
+    """Return required Snap plugs that are not currently connected."""
+    which_fn = which or shutil.which
+    if not which_fn("snapctl"):
+        return []
+    run_fn = runner or subprocess.run
+    disconnected: list[str] = []
+    for plug in plugs:
+        try:
+            proc = run_fn(
+                ["snapctl", "is-connected", plug],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                check=False,
+            )
+            if proc.returncode != 0:
+                disconnected.append(plug)
+        except OSError:
+            continue
+    return disconnected
+
+
+def _compact_udev_rules(rules_text: str) -> str:
+    """Strip comments and blank lines from udev rules for compact copyable commands."""
+    lines = [
+        line.strip()
+        for line in (rules_text or DEFAULT_UDEV_RULES_TEXT).splitlines()
+        if line.strip() and not line.strip().startswith("#")
+    ]
+    return "\n".join(lines) if lines else DEFAULT_UDEV_RULES_TEXT
+
+
 def build_snap_udev_command(
     rules_text: str = DEFAULT_UDEV_RULES_TEXT,
     snap_name: str = SNAP_DEFAULT_NAME,
+    *,
+    plugs: Iterable[str] | None = None,
+    include_udev: bool = True,
 ) -> str:
-    """Build the copyable host command that connects Snap plugs and installs udev rules."""
+    """Build the minimal copyable host command for missing Snap plugs and/or udev rules."""
     name = (snap_name or SNAP_DEFAULT_NAME).strip() or SNAP_DEFAULT_NAME
-    connect_lines = "\n".join(
-        f"sudo snap connect {name}:{plug}"
-        for plug in SNAP_REQUIRED_PLUGS
-    )
-    return f"{connect_lines}\n{build_flatpak_udev_command(rules_text)}"
+    selected_plugs = list(SNAP_REQUIRED_PLUGS if plugs is None else plugs)
+    sections: list[str] = []
+    if selected_plugs:
+        sections.append(
+            " && ".join(f"sudo snap connect {name}:{plug}" for plug in selected_plugs)
+        )
+    if include_udev:
+        compact_rules = _compact_udev_rules(rules_text)
+        sections.append(
+            f"sudo tee {HOST_UDEV_RULES_PATH} >/dev/null <<'EOF'\n"
+            f"{compact_rules}\n"
+            "EOF\n"
+            "sudo udevadm control --reload-rules && sudo udevadm trigger"
+        )
+    return "\n".join(sections)
 
 
 def load_bundled_udev_rules(data_path: str | os.PathLike[str]) -> str:

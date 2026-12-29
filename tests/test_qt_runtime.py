@@ -204,6 +204,8 @@ class TestQtRuntime(unittest.TestCase):
                 QIcon.setFallbackThemeName("NonExistentTheme")
                 self.assertFalse(kde_icon("go-next-symbolic").isNull())
                 self.assertFalse(kde_icon("document-save-symbolic").isNull())
+                for panel_name in PANEL_ICONS:
+                    self.assertFalse(panel_icon(panel_name).isNull(), panel_name)
         finally:
             QIcon.setThemeName(orig_theme)
             QIcon.setFallbackThemeName(orig_fallback)

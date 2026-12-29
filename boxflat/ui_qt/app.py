@@ -23,15 +23,19 @@ from PyQt6.QtGui import QAction, QActionGroup, QCloseEvent, QDesktopServices
 from PyQt6.QtWidgets import (
     QApplication,
     QButtonGroup,
+    QDialog,
     QFrame,
     QHBoxLayout,
     QLabel,
     QMainWindow,
     QMenu,
     QMessageBox,
+    QPlainTextEdit,
     QPushButton,
     QScrollArea,
+    QSizePolicy,
     QStackedWidget,
+    QStyle,
     QSystemTrayIcon,
     QVBoxLayout,
     QWidget,
@@ -88,6 +92,7 @@ from boxflat.ui_qt.udev import (
     build_flatpak_udev_command,
     build_snap_udev_command,
     connected_moza_tty_devices,
+    find_disconnected_snap_plugs,
     find_inaccessible_device_paths,
     load_bundled_udev_rules,
 )
@@ -164,7 +169,7 @@ class MainWindow(QMainWindow):
         # Left KDE navigation sidebar
         sidebar = QFrame(central)
         sidebar.setObjectName("BoxflatSidebar")
-        sidebar.setFixedWidth(226)
+        sidebar.setFixedWidth(238)
         sidebar_layout = QVBoxLayout(sidebar)
         sidebar_layout.setContentsMargins(10, 14, 10, 12)
         sidebar_layout.setSpacing(6)
@@ -185,6 +190,16 @@ class MainWindow(QMainWindow):
         subtitle_lbl.setObjectName("BoxflatSubtitle")
         brand_text.addWidget(title_lbl)
         brand_text.addWidget(subtitle_lbl)
+        packaging_label = (
+            "snap"
+            if is_snap_environment()
+            else ("flatpak" if is_flatpak_environment() else "")
+        )
+        if packaging_label:
+            env_lbl = QLabel(packaging_label, sidebar)
+            env_lbl.setObjectName("BoxflatSubtitle")
+            env_lbl.setProperty("boxflatPackagingBadge", True)
+            brand_text.addWidget(env_lbl)
         brand_row.addLayout(brand_text, 1)
         sidebar_layout.addLayout(brand_row)
 
@@ -337,71 +352,174 @@ class MainWindow(QMainWindow):
         command = self._flatpak_udev_command()
         self._show_flatpak_access_warning(missing, command)
 
-    def _snap_udev_command(self) -> str:
+    def _snap_udev_command(
+        self,
+        *,
+        plugs: list[str] | None = None,
+        include_udev: bool = True,
+    ) -> str:
         rules_text = load_bundled_udev_rules(self._data_path or "")
         snap_name = os.environ.get("SNAP_INSTANCE_NAME") or os.environ.get("SNAP_NAME") or "qboxflat"
-        return build_snap_udev_command(rules_text, snap_name=snap_name)
+        return build_snap_udev_command(
+            rules_text,
+            snap_name=snap_name,
+            plugs=plugs,
+            include_udev=include_udev,
+        )
 
-    def _build_snap_access_message(self, missing_paths: list[str], command: str) -> str:
+    def _build_snap_access_message(
+        self,
+        missing_paths: list[str],
+        disconnected_plugs: list[str] | None = None,
+    ) -> str:
+        parts: list[str] = []
         if missing_paths:
             items = "".join(
                 f"<li><code>{html.escape(path)}</code></li>" for path in missing_paths
             )
-            intro = (
+            parts.append(
                 "<p>qBoxflat (Snap) cannot read and write these Moza device nodes:</p>"
                 f"<ul>{items}</ul>"
             )
-        else:
-            intro = (
+        if disconnected_plugs:
+            plugs_str = ", ".join(f"<code>{html.escape(plug)}</code>" for plug in disconnected_plugs)
+            parts.append(
+                f"<p>Required Snap interfaces are not connected yet: {plugs_str}.</p>"
+            )
+        if not parts:
+            parts.append(
                 "<p>qBoxflat is running in a strict Snap sandbox. "
                 "To allow access to Moza <code>/dev/ttyACM*</code> devices, "
                 "connect the required Snap interfaces and install the host udev rule.</p>"
             )
-        return (
-            f"{intro}"
-            "<p>Run these commands in a host terminal, then reconnect your device "
-            "and restart qBoxflat:</p>"
-            f"<pre><code>{html.escape(command)}</code></pre>"
+        parts.append(
+            "<p><b>Quick tip:</b> copy and run this in a host terminal, "
+            "then reconnect your device and restart qBoxflat:</p>"
         )
+        return "".join(parts)
 
-    def _show_snap_access_warning(self, missing_paths: list[str], command: str) -> None:
-        box = QMessageBox(self)
-        box.setIcon(QMessageBox.Icon.Warning)
-        box.setWindowTitle("Device access required")
+    def _build_snap_access_dialog(
+        self,
+        missing_paths: list[str],
+        command: str,
+        disconnected_plugs: list[str] | None = None,
+    ) -> QDialog:
+        dialog = QDialog(self)
+        dialog.setWindowTitle("Device access required")
+        dialog.setMinimumSize(620, 320)
+
+        root_layout = QVBoxLayout(dialog)
+        root_layout.setContentsMargins(18, 16, 18, 16)
+        root_layout.setSpacing(12)
+
+        header_row = QHBoxLayout()
+        header_row.setSpacing(12)
+
+        icon_label = QLabel(dialog)
+        warning_icon = QApplication.style().standardIcon(QStyle.StandardPixmap.SP_MessageBoxWarning)
+        icon_label.setPixmap(warning_icon.pixmap(36, 36))
+        icon_label.setAlignment(Qt.AlignmentFlag.AlignTop | Qt.AlignmentFlag.AlignHCenter)
+        header_row.addWidget(icon_label)
+
+        text_col = QVBoxLayout()
+        text_col.setSpacing(6)
+        text_col.setAlignment(Qt.AlignmentFlag.AlignTop)
+
         heading = (
             "Device access required for Moza hardware"
             if missing_paths
             else "Snap device access setup"
         )
-        box.setText(f"<b>{heading}</b>")
-        box.setInformativeText(self._build_snap_access_message(missing_paths, command))
-        box.setTextFormat(Qt.TextFormat.RichText)
+        title_label = QLabel(f"<b>{heading}</b>", dialog)
+        title_label.setTextFormat(Qt.TextFormat.RichText)
+        title_label.setSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Minimum)
+        text_col.addWidget(title_label)
 
-        copy_btn = box.addButton("Copy", QMessageBox.ButtonRole.ActionRole)
-        guide_btn = box.addButton("Guide", QMessageBox.ButtonRole.HelpRole)
-        box.addButton("Close", QMessageBox.ButtonRole.RejectRole)
-        box.exec()
-        clicked = box.clickedButton()
-        if clicked is copy_btn:
+        body_label = QLabel(
+            self._build_snap_access_message(missing_paths, disconnected_plugs),
+            dialog,
+        )
+        body_label.setTextFormat(Qt.TextFormat.RichText)
+        body_label.setWordWrap(True)
+        body_label.setSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Minimum)
+        text_col.addWidget(body_label)
+
+        header_row.addLayout(text_col, 1)
+        root_layout.addLayout(header_row, 0)
+
+        command_field = QPlainTextEdit(command, dialog)
+        command_field.setObjectName("snapCommandField")
+        command_field.setReadOnly(True)
+        command_field.setLineWrapMode(QPlainTextEdit.LineWrapMode.NoWrap)
+        command_field.setMinimumHeight(96)
+        mono_font = command_field.font()
+        mono_font.setStyleHint(mono_font.StyleHint.Monospace)
+        command_field.setFont(mono_font)
+        root_layout.addWidget(command_field, 1)
+
+        buttons_row = QHBoxLayout()
+        buttons_row.setSpacing(8)
+
+        guide_btn = QPushButton("Guide", dialog)
+        guide_btn.setObjectName("snapGuideButton")
+        guide_btn.setIcon(kde_icon("help-contents"))
+        guide_btn.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(UDEV_GUIDE_URL)))
+        buttons_row.addWidget(guide_btn)
+
+        copy_btn = QPushButton("Copy", dialog)
+        copy_btn.setObjectName("snapCopyButton")
+        copy_btn.setIcon(kde_icon("edit-copy"))
+        copy_btn.setToolTip("Copy setup commands to clipboard")
+
+        def _copy_command() -> None:
             QApplication.clipboard().setText(command)
-        elif clicked is guide_btn:
-            QDesktopServices.openUrl(QUrl(UDEV_GUIDE_URL))
+            command_field.selectAll()
+
+        copy_btn.clicked.connect(_copy_command)
+        buttons_row.addWidget(copy_btn)
+
+        buttons_row.addStretch(1)
+
+        close_btn = QPushButton("Close", dialog)
+        close_btn.setObjectName("snapCloseButton")
+        close_btn.setDefault(True)
+        close_btn.clicked.connect(dialog.accept)
+        buttons_row.addWidget(close_btn)
+
+        root_layout.addLayout(buttons_row)
+        return dialog
+
+    def _show_snap_access_warning(
+        self,
+        missing_paths: list[str],
+        command: str,
+        disconnected_plugs: list[str] | None = None,
+    ) -> None:
+        self._build_snap_access_dialog(missing_paths, command, disconnected_plugs).exec()
 
     def _check_snap_device_access(self) -> None:
         missing = find_inaccessible_device_paths(include_uinput=False)
-        if missing:
-            self._show_snap_access_warning(missing, self._snap_udev_command())
+        disconnected_plugs = find_disconnected_snap_plugs()
+        rules_version = self._settings.read_setting("rules-version") or 0
+        needs_udev = bool(missing) or (rules_version < 2)
+
+        if missing or disconnected_plugs:
+            command = self._snap_udev_command(
+                plugs=disconnected_plugs,
+                include_udev=needs_udev,
+            )
+            self._show_snap_access_warning(missing, command, disconnected_plugs)
             return
 
         if connected_moza_tty_devices():
             self._settings.write_setting(2, "rules-version")
             return
 
-        rules_version = self._settings.read_setting("rules-version") or 0
         if rules_version >= 2:
             return
 
-        self._show_snap_access_warning([], self._snap_udev_command())
+        command = self._snap_udev_command(plugs=[], include_udev=True)
+        self._show_snap_access_warning([], command, [])
         self._settings.write_setting(2, "rules-version")
 
     def _check_native(self) -> bool:

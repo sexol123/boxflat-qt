@@ -212,12 +212,12 @@ jobs:
       - name: Install Snapcraft
         run: sudo snap install snapcraft --classic
       - name: Build snap
-        run: cd snap && sudo snapcraft --destructive-mode
+        run: sudo snapcraft --destructive-mode
       - name: Install and smoke-test snap
         run: |
-          sudo snap install --dangerous snap/qboxflat_*.snap
+          sudo snap install --dangerous qboxflat_*.snap
           QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
       - uses: actions/upload-artifact@v6
         with:
           name: qboxflat-snap
-          path: snap/qboxflat_*.snap
+          path: qboxflat_*.snap

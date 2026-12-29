@@ -336,6 +336,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Handles flatpak-spawn/ps failures and timeouts in _ps_flatpak() so the per-game preset process list degrades safely to empty.",
         ("tests/test_process_handler.py",),
     ),
+    PolicyEntry(
+        "boxflat/serial_handler.py",
+        CATEGORY_SHARED_PATCH,
+        "Falls back to threading.Thread + queue.Queue when multiprocessing SemLock (/dev/shm/sem.*) is blocked by strict sandboxes such as Snap.",
+        ("tests/test_hardware_simulation.py", "tests/test_qt_udev.py"),
+    ),
 )
 
 _EXACT_POLICY = {

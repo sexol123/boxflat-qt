@@ -515,6 +515,9 @@ class BoxflatLabelRow(BoxflatRow):
         self._set_widget(self._label)
         self._suffix = ""
         self._last_label_key: tuple[Any, str, str] | None = None
+        self._last_label_text: str | None = None
+        self._pending_label_text: str | None = None
+        self._label_update_pending = False
         self.activated.connect(lambda *_: self._dispatch())
 
     def set_value(self, value: Any, mute: bool = True) -> None:
@@ -538,7 +541,19 @@ class BoxflatLabelRow(BoxflatRow):
     def set_label(self, label: Any) -> None:
         self._last_label_key = None
         text = tr(label) if isinstance(label, str) else str(label)
-        invoke_main(self._label.setText, text + self._suffix)
+        full_text = text + self._suffix
+        if full_text == self._last_label_text:
+            return
+        self._last_label_text = full_text
+        self._pending_label_text = full_text
+        if not self._label_update_pending:
+            self._label_update_pending = True
+            invoke_main(self._apply_pending_label)
+
+    def _apply_pending_label(self) -> None:
+        self._label_update_pending = False
+        if self._pending_label_text is not None and self._pending_label_text != self._label.text():
+            self._label.setText(self._pending_label_text)
 
     def get_label(self) -> str:
         return self._label.text()
@@ -1100,6 +1115,8 @@ class BoxflatLevelRow(BoxflatRow):
         self._max_value = max(1, int(max_value))
         self._offset_percent = 0
         self._last_dispatched_value: int | None = None
+        self._pending_level_update: tuple[int, bool] | None = None
+        self._level_update_pending = False
         self._value_callbacks: list[Callable[[int], None]] = []
 
         self._bar = _AxisLevelBar(self)
@@ -1119,7 +1136,20 @@ class BoxflatLevelRow(BoxflatRow):
         if clamped == self._last_dispatched_value:
             return
         self._last_dispatched_value = clamped
-        super().set_value(clamped, mute)
+        self._pending_level_update = (clamped, mute)
+        if not self._level_update_pending:
+            self._level_update_pending = True
+            invoke_main(self._apply_pending_level)
+
+    def _apply_pending_level(self) -> None:
+        self._level_update_pending = False
+        pending = self._pending_level_update
+        if pending is None:
+            return
+        clamped, mute = pending
+        self._set_value(clamped)
+        if not mute:
+            self._dispatch(self._apply_expression(clamped))
 
     def _set_value(self, value: int) -> None:
         if not self.get_active():

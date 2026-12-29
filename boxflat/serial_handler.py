@@ -3,7 +3,8 @@
 import multiprocessing as mp
 mp.set_start_method("fork")
 
-from threading import Thread, Lock
+from threading import Event as ThreadEvent, Lock, Thread
+from queue import Queue as ThreadQueue
 from multiprocessing import Process, Queue, Event
 from serial import Serial
 from boxflat.subscription import SimpleEventDispatcher
@@ -15,12 +16,21 @@ from boxflat.moza_command import MozaCommand
 class SerialHandler(SimpleEventDispatcher):
     def __init__(self, serial_path: str, msg_start: int, device_name: str):
         super().__init__()
-        self._read_queue = Queue()
-        self._text_read_queue = Queue()
-        self._write_queue = Queue()
-
-        self._serial_available = Event()
-        self._shutdown = Event()
+        try:
+            self._read_queue = Queue()
+            self._text_read_queue = Queue()
+            self._write_queue = Queue()
+            self._serial_available = Event()
+            self._shutdown = Event()
+            worker_cls = Process
+        except (PermissionError, OSError):
+            # Strict sandboxes (e.g. Snap AppArmor) block /dev/shm/sem.* SemLock.
+            self._read_queue = ThreadQueue()
+            self._text_read_queue = ThreadQueue()
+            self._write_queue = ThreadQueue()
+            self._serial_available = ThreadEvent()
+            self._shutdown = ThreadEvent()
+            worker_cls = Thread
 
         self._serial_path = serial_path
         self._message_start = msg_start
@@ -29,7 +39,7 @@ class SerialHandler(SimpleEventDispatcher):
         self._reconnect_lock = Lock()
 
         Thread(target=self._notification_handler, daemon=True).start()
-        Process(target=self._thread_spawner, daemon=True).start()
+        worker_cls(target=self._thread_spawner, daemon=True).start()
 
 
     def stop(self):

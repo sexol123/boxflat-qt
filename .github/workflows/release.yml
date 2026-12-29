@@ -84,9 +84,8 @@ jobs:
       - name: Build Snap
         run: |
           sudo snap install snapcraft --classic
-          cd snap
           sudo snapcraft --destructive-mode
-          mv qboxflat_*.snap ../dist/qboxflat-${GITHUB_REF_NAME#v}.snap
+          mv qboxflat_*.snap dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
       - name: Publish Snap to Snap Store
         if: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}

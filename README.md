@@ -98,11 +98,14 @@ yay -S qboxflat-git
 
 ### Snap
 
-GitHub Releases include a classic Snap package. Install the downloaded asset with:
+GitHub Releases include a strict-confined Snap package. Install the downloaded asset and connect the required hardware interfaces:
 
 ```bash
-sudo snap install --dangerous --classic ./qboxflat-<version>.snap
+sudo snap install --dangerous ./qboxflat-<version>.snap
+sudo snap connect qboxflat:raw-usb && sudo snap connect qboxflat:hardware-observe && sudo snap connect qboxflat:joystick
 ```
+
+Also install the [host udev rule](#flatpak-udev-rule) if it is not already present; on startup qBoxflat checks which interfaces or device nodes are missing and shows a copyable setup command.
 
 ### Native installation with `install.sh`
 
@@ -149,7 +152,7 @@ python3 -c 'import json,urllib.request; r=json.load(urllib.request.urlopen("http
 
 This installs the app for the current user and does not require `sudo`. You can also download the `.flatpak` asset from GitHub Releases and open it in Discover.
 
-GitHub Releases also provide a Snap package for classic Ubuntu-compatible systems. Install the downloaded `.snap` with `sudo snap install --dangerous --classic ./qboxflat-<version>.snap`.
+GitHub Releases also provide a Snap package for Ubuntu-compatible systems (see [Snap](#snap) above for installation and interface setup).
 
 The Flatpak uses the KDE runtime (`org.kde.Platform` / `org.kde.Sdk` 6.11) and `com.riverbankcomputing.PyQt.BaseApp` 6.11 so PyQt6 matches the KDE runtime and keeps KDE/Breeze theming.
 
@@ -177,6 +180,8 @@ sudo udevadm trigger
 ```
 
 Unplug and replug your Moza device, or reboot, after installing or updating the rule.
+
+Inside Snap, qBoxflat similarly checks `raw-usb`, `hardware-observe`, and `joystick` interface connections via `snapctl` along with `/dev/ttyACM*` access, and shows only the missing setup commands with a **Copy** button.
 
 ## Running from source
 

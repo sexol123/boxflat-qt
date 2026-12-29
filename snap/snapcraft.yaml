@@ -25,7 +25,7 @@ apps:
 parts:
   qboxflat:
     plugin: dump
-    source: ..
+    source: .
     override-build: |
       bash install.sh add-prefix "$CRAFT_PART_INSTALL"
       install -Dm755 snap/qboxflat-snap "$CRAFT_PART_INSTALL/bin/qboxflat-snap"

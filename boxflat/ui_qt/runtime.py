@@ -46,11 +46,23 @@ STANDARD_ICON_FALLBACKS: dict[str, QStyle.StandardPixmap] = {
     "user-trash": QStyle.StandardPixmap.SP_TrashIcon,
     "dialog-warning": QStyle.StandardPixmap.SP_MessageBoxWarning,
     "dialog-information": QStyle.StandardPixmap.SP_MessageBoxInformation,
+    "help-about": QStyle.StandardPixmap.SP_MessageBoxInformation,
+    "help-contents": QStyle.StandardPixmap.SP_DialogHelpButton,
+    "edit-copy": QStyle.StandardPixmap.SP_FileDialogContentsView,
     "go-home": QStyle.StandardPixmap.SP_DirHomeIcon,
     "user-home": QStyle.StandardPixmap.SP_DirHomeIcon,
     "configure": QStyle.StandardPixmap.SP_FileDialogDetailedView,
     "preferences-system": QStyle.StandardPixmap.SP_FileDialogDetailedView,
     "drive-removable-media-usb": QStyle.StandardPixmap.SP_DriveHDIcon,
+    "dialog-input-devices": QStyle.StandardPixmap.SP_ComputerIcon,
+    "input-gaming": QStyle.StandardPixmap.SP_ComputerIcon,
+    "applications-games": QStyle.StandardPixmap.SP_ComputerIcon,
+    "utilities-system-monitor": QStyle.StandardPixmap.SP_ComputerIcon,
+    "preferences-desktop-peripherals": QStyle.StandardPixmap.SP_ComputerIcon,
+    "transform-rotate": QStyle.StandardPixmap.SP_BrowserReload,
+    "compass": QStyle.StandardPixmap.SP_BrowserReload,
+    "view-sort": QStyle.StandardPixmap.SP_FileDialogListView,
+    "media-playback-pause": QStyle.StandardPixmap.SP_MediaPause,
 }
 
 DARK_ICON_THEMES = ("breeze-dark", "Papirus-Dark", "Yaru-dark", "breeze", "Papirus", "hicolor")

@@ -39,6 +39,7 @@ from PyQt6.QtWidgets import (
 from boxflat import process_handler
 from boxflat.preset_handler import MozaPresetHandler
 from boxflat.subscription import EventDispatcher, SimpleEventDispatcher, SubscriptionList
+from boxflat.ui_qt.conflicts import get_packaging_edition
 from boxflat.ui_qt.branding import (
     APP_LICENSE,
     APP_NAME,
@@ -2191,6 +2192,14 @@ def build_about_hero(
     title = QLabel(f"<b>{app_name}</b>  {version_text}", hero)
     title.setAlignment(Qt.AlignmentFlag.AlignCenter)
     layout.addWidget(title)
+
+    edition = get_packaging_edition()
+    if edition:
+        edition_lbl = QLabel(edition, hero)
+        edition_lbl.setObjectName("BoxflatSubtitle")
+        edition_lbl.setProperty("boxflatPackagingBadge", True)
+        edition_lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        layout.addWidget(edition_lbl)
 
     if comments:
         comments_lbl = QLabel(tr(comments), hero)

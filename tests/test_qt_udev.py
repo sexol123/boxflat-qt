@@ -346,15 +346,12 @@ class TestQtUdev(unittest.TestCase):
 
         data_path = str(Path(__file__).resolve().parents[1] / "data")
         for env_patch, expected in (
-            ({"boxflat.ui_qt.app.is_snap_environment": True, "boxflat.ui_qt.app.is_flatpak_environment": False}, "snap edition"),
-            ({"boxflat.ui_qt.app.is_snap_environment": False, "boxflat.ui_qt.app.is_flatpak_environment": True}, "flatpak edition"),
-            ({"boxflat.ui_qt.app.is_snap_environment": False, "boxflat.ui_qt.app.is_flatpak_environment": False}, None),
+            ({"SNAP": "/snap/qboxflat/1", "FLATPAK_ID": "", "BOXFLAT_FLATPAK_EDITION": ""}, "snap edition"),
+            ({"SNAP": "", "SNAP_NAME": "", "FLATPAK_ID": "io.github.sexol123.qBoxflat"}, "flatpak edition"),
+            ({"SNAP": "", "SNAP_NAME": "", "FLATPAK_ID": "", "BOXFLAT_FLATPAK_EDITION": ""}, None),
         ):
             with tempfile.TemporaryDirectory() as tmpdir:
-                with (
-                    mock.patch("boxflat.ui_qt.app.is_snap_environment", return_value=env_patch["boxflat.ui_qt.app.is_snap_environment"]),
-                    mock.patch("boxflat.ui_qt.app.is_flatpak_environment", return_value=env_patch["boxflat.ui_qt.app.is_flatpak_environment"]),
-                ):
+                with mock.patch.dict(os.environ, env_patch, clear=False):
                     app = MyApp(
                         data_path,
                         tmpdir,
@@ -371,7 +368,8 @@ class TestQtUdev(unittest.TestCase):
                             for lbl in win.findChildren(QLabel)
                             if lbl.property("boxflatPackagingBadge") is True
                         ]
-                        self.assertEqual(badges, [expected] if expected else [])
+                        expected_badges = [expected, expected] if expected else []
+                        self.assertEqual(badges, expected_badges)
                     finally:
                         app._shutdown()
 

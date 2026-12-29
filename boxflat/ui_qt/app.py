@@ -191,9 +191,9 @@ class MainWindow(QMainWindow):
         brand_text.addWidget(title_lbl)
         brand_text.addWidget(subtitle_lbl)
         packaging_label = (
-            "snap"
+            "snap edition"
             if is_snap_environment()
-            else ("flatpak" if is_flatpak_environment() else "")
+            else ("flatpak edition" if is_flatpak_environment() else "")
         )
         if packaging_label:
             env_lbl = QLabel(packaging_label, sidebar)

@@ -346,8 +346,8 @@ class TestQtUdev(unittest.TestCase):
 
         data_path = str(Path(__file__).resolve().parents[1] / "data")
         for env_patch, expected in (
-            ({"boxflat.ui_qt.app.is_snap_environment": True, "boxflat.ui_qt.app.is_flatpak_environment": False}, "snap"),
-            ({"boxflat.ui_qt.app.is_snap_environment": False, "boxflat.ui_qt.app.is_flatpak_environment": True}, "flatpak"),
+            ({"boxflat.ui_qt.app.is_snap_environment": True, "boxflat.ui_qt.app.is_flatpak_environment": False}, "snap edition"),
+            ({"boxflat.ui_qt.app.is_snap_environment": False, "boxflat.ui_qt.app.is_flatpak_environment": True}, "flatpak edition"),
             ({"boxflat.ui_qt.app.is_snap_environment": False, "boxflat.ui_qt.app.is_flatpak_environment": False}, None),
         ):
             with tempfile.TemporaryDirectory() as tmpdir:

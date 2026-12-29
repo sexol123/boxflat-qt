@@ -1,0 +1,45 @@
+BoxflatPresetVersion: '1'
+linked-process: ''
+is-default: false
+main:
+  set-interpolation: 0
+  set-spring-gain: 255
+  set-damper-gain: 128
+  set-inertia-gain: 128
+  set-friction-gain: 128
+  set-work-mode: 0
+base:
+  limit: 720
+  max-angle: 720
+  ffb-strength: 1000
+  road-sensitivity: 14
+  speed: 200
+  spring: 0
+  damper: 420
+  torque: 100
+  inertia: 4000
+  friction: 150
+  protection: 1
+  protection-mode: 2
+  natural-inertia: 1550
+  speed-damping: 0
+  speed-damping-point: 0
+  soft-limit-stiffness: 278
+  soft-limit-strength: 100
+  soft-limit-retain: 0
+  equalizer1: 130
+  equalizer2: 140
+  equalizer3: 160
+  equalizer4: 170
+  equalizer5: 150
+  equalizer6: 0
+  ffb-curve-x1: 20
+  ffb-curve-x2: 40
+  ffb-curve-x3: 60
+  ffb-curve-x4: 80
+  ffb-curve-y1: 20
+  ffb-curve-y2: 40
+  ffb-curve-y3: 60
+  ffb-curve-y4: 80
+  ffb-curve-y5: 100
+  ffb-reverse: 1

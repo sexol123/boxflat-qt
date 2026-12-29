@@ -606,7 +606,10 @@ class TestQtAppIntegration(unittest.TestCase):
 
                 self.assertTrue(app._tray_presets_action.isVisible())
                 actions = app._tray_presets_menu.actions()
-                self.assertEqual([a.text() for a in actions], ["ACC GT3", "Default", "Moza R3 - ETS2"])
+                expected_presets = sorted(
+                    {"ACC GT3", *(p.stem for p in (ROOT / "data" / "presets").glob("*.yml"))}
+                )
+                self.assertEqual([a.text() for a in actions], expected_presets)
                 self.assertTrue(all(a.isCheckable() for a in actions))
                 # Bundled Default preset is automatically marked active initially
                 initial_checked = [a.text() for a in actions if a.isChecked()]
@@ -619,9 +622,36 @@ class TestQtAppIntegration(unittest.TestCase):
                 self.assertEqual(checked, ["Moza R3 - ETS2"])
 
                 # Loading another preset from the panel updates the tray checkmark too
+                app._panels["Presets"].list_presets()
                 app._panels["Presets"]._load_preset("ACC GT3.yml")
+                app._qt_app.processEvents()
                 checked = [a.text() for a in app._tray_presets_menu.actions() if a.isChecked()]
                 self.assertEqual(checked, ["ACC GT3"])
+                load_states = {name: btn.isEnabled() for name, btn in app._panels["Presets"]._preset_load_buttons}
+                self.assertFalse(load_states["ACC GT3"])
+                self.assertTrue(load_states["Default"])
+
+                # Base and Game filters hide non-matching preset rows in-place
+                presets_panel = app._panels["Presets"]
+                presets_panel._on_base_filter_changed(presets_panel._base_filter_options.index("R16"))
+                self.assertEqual(app._settings.read_setting("presets-filter-base"), "R16")
+                visible_r16 = [
+                    row._title_label.text()
+                    for row, _b, _g in presets_panel._preset_filter_rows
+                    if not row.isHidden()
+                ]
+                self.assertEqual(visible_r16, ["R16-ETS2+ATS-2026"])
+                presets_panel._on_game_filter_changed(presets_panel._game_filter_options.index("iRacing"))
+                self.assertEqual(app._settings.read_setting("presets-filter-game"), "iRacing")
+                visible_empty = [
+                    row._title_label.text()
+                    for row, _b, _g in presets_panel._preset_filter_rows
+                    if not row.isHidden()
+                ]
+                self.assertEqual(visible_empty, [])
+                self.assertFalse(presets_panel._empty_filter_row.isHidden())
+                presets_panel._on_base_filter_changed(0)
+                presets_panel._on_game_filter_changed(0)
 
                 # Removing all presets hides the Presets submenu cleanly
                 for f in presets_dir.glob("*.yml"):

@@ -7,9 +7,11 @@ import yaml
 
 from boxflat.preset_handler import MozaDevicePresetSettings
 from boxflat.ui_qt.presets_io import (
+    classify_preset_tags,
     import_preset_file,
     list_preset_names,
     seed_bundled_presets,
+    sort_base_tags,
     validate_preset_file,
 )
 
@@ -116,6 +118,16 @@ class TestPresetsIO(unittest.TestCase):
             (presets_dir / "subdir").mkdir()
 
             self.assertEqual(list_preset_names(presets_dir), ["Alpha", "Zeta"])
+
+    def test_classify_preset_tags_and_sort_base_tags(self):
+        self.assertEqual(classify_preset_tags("R3-ACC"), ("R3", "Assetto Corsa Competizione"))
+        self.assertEqual(classify_preset_tags("R16-ETS2+ATS-2026"), ("R16", "ETS2 / ATS"))
+        self.assertEqual(classify_preset_tags("Moza R3 - ETS2", "eurotrucks2"), ("R3", "ETS2 / ATS"))
+        self.assertEqual(classify_preset_tags("Default"), ("Other", "General"))
+        self.assertEqual(
+            sort_base_tags(["Other", "R21", "R3", "R5"]),
+            ["R3", "R5", "R21", "Other"],
+        )
 
 
 if __name__ == "__main__":

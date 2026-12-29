@@ -4,9 +4,10 @@
 from __future__ import annotations
 
 import os
+import re
 import shutil
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 
 import yaml
 
@@ -121,3 +122,52 @@ def list_preset_names(presets_path: str | os.PathLike[str]) -> list[str]:
     ]
     names.sort()
     return names
+
+
+_BASE_ORDER = ("R3", "R5", "R9", "R12", "R16", "R21", "Other")
+_BASE_PATTERN = re.compile(r"(?:^|[\s\-_])(R(?:3|5|9|12|16|21))(?:$|[\s\-_])", re.IGNORECASE)
+
+_GAME_RULES: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Assetto Corsa Competizione", re.compile(r"(?:^|[\s\-_])ACC(?:$|[\s\-_])|Assetto Corsa Competizione", re.IGNORECASE)),
+    ("Assetto Corsa Rally", re.compile(r"Assetto Corsa Rally", re.IGNORECASE)),
+    ("Assetto Corsa", re.compile(r"(?:^|[\s\-_])AC(?:$|[\s\-_])|AC[\s\-_]Drift|Assetto Corsa", re.IGNORECASE)),
+    ("Automobilista 2", re.compile(r"(?:^|[\s\-_])AMS2(?:$|[\s\-_])|Automobilista", re.IGNORECASE)),
+    ("DiRT Rally 2.0", re.compile(r"(?:^|[\s\-_])DR2(?:$|[\s\-_])|Dirt Rally 2", re.IGNORECASE)),
+    ("ETS2 / ATS", re.compile(r"ETS2|ATS|eurotrucks2|amtrucks", re.IGNORECASE)),
+    ("F1", re.compile(r"(?:^|[\s\-_])F1(?:$|[\s\-_])|Formula[\s\-_]?1", re.IGNORECASE)),
+    ("Forza Horizon 5", re.compile(r"Forza\s*Horizon\s*5|Forza5", re.IGNORECASE)),
+    ("iRacing", re.compile(r"iRacing", re.IGNORECASE)),
+    ("Karting", re.compile(r"Karting", re.IGNORECASE)),
+    ("Le Mans Ultimate", re.compile(r"(?:^|[\s\-_])LMU(?:$|[\s\-_])|Le Mans Ultimate", re.IGNORECASE)),
+    ("Need for Speed Heat", re.compile(r"Need for Speed Heat", re.IGNORECASE)),
+    ("rFactor 2", re.compile(r"(?:^|[\s\-_])RF2(?:$|[\s\-_])|rFactor\s*2", re.IGNORECASE)),
+)
+
+
+def classify_preset_tags(
+    preset_name: str,
+    linked_process: str = "",
+    sections: Iterable[str] | None = None,
+) -> tuple[str, str]:
+    """Return ``(base_tag, game_tag)`` for filtering presets in the UI."""
+    name = str(preset_name or "").strip()
+    base_match = _BASE_PATTERN.search(name)
+    if base_match:
+        base_tag = base_match.group(1).upper()
+    else:
+        base_tag = "Other"
+
+    search_text = f"{name} {linked_process}".strip()
+    game_tag = "General"
+    for label, pattern in _GAME_RULES:
+        if pattern.search(search_text):
+            game_tag = label
+            break
+
+    return base_tag, game_tag
+
+
+def sort_base_tags(tags: Iterable[str]) -> list[str]:
+    """Sort base filter tags in hardware-lineup order."""
+    order_map = {tag: index for index, tag in enumerate(_BASE_ORDER)}
+    return sorted(set(tags), key=lambda tag: (order_map.get(tag, len(_BASE_ORDER)), tag))

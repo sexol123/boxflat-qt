@@ -205,9 +205,16 @@ jobs:
             useradd -m builder
             printf "builder ALL=(ALL) NOPASSWD: ALL\\n" >> /etc/sudoers
             chown -R builder:builder /src
-            runuser -u builder -- bash -lc "cd /src && makepkg --noconfirm --syncdeps"
-            pacman -U --noconfirm /src/qboxflat-git-*.pkg.tar.zst
+            runuser -u builder -- bash -lc "
+              mkdir -p /tmp/aur &&
+              cp /src/PKGBUILD /tmp/aur/PKGBUILD &&
+              sed -i 's|https://github.com/sexol123/qBoxflat.git#branch=main|file:///src|' /tmp/aur/PKGBUILD &&
+              cd /tmp/aur &&
+              makepkg --noconfirm --syncdeps
+            "
+            pacman -U --noconfirm /tmp/aur/qboxflat-git-*.pkg.tar.zst
             QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
+            QT_QPA_PLATFORM=offscreen python3 -c "from PyQt6.QtSvg import QSvgRenderer; assert QSvgRenderer is not None"
           '
 
   snap:

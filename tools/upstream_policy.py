@@ -342,6 +342,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Falls back to threading.Thread + queue.Queue when multiprocessing SemLock (/dev/shm/sem.*) is blocked by strict sandboxes such as Snap.",
         ("tests/test_hardware_simulation.py", "tests/test_qt_udev.py"),
     ),
+    PolicyEntry(
+        "udev/99-boxflat.rules",
+        CATEGORY_SHARED_PATCH,
+        "Uses ACTION==\"add|change\" so package-manager udevadm trigger applies permissions immediately to already-connected Moza devices; check on upstream merges or udev regressions.",
+        ("tests/test_project_consistency.py",),
+    ),
 )
 
 _EXACT_POLICY = {

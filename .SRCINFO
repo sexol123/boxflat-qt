@@ -1,20 +1,22 @@
 pkgbase = qboxflat-git
-	 pkgdesc = Qt6/KDE configuration application for Moza sim racing devices
-	 pkgver = 0.2.1.r0.g0000000
-	 pkgrel = 1
-	 url = https://github.com/sexol123/qBoxflat
-	 arch = any
-	 license = GPL-3.0-only
-	 makedepends = git
-	 depends = python
-	 depends = python-pyqt6
-	 depends = python-pyserial
-	 depends = python-yaml
-	 depends = python-evdev
-	 depends = python-psutil
-	 provides = qboxflat
-	 conflicts = qboxflat
-	 source = qboxflat::git+https://github.com/sexol123/qBoxflat.git#branch=main
-	 sha256sums = SKIP
+	pkgdesc = Qt6/KDE configuration application for Moza sim racing devices
+	pkgver = 0.2.1.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/sexol123/qBoxflat
+	arch = any
+	license = GPL-3.0-only
+	makedepends = git
+	depends = python
+	depends = python-pyqt6
+	depends = qt6-svg
+	depends = python-pyserial
+	depends = python-yaml
+	depends = python-evdev
+	depends = python-psutil
+	depends = hicolor-icon-theme
+	provides = qboxflat
+	conflicts = qboxflat
+	source = qboxflat::git+https://github.com/sexol123/qBoxflat.git#branch=main
+	sha256sums = SKIP
 
 pkgname = qboxflat-git

@@ -339,6 +339,21 @@ class TestQtUdev(unittest.TestCase):
             handler.write_bytes(b"\x7e\x02")
             handler.stop()
 
+    def test_serial_handler_cancels_mp_queue_join_threads_on_native_and_flatpak(self) -> None:
+        from boxflat.serial_handler import SerialHandler
+
+        fake_queues = [mock.MagicMock(), mock.MagicMock(), mock.MagicMock()]
+        with (
+            mock.patch("boxflat.serial_handler.Queue", side_effect=fake_queues),
+            mock.patch("boxflat.serial_handler.Event", return_value=mock.MagicMock()),
+            mock.patch("boxflat.serial_handler.Process", return_value=mock.MagicMock()),
+        ):
+            handler = SerialHandler("/dev/null", 0x7E, "base")
+            handler.stop()
+
+        for q in fake_queues:
+            q.cancel_join_thread.assert_called_once()
+
     def test_sidebar_shows_packaging_badge_only_in_snap_or_flatpak(self) -> None:
         os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
         from PyQt6.QtWidgets import QLabel

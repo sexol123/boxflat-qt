@@ -179,10 +179,6 @@ class MainWindow(QMainWindow):
         brand_row.setContentsMargins(6, 0, 6, 8)
         brand_row.setSpacing(10)
 
-        brand_icon = QLabel(sidebar)
-        brand_icon.setPixmap(app_icon(data_path).pixmap(28, 28))
-        brand_row.addWidget(brand_icon)
-
         brand_text = QVBoxLayout()
         brand_text.setContentsMargins(0, 0, 0, 0)
         brand_text.setSpacing(0)

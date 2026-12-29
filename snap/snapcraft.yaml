@@ -6,6 +6,8 @@ description: |
   qBoxflat configures Moza Racing hardware with a native Qt 6 and KDE interface.
 grade: devel
 confinement: strict
+platforms:
+  amd64:
 
 apps:
   qboxflat:

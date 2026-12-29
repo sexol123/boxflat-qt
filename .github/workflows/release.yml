@@ -88,10 +88,14 @@ jobs:
           mv qboxflat_*.snap dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
       - name: Publish Snap to Snap Store
-        if: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}
         env:
           SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
-        run: snapcraft upload --release=edge dist/qboxflat-*.snap
+        run: |
+          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
+            snapcraft upload --release=edge dist/qboxflat-*.snap
+          else
+            echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
+          fi
 
       - name: Sign RPM release packages
         env:

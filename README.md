@@ -205,7 +205,13 @@ The Qt/KDE frontend is the default and only installed UI; no additional UI runti
 
 ## Testing and verification
 
-Run the mandatory project verification gate (static checks, metadata consistency, URL audit, and the full headless test suite):
+Before finishing a source change, report upstream policy and baseline status without fetching:
+
+```bash
+python3 tools/upstream_sync.py --no-fetch
+```
+
+Then run the mandatory project verification gate (static checks, metadata consistency, URL audit, and the full headless test suite):
 
 ```bash
 python3 tools/check_project.py

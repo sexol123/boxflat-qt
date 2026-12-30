@@ -278,6 +278,7 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertIn("install.sh", main_readme)
         self.assertIn("quick-install.sh", main_readme)
         self.assertIn("GitHub Releases", main_readme)
+        self.assertIn("tools/upstream_sync.py --no-fetch", main_readme)
         self.assertIn("tools/bump_release.py", qt_readme)
         # The user-facing README is qBoxflat-only; upstream details live in README-QT.md.
         self.assertNotIn("gtk", main_readme.lower())
@@ -298,6 +299,8 @@ class TestProjectConsistency(unittest.TestCase):
         self.assertTrue(script.stat().st_mode & 0o111)
         contents = script.read_text(encoding="utf-8")
         for token in (
+            "latest qBoxflat source",
+            "main branch",
             "archive/refs/heads/main.tar.gz",
             "apt-get install",
             "dnf install",

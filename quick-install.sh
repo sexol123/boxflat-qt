@@ -12,8 +12,8 @@ usage() {
 Quick native qBoxflat installer.
 
 Run as your regular user. The script installs dependencies, downloads the
-latest release, installs qBoxflat, and starts it. It supports apt, dnf, and
-pacman based distributions.
+latest qBoxflat source from the main branch, installs it, and starts it. It
+supports apt, dnf, and pacman based distributions.
 
 One-line use:
   curl -fsSL https://raw.githubusercontent.com/sexol123/qBoxflat/main/quick-install.sh | bash

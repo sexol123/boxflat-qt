@@ -712,3 +712,17 @@ Apply now: Jetzt aawenda
 "All": "All"
 "Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
 "Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Updates: Updates
+Check for updates: Check for updates
+Check: Check
+Download: Download
+Releases: Releases
+Checking for updates...: Checking for updates...
+'Current version: v{version}': 'Current version: v{version}'
+'Update available: v{version}': 'Update available: v{version}'
+You are using the latest version (v{version}): You are using the latest version (v{version})
+'Could not check for updates: {error}': 'Could not check for updates: {error}'
+Updates are managed by Snap Store (snap refresh qboxflat): Updates are managed by
+  Snap Store (snap refresh qboxflat)
+Updates are managed by Flatpak (flatpak update {app_id}): Updates are managed by Flatpak
+  (flatpak update {app_id})

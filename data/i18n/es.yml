@@ -931,3 +931,17 @@ Use this if LED, paddle, or button behavior becomes inconsistent on an older whe
 "All": "Todos"
 "Load or configure the '{name}' preset.": "Cargar o configurar el preajuste «{name}»."
 "Load applies settings immediately; Settings changes the preset metadata.": "Cargar aplica los ajustes inmediatamente; Ajustes cambia los metadatos del preajuste."
+Updates: Actualizaciones
+Check for updates: Buscar actualizaciones
+Check: Comprobar
+Download: Descargar
+Releases: Lanzamientos
+Checking for updates...: Buscando actualizaciones...
+'Current version: v{version}': 'Versión actual: v{version}'
+'Update available: v{version}': 'Actualización disponible: v{version}'
+You are using the latest version (v{version}): Estás usando la última versión (v{version})
+'Could not check for updates: {error}': 'No se pudieron buscar actualizaciones: {error}'
+Updates are managed by Snap Store (snap refresh qboxflat): Las actualizaciones se
+  gestionan mediante Snap Store (snap refresh qboxflat)
+Updates are managed by Flatpak (flatpak update {app_id}): Las actualizaciones se gestionan
+  mediante Flatpak (flatpak update {app_id})

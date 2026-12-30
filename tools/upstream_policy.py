@@ -98,6 +98,11 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Fork agent rules.",
     ),
     PolicyEntry(
+        "CONTRIBUTING.md",
+        CATEGORY_FORK_OWNED,
+        "Fork contributor guide (Git Flow, upstream policy, verification gate, translations, and presets).",
+    ),
+    PolicyEntry(
         ".agents/",
         CATEGORY_FORK_OWNED,
         "Fork project skills and workflow guidance.",

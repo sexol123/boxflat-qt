@@ -66,6 +66,18 @@ Upstream Boxflat: Оригінальний Boxflat
 FFB Driver (universal-pidff): Драйвер FFB (universal-pidff)
 udev rules guide: Посібник із правил udev
 Request a feature: Запропонувати функцію
+Updates: Оновлення
+Check for updates: Перевірити оновлення
+Check: Перевірити
+Download: Завантажити
+Releases: Релізи
+Checking for updates...: Перевірка оновлень...
+'Current version: v{version}': 'Поточна версія: v{version}'
+'Update available: v{version}': 'Доступне оновлення: v{version}'
+'You are using the latest version (v{version})': 'У вас встановлена остання версія (v{version})'
+'Could not check for updates: {error}': 'Не вдалося перевірити оновлення: {error}'
+Updates are managed by Snap Store (snap refresh qboxflat): Оновлення керуються через Snap Store (snap refresh qboxflat)
+'Updates are managed by Flatpak (flatpak update {app_id})': 'Оновлення керуються через Flatpak (flatpak update {app_id})'
 Range: Діапазон
 Default: За замовчуванням
 Recommended: Рекомендовано

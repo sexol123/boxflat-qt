@@ -13,6 +13,8 @@ APP_LICENSE = "GPL-3.0-only"
 FORK_AUTHOR = "Serhii Malieiev"
 FORK_COPYRIGHT = "© 2026 Serhii Malieiev (qBoxflat)"
 FORK_REPO_URL = "https://github.com/sexol123/qBoxflat"
+FORK_RELEASES_URL = f"{FORK_REPO_URL}/releases/latest"
+FORK_RELEASES_API_URL = "https://api.github.com/repos/sexol123/qBoxflat/releases/latest"
 FORK_ISSUES_URL = f"{FORK_REPO_URL}/issues/new"
 
 UPSTREAM_NAME = "Boxflat"

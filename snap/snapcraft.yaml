@@ -1,16 +1,19 @@
 name: qboxflat
 base: core24
-version: '0.2.1'
+version: '0.3.0'
 summary: Qt6/KDE application for Moza sim racing devices
 description: |
   qBoxflat configures Moza Racing hardware with a native Qt 6 and KDE interface.
 grade: devel
 confinement: strict
+platforms:
+  amd64:
 
 apps:
   qboxflat:
     command: bin/qboxflat-snap
     desktop: usr/share/applications/io.github.sexol123.qBoxflat.desktop
+    autostart: qboxflat.desktop
     plugs:
       - desktop
       - desktop-legacy
@@ -25,7 +28,7 @@ apps:
 parts:
   qboxflat:
     plugin: dump
-    source: ..
+    source: .
     override-build: |
       bash install.sh add-prefix "$CRAFT_PART_INSTALL"
       install -Dm755 snap/qboxflat-snap "$CRAFT_PART_INSTALL/bin/qboxflat-snap"

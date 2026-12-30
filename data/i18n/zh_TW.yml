@@ -701,3 +701,14 @@ Restart failed: 重新啟動失敗
 qBoxflat could not be restarted. Please start it again manually.: qBoxflat 無法重新啟動，請手動重新啟動。
 Apply the selected language now?: 現在套用所選語言嗎？
 Apply now: 立即套用
+"Filter by Base": "Filter by Base"
+"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
+"Filter by Game": "Filter by Game"
+"Show presets for a specific game": "Show presets for a specific game"
+"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
+"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
+"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
+"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
+"All": "All"
+"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
+"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."

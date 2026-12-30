@@ -701,3 +701,14 @@ Restart failed: Opnieuw opstarten mislukt
 qBoxflat could not be restarted. Please start it again manually.: qBoxflat kon niet opnieuw worden opgestart. Start het alsjeblieft handmatig opnieuw.
 Apply the selected language now?: Geselecteerde taal nu toepassen?
 Apply now: Nu toepassen
+"Filter by Base": "Filteren op wheelbase"
+"Show presets for a specific wheelbase": "Presets voor een specifieke wheelbase tonen"
+"Filter by Game": "Filteren op game"
+"Show presets for a specific game": "Presets voor een specifieke game tonen"
+"Filter the preset list by wheel base or device family.": "Filter de presetlijst op wheelbase of apparaatfamilie."
+"Select your wheel base to hide unrelated presets.": "Selecteer je wheelbase om niet-relevante presets te verbergen."
+"Filter the preset list by game or simulator.": "Filter de presetlijst op game of simulator."
+"Select a game to quickly find matching presets.": "Selecteer een game om snel passende presets te vinden."
+"All": "Alle"
+"Load or configure the '{name}' preset.": "Laad of configureer de preset '{name}'."
+"Load applies settings immediately; Settings changes the preset metadata.": "Laden past instellingen direct toe; Instellingen wijzigt de preset-metadata."

@@ -87,9 +87,8 @@ jobs:
       - name: Build Snap
         run: |
           sudo snap install snapcraft --classic
-          cd snap
           sudo snapcraft --destructive-mode
-          mv qboxflat_*.snap ../dist/qboxflat-${GITHUB_REF_NAME#v}.snap
+          mv qboxflat_*.snap dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
       - name: Check Snap Store credentials
         id: snap-store-credentials
@@ -101,10 +100,14 @@ jobs:
           fi
 
       - name: Publish Snap to Snap Store
-        if: steps.snap-store-credentials.outputs.configured == 'true'
         env:
           SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
-        run: snapcraft upload --release=edge dist/qboxflat-*.snap
+        run: |
+          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
+            snapcraft upload --release=edge dist/qboxflat-*.snap
+          else
+            echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
+          fi
 
       - name: Sign RPM release packages
         env:

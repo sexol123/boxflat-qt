@@ -11,13 +11,13 @@ This document describes the architecture, development workflow, packaging, relea
   - `runtime.py` — main-thread dispatch, KDE/Breeze palette stylesheet and icon theme helpers, Pango-to-Qt HTML conversion.
   - `widgets.py` — Qt implementations of the upstream `Boxflat*Row`/dialog widgets plus minimal `Adw`/`Gtk` shims used by shared panels.
   - `settings_panel.py` — shared panel base for the Qt frontend.
-  - `conflicts.py` — GTK Boxflat process, `io.github.lawstorant.boxflat` D-Bus name, and autostart conflict detection/cleanup (cleanup disabled in Flatpak).
+  - `conflicts.py` — GTK Boxflat process, `io.github.lawstorant.boxflat` D-Bus name, and autostart conflict detection/cleanup (cleanup disabled in Flatpak), plus `is_snap_environment()` and `get_packaging_edition()`.
   - `connection.py` — Qt connection manager wrapper with USB-latched disconnect debouncing.
   - `single_instance.py` — atomic `flock` + Unix socket single-instance guard (Flatpak uses `$XDG_RUNTIME_DIR/app/$FLATPAK_ID`).
-  - `udev.py` — Flatpak read/write access checks for `/dev/uinput` and connected `/dev/ttyACM*` devices, plus the copyable host udev setup command (no `pkexec`).
+  - `udev.py` — Flatpak/Snap device-access checks (`/dev/uinput` for Flatpak, connected `/dev/ttyACM*` + `snapctl is-connected` for Snap) and copyable host setup commands (no `pkexec`).
   - `presets_io.py` — bundled preset seeding, validated YAML import, and Base/Game preset classification helpers.
   - `flatpak_portal.py` — XDG Background portal autostart helper for Flatpak via `gdbus`.
-- `boxflat/` — upstream shared Moza backend and 14 panels. GTK-only `boxflat/app.py` and `boxflat/widgets/*.py` remain in the repository for upstream compatibility but are excluded from installed Qt-only copies. Fork-owned modifications to shared backend modules (e.g. `boxflat/process_handler.py` Flatpak error handling) must stay declared in `tools/upstream_policy.py`.
+- `boxflat/` — upstream shared Moza backend and 14 panels. GTK-only `boxflat/app.py` and `boxflat/widgets/*.py` remain in the repository for upstream compatibility but are excluded from installed Qt-only copies. Fork-owned modifications to shared backend modules (e.g. `boxflat/process_handler.py` Flatpak error handling, `boxflat/serial_handler.py` Snap thread fallback) and `udev/99-boxflat.rules` (`ACTION=="add|change"`) must stay declared in `tools/upstream_policy.py`.
 - `qboxflat.sh` — installed launcher (`/usr/bin/qboxflat`), switches to `/app/share/qboxflat/entrypoint.py --flatpak` inside Flatpak and always passes `--ui qt`.
 - `boxflat.sh` — upstream GTK launcher, kept for source compatibility only and never installed by this fork.
 - `install.sh` — native Qt-only installer/uninstaller and Flatpak staging builder:
@@ -34,6 +34,9 @@ This document describes the architecture, development workflow, packaging, relea
 - `docs/qt-only-distribution-plan.md` — agreed distribution plan for the 0.2.0 release.
 - `docs/upstream-sync.md` — normative upstream sync runbook, Qt-only pruning boundary, and fork-extension/change-ownership policy.
 - `.github/workflows/ci.yml` and `.github/workflows/release.yml` — checks, source archive, Flatpak build/smoke test, and tag-driven release publishing.
+- `snap/snapcraft.yaml` and `snap/qboxflat-snap` — strict-confinement `core24` Snap definition (`amd64`, `snapd` autostart) and wrapper script.
+- `PKGBUILD` and `.SRCINFO` — Arch Linux / AUR `qboxflat-git` recipe (depends on `qt6-svg` and `hicolor-icon-theme`).
+- `tools/build_deb.py`, `tools/build_rpm.py`, and `tools/bump_release.py` — DEB/RPM package builders and synchronized release version bumper (`branding.py`, `metainfo.xml`, `snapcraft.yaml`).
 - `tools/check_project.py` — mandatory project verification gate.
 - `tools/convert_pithouse_presets.py` — MOZA Pit House (`.mzpreset` / `preset.json`) to Boxflat YAML preset converter.
 - `tools/build_source_archive.py` — deterministic source tarball and SHA-256 checksum builder.
@@ -60,7 +63,7 @@ Use system PyQt6 packages on KDE Plasma so Qt loads `KDEPlatformTheme` and the B
 sudo apt install python3-pyqt6 python3-serial python3-yaml python3-evdev python3-psutil appstream
 
 # Arch Linux
-sudo pacman -S python-pyqt6 python-pyserial python-yaml python-evdev python-psutil appstream
+sudo pacman -S python-pyqt6 qt6-svg python-pyserial python-yaml python-evdev python-psutil appstream
 ```
 
 Run locally:
@@ -180,7 +183,24 @@ Planned manual verification on a KDE Plasma 6 desktop:
 - native udev rule detection works, and Flatpak device-access check/copy command appears when permissions are missing;
 - D-Bus conflict warning with classic GTK Boxflat (`io.github.lawstorant.boxflat`) works, with native cleanup and Flatpak warning-only behavior.
 
+## Snap, DEB, RPM, and AUR packaging
+
+```bash
+# Snap (strict core24, amd64; run from repo root)
+snapcraft pack
+
+# Architecture-independent Debian package
+python3 tools/build_deb.py --output-dir dist
+
+# Architecture-independent RPM package (inside Fedora/openSUSE)
+python3 tools/build_rpm.py --output-dir dist
+```
+
+For Arch Linux / AUR, `PKGBUILD` and `.SRCINFO` live at the repository root and can be tested locally with `makepkg -si`.
+
 ## Versioning and release process
+
+**Git Flow (solo-dev):** develop features/fixes on `feat/*` and `fix/*` branches off `dev` without bumping `FORK_VERSION`. When ready for a release, branch `release/<version>` from `dev`, run `tools/bump_release.py`, verify, merge into `main` + tag `v<version>`, and merge back into `dev`.
 
 - `boxflat/ui_qt/branding.py` (`FORK_VERSION`) is the canonical fork release version.
 - Upstream core version: stored in `data/version` (used by the shared panels and upstream metadata), separate from the fork release version.
@@ -234,7 +254,7 @@ Key rules:
 
 - The git tree keeps upstream GTK sources for merge cleanliness, but `install.sh` stages only the Qt-only payload (no `boxflat/app.py`, GTK widgets, GTK desktop/metainfo/icon, `screens/`, `screens-qt/`, `boxflat.sh`, `data/style.css`, `data/autostart.desktop`, `__pycache__`, or `.pyc`); tests enforce the staged contents and GTK-free Qt startup. The release source archive also drops upstream GTK `screens/`.
 - `tools/upstream_baseline.json` records the last synced upstream commit/version. Every path that differs from that baseline must be classified in `tools/upstream_policy.py` as `fork-owned`, `integration-seam`, `shared-patch`, or `fork-replaced`, with a reason and regression tests where required; unclassified changes fail `tools/check_project.py`.
-- Prefer fork-owned modules (`boxflat/ui_qt/` or a new pure module such as `boxflat/curve.py`) over edits to upstream files. Inside upstream panels, use minimal `BOXFLAT_UI == "qt"` seams that leave the upstream GTK path intact; put shared correctness fixes (e.g. `CurveGuard`, Flatpak process-listing error handling in `boxflat/process_handler.py`) only in the declared shared-patch modules and cover them with tests.
+- Prefer fork-owned modules (`boxflat/ui_qt/` or a new pure module such as `boxflat/curve.py`) over edits to upstream files. Inside upstream panels, use minimal `BOXFLAT_UI == "qt"` seams that leave the upstream GTK path intact; put shared correctness fixes (e.g. `CurveGuard`, Flatpak process-listing error handling in `boxflat/process_handler.py`, Snap `SerialHandler` thread fallback in `boxflat/serial_handler.py`, `ACTION=="add|change"` in `udev/99-boxflat.rules`) only in the declared shared-patch entries and cover them with tests.
 - During merges, upstream-owned conflicts should be resolved with upstream's version (`git checkout --theirs -- <path>`) and Qt behavior added through `boxflat/ui_qt/` or a newly declared seam. Fork-replaced files keep ours and manually port applicable upstream changes.
 - `data/version` tracks the upstream core release (currently `v1.37.2`), not the fork version; the recorded baseline version must match it.
 - `boxflat/panels/others.py` keeps the custom-command database URL pointing at the matching upstream `Lawstorant/boxflat` tag derived from `data/version`, because it documents the upstream serial command set.

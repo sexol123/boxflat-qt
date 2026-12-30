@@ -701,3 +701,14 @@ Restart failed: 재시작 실패
 qBoxflat could not be restarted. Please start it again manually.: qBoxflat을 재시작할 수 없습니다. 수동으로 다시 시작해 주세요.
 Apply the selected language now?: 선택한 언어를 지금 적용할까요?
 Apply now: 지금 적용
+"Filter by Base": "Filter by Base"
+"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
+"Filter by Game": "Filter by Game"
+"Show presets for a specific game": "Show presets for a specific game"
+"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
+"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
+"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
+"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
+"All": "All"
+"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
+"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."

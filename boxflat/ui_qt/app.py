@@ -23,15 +23,19 @@ from PyQt6.QtGui import QAction, QActionGroup, QCloseEvent, QDesktopServices
 from PyQt6.QtWidgets import (
     QApplication,
     QButtonGroup,
+    QDialog,
     QFrame,
     QHBoxLayout,
     QLabel,
     QMainWindow,
     QMenu,
     QMessageBox,
+    QPlainTextEdit,
     QPushButton,
     QScrollArea,
+    QSizePolicy,
     QStackedWidget,
+    QStyle,
     QSystemTrayIcon,
     QVBoxLayout,
     QWidget,
@@ -63,8 +67,10 @@ from boxflat.ui_qt.conflicts import (
     cleanup_conflicting_autostart_files,
     find_conflicting_autostart_files,
     find_conflicting_gtk_processes,
+    get_packaging_edition,
     is_flatpak_environment,
     is_gtk_boxflat_dbus_running,
+    is_snap_environment,
     terminate_conflicting_processes,
 )
 from boxflat.ui_qt.connection import QtConnectionManager
@@ -85,6 +91,9 @@ from boxflat.ui_qt.runtime import (
 from boxflat.ui_qt.single_instance import SingleInstanceGuard, default_socket_path
 from boxflat.ui_qt.udev import (
     build_flatpak_udev_command,
+    build_snap_udev_command,
+    connected_moza_tty_devices,
+    find_disconnected_snap_plugs,
     find_inaccessible_device_paths,
     load_bundled_udev_rules,
 )
@@ -161,7 +170,7 @@ class MainWindow(QMainWindow):
         # Left KDE navigation sidebar
         sidebar = QFrame(central)
         sidebar.setObjectName("BoxflatSidebar")
-        sidebar.setFixedWidth(226)
+        sidebar.setFixedWidth(238)
         sidebar_layout = QVBoxLayout(sidebar)
         sidebar_layout.setContentsMargins(10, 14, 10, 12)
         sidebar_layout.setSpacing(6)
@@ -170,18 +179,25 @@ class MainWindow(QMainWindow):
         brand_row.setContentsMargins(6, 0, 6, 8)
         brand_row.setSpacing(10)
 
-        brand_icon = QLabel(sidebar)
-        brand_icon.setPixmap(app_icon(data_path).pixmap(28, 28))
-        brand_row.addWidget(brand_icon)
-
         brand_text = QVBoxLayout()
         brand_text.setContentsMargins(0, 0, 0, 0)
-        brand_text.setSpacing(0)
+        brand_text.setSpacing(2)
         title_lbl = QLabel(f"<b>{APP_NAME}</b>", sidebar)
-        subtitle_lbl = QLabel(format_version_label(version), sidebar)
-        subtitle_lbl.setObjectName("BoxflatSubtitle")
+        title_font = title_lbl.font()
+        base_pt = title_font.pointSizeF()
+        title_font.setPointSizeF(max(13.5, (base_pt if base_pt > 0 else 10.0) + 3.5))
+        title_lbl.setFont(title_font)
         brand_text.addWidget(title_lbl)
-        brand_text.addWidget(subtitle_lbl)
+        packaging_label = get_packaging_edition()
+        if packaging_label:
+            env_lbl = QLabel(packaging_label, sidebar)
+            env_lbl.setObjectName("BoxflatSubtitle")
+            env_lbl.setProperty("boxflatPackagingBadge", True)
+            env_font = env_lbl.font()
+            env_base = env_font.pointSizeF()
+            env_font.setPointSizeF(max(8.0, (env_base if env_base > 0 else 10.0) - 1.0))
+            env_lbl.setFont(env_font)
+            brand_text.addWidget(env_lbl)
         brand_row.addLayout(brand_text, 1)
         sidebar_layout.addLayout(brand_row)
 
@@ -239,6 +255,9 @@ class MainWindow(QMainWindow):
         is_flatpak = is_flatpak_environment()
         if is_flatpak:
             self._check_flatpak_device_access()
+            return
+        if is_snap_environment():
+            self._check_snap_device_access()
             return
 
         rules_version = self._settings.read_setting("rules-version") or 0
@@ -330,6 +349,176 @@ class MainWindow(QMainWindow):
             return
         command = self._flatpak_udev_command()
         self._show_flatpak_access_warning(missing, command)
+
+    def _snap_udev_command(
+        self,
+        *,
+        plugs: list[str] | None = None,
+        include_udev: bool = True,
+    ) -> str:
+        rules_text = load_bundled_udev_rules(self._data_path or "")
+        snap_name = os.environ.get("SNAP_INSTANCE_NAME") or os.environ.get("SNAP_NAME") or "qboxflat"
+        return build_snap_udev_command(
+            rules_text,
+            snap_name=snap_name,
+            plugs=plugs,
+            include_udev=include_udev,
+        )
+
+    def _build_snap_access_message(
+        self,
+        missing_paths: list[str],
+        disconnected_plugs: list[str] | None = None,
+    ) -> str:
+        parts: list[str] = []
+        if missing_paths:
+            items = "".join(
+                f"<li><code>{html.escape(path)}</code></li>" for path in missing_paths
+            )
+            parts.append(
+                "<p>qBoxflat (Snap) cannot read and write these Moza device nodes:</p>"
+                f"<ul>{items}</ul>"
+            )
+        if disconnected_plugs:
+            plugs_str = ", ".join(f"<code>{html.escape(plug)}</code>" for plug in disconnected_plugs)
+            parts.append(
+                f"<p>Required Snap interfaces are not connected yet: {plugs_str}.</p>"
+            )
+        if not parts:
+            parts.append(
+                "<p>qBoxflat is running in a strict Snap sandbox. "
+                "To allow access to Moza <code>/dev/ttyACM*</code> devices, "
+                "connect the required Snap interfaces and install the host udev rule.</p>"
+            )
+        parts.append(
+            "<p><b>Quick tip:</b> copy and run this in a host terminal, "
+            "then reconnect your device and restart qBoxflat:</p>"
+        )
+        return "".join(parts)
+
+    def _build_snap_access_dialog(
+        self,
+        missing_paths: list[str],
+        command: str,
+        disconnected_plugs: list[str] | None = None,
+    ) -> QDialog:
+        dialog = QDialog(self)
+        dialog.setWindowTitle("Device access required")
+        dialog.setMinimumSize(620, 320)
+
+        root_layout = QVBoxLayout(dialog)
+        root_layout.setContentsMargins(18, 16, 18, 16)
+        root_layout.setSpacing(12)
+
+        header_row = QHBoxLayout()
+        header_row.setSpacing(12)
+
+        icon_label = QLabel(dialog)
+        warning_icon = QApplication.style().standardIcon(QStyle.StandardPixmap.SP_MessageBoxWarning)
+        icon_label.setPixmap(warning_icon.pixmap(36, 36))
+        icon_label.setAlignment(Qt.AlignmentFlag.AlignTop | Qt.AlignmentFlag.AlignHCenter)
+        header_row.addWidget(icon_label)
+
+        text_col = QVBoxLayout()
+        text_col.setSpacing(6)
+        text_col.setAlignment(Qt.AlignmentFlag.AlignTop)
+
+        heading = (
+            "Device access required for Moza hardware"
+            if missing_paths
+            else "Snap device access setup"
+        )
+        title_label = QLabel(f"<b>{heading}</b>", dialog)
+        title_label.setTextFormat(Qt.TextFormat.RichText)
+        title_label.setSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Minimum)
+        text_col.addWidget(title_label)
+
+        body_label = QLabel(
+            self._build_snap_access_message(missing_paths, disconnected_plugs),
+            dialog,
+        )
+        body_label.setTextFormat(Qt.TextFormat.RichText)
+        body_label.setWordWrap(True)
+        body_label.setSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Minimum)
+        text_col.addWidget(body_label)
+
+        header_row.addLayout(text_col, 1)
+        root_layout.addLayout(header_row, 0)
+
+        command_field = QPlainTextEdit(command, dialog)
+        command_field.setObjectName("snapCommandField")
+        command_field.setReadOnly(True)
+        command_field.setLineWrapMode(QPlainTextEdit.LineWrapMode.NoWrap)
+        command_field.setMinimumHeight(96)
+        mono_font = command_field.font()
+        mono_font.setStyleHint(mono_font.StyleHint.Monospace)
+        command_field.setFont(mono_font)
+        root_layout.addWidget(command_field, 1)
+
+        buttons_row = QHBoxLayout()
+        buttons_row.setSpacing(8)
+
+        guide_btn = QPushButton("Guide", dialog)
+        guide_btn.setObjectName("snapGuideButton")
+        guide_btn.setIcon(kde_icon("help-contents"))
+        guide_btn.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(UDEV_GUIDE_URL)))
+        buttons_row.addWidget(guide_btn)
+
+        copy_btn = QPushButton("Copy", dialog)
+        copy_btn.setObjectName("snapCopyButton")
+        copy_btn.setIcon(kde_icon("edit-copy"))
+        copy_btn.setToolTip("Copy setup commands to clipboard")
+
+        def _copy_command() -> None:
+            QApplication.clipboard().setText(command)
+            command_field.selectAll()
+
+        copy_btn.clicked.connect(_copy_command)
+        buttons_row.addWidget(copy_btn)
+
+        buttons_row.addStretch(1)
+
+        close_btn = QPushButton("Close", dialog)
+        close_btn.setObjectName("snapCloseButton")
+        close_btn.setDefault(True)
+        close_btn.clicked.connect(dialog.accept)
+        buttons_row.addWidget(close_btn)
+
+        root_layout.addLayout(buttons_row)
+        return dialog
+
+    def _show_snap_access_warning(
+        self,
+        missing_paths: list[str],
+        command: str,
+        disconnected_plugs: list[str] | None = None,
+    ) -> None:
+        self._build_snap_access_dialog(missing_paths, command, disconnected_plugs).exec()
+
+    def _check_snap_device_access(self) -> None:
+        missing = find_inaccessible_device_paths(include_uinput=False)
+        disconnected_plugs = find_disconnected_snap_plugs()
+        rules_version = self._settings.read_setting("rules-version") or 0
+        needs_udev = bool(missing) or (rules_version < 2)
+
+        if missing or disconnected_plugs:
+            command = self._snap_udev_command(
+                plugs=disconnected_plugs,
+                include_udev=needs_udev,
+            )
+            self._show_snap_access_warning(missing, command, disconnected_plugs)
+            return
+
+        if connected_moza_tty_devices():
+            self._settings.write_setting(2, "rules-version")
+            return
+
+        if rules_version >= 2:
+            return
+
+        command = self._snap_udev_command(plugs=[], include_udev=True)
+        self._show_snap_access_warning([], command, [])
+        self._settings.write_setting(2, "rules-version")
 
     def _check_native(self) -> bool:
         return os.path.isfile("/etc/udev/rules.d/99-boxflat.rules") or os.path.isfile(

@@ -41,7 +41,7 @@ sudo apt install python3-pyqt6 python3-pyqt6.qtsvg python3-serial python3-yaml p
 ### Arch Linux
 
 ```bash
-sudo pacman -S python-pyqt6 python-pyserial python-yaml python-evdev python-psutil
+sudo pacman -S python-pyqt6 qt6-svg python-pyserial python-yaml python-evdev python-psutil
 ```
 
 ### Fedora
@@ -50,7 +50,7 @@ sudo pacman -S python-pyqt6 python-pyserial python-yaml python-evdev python-psut
 sudo dnf install python3-pyqt6 python3-pyserial python3-pyyaml python3-evdev python3-psutil
 ```
 
-`pkexec` is optional and only used for native udev rule installation/updates. Flatpak builds never call `pkexec`; they check device access and show a copyable host setup command instead.
+`pkexec` is optional and only used for native udev rule installation/updates. Flatpak and Snap builds never call `pkexec`; they check device access and show copyable host setup commands instead.
 
 ## Installation
 
@@ -86,7 +86,7 @@ sudo dnf install ./qboxflat-*.rpm
 sudo zypper install ./qboxflat-*.rpm
 ```
 
-The release RPMs are signed; the public key is attached as `RPM-GPG-KEY-QBOXFLAT`.
+The release RPMs are signed; import the attached `RPM-GPG-KEY-QBOXFLAT` key before installing (`sudo rpm --import RPM-GPG-KEY-QBOXFLAT`). Unsigned CI test RPMs can be installed with `--nogpgcheck` (`dnf`) or `--no-gpg-checks` (`zypper`).
 
 ### Arch Linux / AUR
 
@@ -98,11 +98,16 @@ yay -S qboxflat-git
 
 ### Snap
 
-GitHub Releases include a classic Snap package. Install the downloaded asset with:
+[![qboxflat](https://snapcraft.io/qboxflat/badge.svg)](https://snapcraft.io/qboxflat)
+
+GitHub Releases include a strict-confined Snap package. Install the downloaded asset and connect the required hardware interfaces:
 
 ```bash
-sudo snap install --dangerous --classic ./qboxflat-<version>.snap
+sudo snap install --dangerous ./qboxflat-<version>.snap
+sudo snap connect qboxflat:raw-usb && sudo snap connect qboxflat:hardware-observe && sudo snap connect qboxflat:joystick
 ```
+
+Also install the [host udev rule](#flatpak-udev-rule) if it is not already present; on startup qBoxflat checks which interfaces or device nodes are missing and shows a copyable setup command.
 
 ### Native installation with `install.sh`
 
@@ -149,8 +154,6 @@ python3 -c 'import json,urllib.request; r=json.load(urllib.request.urlopen("http
 
 This installs the app for the current user and does not require `sudo`. You can also download the `.flatpak` asset from GitHub Releases and open it in Discover.
 
-GitHub Releases also provide a Snap package for classic Ubuntu-compatible systems. Install the downloaded `.snap` with `sudo snap install --dangerous --classic ./qboxflat-<version>.snap`.
-
 The Flatpak uses the KDE runtime (`org.kde.Platform` / `org.kde.Sdk` 6.11) and `com.riverbankcomputing.PyQt.BaseApp` 6.11 so PyQt6 matches the KDE runtime and keeps KDE/Breeze theming.
 
 To uninstall:
@@ -169,7 +172,7 @@ Flatpak applications cannot install host udev rules themselves. On startup qBoxf
 
 ```bash
 sudo tee /etc/udev/rules.d/99-boxflat.rules >/dev/null <<'EOF'
-SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add", MODE="0666", TAG+="uaccess"
+SUBSYSTEM=="tty", KERNEL=="ttyACM*", ATTRS{idVendor}=="346e", ACTION=="add|change", MODE="0666", TAG+="uaccess"
 SUBSYSTEM=="misc", KERNEL=="uinput", OPTIONS+="static_node=uinput", TAG+="uaccess"
 EOF
 sudo udevadm control --reload-rules
@@ -177,6 +180,8 @@ sudo udevadm trigger
 ```
 
 Unplug and replug your Moza device, or reboot, after installing or updating the rule.
+
+Inside Snap, qBoxflat similarly checks `raw-usb`, `hardware-observe`, and `joystick` interface connections via `snapctl` along with `/dev/ttyACM*` access, and shows only the missing setup commands with a **Copy** button.
 
 ## Running from source
 
@@ -195,6 +200,7 @@ The Qt/KDE frontend is the default and only installed UI; no additional UI runti
 - Native configuration directory: `~/.config/boxflat` (settings and `presets/`).
 - The path is intentionally unchanged from classic Boxflat so existing presets and settings are preserved.
 - Flatpak configuration is sandboxed under `~/.var/app/io.github.sexol123.qBoxflat/.config/boxflat`.
+- Snap configuration is sandboxed under `~/snap/qboxflat/current/.config/boxflat`; autostart uses `snap userd --autostart` with `~/snap/qboxflat/current/.config/autostart/qboxflat.desktop`.
 - Bundled presets are copied into the presets directory on first start without overwriting user files.
 
 ## Testing and verification
@@ -217,15 +223,17 @@ Run AppStream metadata validation:
 appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml
 ```
 
-Tests use `QT_QPA_PLATFORM=offscreen` and require no Moza hardware or display server. See [README-QT.md](./README-QT.md) for development, Flatpak build, release, and upstream-sync workflows.
+Tests use `QT_QPA_PLATFORM=offscreen` and require no Moza hardware or display server. See [README-QT.md](./README-QT.md) for development, packaging (Snap, DEB, RPM, AUR, Flatpak), release, and upstream-sync workflows.
 
 ## Troubleshooting
 
 - **`Error getting authority` when installing udev rules (native):** make sure the D-Bus system service is running, or install `udev/99-boxflat.rules` manually as shown above.
-- **Wheelbase not detected:** check `ls /dev/ttyACM*`; if nothing appears, verify the kernel's CDC ACM serial driver is available and that the udev rule is installed.
+- **Wheelbase not detected:** check `ls /dev/ttyACM*`; if nothing appears, verify the kernel's CDC ACM serial driver is available and that the udev rule is installed. If the wheelbase was already plugged in before installing the package or udev rule, unplug and replug it or run `sudo udevadm trigger --action=add`.
 - **No force feedback:** if torque is set to 100%, try 95%, then power-cycle the wheelbase. On older kernels check the [universal-pidff](https://github.com/JacKeTUs/universal-pidff) driver; it is not needed on Linux 6.15+ or backports to 6.14.3 / 6.13.12 / 6.12.24.
-- **Conflicting instance warning:** close upstream Boxflat (`boxflat`) or remove its `~/.config/autostart/*.desktop` entry. Native qBoxflat can clean this up from its conflict dialog; inside Flatpak qBoxflat only warns and does not touch host processes or autostart.
+- **Conflicting instance warning:** close upstream Boxflat (`boxflat`) or remove its `~/.config/autostart/*.desktop` entry. Native qBoxflat can clean this up from its conflict dialog; inside Flatpak/Snap qBoxflat only warns and does not touch host processes or autostart.
 - **Flatpak cannot open a device or game process list:** confirm the host udev rule and permissions are installed, then restart the Flatpak app.
+- **Snap cannot open a device or autostart on login:** connect the required Snap interfaces (`sudo snap connect qboxflat:raw-usb && sudo snap connect qboxflat:hardware-observe && sudo snap connect qboxflat:joystick`), install the [host udev rule](#flatpak-udev-rule), replug the device, and restart qBoxflat.
+- **RPM `Signature verification failed [6-File is unsigned]`:** CI build artifacts are unsigned; install them with `sudo dnf install --nogpgcheck ./qboxflat-*.rpm` (Fedora) or `sudo zypper --no-gpg-checks install ./qboxflat-*.rpm` (openSUSE), or use signed GitHub Release RPMs with `RPM-GPG-KEY-QBOXFLAT`.
 
 ## Credits and license
 

@@ -104,7 +104,16 @@
   <update_contact>serhii.maleev@gmail.com</update_contact>
 
   <releases>
-        <release version="0.2.1" date="2026-12-29">
+    <release version="0.3.0" date="2026-12-30">
+      <description>
+        <ul>
+          <li>Strict Snap support: snapctl device-access quick-tip dialog, snapd autostart, amd64 platforms, and thread-based SerialHandler fallback.</li>
+          <li>UI and localization: live axis update coalescing, snap/flatpak edition badges, standard Qt icon fallbacks, and preset filter/tooltip translations.</li>
+          <li>Packaging and reliability: Arch/AUR qt6-svg and .SRCINFO sync, udev add|change rule, serial queue cancel_join_thread on exit, and CONTRIBUTING.md.</li>
+        </ul>
+      </description>
+    </release>
+<release version="0.2.1" date="2026-12-29">
       <description>
         <ul>
           <li>Add bundled Moza R3/R5/R9/R12/R16/R21 and SR-P Lite presets (including ETS2/ATS 2026)</li>

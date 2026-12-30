@@ -701,3 +701,14 @@ Restart failed: Az újraindítás sikertelen
 qBoxflat could not be restarted. Please start it again manually.: A qBoxflat újraindítása nem sikerült. Kérjük, indítsa el újra manuálisan.
 Apply the selected language now?: Alkalmazza most a kiválasztott nyelvet?
 Apply now: Alkalmazás most
+"Filter by Base": "Filter by Base"
+"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
+"Filter by Game": "Filter by Game"
+"Show presets for a specific game": "Show presets for a specific game"
+"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
+"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
+"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
+"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
+"All": "All"
+"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
+"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."

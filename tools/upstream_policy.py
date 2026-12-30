@@ -98,6 +98,11 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         "Fork agent rules.",
     ),
     PolicyEntry(
+        "CONTRIBUTING.md",
+        CATEGORY_FORK_OWNED,
+        "Fork contributor guide (Git Flow, upstream policy, verification gate, translations, and presets).",
+    ),
+    PolicyEntry(
         ".agents/",
         CATEGORY_FORK_OWNED,
         "Fork project skills and workflow guidance.",
@@ -335,6 +340,18 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         CATEGORY_SHARED_PATCH,
         "Handles flatpak-spawn/ps failures and timeouts in _ps_flatpak() so the per-game preset process list degrades safely to empty.",
         ("tests/test_process_handler.py",),
+    ),
+    PolicyEntry(
+        "boxflat/serial_handler.py",
+        CATEGORY_SHARED_PATCH,
+        "Falls back to threading.Thread + queue.Queue when multiprocessing SemLock (/dev/shm/sem.*) is blocked by strict sandboxes such as Snap.",
+        ("tests/test_hardware_simulation.py", "tests/test_qt_udev.py"),
+    ),
+    PolicyEntry(
+        "udev/99-boxflat.rules",
+        CATEGORY_SHARED_PATCH,
+        "Uses ACTION==\"add|change\" so package-manager udevadm trigger applies permissions immediately to already-connected Moza devices; check on upstream merges or udev regressions.",
+        ("tests/test_project_consistency.py",),
     ),
 )
 

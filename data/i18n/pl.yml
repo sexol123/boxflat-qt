@@ -701,3 +701,14 @@ Restart failed: Nie udało się uruchomić ponownie
 qBoxflat could not be restarted. Please start it again manually.: Nie udało się ponownie uruchomić qBoxflat. Uruchom go ręcznie.
 Apply the selected language now?: Zastosować teraz wybrany język?
 Apply now: Zastosuj teraz
+"Filter by Base": "Filtruj według bazy"
+"Show presets for a specific wheelbase": "Pokaż presety dla konkretnej bazy"
+"Filter by Game": "Filtruj według gry"
+"Show presets for a specific game": "Pokaż presety dla konkretnej gry"
+"Filter the preset list by wheel base or device family.": "Filtruj listę presetów według bazy kierownicy lub rodziny urządzeń."
+"Select your wheel base to hide unrelated presets.": "Wybierz swoją bazę kierownicy, aby ukryć niepasujące presety."
+"Filter the preset list by game or simulator.": "Filtruj listę presetów według gry lub symulatora."
+"Select a game to quickly find matching presets.": "Wybierz grę, aby szybko znaleźć pasujące presety."
+"All": "Wszystkie"
+"Load or configure the '{name}' preset.": "Wczytaj lub skonfiguruj preset „{name}”."
+"Load applies settings immediately; Settings changes the preset metadata.": "Wczytaj natychmiast stosuje ustawienia; Ustawienia zmienia metadane presetu."

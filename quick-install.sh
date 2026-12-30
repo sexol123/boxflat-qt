@@ -61,7 +61,7 @@ elif command -v dnf >/dev/null 2>&1; then
 elif command -v pacman >/dev/null 2>&1; then
     run_root pacman -S --needed --noconfirm \
         ca-certificates curl tar python \
-        python-pyqt6 python-pyserial python-yaml python-evdev python-psutil
+        python-pyqt6 qt6-svg python-pyserial python-yaml python-evdev python-psutil
 else
     echo "Error: unsupported package manager. Supported: apt, dnf, pacman." >&2
     exit 1

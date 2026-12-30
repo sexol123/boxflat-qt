@@ -4,12 +4,20 @@ on:
   push:
     branches:
       - main
+      - dev
       - qt
+      - 'feat/**'
+      - 'fix/**'
+      - 'hotfix/**'
       - 'release/**'
   pull_request:
     branches:
       - main
+      - dev
       - qt
+      - 'feat/**'
+      - 'fix/**'
+      - 'hotfix/**'
       - 'release/**'
 
 jobs:
@@ -192,15 +200,22 @@ jobs:
           fetch-depth: 0
       - name: Build and smoke-test PKGBUILD in Arch
         run: |
-          docker run --rm -v "$PWD:/src" archlinux:latest bash -ec '
+          docker run --rm -i -v "$PWD:/src" archlinux:latest bash -euo pipefail <<'ARCH_EOF'
             pacman -Syu --noconfirm --needed base-devel git sudo
             useradd -m builder
-            printf "builder ALL=(ALL) NOPASSWD: ALL\\n" >> /etc/sudoers
+            printf "builder ALL=(ALL) NOPASSWD: ALL\n" >> /etc/sudoers
             chown -R builder:builder /src
-            runuser -u builder -- bash -lc "cd /src && makepkg --noconfirm --syncdeps"
-            pacman -U --noconfirm /src/qboxflat-git-*.pkg.tar.zst
+            runuser -u builder -- bash -lc '
+              mkdir -p /tmp/aur
+              cp /src/PKGBUILD /tmp/aur/PKGBUILD
+              sed -i "s|https://github.com/sexol123/qBoxflat.git#branch=main|file:///src|" /tmp/aur/PKGBUILD
+              cd /tmp/aur
+              makepkg --noconfirm --syncdeps
+            '
+            pacman -U --noconfirm /tmp/aur/qboxflat-git-*.pkg.tar.zst
             QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
-          '
+            QT_QPA_PLATFORM=offscreen python3 -c "from PyQt6.QtSvg import QSvgRenderer; assert QSvgRenderer is not None"
+          ARCH_EOF
 
   snap:
     runs-on: ubuntu-24.04
@@ -212,12 +227,12 @@ jobs:
       - name: Install Snapcraft
         run: sudo snap install snapcraft --classic
       - name: Build snap
-        run: cd snap && sudo snapcraft --destructive-mode
+        run: sudo snapcraft --destructive-mode
       - name: Install and smoke-test snap
         run: |
-          sudo snap install --dangerous snap/qboxflat_*.snap
+          sudo snap install --dangerous qboxflat_*.snap
           QT_QPA_PLATFORM=offscreen qboxflat --help >/dev/null
       - uses: actions/upload-artifact@v6
         with:
           name: qboxflat-snap
-          path: snap/qboxflat_*.snap
+          path: qboxflat_*.snap

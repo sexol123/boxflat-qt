@@ -701,3 +701,14 @@ Restart failed: Памылка перазапуску
 qBoxflat could not be restarted. Please start it again manually.: Не ўдалося перазапусціць qBoxflat. Калі ласка, запусціце яго ўручную.
 Apply the selected language now?: Прымяніць выбраную мову зараз?
 Apply now: Прымяніць зараз
+"Filter by Base": "Фільтр па базе"
+"Show presets for a specific wheelbase": "Паказаць прэсеты для канкрэтнай базы"
+"Filter by Game": "Фільтр па гульні"
+"Show presets for a specific game": "Паказаць прэсеты для канкрэтнай гульні"
+"Filter the preset list by wheel base or device family.": "Адфільтраваць спіс прэсетаў па рулявой базе або сямействе прылад."
+"Select your wheel base to hide unrelated presets.": "Выберыце сваю рулявую базу, каб схаваць непадыходныя прэсеты."
+"Filter the preset list by game or simulator.": "Адфільтраваць спіс прэсетаў па гульні або сімулятары."
+"Select a game to quickly find matching presets.": "Выберыце гульню, каб хутка знайсці падыходныя прэсеты."
+"All": "Усе"
+"Load or configure the '{name}' preset.": "Загрузіць або наладзіць прэсет «{name}»."
+"Load applies settings immediately; Settings changes the preset metadata.": "«Загрузіць» адразу прымяняе налады; «Налады» змяняе метаданыя прэсета."

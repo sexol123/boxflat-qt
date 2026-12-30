@@ -118,6 +118,8 @@ jobs:
           test -n "$RPM_SIGNING_KEY_ID" || { echo "Set the RPM_SIGNING_KEY_ID Actions secret." >&2; exit 1; }
           export GNUPGHOME="$RUNNER_TEMP/rpm-gnupg"
           mkdir -m 700 -p "$GNUPGHOME"
+          printf 'no-tty\npinentry-mode loopback\nbatch\n' > "$GNUPGHOME/gpg.conf"
+          printf 'allow-loopback-pinentry\n' > "$GNUPGHOME/gpg-agent.conf"
           printf '%s' "$RPM_SIGNING_KEY" | gpg --batch --import
           printf '%%_signature gpg\n%%_gpg_name %s\n%%_gpg_path %s\n' "$RPM_SIGNING_KEY_ID" "$GNUPGHOME" > "$HOME/.rpmmacros"
           sudo apt-get install -y rpm

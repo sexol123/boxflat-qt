@@ -110,25 +110,6 @@ jobs:
           sudo snapcraft --destructive-mode
           mv qboxflat_*.snap dist/qboxflat-${GITHUB_REF_NAME#v}.snap
 
-      - name: Check Snap Store credentials
-        id: snap-store-credentials
-        env:
-          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
-        run: |
-          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
-            echo "configured=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Publish Snap to Snap Store
-        env:
-          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
-        run: |
-          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
-            snapcraft upload --release=edge dist/qboxflat-*.snap
-          else
-            echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
-          fi
-
       - name: Install and smoke-test Debian package
         run: |
           sudo apt-get install -y ./dist/qboxflat_*.deb
@@ -178,3 +159,13 @@ jobs:
             dist/RPM-GPG-KEY-QBOXFLAT
             dist/SHA256SUMS
           fail_on_unmatched_files: true
+
+      - name: Publish Snap to Snap Store
+        env:
+          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
+        run: |
+          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
+            snapcraft upload --release=edge dist/qboxflat-*.snap
+          else
+            echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
+          fi

@@ -99,10 +99,12 @@ jobs:
           printf '%%_signature gpg\n%%_gpg_name %s\n%%_gpg_path %s\n' "$RPM_SIGNING_KEY_ID" "$GNUPGHOME" > "$HOME/.rpmmacros"
           sudo apt-get install -y rpm
           gpg --armor --export "$RPM_SIGNING_KEY_ID" > dist/RPM-GPG-KEY-QBOXFLAT
-          sudo rpm --import dist/RPM-GPG-KEY-QBOXFLAT
+          RPM_DBPATH="$RUNNER_TEMP/rpmdb"
+          mkdir -p "$RPM_DBPATH"
+          rpm --dbpath "$RPM_DBPATH" --import dist/RPM-GPG-KEY-QBOXFLAT
           for package in dist/rpm-fedora/*.rpm dist/rpm-opensuse/*.rpm; do
             rpmsign --addsign "$package"
-            rpm --checksig --verbose "$package"
+            rpm --dbpath "$RPM_DBPATH" --checksig --verbose "$package"
           done
 
       - name: Build Snap

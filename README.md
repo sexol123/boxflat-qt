@@ -1,5 +1,7 @@
 # qBoxflat
 
+[![GitHub Release](https://img.shields.io/github/v/release/sexol123/qBoxflat)](https://github.com/sexol123/qBoxflat/releases)
+
 **qBoxflat** is the standalone **Qt6 / KDE Plasma** edition of [Boxflat](https://github.com/Lawstorant/boxflat), a configuration application for Moza Racing sim-racing hardware. It is a GPL-3.0-only fork that reuses the upstream Moza Racing protocol backend and all 14 device panels while shipping a native KDE Plasma 6 user interface.
 
 See [GitHub Releases](https://github.com/sexol123/qBoxflat/releases) for the current qBoxflat version and downloads. The upstream core version is tracked separately in `data/version`.

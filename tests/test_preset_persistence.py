@@ -34,10 +34,17 @@ def _ensure_app() -> QApplication:
     return app
 
 
-def _write_preset(presets_dir: Path, name: str, *, is_default: bool = False) -> None:
+def _write_preset(
+    presets_dir: Path,
+    name: str,
+    *,
+    is_default: bool = False,
+    linked_process: str = "",
+) -> None:
     payload = {
         "BoxflatPresetVersion": "1",
         "is-default": is_default,
+        "linked-process": linked_process,
         "base": {"base-limit": 900},
     }
     (presets_dir / f"{name}.yml").write_text(yaml.safe_dump(payload), encoding="utf-8")
@@ -113,6 +120,41 @@ class TestPresetPersistence(unittest.TestCase):
             with mock.patch.object(restarted_panel, "_load_preset") as load_mock:
                 restarted_panel._load_startup_preset(delay=0)
                 load_mock.assert_called_once_with("Drift", default=True)
+
+    def test_handle_preset_save_clears_duplicate_linked_process(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            config_dir = Path(tmp)
+            presets_dir = config_dir / "presets"
+            presets_dir.mkdir(parents=True, exist_ok=True)
+            _write_preset(presets_dir, "Moza R3 - ETS2", linked_process="eurotrucks2")
+            _write_preset(presets_dir, "R3-ETS2+ATS", linked_process="eurotrucks2")
+            _write_preset(presets_dir, "R3-ETS2+ATS-2026", linked_process="eurotrucks2")
+
+            panel, _settings = self._make_panel(config_dir)
+            panel._application = mock.MagicMock()
+            # Even before saving, observer must subscribe only one preset per process
+            with mock.patch("boxflat.panels.presets.sleep"), mock.patch(
+                "boxflat.preset_handler.MozaPresetHandler.load_preset"
+            ) as load_mock:
+                panel._observer._dispatch("eurotrucks2")
+                self.assertEqual(load_mock.call_count, 1)
+
+            panel._handle_preset_save("R3-ETS2+ATS.yml")
+
+            pm = MozaPresetHandler(None)
+            pm.set_path(str(presets_dir))
+            pm.set_name("Moza R3 - ETS2.yml")
+            self.assertEqual(pm.get_linked_process(), "")
+            pm.set_name("R3-ETS2+ATS-2026.yml")
+            self.assertEqual(pm.get_linked_process(), "")
+            pm.set_name("R3-ETS2+ATS.yml")
+            self.assertEqual(pm.get_linked_process(), "eurotrucks2")
+            with mock.patch("boxflat.panels.presets.sleep"), mock.patch(
+                "boxflat.preset_handler.MozaPresetHandler.load_preset"
+            ) as load_mock:
+                panel._observer._dispatch("eurotrucks2")
+                self.assertEqual(load_mock.call_count, 1)
+                self.assertEqual(panel._active_preset_name, "R3-ETS2+ATS")
 
 
 if __name__ == "__main__":

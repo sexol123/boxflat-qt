@@ -54,9 +54,10 @@ Quit: Çıxış
 Preset loaded: Hazır parametr yükləndi
 'Active preset: {preset}': 'Aktiv parametr: {preset}'
 Running in the background: Arxa planda işləyir
-You can disable this behavior in Other settings: Bu davranışı Digər parametrlərdə deaktiv edə bilərsiniz
-Moza Racing software suite — Qt6/KDE edition: Moza Racing proqram təminatı paketi — Qt6/KDE buraxılışı
-'Qt/KDE port: {author}': 'Qt/KDE portu: {author}'
+You can disable this behavior in Other settings: Bu davranışı Digər parametrlərdə
+  deaktiv edə bilərsiniz
+Moza Racing software suite — Qt6/KDE edition: Moza Racing proqram təminatı paketi
+  — Qt6/KDE buraxılışı
 'Upstream Boxflat: {author}': 'Əsas Boxflat: {author}'
 'License: {license}': 'Lisenziya: {license}'
 Links: Keçidlər
@@ -142,18 +143,22 @@ Run in the background: Arxa planda işlət
 Run on startup: Sistemlə birlikdə başlat
 Start hidden: Gizli başlat
 Language: Dil
-Restart qBoxflat to apply language changes: Dil dəyişikliklərini tətbiq etmək üçün qBoxflat-ı yenidən başladın
+Restart qBoxflat to apply language changes: Dil dəyişikliklərini tətbiq etmək üçün
+  qBoxflat-ı yenidən başladın
 Automatic (system): Avtomatik (sistem)
 Select the interface language.: İnterfeys dilini seçin.
-Use Automatic to follow your system locale, or choose a specific language.: Sistem dilini izləmək üçün Avtomatik seçin və ya konkret dil təyin edin.
+Use Automatic to follow your system locale, or choose a specific language.: Sistem
+  dilini izləmək üçün Avtomatik seçin və ya konkret dil təyin edin.
 Tray icon: Sistem paneli nişanı
-Match system theme or pick a specific icon: Sistem mövzusuna uyğunlaşdır və ya konkret nişan seç
+Match system theme or pick a specific icon: Sistem mövzusuna uyğunlaşdır və ya konkret
+  nişan seç
 Automatic (follow theme): Avtomatik (mövzunu izlə)
 Monochrome light: Monoxrom açıq
 Monochrome dark: Monoxrom tünd
 Full color (app icon): Tam rəngli (tətbiq nişanı)
 Select the system tray icon style.: Sistem paneli nişanının üslubunu seçin.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Açıq və tünd panellərə uyğunlaşmaq üçün Avtomatik seçin və ya sabit nişan seçin.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Açıq və tünd
+  panellərə uyğunlaşmaq üçün Avtomatik seçin və ya sabit nişan seçin.
 Custom command: Xüsusi əmr
 Command name: Əmr adı
 Value: Dəyər
@@ -181,8 +186,10 @@ Preset Name: Parametr adı
 Preset files: Parametr faylları
 Preset list: Parametr siyahısı
 No presets saved yet: Hələ heç bir parametr saxlanmayıb
-Import a .yml preset from disk or open the presets folder: Diskdən .yml parametri idxal edin və ya parametr qovluğunu açın
-Save your current settings above or import a .yml preset: Cari parametrləri yuxarıda saxlayın və ya .yml parametri idxal edin
+Import a .yml preset from disk or open the presets folder: Diskdən .yml parametri
+  idxal edin və ya parametr qovluğunu açın
+Save your current settings above or import a .yml preset: Cari parametrləri yuxarıda
+  saxlayın və ya .yml parametri idxal edin
 Indicator modes: Göstərici rejimləri
 RPM settings: RPM parametrləri
 Timings: Zamanlamalar
@@ -258,10 +265,12 @@ Flag Default Colors: Standart bayraq rəngləri
 Flags: Bayraqlar
 Flags Indicator: Bayraq göstəricisi
 Follow instructions here: Buradakı təlimatları izləyin
-For games that only have on/off headlights: Yalnız yandır/söndür faraları olan oyunlar üçün
+For games that only have on/off headlights: Yalnız yandır/söndür faraları olan oyunlar
+  üçün
 Game FFB to Output FFB ratio: Oyun FFB-sinin çıxış FFB-sinə nisbəti
 General mode: Ümumi rejim
-Hold button as long as signal is active: Siqnal aktiv olduğu müddətdə düyməni basılı saxla
+Hold button as long as signal is active: Siqnal aktiv olduğu müddətdə düyməni basılı
+  saxla
 Idle: Boş rejim
 Idle effect: Boş rejim effekti
 Indicator settings: Göstərici parametrləri
@@ -278,7 +287,8 @@ Offsets first curve point to the left: Birinci əyri nöqtəsini sola sürüşd�
 One and done: Bir dəfə və hazır
 Paddle Shifter Synchronization: Sükanaltı ləçək sinxronizasiyası
 Percent: Faiz
-Perfectly balanced, as all things should be: Hər şey olması lazım gəldiyi kimi mükəmməl balanslaşdırılıb
+Perfectly balanced, as all things should be: Hər şey olması lazım gəldiyi kimi mükəmməl
+  balanslaşdırılıb
 Port 1: Port 1
 Port 2: Port 2
 Port 3: Port 3
@@ -292,7 +302,8 @@ RPM Indicator Mode: RPM göstərici rejimi
 RPM Indicator Timing: RPM göstərici zamanlaması
 RPM Mode: RPM rejimi
 Rear wiper as ignition: Arxa şüşəsilən alışdırma kimi
-Repaired non-monotonic handbrake response curve: Monoton olmayan əl əyləci reaksiya əyrisi düzəldildi
+Repaired non-monotonic handbrake response curve: Monoton olmayan əl əyləci reaksiya
+  əyrisi düzəldildi
 Rotary Encoder Mode: Fırlanan enkoder rejimi
 S1 Color: S1 rəngi
 S2 Color: S2 rəngi
@@ -308,48 +319,64 @@ Throttle blip: Ara qazı
 Timeout minutes: Gözləmə vaxtı (dəqiqə)
 Unsupported in firmware: Proqram təminatında dəstəklənmir
 Up/Down instead of discrete buttons: Ayrı düymələr əvəzinə Yuxarı/Aşağı
-Use the same buttons as paddle shifters. Works with USB now!: Sükanaltı ləçəklərlə eyni düymələrdən istifadə edin. İndi USB ilə işləyir!
+Use the same buttons as paddle shifters. Works with USB now!: Sükanaltı ləçəklərlə
+  eyni düymələrdən istifadə edin. İndi USB ilə işləyir!
 Very loud over 20: 20-dən yuxarı çox ucadır
 We are so in sync!: Tam sinxronlaşdıq!
 Wheel indicator test: Sükan göstərici testi
 Wipers alternative: Alternativ şüşəsilənlər
-'"Improves" FFB by interpolating between values.': Dəyərlər arasında interpolyasiya edərək FFB-ni "yaxşılaşdırır".
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = yalnız bucaq; 100 % = yalnız yük hüceyrəsi. Yük hüceyrəsi dəstiniz varsa 100 % təyin edin.
+'"Improves" FFB by interpolating between values.': Dəyərlər arasında interpolyasiya
+  edərək FFB-ni "yaxşılaşdırır".
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = yalnız bucaq; 100 % = yalnız yük hüceyrəsi. Yük hüceyrəsi dəstiniz varsa 100
+  % təyin edin.
 0 – 30 min: 0 – 30 dəq
 10 for a centered curve.: Mərkəzlənmiş əyri üçün 10.
 10 for daytime; lower in a dark room.: Gündüz üçün 10; qaranlıq otaqda azaldın.
 10 min: 10 dəq
-10 min, or 0 to keep idle lighting always off.: 10 dəq, və ya boş rejim işıqlandırmasını həmişə sönülü saxlamaq üçün 0.
+10 min, or 0 to keep idle lighting always off.: 10 dəq, və ya boş rejim işıqlandırmasını
+  həmişə sönülü saxlamaq üçün 0.
 100 % for a linear brake curve.: Xətti əyləc əyrisi üçün 100 %.
 100 % for a linear clutch curve.: Xətti mufta əyrisi üçün 100 %.
 100 % for a linear curve.: Xətti əyri üçün 100 %.
 100 % for a linear throttle curve.: Xətti qaz əyrisi üçün 100 %.
 100 % for daytime; lower at night.: Gündüz üçün 100 %; gecə azaldın.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Əksər istifadəçilər üçün 100 %; yalnız sükan çox ağır hiss olunursa azaldın. FFB işləmirsə 95 % sınayın.
-100 % if the game uses a centering spring; lower otherwise.: Oyun mərkəzləmə yayından istifadə edirsə 100 %; əks halda azaldın.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms adidir; sürətli sürət qutuları üçün daha qısa.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS sükanları üçün 1100; sükanınız üçün tövsiyə olunan işarəyə uyğunlaşdırın.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Əksər
+  istifadəçilər üçün 100 %; yalnız sükan çox ağır hiss olunursa azaldın. FFB işləmirsə
+  95 % sınayın.
+100 % if the game uses a centering spring; lower otherwise.: Oyun mərkəzləmə yayından
+  istifadə edirsə 100 %; əks halda azaldın.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms adidir; sürətli sürət
+  qutuları üçün daha qısa.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS sükanları üçün
+  1100; sükanınız üçün tövsiyə olunan işarəyə uyğunlaşdırın.
 120 kph is a safe starting point.: 120 km/saat təhlükəsiz başlanğıc nöqtəsidir.
 15 for daytime; lower at night.: Gündüz üçün 15; gecə azaldın.
 20 % for a linear brake curve.: Xətti əyləc əyrisi üçün 20 %.
 20 % for a linear clutch curve.: Xətti mufta əyrisi üçün 20 %.
 20 % for a linear curve.: Xətti əyri üçün 20 %.
 20 % for a linear throttle curve.: Xətti qaz əyrisi üçün 20 %.
-20 or lower; the base speaker can be very loud above 20.: 20 və ya aşağı; baza dinamiki 20-dən yuxarı çox uca ola bilər.
+20 or lower; the base speaker can be very loud above 20.: 20 və ya aşağı; baza dinamiki
+  20-dən yuxarı çox uca ola bilər.
 250 is a balanced starting point.: 250 balanslaşdırılmış başlanğıc nöqtəsidir.
-250 ms for a clear but not distracting blink.: Aydın, lakin diqqət yayındırmayan yanıb-sönmə üçün 250 ms.
+250 ms for a clear but not distracting blink.: Aydın, lakin diqqət yayındırmayan yanıb-sönmə
+  üçün 250 ms.
 2500 ms for a gentle effect.: Yumşaq effekt üçün 2500 ms.
 2500 ms for a gentle pulse.: Yumşaq nəbz üçün 2500 ms.
 40 % for a linear brake curve.: Xətti əyləc əyrisi üçün 40 %.
 40 % for a linear clutch curve.: Xətti mufta əyrisi üçün 40 %.
 40 % for a linear curve.: Xətti əyri üçün 40 %.
 40 % for a linear throttle curve.: Xətti qaz əyrisi üçün 40 %.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 balanslıdır; daha hamar hiss üçün azaldın, daha çox detal üçün artırın.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 balanslıdır; daha
+  hamar hiss üçün azaldın, daha çox detal üçün artırın.
 50 % is a balanced starting point.: 50 % balanslaşdırılmış başlanğıc nöqtəsidir.
 50 %; adjust to taste.: 50 %; zövqünüzə görə tənzimləyin.
-50 %; increase for more tire scrub feel.: 50 %; daha çox təkər sürtünməsi hissi üçün artırın.
-50 %; reduce if effects feel exaggerated.: 50 %; effektlər şişirdilmiş hiss olunursa azaldın.
-6 provides a clear but not harsh limit.: 6 aydın, lakin sərt olmayan məhdudiyyət təmin edir.
+50 %; increase for more tire scrub feel.: 50 %; daha çox təkər sürtünməsi hissi üçün
+  artırın.
+50 %; reduce if effects feel exaggerated.: 50 %; effektlər şişirdilmiş hiss olunursa
+  azaldın.
+6 provides a clear but not harsh limit.: 6 aydın, lakin sərt olmayan məhdudiyyət təmin
+  edir.
 60 % for a linear brake curve.: Xətti əyləc əyrisi üçün 60 %.
 60 % for a linear clutch curve.: Xətti mufta əyrisi üçün 60 %.
 60 % for a linear curve.: Xətti əyri üçün 60 %.
@@ -358,91 +385,151 @@ Wipers alternative: Alternativ şüşəsilənlər
 80 % for a linear clutch curve.: Xətti mufta əyrisi üçün 80 %.
 80 % for a linear curve.: Xətti əyri üçün 80 %.
 80 % for a linear throttle curve.: Xətti qaz əyrisi üçün 80 %.
-Activation threshold when the handbrake is in Button mode.: Əl əyləci Düymə rejimində olduqda aktivləşmə həddi.
-Adjust the strength of each force feedback frequency band.: Hər Force Feedback tezlik zolağının gücünü tənzimləyin.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Hazır parametr tətbiq etmək üçün Yol həssaslığı sürgüsündən istifadə edin, sonra ayrı-ayrı zolaqları incə tənzimləyin.
-Adjust to match your car's clutch engagement point.: Avtomobilinizin mufta tutma nöqtəsinə uyğunlaşdırın.
+Activation threshold when the handbrake is in Button mode.: Əl əyləci Düymə rejimində
+  olduqda aktivləşmə həddi.
+Adjust the strength of each force feedback frequency band.: Hər Force Feedback tezlik
+  zolağının gücünü tənzimləyin.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Hazır
+  parametr tətbiq etmək üçün Yol həssaslığı sürgüsündən istifadə edin, sonra ayrı-ayrı
+  zolaqları incə tənzimləyin.
+Adjust to match your car's clutch engagement point.: Avtomobilinizin mufta tutma nöqtəsinə
+  uyğunlaşdırın.
 All off: Hamısı sönülü
-Automatically blip the throttle on downshifts with an H-pattern shifter.: H-tipli sürət qutusu ilə aşağı ötürməyə keçəndə avtomatik ara qazı verin.
-Axis for analog control; Button if your game only supports digital handbrake input.: Analoq idarəetmə üçün Ox; oyununuz yalnız rəqəmsal əl əyləci girişini dəstəkləyirsə Düymə.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: H-tipli
+  sürət qutusu ilə aşağı ötürməyə keçəndə avtomatik ara qazı verin.
+Axis for analog control; Button if your game only supports digital handbrake input.: Analoq
+  idarəetmə üçün Ox; oyununuz yalnız rəqəmsal əl əyləci girişini dəstəkləyirsə Düymə.
 Bite point for the split clutch paddles.: Ayrılmış mufta ləçəkləri üçün tutma nöqtəsi.
-Blend between angle sensor and load cell for brake input.: Əyləc girişi üçün bucaq sensoru və yük hüceyrəsi arasında qarışdırma.
-Blink interval for the RPM indicator in milliseconds.: RPM göstəricisinin millisaniyə ilə yanıb-sönmə intervalı.
-Blink interval for the button idle LED effect.: Düymə boş rejim LED effektinin yanıb-sönmə intervalı.
+Blend between angle sensor and load cell for brake input.: Əyləc girişi üçün bucaq
+  sensoru və yük hüceyrəsi arasında qarışdırma.
+Blink interval for the RPM indicator in milliseconds.: RPM göstəricisinin millisaniyə
+  ilə yanıb-sönmə intervalı.
+Blink interval for the button idle LED effect.: Düymə boş rejim LED effektinin yanıb-sönmə
+  intervalı.
 Blink interval for the idle LED effect.: Boş rejim LED effektinin yanıb-sönmə intervalı.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Köhnə sükanın RPM göstəricisinin millisaniyə ilə yanıb-sönmə intervalı.
-Blink interval for the telemetry idle LED effect.: Telemetriya boş rejim LED effektinin yanıb-sönmə intervalı.
-Calibrate automatically using the Calibration button.: Kalibrləmə düyməsindən istifadə edərək avtomatik kalibrləyin.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Köhnə sükanın
+  RPM göstəricisinin millisaniyə ilə yanıb-sönmə intervalı.
+Blink interval for the telemetry idle LED effect.: Telemetriya boş rejim LED effektinin
+  yanıb-sönmə intervalı.
+Calibrate automatically using the Calibration button.: Kalibrləmə düyməsindən istifadə
+  edərək avtomatik kalibrləyin.
 Choose by ear; preview with the Play button.: Qulaqla seçin; Oynat düyməsi ilə önizləyin.
 Choose how the RPM LEDs are controlled.: RPM LED-lərinin necə idarə olunacağını seçin.
 Choose how the clutch paddles behave.: Mufta ləçəklərinin davranışını seçin.
-Choose how the dash RPM LEDs are controlled.: Ekran RPM LED-lərinin necə idarə olunacağını seçin.
-Choose how the dash flag LEDs are controlled.: Ekran bayraq LED-lərinin necə idarə olunacağını seçin.
-Choose how the older wheel's RPM LEDs are controlled.: Köhnə sükanın RPM LED-lərinin necə idarə olunacağını seçin.
-Choose whether the handbrake is read as an analog axis or a digital button.: Əl əyləcinin analoq ox və ya rəqəmsal düymə kimi oxunacağını seçin.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Daha sakit işləmə üçün Konservativ (50 °C hədəf); davamlı performans üçün Radikal (60 °C).
+Choose how the dash RPM LEDs are controlled.: Ekran RPM LED-lərinin necə idarə olunacağını
+  seçin.
+Choose how the dash flag LEDs are controlled.: Ekran bayraq LED-lərinin necə idarə
+  olunacağını seçin.
+Choose how the older wheel's RPM LEDs are controlled.: Köhnə sükanın RPM LED-lərinin
+  necə idarə olunacağını seçin.
+Choose whether the handbrake is read as an analog axis or a digital button.: Əl əyləcinin
+  analoq ox və ya rəqəmsal düymə kimi oxunacağını seçin.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Daha
+  sakit işləmə üçün Konservativ (50 °C hədəf); davamlı performans üçün Radikal (60
+  °C).
 Constant: Sabit
-Buttons for most sims; Knob if the game supports encoder input.: Əksər simulyatorlar üçün Düymələr; oyun enkoder girişini dəstəkləyirsə Fırlanan tənzimləyici.
-Cycle through headlight modes instead of using discrete buttons.: Ayrı düymələr əvəzinə fara rejimləri arasında dövri keçid edin.
-Cycle through wiper modes instead of using discrete buttons.: Ayrı düymələr əvəzinə şüşəsilən rejimləri arasında dövri keçid edin.
-D-Pad for menu navigation; Buttons for extra inputs.: Menyu naviqasiyası üçün D-Pad; əlavə girişlər üçün Düymələr.
+Buttons for most sims; Knob if the game supports encoder input.: Əksər simulyatorlar
+  üçün Düymələr; oyun enkoder girişini dəstəkləyirsə Fırlanan tənzimləyici.
+Cycle through headlight modes instead of using discrete buttons.: Ayrı düymələr əvəzinə
+  fara rejimləri arasında dövri keçid edin.
+Cycle through wiper modes instead of using discrete buttons.: Ayrı düymələr əvəzinə
+  şüşəsilən rejimləri arasında dövri keçid edin.
+D-Pad for menu navigation; Buttons for extra inputs.: Menyu naviqasiyası üçün D-Pad;
+  əlavə girişlər üçün Düymələr.
 Damping applied at high wheel speeds.: Yüksək sükan sürətlərində tətbiq olunan söndürmə.
-Damping effect generated by the wheel base.: Sükan bazası tərəfindən yaradılan söndürmə effekti.
-Disable if you do not use the MOZA mobile app.: MOZA mobil tətbiqindən istifadə etmirsinizsə deaktiv edin.
-Disable on Linux; only enable if FH5 fails to detect the base.: Linux-da deaktiv edin; yalnız FH5 bazanı aşkarlaya bilmirsə aktiv edin.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux-da deaktiv edin; yalnız FH5 pedalları aşkarlaya bilmirsə aktiv edin.
-Emulate a single quick wipe when a wiper mode is activated.: Şüşəsilən rejimi aktivləşdirildikdə tək sürətli silməni emulyasiya edin.
-Enable Bluetooth on the wheel base for the mobile app.: Mobil tətbiq üçün sükan bazasında Bluetooth-u aktiv edin.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Pedallarda Forza Horizon 5 uyğunluq rejimini aktiv edin.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Sükan bazasında Forza Horizon 5 uyğunluq rejimini aktiv edin.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Force Feedback çıxışını aktiv edin. (Açarın vəziyyəti daxildə tərsinədir: YANILI FFB-nin aktiv olduğunu bildirir.)'
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Sükanı buraxdığınız zaman arzuolunmaz hərəkətləri azaltmaq üçün əlsiz qorumanı aktiv edin.
+Damping effect generated by the wheel base.: Sükan bazası tərəfindən yaradılan söndürmə
+  effekti.
+Disable if you do not use the MOZA mobile app.: MOZA mobil tətbiqindən istifadə etmirsinizsə
+  deaktiv edin.
+Disable on Linux; only enable if FH5 fails to detect the base.: Linux-da deaktiv edin;
+  yalnız FH5 bazanı aşkarlaya bilmirsə aktiv edin.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux-da deaktiv
+  edin; yalnız FH5 pedalları aşkarlaya bilmirsə aktiv edin.
+Emulate a single quick wipe when a wiper mode is activated.: Şüşəsilən rejimi aktivləşdirildikdə
+  tək sürətli silməni emulyasiya edin.
+Enable Bluetooth on the wheel base for the mobile app.: Mobil tətbiq üçün sükan bazasında
+  Bluetooth-u aktiv edin.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Pedallarda Forza Horizon
+  5 uyğunluq rejimini aktiv edin.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Sükan bazasında Forza
+  Horizon 5 uyğunluq rejimini aktiv edin.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Force
+  Feedback çıxışını aktiv edin. (Açarın vəziyyəti daxildə tərsinədir: YANILI FFB-nin
+  aktiv olduğunu bildirir.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Sükanı
+  buraxdığınız zaman arzuolunmaz hərəkətləri azaltmaq üçün əlsiz qorumanı aktiv edin.
 Enable the base status LED.: Baza status LED-ini aktiv edin.
 Fan and thermal control strategy.: Ventilyator və istilik nəzarət strategiyası.
-Friction effect generated by the wheel base.: Sükan bazası tərəfindən yaradılan sürtünmə effekti.
-Gain for game-generated damper effects.: Oyun tərəfindən yaradılan söndürmə effektlərinin gücləndirilməsi.
-Gain for game-generated friction effects.: Oyun tərəfindən yaradılan sürtünmə effektlərinin gücləndirilməsi.
-Gain for game-generated inertia effects.: Oyun tərəfindən yaradılan ətalət effektlərinin gücləndirilməsi.
-Gain for game-generated spring effects.: Oyun tərəfindən yaradılan yay effektlərinin gücləndirilməsi.
+Friction effect generated by the wheel base.: Sükan bazası tərəfindən yaradılan sürtünmə
+  effekti.
+Gain for game-generated damper effects.: Oyun tərəfindən yaradılan söndürmə effektlərinin
+  gücləndirilməsi.
+Gain for game-generated friction effects.: Oyun tərəfindən yaradılan sürtünmə effektlərinin
+  gücləndirilməsi.
+Gain for game-generated inertia effects.: Oyun tərəfindən yaradılan ətalət effektlərinin
+  gücləndirilməsi.
+Gain for game-generated spring effects.: Oyun tərəfindən yaradılan yay effektlərinin
+  gücləndirilməsi.
 Global road texture and detail sensitivity.: Ümumi yol teksturası və detal həssaslığı.
-Keep game FFB active when the soft limit is engaged.: Yumşaq məhdudiyyət işə düşdükdə oyun FFB-sini aktiv saxlayın.
+Keep game FFB active when the soft limit is engaged.: Yumşaq məhdudiyyət işə düşdükdə
+  oyun FFB-sini aktiv saxlayın.
 Maximum rotational speed of the wheel.: Sükanın maksimum fırlanma sürəti.
-Maximum torque output delivered by the wheel base.: Sükan bazasının verdiyi maksimum fırlanma momenti çıxışı.
-NEVER use it. It actually breaks FFB in a lot of games: HEÇ VAXT istifadə etməyin. Bu, bir çox oyunda FFB-ni pozur
+Maximum torque output delivered by the wheel base.: Sükan bazasının verdiyi maksimum
+  fırlanma momenti çıxışı.
+NEVER use it. It actually breaks FFB in a lot of games: HEÇ VAXT istifadə etməyin.
+  Bu, bir çox oyunda FFB-ni pozur
 Overall strength of game force feedback.: Oyun Force Feedback-inin ümumi gücü.
 Put the wheel base into standby mode.: Sükan bazasını gözləmə rejiminə keçirin.
 Reverse the direction of force feedback.: Force Feedback istiqamətini tərsinə çevirin.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Sükanın mərkəz nöqtəsini təyin edin. Sükanı istənilən mərkəzə çevirin və Mərkəzlə düyməsini basın.
-Total rotation angle from lock to lock.: Bir kiliddən digər kilidə qədər ümumi dönmə bucağı.
-Speed at which high-speed damping begins to apply.: Yüksək sürət söndürməsinin tətbiq olunmağa başladığı sürət.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Sükanın
+  mərkəz nöqtəsini təyin edin. Sükanı istənilən mərkəzə çevirin və Mərkəzlə düyməsini
+  basın.
+Total rotation angle from lock to lock.: Bir kiliddən digər kilidə qədər ümumi dönmə
+  bucağı.
+Speed at which high-speed damping begins to apply.: Yüksək sürət söndürməsinin tətbiq
+  olunmağa başladığı sürət.
 Spring effect pulling the wheel to center.: Sükanı mərkəzə çəkən yay effekti.
-Stiffness of the soft limit at the rotation boundary.: Dönmə sərhədində yumşaq məhdudiyyətin sərtliyi.
+Stiffness of the soft limit at the rotation boundary.: Dönmə sərhədində yumşaq məhdudiyyətin
+  sərtliyi.
 Strength of the soft limit effect.: Yumşaq məhdudiyyət effektinin gücü.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Əvvəlcə Rejim 1-i sınayın; titrəmələr davam edərsə Rejim 2-yə keçin.
-Use sparingly; too much damping makes the wheel feel muddy.: Qənaətlə istifadə edin; həddindən artıq söndürmə sükanı ağırlaşdırır.
-Leave at 0 % unless high-speed rotation feels unstable.: Yüksək sürətli dönmə qeyri-sabit hiss olunmursa 0 %-də saxlayın.
-Leave at 100 % unless you need to limit wheel spin.: Sükanın fırlanmasını məhdudlaşdırmaq lazım deyilsə 100 %-də saxlayın.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Əvvəlcə Rejim 1-i sınayın;
+  titrəmələr davam edərsə Rejim 2-yə keçin.
+Use sparingly; too much damping makes the wheel feel muddy.: Qənaətlə istifadə edin;
+  həddindən artıq söndürmə sükanı ağırlaşdırır.
+Leave at 0 % unless high-speed rotation feels unstable.: Yüksək sürətli dönmə qeyri-sabit
+  hiss olunmursa 0 %-də saxlayın.
+Leave at 100 % unless you need to limit wheel spin.: Sükanın fırlanmasını məhdudlaşdırmaq
+  lazım deyilsə 100 %-də saxlayın.
 Start at 100 %.: 100 %-dən başlayın.
-Start at 100 %; cut rumble by lowering this band.: 100 %-dən başlayın; uğultunu azaltmaq üçün bu zolağı aşağı salın.
-Start at 100 %; raise slightly for more high-frequency detail.: 100 %-dən başlayın; daha çox yüksək tezlikli detal üçün bir az artırın.
+Start at 100 %; cut rumble by lowering this band.: 100 %-dən başlayın; uğultunu azaltmaq
+  üçün bu zolağı aşağı salın.
+Start at 100 %; raise slightly for more high-frequency detail.: 100 %-dən başlayın;
+  daha çox yüksək tezlikli detal üçün bir az artırın.
 Start at 80 % and adjust per game.: 80 %-dən başlayın və oyuna görə tənzimləyin.
-Keep on unless debugging or using an E-Stop.: Sazlama və ya təcili dayanma istifadə etmirsinizsə aktiv saxlayın.
+Keep on unless debugging or using an E-Stop.: Sazlama və ya təcili dayanma istifadə
+  etmirsinizsə aktiv saxlayın.
 Keep off during normal use.: Normal istifadə zamanı sönülü saxlayın.
-Off; enable only if a specific game inverts FFB.: Sönülü; yalnız konkret oyun FFB-ni tərsinə çevirirsə aktiv edin.
-Off for normal operation; enable only if the pedal input is inverted.: Normal iş üçün sönülü; yalnız pedal girişi tərsdirsə aktiv edin.
-Off for normal operation; enable only if the input is inverted.: Normal iş üçün sönülü; yalnız giriş tərsdirsə aktiv edin.
-Off for normal operation; enable only if upshift/downshift are swapped.: Normal iş üçün sönülü; yalnız yuxarı/aşağı ötürmələr dəyişik düşübsə aktiv edin.
+Off; enable only if a specific game inverts FFB.: Sönülü; yalnız konkret oyun FFB-ni
+  tərsinə çevirirsə aktiv edin.
+Off for normal operation; enable only if the pedal input is inverted.: Normal iş üçün
+  sönülü; yalnız pedal girişi tərsdirsə aktiv edin.
+Off for normal operation; enable only if the input is inverted.: Normal iş üçün sönülü;
+  yalnız giriş tərsdirsə aktiv edin.
+Off for normal operation; enable only if upshift/downshift are swapped.: Normal iş
+  üçün sönülü; yalnız yuxarı/aşağı ötürmələr dəyişik düşübsə aktiv edin.
 Reverse the brake pedal direction.: Əyləc pedalının istiqamətini tərsinə çevirin.
 Reverse the clutch pedal direction.: Mufta pedalının istiqamətini tərsinə çevirin.
 Reverse the throttle pedal direction.: Qaz pedalının istiqamətini tərsinə çevirin.
 Reverse the handbrake input direction.: Əl əyləci giriş istiqamətini tərsinə çevirin.
-Reverse the shift direction of the sequential shifter.: Sekvensial sürət qutusunun ötürmə istiqamətini tərsinə çevirin.
+Reverse the shift direction of the sequential shifter.: Sekvensial sürət qutusunun
+  ötürmə istiqamətini tərsinə çevirin.
 'On': Yanılı
 Play a startup sound when the base powers on.: Baza işə düşəndə başlanğıc səsini oynat.
 Play the selected startup music track now.: Seçilmiş başlanğıc musiqisini indi oynat.
 Select the startup music track.: Başlanğıc musiqi trekini seçin.
 Startup music volume.: Başlanğıc musiqisinin səs səviyyəsi.
-Use to preview the selected track and volume.: Seçilmiş treki və səs səviyyəsini önizləmək üçün istifadə edin.
+Use to preview the selected track and volume.: Seçilmiş treki və səs səviyyəsini önizləmək
+  üçün istifadə edin.
 Off if you prefer a silent startup.: Səssiz başlanğıc istəyirsinizsə sönülü saxlayın.
 FFB equalizer band at 10 Hz.: 10 Hz-də FFB ekvalayzer zolağı.
 FFB equalizer band at 15 Hz.: 15 Hz-də FFB ekvalayzer zolağı.
@@ -490,95 +577,169 @@ RPM at which the sixth LED turns on.: Altıncı LED-in yandığı RPM.
 RPM at which the seventh LED turns on.: Yeddinci LED-in yandığı RPM.
 RPM at which the eighth LED turns on.: Səkkizinci LED-in yandığı RPM.
 RPM at which the ninth LED turns on.: Doqquzuncu LED-in yandığı RPM.
-RPM at which the tenth (highest) LED turns on.: Onuncu (ən yüksək) LED-in yandığı RPM.
+RPM at which the tenth (highest) LED turns on.: Onuncu (ən yüksək) LED-in yandığı
+  RPM.
 Brightness of the RGB buttons.: RGB düymələrin parlaqlığı.
 Brightness of the RPM LEDs.: RPM LED-lərinin parlaqlığı.
 Brightness of the dash RPM LEDs.: Ekran RPM LED-lərinin parlaqlığı.
 Brightness of the dash flag LEDs.: Ekran bayraq LED-lərinin parlaqlığı.
 Brightness of the older wheel's RPM LEDs.: Köhnə sükanın RPM LED-lərinin parlaqlığı.
 Brightness of the sequential shifter LEDs.: Sekvensial sürət qutusu LED-lərinin parlaqlığı.
-Enable for cars without auto-blip if you heel-and-toe manually.: Avtomatik ara qazı olmayan avtomobillər üçün aktiv edin.
-Enable for games that have only a simple headlight on/off control.: Yalnız sadə fara yandır/söndür idarəetməsi olan oyunlar üçün aktiv edin.
-Enable for games that only support a single headlight toggle.: Yalnız tək fara keçidini dəstəkləyən oyunlar üçün aktiv edin.
-Enable for games that only support a single wiper toggle.: Yalnız tək şüşəsilən keçidini dəstəkləyən oyunlar üçün aktiv edin.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Arxa şüşəsilən girişi alışdırmaya təyin edilibsə reallıq üçün aktiv edin.
-Enable for powerful bases if the wheel oscillates when released.: Güclü bazalarda sükanı buraxdıqda titrəyirsə aktiv edin.
-Enable if the preset targets a car driven with a sequential shifter.: Hazır parametr sekvensial sürət qutusu olan avtomobil üçündürsə aktiv edin.
-Enable if the preset targets a car driven with an H-pattern shifter.: Hazır parametr H-tipli sürət qutusu olan avtomobil üçündürsə aktiv edin.
-Enable if the preset targets a car driven with multifunction stalks.: Hazır parametr çoxfunksiyalı qollar olan avtomobil üçündürsə aktiv edin.
-Enable if the preset targets a car that uses the handbrake.: Hazır parametr əl əyləci istifadə edən avtomobil üçündürsə aktiv edin.
-Enable if you want the sequential module and paddles to share bindings.: Sekvensial modul və ləçəklərin eyni düymələri paylaşmasını istəyirsinizsə aktiv edin.
-Enable if you want to retain road feel at the limit.: Məhdudiyyətdə yol hissini saxlamaq istəyirsinizsə aktiv edin.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Seçilmiş rejimdən əvvəl qısa silmə tələb olunursa aktiv edin.
-Enable if your game expects a held input for turn signals.: Oyununuz dönmə siqnalları üçün basılı saxlama gözləyirsə aktiv edin.
-Enable if your game expects a toggle input for turn signals.: Oyununuz dönmə siqnalları üçün keçid girişi gözləyirsə aktiv edin.
-Enable only the combinations you use frequently to avoid accidental triggers.: Təsadüfi işə düşmələrin qarşısını almaq üçün yalnız tez-tez istifadə etdiyiniz kombinasiyaları aktiv edin.
-Enable or disable wheel button combinations for quick settings changes.: Tez parametr dəyişiklikləri üçün sükan düymə kombinasiyalarını aktiv və ya deaktiv edin.
-Flags for game telemetry; On for a static display; Off to disable.: Oyun telemetriyası üçün Bayraqlar; statik ekran üçün Yanılı; deaktiv etmək üçün Sönülü.
-Games usually provide their own centering spring; set this low.: Oyunlar adətən öz mərkəzləmə yayını təmin edir; bunu aşağı təyin edin.
-General simulated rotational inertia added to all wheel movement.: Bütün sükan hərəkətlərinə əlavə olunan ümumi simulyasiya edilmiş fırlanma ətaləti.
+Enable for cars without auto-blip if you heel-and-toe manually.: Avtomatik ara qazı
+  olmayan avtomobillər üçün aktiv edin.
+Enable for games that have only a simple headlight on/off control.: Yalnız sadə fara
+  yandır/söndür idarəetməsi olan oyunlar üçün aktiv edin.
+Enable for games that only support a single headlight toggle.: Yalnız tək fara keçidini
+  dəstəkləyən oyunlar üçün aktiv edin.
+Enable for games that only support a single wiper toggle.: Yalnız tək şüşəsilən keçidini
+  dəstəkləyən oyunlar üçün aktiv edin.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Arxa
+  şüşəsilən girişi alışdırmaya təyin edilibsə reallıq üçün aktiv edin.
+Enable for powerful bases if the wheel oscillates when released.: Güclü bazalarda
+  sükanı buraxdıqda titrəyirsə aktiv edin.
+Enable if the preset targets a car driven with a sequential shifter.: Hazır parametr
+  sekvensial sürət qutusu olan avtomobil üçündürsə aktiv edin.
+Enable if the preset targets a car driven with an H-pattern shifter.: Hazır parametr
+  H-tipli sürət qutusu olan avtomobil üçündürsə aktiv edin.
+Enable if the preset targets a car driven with multifunction stalks.: Hazır parametr
+  çoxfunksiyalı qollar olan avtomobil üçündürsə aktiv edin.
+Enable if the preset targets a car that uses the handbrake.: Hazır parametr əl əyləci
+  istifadə edən avtomobil üçündürsə aktiv edin.
+Enable if you want the sequential module and paddles to share bindings.: Sekvensial
+  modul və ləçəklərin eyni düymələri paylaşmasını istəyirsinizsə aktiv edin.
+Enable if you want to retain road feel at the limit.: Məhdudiyyətdə yol hissini saxlamaq
+  istəyirsinizsə aktiv edin.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Seçilmiş
+  rejimdən əvvəl qısa silmə tələb olunursa aktiv edin.
+Enable if your game expects a held input for turn signals.: Oyununuz dönmə siqnalları
+  üçün basılı saxlama gözləyirsə aktiv edin.
+Enable if your game expects a toggle input for turn signals.: Oyununuz dönmə siqnalları
+  üçün keçid girişi gözləyirsə aktiv edin.
+Enable only the combinations you use frequently to avoid accidental triggers.: Təsadüfi
+  işə düşmələrin qarşısını almaq üçün yalnız tez-tez istifadə etdiyiniz kombinasiyaları
+  aktiv edin.
+Enable or disable wheel button combinations for quick settings changes.: Tez parametr
+  dəyişiklikləri üçün sükan düymə kombinasiyalarını aktiv və ya deaktiv edin.
+Flags for game telemetry; On for a static display; Off to disable.: Oyun telemetriyası
+  üçün Bayraqlar; statik ekran üçün Yanılı; deaktiv etmək üçün Sönülü.
+Games usually provide their own centering spring; set this low.: Oyunlar adətən öz
+  mərkəzləmə yayını təmin edir; bunu aşağı təyin edin.
+General simulated rotational inertia added to all wheel movement.: Bütün sükan hərəkətlərinə
+  əlavə olunan ümumi simulyasiya edilmiş fırlanma ətaləti.
 Handbrake range end (maximum value).: Əl əyləci aralığının sonu (maksimum dəyər).
 Handbrake range start (minimum value).: Əl əyləci aralığının başlanğıcı (minimum dəyər).
-Hold the turn signal button for as long as the signal should stay active.: Siqnal aktiv qalmalı olduğu müddətdə dönmə siqnalı düyməsini basılı saxlayın.
+Hold the turn signal button for as long as the signal should stay active.: Siqnal
+  aktiv qalmalı olduğu müddətdə dönmə siqnalı düyməsini basılı saxlayın.
 How long the throttle blip lasts.: Ara qazının nə qədər davam edəcəyi.
-Include H-pattern shifter settings in this preset.: H-tipli sürət qutusu parametrlərini bu hazır parametrə daxil edin.
-Include base (wheelbase) settings in this preset.: Baza (sükan bazası) parametrlərini bu hazır parametrə daxil edin.
-Include dash LED colors in this preset.: Ekran LED rənglərini bu hazır parametrə daxil edin.
-Include dash indicator settings in this preset.: Ekran göstərici parametrlərini bu hazır parametrə daxil edin.
-Include handbrake settings in this preset.: Əl əyləci parametrlərini bu hazır parametrə daxil edin.
-Include multifunction stalk settings in this preset.: Çoxfunksiyalı qol parametrlərini bu hazır parametrə daxil edin.
-Include pedal settings in this preset.: Pedal parametrlərini bu hazır parametrə daxil edin.
-Include sequential shifter settings in this preset.: Sekvensial sürət qutusu parametrlərini bu hazır parametrə daxil edin.
-Include wheel LED colors in this preset.: Sükan LED rənglərini bu hazır parametrə daxil edin.
-Include wheel settings in this preset.: Sükan parametrlərini bu hazır parametrə daxil edin.
-Inertia applied by hands-off protection when you release the wheel.: Sükanı buraxdığınız zaman əlsiz qoruma tərəfindən tətbiq olunan ətalət.
-LED animation played on the RGB buttons when telemetry shows idle.: Telemetriya boş rejim göstərdikdə RGB düymələrdə oynadılan LED animasiyası.
-LED animation played on the RPM LEDs when telemetry shows idle.: Telemetriya boş rejim göstərdikdə RPM LED-lərində oynadılan LED animasiyası.
-LED animation played when the wheel is idle.: Sükan boş rejimdə olduqda oynadılan LED animasiyası.
-Low values add realism; high values can mask details.: Aşağı dəyərlər reallıq qatır; yüksək dəyərlər detalları gizlədə bilər.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sekvensial sürət qutusunun sükanaltı ləçəklərlə eyni düymə girişlərindən istifadə etməsini təmin edin.
-Make turn signals toggle on/off with each press instead of being held.: Dönmə siqnallarını basılı saxlamaq əvəzinə hər basışda yandırıb-söndürün.
-Middle for most users; Soft for quieter operation.: Əksər istifadəçilər üçün Orta; daha sakit işləmə üçün Yumşaq.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Boş rejim işıqlandırması başlamazdan əvvəlki hərəkətsizlik dəqiqələri. 0 gözləmə vaxtını deaktiv edir.
-Off by default; enable only if you want per-preset wheel colors.: Standart olaraq sönülüdür; yalnız hazır parametrə görə sükan rəngləri istəyirsinizsə aktiv edin.
-Off to disable idle lighting; Breathing for a subtle effect.: Boş rejim işıqlandırmasını deaktiv etmək üçün Sönülü; incə effekt üçün Nəfəs alma.
-Off to disable; Color cycle for a rainbow effect.: Deaktiv etmək üçün Sönülü; göy qurşağı effekti üçün Rəng dövrü.
-Off to disable; Color cycle to match the RPM LEDs.: Deaktiv etmək üçün Sönülü; RPM LED-lərinə uyğunlaşmaq üçün Rəng dövrü.
-Offset the first curve point to the left or right.: Birinci əyri nöqtəsini sola və ya sağa sürüşdürün.
+Include H-pattern shifter settings in this preset.: H-tipli sürət qutusu parametrlərini
+  bu hazır parametrə daxil edin.
+Include base (wheelbase) settings in this preset.: Baza (sükan bazası) parametrlərini
+  bu hazır parametrə daxil edin.
+Include dash LED colors in this preset.: Ekran LED rənglərini bu hazır parametrə daxil
+  edin.
+Include dash indicator settings in this preset.: Ekran göstərici parametrlərini bu
+  hazır parametrə daxil edin.
+Include handbrake settings in this preset.: Əl əyləci parametrlərini bu hazır parametrə
+  daxil edin.
+Include multifunction stalk settings in this preset.: Çoxfunksiyalı qol parametrlərini
+  bu hazır parametrə daxil edin.
+Include pedal settings in this preset.: Pedal parametrlərini bu hazır parametrə daxil
+  edin.
+Include sequential shifter settings in this preset.: Sekvensial sürət qutusu parametrlərini
+  bu hazır parametrə daxil edin.
+Include wheel LED colors in this preset.: Sükan LED rənglərini bu hazır parametrə
+  daxil edin.
+Include wheel settings in this preset.: Sükan parametrlərini bu hazır parametrə daxil
+  edin.
+Inertia applied by hands-off protection when you release the wheel.: Sükanı buraxdığınız
+  zaman əlsiz qoruma tərəfindən tətbiq olunan ətalət.
+LED animation played on the RGB buttons when telemetry shows idle.: Telemetriya boş
+  rejim göstərdikdə RGB düymələrdə oynadılan LED animasiyası.
+LED animation played on the RPM LEDs when telemetry shows idle.: Telemetriya boş rejim
+  göstərdikdə RPM LED-lərində oynadılan LED animasiyası.
+LED animation played when the wheel is idle.: Sükan boş rejimdə olduqda oynadılan
+  LED animasiyası.
+Low values add realism; high values can mask details.: Aşağı dəyərlər reallıq qatır;
+  yüksək dəyərlər detalları gizlədə bilər.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sekvensial
+  sürət qutusunun sükanaltı ləçəklərlə eyni düymə girişlərindən istifadə etməsini
+  təmin edin.
+Make turn signals toggle on/off with each press instead of being held.: Dönmə siqnallarını
+  basılı saxlamaq əvəzinə hər basışda yandırıb-söndürün.
+Middle for most users; Soft for quieter operation.: Əksər istifadəçilər üçün Orta;
+  daha sakit işləmə üçün Yumşaq.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Boş rejim
+  işıqlandırması başlamazdan əvvəlki hərəkətsizlik dəqiqələri. 0 gözləmə vaxtını deaktiv
+  edir.
+Off by default; enable only if you want per-preset wheel colors.: Standart olaraq
+  sönülüdür; yalnız hazır parametrə görə sükan rəngləri istəyirsinizsə aktiv edin.
+Off to disable idle lighting; Breathing for a subtle effect.: Boş rejim işıqlandırmasını
+  deaktiv etmək üçün Sönülü; incə effekt üçün Nəfəs alma.
+Off to disable; Color cycle for a rainbow effect.: Deaktiv etmək üçün Sönülü; göy
+  qurşağı effekti üçün Rəng dövrü.
+Off to disable; Color cycle to match the RPM LEDs.: Deaktiv etmək üçün Sönülü; RPM
+  LED-lərinə uyğunlaşmaq üçün Rəng dövrü.
+Offset the first curve point to the left or right.: Birinci əyri nöqtəsini sola və
+  ya sağa sürüşdürün.
 On for a complete car-specific setup.: Avtomobilə xas tam quraşdırma üçün Yanılı.
-On if the preset should restore dash LED behavior.: Hazır parametr ekran LED davranışını bərpa etməlidirsə Yanılı.
-On if the preset should restore dash color settings.: Hazır parametr ekran rəng parametrlərini bərpa etməlidirsə Yanılı.
+On if the preset should restore dash LED behavior.: Hazır parametr ekran LED davranışını
+  bərpa etməlidirsə Yanılı.
+On if the preset should restore dash color settings.: Hazır parametr ekran rəng parametrlərini
+  bərpa etməlidirsə Yanılı.
 On if your base has the LED.: Bazanızda LED varsa Yanılı.
-Percent is easier to transfer between cars; RPM is more precise.: Faiz avtomobillər arasında ötürmək üçün daha asandır; RPM daha dəqiqdir.
-RPM for game-driven RPM; Off to disable; On for a static display.: Oyun tərəfindən idarə olunan RPM üçün RPM; deaktiv etmək üçün Sönülü; statik ekran üçün Yanılı.
-Select the RPM LED display layout on older wheels.: Köhnə sükanlarda RPM LED ekran düzənini seçin.
+Percent is easier to transfer between cars; RPM is more precise.: Faiz avtomobillər
+  arasında ötürmək üçün daha asandır; RPM daha dəqiqdir.
+RPM for game-driven RPM; Off to disable; On for a static display.: Oyun tərəfindən
+  idarə olunan RPM üçün RPM; deaktiv etmək üçün Sönülü; statik ekran üçün Yanılı.
+Select the RPM LED display layout on older wheels.: Köhnə sükanlarda RPM LED ekran
+  düzənini seçin.
 Select the RPM LED display layout.: RPM LED ekran düzənini seçin.
 Select the hands-off protection algorithm.: Əlsiz qoruma alqoritmini seçin.
-Set according to your car's power band.: Avtomobilinizin güc zolağına uyğun təyin edin.
-Set the left analog stick to behave as buttons or as a D-pad.: Sol analoq stiki düymələr və ya D-pad kimi işləməyə təyin edin.
-Set the rotary encoder to behave as buttons or as a knob.: Fırlanan enkoderi düymələr və ya tənzimləyici kimi işləməyə təyin edin.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Əvvəlcə oyundaxili sükan nisbəti ilə təyin edin; yol avtomobilləri üçün 540–900 ° adidir.
-Skip positional headlight states and use only on/off.: Mövqeli fara vəziyyətlərini ötürün və yalnız yandır/söndür istifadə edin.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Müstəqil mufta/tutma nöqtəsi idarəetməsi üçün Ayrılmış; tək analoq mufta üçün Birləşdirilmiş.
-Start around 50 % and adjust until downshifts are smooth.: Təxminən 50 %-dən başlayın və aşağı ötürmələr hamar olana qədər tənzimləyin.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Oyun RPM-i üçün Telemetriya; sabit rəng üçün Statik; deaktiv etmək üçün Sönülü.
-Throttle output level used for the auto blip.: Avtomatik ara qazı üçün istifadə olunan qaz çıxış səviyyəsi.
-Try both modes to see which matches your dash hardware.: Ekran avadanlığınıza hansının uyğun gəldiyini görmək üçün hər iki rejimi sınayın.
-Try both modes to see which matches your wheel hardware.: Sükan avadanlığınıza hansının uyğun gəldiyini görmək üçün hər iki rejimi sınayın.
-Try this alternative if the standard wiper compatibility does not work.: Standart şüşəsilən uyğunluğu işləmirsə bu alternativi sınayın.
-Use only when the in-game wheel does not match your physical wheel.: Yalnız oyundakı sükan fiziki sükanınıza uyğun gəlmədikdə istifadə edin.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Köhnə sükan zamanlama nöqtələri üçün maks. RPM faizindən və ya dəqiq RPM dəyərlərindən istifadə edin.
-Use percentage of max RPM or exact RPM values for timing points.: Zamanlama nöqtələri üçün maks. RPM faizindən və ya dəqiq RPM dəyərlərindən istifadə edin.
-Use the rear wiper stalk input as an ignition/start button.: Arxa şüşəsilən qolunun girişini alışdırma/başlatma düyməsi kimi istifadə edin.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Şüşəsilən idarəetməsi üçün ayrı düymələr əvəzinə yuxarı/aşağı hərəkətdən istifadə edin.
+Set according to your car's power band.: Avtomobilinizin güc zolağına uyğun təyin
+  edin.
+Set the left analog stick to behave as buttons or as a D-pad.: Sol analoq stiki düymələr
+  və ya D-pad kimi işləməyə təyin edin.
+Set the rotary encoder to behave as buttons or as a knob.: Fırlanan enkoderi düymələr
+  və ya tənzimləyici kimi işləməyə təyin edin.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Əvvəlcə
+  oyundaxili sükan nisbəti ilə təyin edin; yol avtomobilləri üçün 540–900 ° adidir.
+Skip positional headlight states and use only on/off.: Mövqeli fara vəziyyətlərini
+  ötürün və yalnız yandır/söndür istifadə edin.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Müstəqil
+  mufta/tutma nöqtəsi idarəetməsi üçün Ayrılmış; tək analoq mufta üçün Birləşdirilmiş.
+Start around 50 % and adjust until downshifts are smooth.: Təxminən 50 %-dən başlayın
+  və aşağı ötürmələr hamar olana qədər tənzimləyin.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Oyun RPM-i
+  üçün Telemetriya; sabit rəng üçün Statik; deaktiv etmək üçün Sönülü.
+Throttle output level used for the auto blip.: Avtomatik ara qazı üçün istifadə olunan
+  qaz çıxış səviyyəsi.
+Try both modes to see which matches your dash hardware.: Ekran avadanlığınıza hansının
+  uyğun gəldiyini görmək üçün hər iki rejimi sınayın.
+Try both modes to see which matches your wheel hardware.: Sükan avadanlığınıza hansının
+  uyğun gəldiyini görmək üçün hər iki rejimi sınayın.
+Try this alternative if the standard wiper compatibility does not work.: Standart
+  şüşəsilən uyğunluğu işləmirsə bu alternativi sınayın.
+Use only when the in-game wheel does not match your physical wheel.: Yalnız oyundakı
+  sükan fiziki sükanınıza uyğun gəlmədikdə istifadə edin.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Köhnə
+  sükan zamanlama nöqtələri üçün maks. RPM faizindən və ya dəqiq RPM dəyərlərindən
+  istifadə edin.
+Use percentage of max RPM or exact RPM values for timing points.: Zamanlama nöqtələri
+  üçün maks. RPM faizindən və ya dəqiq RPM dəyərlərindən istifadə edin.
+Use the rear wiper stalk input as an ignition/start button.: Arxa şüşəsilən qolunun
+  girişini alışdırma/başlatma düyməsi kimi istifadə edin.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Şüşəsilən
+  idarəetməsi üçün ayrı düymələr əvəzinə yuxarı/aşağı hərəkətdən istifadə edin.
 Key Combination Settings: Düymə kombinasiyası parametrləri
 Include Devices: Cihazları daxil et
 Limit = {limit}°: Limit = {limit}°
 Fully depress throttle once: Qaz pedalını bir dəfə tam basın
 Fully depress brake once: Əyləc pedalını bir dəfə tam basın
 Fully depress clutch once: Mufta pedalını bir dəfə tam basın
-Fully depress the pedal once, then press Calibrate.: Pedalı bir dəfə tam basın, sonra Kalibrlə düyməsini sıxın.
-If you don't have ES wheel, please update it to the newest firmware: ES sükanınız yoxdursa, zəhmət olmasa ən yeni proqram təminatına yeniləyin
+Fully depress the pedal once, then press Calibrate.: Pedalı bir dəfə tam basın, sonra
+  Kalibrlə düyməsini sıxın.
+If you don't have ES wheel, please update it to the newest firmware: ES sükanınız
+  yoxdursa, zəhmət olmasa ən yeni proqram təminatına yeniləyin
 These colors are not saved to the dash: Bu rənglər ekranda saxlanmır
 More to come...: Davamı gələcək...
 Doesn't overwrite unavailable devices: Əlçatmaz cihazların üzərinə yazmır
@@ -586,7 +747,8 @@ These colors are not saved to the wheel: Bu rənglər sükanda saxlanmır
 'Default: {name}': 'Standart: {name}'
 Rotary {n} mode: Fırlanan {n} rejimi
 Device disconnected...: Cihaz ayrıldı...
-'Device disconnected. Trying wheel id: {id}...': 'Cihaz ayrıldı. Sükan ID-si sınanır: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Cihaz ayrıldı. Sükan ID-si sınanır:
+  {id}...'
 Preset settings: Hazır parametr tənzimləmələri
 Preset name: Parametr adı
 Automatic activation: Avtomatik aktivləşdirmə
@@ -595,123 +757,219 @@ Apply when selected process is running: Seçilmiş proses işlədikdə tətbiq e
 Process name: Proses adı
 Select running process: İşləyən prosesi seç
 Default preset: Standart parametr
-Activate if no other automatic preset applies: Başqa avtomatik parametr tətbiq olunmazsa aktivləşdir
+Activate if no other automatic preset applies: Başqa avtomatik parametr tətbiq olunmazsa
+  aktivləşdir
 Delete: Sil
 Back: Geri
 Process name filter: Proses adı filtri
 Process list: Proses siyahısı
 Enter at least three letters: Ən azı üç hərf daxil edin
-Map game force feedback strength to wheel base output strength at different input levels.: Müxtəlif giriş səviyyələrində oyun Force Feedback gücünü sükan bazasının çıxış gücünə uyğunlaşdırın.
-Reset all base settings to their default values.: Bütün baza parametrlərini standart dəyərlərinə sıfırlayın.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Xətti parametrlə başlayın; digərlərini yalnız xüsusi qeyri-xətti reaksiya istəyirsinizsə istifadə edin.
-Use this if the wheel base behaves unexpectedly after tuning.: Tənzimləmədən sonra sükan bazası gözlənilməz davranarsa bundan istifadə edin.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Aşağıdan yüksək mühərrik dövrünə qədər ekran RPM göstərici LED-lərinin rəngləri.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Ekran göstərici testində istifadə olunan rənglər. Bunlar ekranda saxlanmır.
-Default colors for the telemetry flag LEDs on the dash.: Ekrandakı telemetriya bayraq LED-ləri üçün standart rənglər.
-Green (low), Red (mid), Magenta (high): Yaşıl (aşağı), Qırmızı (orta), Al-qırmızı (yüksək)
-Only visible in RPM mode; tune per car and track.: Yalnız RPM rejimində görünür; avtomobil və tras üzrə tənzimləyin.
-RPM LED activation points as exact RPM values.: Dəqiq RPM dəyərləri kimi RPM LED aktivləşmə nöqtələri.
-RPM LED activation points as percentages of max RPM.: Maks. RPM faizi kimi RPM LED aktivləşmə nöqtələri.
-Reset all dash indicator settings to their default values.: Bütün ekran göstərici parametrlərini standart dəyərlərinə sıfırlayın.
-Run a preview of the dash RPM and flag indicator patterns.: Ekran RPM və bayraq göstərici nümunələrinin önizləməsini başladın.
-Set colors that match your preferred flag meanings.: Üstünlük verdiyiniz bayraq mənalarına uyğun rənglər təyin edin.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Bir baxışda asan oxunması üçün hər RPM aralığına fərqli rənglər təyin edin.
-Use the Early/Normal/Late presets as a starting point.: Başlanğıc nöqtəsi kimi Erkən/Normal/Gec hazır parametrlərindən istifadə edin.
-Use this if LED timing or colors become inconsistent.: LED zamanlaması və ya rəngləri qeyri-sabit olarsa bundan istifadə edin.
-Use to verify LED placement and colors without launching a game.: Oyunu başlatmadan LED yerləşməsini və rənglərini yoxlamaq üçün istifadə edin.
-Used only for the Test button preview.: Yalnız Test düyməsi önizləməsi üçün istifadə olunur.
-No generic devices have been added to the detection fix list yet.: Aşkarlama düzəlişi siyahısına hələ heç bir ümumi cihaz əlavə edilməyib.
-No suitable generic joysticks were found to add to the detection fix list.: Aşkarlama düzəlişi siyahısına əlavə etmək üçün uyğun ümumi coystik tapılmadı.
-Return to the list of configured generic devices.: Tənzimlənmiş ümumi cihazların siyahısına qayıdın.
-Use after reviewing available joysticks to add to the detection fix list.: Mövcud coystikləri nəzərdən keçirdikdən sonra aşkarlama düzəlişi siyahısına əlavə etmək üçün istifadə edin.
-Calibrate the H-pattern shifter gate positions.: H-tipli sürət qutusunun yuva mövqelərini kalibrləyin.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Sətirdə göstərilən ardıcıllığı izləyin: R, 7, R, Neytral.'
-Reset the H-pattern auto-blip settings to their default values.: H-tipli avtomatik ara qazı parametrlərini standart dəyərlərinə sıfırlayın.
-Use this if throttle blip behavior becomes inconsistent.: Ara qazı davranışı qeyri-sabit olarsa bundan istifadə edin.
+Map game force feedback strength to wheel base output strength at different input levels.: Müxtəlif
+  giriş səviyyələrində oyun Force Feedback gücünü sükan bazasının çıxış gücünə uyğunlaşdırın.
+Reset all base settings to their default values.: Bütün baza parametrlərini standart
+  dəyərlərinə sıfırlayın.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Xətti
+  parametrlə başlayın; digərlərini yalnız xüsusi qeyri-xətti reaksiya istəyirsinizsə
+  istifadə edin.
+Use this if the wheel base behaves unexpectedly after tuning.: Tənzimləmədən sonra
+  sükan bazası gözlənilməz davranarsa bundan istifadə edin.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Aşağıdan yüksək
+  mühərrik dövrünə qədər ekran RPM göstərici LED-lərinin rəngləri.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Ekran
+  göstərici testində istifadə olunan rənglər. Bunlar ekranda saxlanmır.
+Default colors for the telemetry flag LEDs on the dash.: Ekrandakı telemetriya bayraq
+  LED-ləri üçün standart rənglər.
+Green (low), Red (mid), Magenta (high): Yaşıl (aşağı), Qırmızı (orta), Al-qırmızı
+  (yüksək)
+Only visible in RPM mode; tune per car and track.: Yalnız RPM rejimində görünür; avtomobil
+  və tras üzrə tənzimləyin.
+RPM LED activation points as exact RPM values.: Dəqiq RPM dəyərləri kimi RPM LED aktivləşmə
+  nöqtələri.
+RPM LED activation points as percentages of max RPM.: Maks. RPM faizi kimi RPM LED
+  aktivləşmə nöqtələri.
+Reset all dash indicator settings to their default values.: Bütün ekran göstərici
+  parametrlərini standart dəyərlərinə sıfırlayın.
+Run a preview of the dash RPM and flag indicator patterns.: Ekran RPM və bayraq göstərici
+  nümunələrinin önizləməsini başladın.
+Set colors that match your preferred flag meanings.: Üstünlük verdiyiniz bayraq mənalarına
+  uyğun rənglər təyin edin.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Bir
+  baxışda asan oxunması üçün hər RPM aralığına fərqli rənglər təyin edin.
+Use the Early/Normal/Late presets as a starting point.: Başlanğıc nöqtəsi kimi Erkən/Normal/Gec
+  hazır parametrlərindən istifadə edin.
+Use this if LED timing or colors become inconsistent.: LED zamanlaması və ya rəngləri
+  qeyri-sabit olarsa bundan istifadə edin.
+Use to verify LED placement and colors without launching a game.: Oyunu başlatmadan
+  LED yerləşməsini və rənglərini yoxlamaq üçün istifadə edin.
+Used only for the Test button preview.: Yalnız Test düyməsi önizləməsi üçün istifadə
+  olunur.
+No generic devices have been added to the detection fix list yet.: Aşkarlama düzəlişi
+  siyahısına hələ heç bir ümumi cihaz əlavə edilməyib.
+No suitable generic joysticks were found to add to the detection fix list.: Aşkarlama
+  düzəlişi siyahısına əlavə etmək üçün uyğun ümumi coystik tapılmadı.
+Return to the list of configured generic devices.: Tənzimlənmiş ümumi cihazların siyahısına
+  qayıdın.
+Use after reviewing available joysticks to add to the detection fix list.: Mövcud
+  coystikləri nəzərdən keçirdikdən sonra aşkarlama düzəlişi siyahısına əlavə etmək
+  üçün istifadə edin.
+Calibrate the H-pattern shifter gate positions.: H-tipli sürət qutusunun yuva mövqelərini
+  kalibrləyin.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Sətirdə göstərilən ardıcıllığı
+  izləyin: R, 7, R, Neytral.'
+Reset the H-pattern auto-blip settings to their default values.: H-tipli avtomatik
+  ara qazı parametrlərini standart dəyərlərinə sıfırlayın.
+Use this if throttle blip behavior becomes inconsistent.: Ara qazı davranışı qeyri-sabit
+  olarsa bundan istifadə edin.
 Calibrate the handbrake input range.: Əl əyləci giriş aralığını kalibrləyin.
-Handbrake response curve from raw input to game output.: Xam girişdən oyun çıxışına qədər əl əyləci reaksiya əyrisi.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 reaksiya üçün Xətti; digərlərini yalnız xüsusi hiss lazımdırsa istifadə edin.
-Pull the handbrake fully once when prompted.: Tələb olunduqda əl əyləcini bir dəfə tam çəkin.
-Reset the handbrake settings to their default values.: Əl əyləci parametrlərini standart dəyərlərinə sıfırlayın.
-Use this if the handbrake response feels wrong after tuning.: Tənzimləmədən sonra əl əyləci reaksiyası səhv hiss olunarsa bundan istifadə edin.
-Show information about the Boxflat application and version.: Boxflat tətbiqi və versiyası haqqında məlumat göstərin.
-Use to check the installed version and project links.: Quraşdırılmış versiyanı və layihə keçidlərini yoxlamaq üçün istifadə edin.
-Apply workarounds so some games detect MOZA devices correctly.: Bəzi oyunların MOZA cihazlarını düzgün aşkarlaması üçün düzəlişlər tətbiq edin.
-Automatically load the default preset when Boxflat starts.: Boxflat başladıqda standart parametri avtomatik yükləyin.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ və ya Wine 10+ ilə deaktiv edin; yalnız oyun hələ də sükanı aşkarlaya bilmirsə aktiv edin.
-Enable if you want Boxflat available without manually launching it.: Boxflat-ı əl ilə başlatmadan əlçatan olmasını istəyirsinizsə aktiv edin.
-Enable if you want your default preset applied at startup.: Başlanğıcda standart parametrin tətbiq olunmasını istəyirsinizsə aktiv edin.
-Enable only when running on startup with background mode active.: Yalnız arxa plan rejimi aktiv ikən sistemlə birlikdə işə düşəndə aktiv edin.
-Enable to keep presets and device handling active.: Hazır parametrləri və cihaz idarəetməsini aktiv saxlamaq üçün aktiv edin.
-Enter a number; click Read first to see the current value.: Rəqəm daxil edin; cari dəyəri görmək üçün əvvəlcə Oxu düyməsini sıxın.
-Expose brake calibration controls in the Pedals panel.: Pedallar panelində əyləc kalibrləmə idarəetmələrini göstərin.
-Keep Boxflat running in the background after the window is closed.: Pəncərə bağlandıqdan sonra Boxflat-ı arxa planda işlətməyə davam edin.
-Only enable if you need to recalibrate brake limits; use with care.: Yalnız əyləc limitlərini yenidən kalibrləmək lazımdırsa aktiv edin; ehtiyatla istifadə edin.
-Read the current value, write a new value, or open the command database.: Cari dəyəri oxuyun, yeni dəyər yazın və ya əmr verilənlər bazasını açın.
+Handbrake response curve from raw input to game output.: Xam girişdən oyun çıxışına
+  qədər əl əyləci reaksiya əyrisi.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1
+  reaksiya üçün Xətti; digərlərini yalnız xüsusi hiss lazımdırsa istifadə edin.
+Pull the handbrake fully once when prompted.: Tələb olunduqda əl əyləcini bir dəfə
+  tam çəkin.
+Reset the handbrake settings to their default values.: Əl əyləci parametrlərini standart
+  dəyərlərinə sıfırlayın.
+Use this if the handbrake response feels wrong after tuning.: Tənzimləmədən sonra
+  əl əyləci reaksiyası səhv hiss olunarsa bundan istifadə edin.
+Show information about the Boxflat application and version.: Boxflat tətbiqi və versiyası
+  haqqında məlumat göstərin.
+Use to check the installed version and project links.: Quraşdırılmış versiyanı və
+  layihə keçidlərini yoxlamaq üçün istifadə edin.
+Apply workarounds so some games detect MOZA devices correctly.: Bəzi oyunların MOZA
+  cihazlarını düzgün aşkarlaması üçün düzəlişlər tətbiq edin.
+Automatically load the default preset when Boxflat starts.: Boxflat başladıqda standart
+  parametri avtomatik yükləyin.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton
+  10+ və ya Wine 10+ ilə deaktiv edin; yalnız oyun hələ də sükanı aşkarlaya bilmirsə
+  aktiv edin.
+Enable if you want Boxflat available without manually launching it.: Boxflat-ı əl
+  ilə başlatmadan əlçatan olmasını istəyirsinizsə aktiv edin.
+Enable if you want your default preset applied at startup.: Başlanğıcda standart parametrin
+  tətbiq olunmasını istəyirsinizsə aktiv edin.
+Enable only when running on startup with background mode active.: Yalnız arxa plan
+  rejimi aktiv ikən sistemlə birlikdə işə düşəndə aktiv edin.
+Enable to keep presets and device handling active.: Hazır parametrləri və cihaz idarəetməsini
+  aktiv saxlamaq üçün aktiv edin.
+Enter a number; click Read first to see the current value.: Rəqəm daxil edin; cari
+  dəyəri görmək üçün əvvəlcə Oxu düyməsini sıxın.
+Expose brake calibration controls in the Pedals panel.: Pedallar panelində əyləc kalibrləmə
+  idarəetmələrini göstərin.
+Keep Boxflat running in the background after the window is closed.: Pəncərə bağlandıqdan
+  sonra Boxflat-ı arxa planda işlətməyə davam edin.
+Only enable if you need to recalibrate brake limits; use with care.: Yalnız əyləc
+  limitlərini yenidən kalibrləmək lazımdırsa aktiv edin; ehtiyatla istifadə edin.
+Read the current value, write a new value, or open the command database.: Cari dəyəri
+  oxuyun, yeni dəyər yazın və ya əmr verilənlər bazasını açın.
 Serial command name to read or write.: Oxumaq və ya yazmaq üçün ardıcıl əmr adı.
-Start Boxflat automatically when you log in.: Sistemə daxil olduqda Boxflat-ı avtomatik başladın.
-Start Boxflat without showing the main window.: Boxflat-ı əsas pəncərəni göstərmədən başladın.
-Use names from the serial command database.: Ardıcıl əmr verilənlər bazasındakı adlardan istifadə edin.
-Use only if you know what the command does.: Yalnız əmrin nə etdiyini bilirsinizsə istifadə edin.
+Start Boxflat automatically when you log in.: Sistemə daxil olduqda Boxflat-ı avtomatik
+  başladın.
+Start Boxflat without showing the main window.: Boxflat-ı əsas pəncərəni göstərmədən
+  başladın.
+Use names from the serial command database.: Ardıcıl əmr verilənlər bazasındakı adlardan
+  istifadə edin.
+Use only if you know what the command does.: Yalnız əmrin nə etdiyini bilirsinizsə
+  istifadə edin.
 Value to send with the write command.: Yazma əmri ilə göndəriləcək dəyər.
-Use this if the pedal response feels wrong after tuning.: Tənzimləmədən sonra pedal reaksiyası səhv hiss olunarsa bundan istifadə edin.
-Choose which device settings are included when saving or loading this preset.: Bu hazır parametri saxlayarkən və ya yükləyərkən hansı cihaz parametrlərinin daxil ediləcəyini seçin.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Kompüterinizdəki istənilən yerdən Boxflat .yml parametr faylını idxal edin və ya parametr qovluğunu açın.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Paylaşılan .yml parametr faylını idxal edin, sonra Moza avadanlığınıza tətbiq etmək üçün Yüklə düyməsini sıxın.
-Include only the devices you want the preset to control.: Yalnız bu hazır parametrin idarə etməsini istədiyiniz cihazları daxil edin.
-Make sure the desired devices are included before saving.: Saxlamazdan əvvəl istədiyiniz cihazların daxil edildiyinə əmin olun.
+Use this if the pedal response feels wrong after tuning.: Tənzimləmədən sonra pedal
+  reaksiyası səhv hiss olunarsa bundan istifadə edin.
+Choose which device settings are included when saving or loading this preset.: Bu
+  hazır parametri saxlayarkən və ya yükləyərkən hansı cihaz parametrlərinin daxil
+  ediləcəyini seçin.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Kompüterinizdəki
+  istənilən yerdən Boxflat .yml parametr faylını idxal edin və ya parametr qovluğunu
+  açın.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Paylaşılan
+  .yml parametr faylını idxal edin, sonra Moza avadanlığınıza tətbiq etmək üçün Yüklə
+  düyməsini sıxın.
+Include only the devices you want the preset to control.: Yalnız bu hazır parametrin
+  idarə etməsini istədiyiniz cihazları daxil edin.
+Make sure the desired devices are included before saving.: Saxlamazdan əvvəl istədiyiniz
+  cihazların daxil edildiyinə əmin olun.
 Name for the preset being saved.: Saxlanılan hazır parametr üçün ad.
-Save the current device settings as a preset with the given name.: Cari cihaz parametrlərini verilmiş adla hazır parametr kimi saxlayın.
-Use a descriptive name that identifies the car or game.: Avtomobili və ya oyunu tanıdan təsviri ad istifadə edin.
-Color of the first sequential shifter LED.: Birinci sekvensial sürət qutusu LED-inin rəngi.
-Color of the second sequential shifter LED.: İkinci sekvensial sürət qutusu LED-inin rəngi.
-Reset the sequential shifter settings to their default values.: Sekvensial sürət qutusu parametrlərini standart dəyərlərinə sıfırlayın.
-Use this if shift direction or LED behavior becomes inconsistent.: Ötürmə istiqaməti və ya LED davranışı qeyri-sabit olarsa bundan istifadə edin.
-Reset all multifunction stalk compatibility settings to their default values.: Bütün çoxfunksiyalı qol uyğunluq parametrlərini standart dəyərlərinə sıfırlayın.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Dönmə siqnalları, faralar və ya şüşəsilənlər gözlənilməz davranarsa bundan istifadə edin.
+Save the current device settings as a preset with the given name.: Cari cihaz parametrlərini
+  verilmiş adla hazır parametr kimi saxlayın.
+Use a descriptive name that identifies the car or game.: Avtomobili və ya oyunu tanıdan
+  təsviri ad istifadə edin.
+Color of the first sequential shifter LED.: Birinci sekvensial sürət qutusu LED-inin
+  rəngi.
+Color of the second sequential shifter LED.: İkinci sekvensial sürət qutusu LED-inin
+  rəngi.
+Reset the sequential shifter settings to their default values.: Sekvensial sürət qutusu
+  parametrlərini standart dəyərlərinə sıfırlayın.
+Use this if shift direction or LED behavior becomes inconsistent.: Ötürmə istiqaməti
+  və ya LED davranışı qeyri-sabit olarsa bundan istifadə edin.
+Reset all multifunction stalk compatibility settings to their default values.: Bütün
+  çoxfunksiyalı qol uyğunluq parametrlərini standart dəyərlərinə sıfırlayın.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Dönmə siqnalları,
+  faralar və ya şüşəsilənlər gözlənilməz davranarsa bundan istifadə edin.
 Calibrate the analog clutch paddle range.: Analoq mufta ləçəyi aralığını kalibrləyin.
 Color of the idle LED effect on the wheel.: Sükandakı boş rejim LED effektinin rəngi.
 Colors of the RGB buttons on the wheel.: Sükandakı RGB düymələrin rəngləri.
-Colors of the RPM indicator LEDs from low to high engine speed.: Aşağıdan yüksək mühərrik dövrünə qədər RPM göstərici LED-lərinin rəngləri.
-Colors of the additional TSW/Racing-style button cluster.: Əlavə TSW/Racing tipli düymə qrupunun rəngləri.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemetriya testində istifadə olunan rənglər. Bunlar sükanda saxlanmır.
-Copy the current telemetry idle effect and interval to the button idle settings.: Cari telemetriya boş rejim effektini və intervalını düymə boş rejim parametrlərinə kopyalayın.
-Follow the on-screen instructions and fully depress both paddles.: Ekrandakı təlimatları izləyin və hər iki ləçəyi tam basın.
+Colors of the RPM indicator LEDs from low to high engine speed.: Aşağıdan yüksək mühərrik
+  dövrünə qədər RPM göstərici LED-lərinin rəngləri.
+Colors of the additional TSW/Racing-style button cluster.: Əlavə TSW/Racing tipli
+  düymə qrupunun rəngləri.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemetriya
+  testində istifadə olunan rənglər. Bunlar sükanda saxlanmır.
+Copy the current telemetry idle effect and interval to the button idle settings.: Cari
+  telemetriya boş rejim effektini və intervalını düymə boş rejim parametrlərinə kopyalayın.
+Follow the on-screen instructions and fully depress both paddles.: Ekrandakı təlimatları
+  izləyin və hər iki ləçəyi tam basın.
 Green (low), Red (mid), Blue (high): Yaşıl (aşağı), Qırmızı (orta), Mavi (yüksək)
-Only visible on wheels that have the extra TSW buttons.: Yalnız əlavə TSW düymələri olan sükanlarda görünür.
-Reset all wheel settings to their default values.: Bütün sükan parametrlərini standart dəyərlərinə sıfırlayın.
-Run a preview of the RPM and button LED telemetry patterns.: RPM və düymə LED telemetriya nümunələrinin önizləməsini başladın.
-Set per-button colors to help identify controls in the dark.: Qaranlıqda idarəetmələri tanımaq üçün düyməyə görə rənglər təyin edin.
-Use this if LED, paddle, or button behavior becomes inconsistent.: LED, ləçək və ya düymə davranışı qeyri-sabit olarsa bundan istifadə edin.
-Use this to keep button and RPM idle animations consistent.: Düymə və RPM boş rejim animasiyalarını uyğun saxlamaq üçün bundan istifadə edin.
+Only visible on wheels that have the extra TSW buttons.: Yalnız əlavə TSW düymələri
+  olan sükanlarda görünür.
+Reset all wheel settings to their default values.: Bütün sükan parametrlərini standart
+  dəyərlərinə sıfırlayın.
+Run a preview of the RPM and button LED telemetry patterns.: RPM və düymə LED telemetriya
+  nümunələrinin önizləməsini başladın.
+Set per-button colors to help identify controls in the dark.: Qaranlıqda idarəetmələri
+  tanımaq üçün düyməyə görə rənglər təyin edin.
+Use this if LED, paddle, or button behavior becomes inconsistent.: LED, ləçək və ya
+  düymə davranışı qeyri-sabit olarsa bundan istifadə edin.
+Use this to keep button and RPM idle animations consistent.: Düymə və RPM boş rejim
+  animasiyalarını uyğun saxlamaq üçün bundan istifadə edin.
 White: Ağ
-White or any dim color to avoid distraction.: Diqqəti yayındırmamaq üçün ağ və ya hər hansı zəif rəng.
-Calibrate the analog clutch paddle range for older wheel firmware.: Köhnə sükan proqram təminatı üçün analoq mufta ləçəyi aralığını kalibrləyin.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Aşağıdan yüksək mühərrik dövrünə qədər köhnə sükanın RPM göstərici LED-lərinin rəngləri.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Sükan göstərici testində istifadə olunan rənglər. Bunlar sükanda saxlanmır.
-Reset all old-wheel settings to their default values.: Bütün köhnə sükan parametrlərini standart dəyərlərinə sıfırlayın.
-Run a preview of the older wheel's RPM LED patterns.: Köhnə sükanın RPM LED nümunələrinin önizləməsini başladın.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Köhnə sükanda LED, ləçək və ya düymə davranışı qeyri-sabit olarsa bundan istifadə edin.
+White or any dim color to avoid distraction.: Diqqəti yayındırmamaq üçün ağ və ya
+  hər hansı zəif rəng.
+Calibrate the analog clutch paddle range for older wheel firmware.: Köhnə sükan proqram
+  təminatı üçün analoq mufta ləçəyi aralığını kalibrləyin.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Aşağıdan
+  yüksək mühərrik dövrünə qədər köhnə sükanın RPM göstərici LED-lərinin rəngləri.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Sükan
+  göstərici testində istifadə olunan rənglər. Bunlar sükanda saxlanmır.
+Reset all old-wheel settings to their default values.: Bütün köhnə sükan parametrlərini
+  standart dəyərlərinə sıfırlayın.
+Run a preview of the older wheel's RPM LED patterns.: Köhnə sükanın RPM LED nümunələrinin
+  önizləməsini başladın.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Köhnə
+  sükanda LED, ləçək və ya düymə davranışı qeyri-sabit olarsa bundan istifadə edin.
 Language changed: Dil dəyişdirildi
-Restart qBoxflat now to apply the selected language?: Seçilmiş dili tətbiq etmək üçün qBoxflat indi yenidən başlasın?
-You can keep using qBoxflat and restart later.: qBoxflat-dan istifadə etməyə davam edib sonra yenidən başlada bilərsiniz.
+Restart qBoxflat now to apply the selected language?: Seçilmiş dili tətbiq etmək üçün
+  qBoxflat indi yenidən başlasın?
+You can keep using qBoxflat and restart later.: qBoxflat-dan istifadə etməyə davam
+  edib sonra yenidən başlada bilərsiniz.
 Restart now: İndi yenidən başlat
 Later: Sonra
 Restart failed: Yenidən başlatma uğursuz oldu
-qBoxflat could not be restarted. Please start it again manually.: qBoxflat yenidən başlatıla bilmədi. Zəhmət olmasa əl ilə yenidən başladın.
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat yenidən
+  başlatıla bilmədi. Zəhmət olmasa əl ilə yenidən başladın.
 Apply the selected language now?: Seçilmiş dil indi tətbiq edilsin?
 Apply now: İndi tətbiq et
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +1004,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Qt portu: {author}'
+Community software for Moza Racing: Community software for Moza Racing

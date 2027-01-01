@@ -57,7 +57,6 @@ Running in the background: Draait op de achtergrond
 You can disable this behavior in Other settings: Je kunt dit gedrag uitschakelen bij
   Overige instellingen
 Moza Racing software suite — Qt6/KDE edition: Moza Racing-softwaresuite — Qt6/KDE-editie
-'Qt/KDE port: {author}': 'Qt/KDE-port: {author}'
 'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
 'License: {license}': 'Licentie: {license}'
 Links: Links
@@ -1025,3 +1024,5 @@ Clutch response curve from raw input to game output.: Koppelingsresponscurve van
   zachte respons in het begin voor fijne controle, daarna snel oplopend.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolisch:
   sterke, directe respons vroeg in de slag die afvlakt bij volledig indrukken.'
+'Qt port: {author}': 'Qt-port: {author}'
+Community software for Moza Racing: Community software for Moza Racing

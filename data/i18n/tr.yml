@@ -58,7 +58,6 @@ You can disable this behavior in Other settings: Bu davranışı Diğer ayarlar�
   dışı bırakabilirsiniz
 Moza Racing software suite — Qt6/KDE edition: Moza Racing yazılım paketi — Qt6/KDE
   sürümü
-'Qt/KDE port: {author}': 'Qt/KDE uyarlaması: {author}'
 'Upstream Boxflat: {author}': 'Orijinal Boxflat: {author}'
 'License: {license}': 'Lisans: {license}'
 Links: Bağlantılar
@@ -999,3 +998,5 @@ Clutch response curve from raw input to game output.: Ham girdiden oyun çıktı
   hassas kontrol için başlangıçta yumuşak tepki, sonrasında hızla artar.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolik:
   hareketin başında güçlü ve anlık tepki, tam basışa doğru yumuşar.'
+'Qt port: {author}': 'Qt uyarlaması: {author}'
+Community software for Moza Racing: Community software for Moza Racing

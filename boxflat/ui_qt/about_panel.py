@@ -59,7 +59,7 @@ class AboutSettings(SettingsPanel):
             version=self._version,
             developer=UPSTREAM_AUTHOR,
             license_text=APP_LICENSE,
-            comments="Moza Racing software suite",
+            comments="Community software for Moza Racing",
             data_path=self._data_path,
         )
         self._current_page.add(hero)

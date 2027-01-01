@@ -56,7 +56,6 @@ Preset loaded: 预设已加载
 Running in the background: 正在后台运行
 You can disable this behavior in Other settings: 可在“其他”设置中禁用此行为
 Moza Racing software suite — Qt6/KDE edition: Moza Racing 软件套件 — Qt6/KDE 版
-'Qt/KDE port: {author}': Qt/KDE 移植：{author}
 'Upstream Boxflat: {author}': 上游 Boxflat：{author}
 'License: {license}': 许可证：{license}
 Links: 链接
@@ -768,3 +767,5 @@ Clutch response curve from raw input to game output.: 从原始输入到游戏�
   形曲线：起止段灵敏度较柔和，中段响应更敏锐。
 'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 指数曲线：初段响应柔和便于精细控制，后段迅速攀升。
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 抛物线：行程初段响应强烈迅速，接近踩到底时趋于平缓。
+'Qt port: {author}': Qt 移植：{author}
+Community software for Moza Racing: Community software for Moza Racing

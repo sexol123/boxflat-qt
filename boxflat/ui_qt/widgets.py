@@ -2224,7 +2224,7 @@ def build_about_hero(
         layout.addWidget(comments_lbl)
 
     details = [
-        tr_format("Qt/KDE port: {author}", author=FORK_AUTHOR),
+        tr_format("Qt port: {author}", author=FORK_AUTHOR),
         tr_format("Upstream Boxflat: {author}", author=developer or UPSTREAM_AUTHOR),
         tr_format("License: {license}", license=license_text or APP_LICENSE),
         f"{FORK_COPYRIGHT}",

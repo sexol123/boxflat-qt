@@ -56,7 +56,6 @@ Preset loaded: โหลดพรีเซ็ตแล้ว
 Running in the background: กำลังทำงานอยู่เบื้องหลัง
 You can disable this behavior in Other settings: คุณสามารถปิดการทำงานนี้ได้ในการตั้งค่าอื่นๆ
 Moza Racing software suite — Qt6/KDE edition: ชุดซอฟต์แวร์ Moza Racing — รุ่น Qt6/KDE
-'Qt/KDE port: {author}': 'พอร์ต Qt/KDE: {author}'
 'Upstream Boxflat: {author}': 'Boxflat ต้นฉบับ: {author}'
 'License: {license}': 'สัญญาอนุญาต: {license}'
 Links: ลิงก์
@@ -145,7 +144,8 @@ Language: ภาษา
 Restart qBoxflat to apply language changes: รีสตาร์ท qBoxflat เพื่อใช้งานภาษาใหม่
 Automatic (system): อัตโนมัติ (ตามระบบ)
 Select the interface language.: เลือกภาษาของหน้าจอผู้ใช้
-Use Automatic to follow your system locale, or choose a specific language.: ใช้อัตโนมัติเพื่อตามภาษาของระบบ หรือเลือกภาษาที่ต้องการ
+Use Automatic to follow your system locale, or choose a specific language.: ใช้อัตโนมัติเพื่อตามภาษาของระบบ
+  หรือเลือกภาษาที่ต้องการ
 Tray icon: ไอคอนถาดระบบ
 Match system theme or pick a specific icon: ปรับตามธีมระบบหรือเลือกไอคอนเฉพาะ
 Automatic (follow theme): อัตโนมัติ (ตามธีม)
@@ -153,7 +153,8 @@ Monochrome light: สีเดียวโทนสว่าง
 Monochrome dark: สีเดียวโทนมืด
 Full color (app icon): สีเต็มรูปแบบ (ไอคอนแอป)
 Select the system tray icon style.: เลือกรูปแบบไอคอนในถาดระบบ
-Use Automatic to match light and dark panels, or pick a fixed icon.: ใช้อัตโนมัติเพื่อให้เข้ากับแถบสว่างและมืด หรือเลือกไอคอนที่ต้องการ
+Use Automatic to match light and dark panels, or pick a fixed icon.: ใช้อัตโนมัติเพื่อให้เข้ากับแถบสว่างและมืด
+  หรือเลือกไอคอนที่ต้องการ
 Custom command: คำสั่งกำหนดเอง
 Command name: ชื่อคำสั่ง
 Value: ค่า
@@ -181,8 +182,10 @@ Preset Name: ชื่อพรีเซ็ต
 Preset files: ไฟล์พรีเซ็ต
 Preset list: รายการพรีเซ็ต
 No presets saved yet: ยังไม่มีพรีเซ็ตที่บันทึกไว้
-Import a .yml preset from disk or open the presets folder: นำเข้าไฟล์พรีเซ็ต .yml หรือเปิดโฟลเดอร์พรีเซ็ต
-Save your current settings above or import a .yml preset: บันทึกการตั้งค่าปัจจุบันด้านบน หรือนำเข้าไฟล์พรีเซ็ต .yml
+Import a .yml preset from disk or open the presets folder: นำเข้าไฟล์พรีเซ็ต .yml
+  หรือเปิดโฟลเดอร์พรีเซ็ต
+Save your current settings above or import a .yml preset: บันทึกการตั้งค่าปัจจุบันด้านบน
+  หรือนำเข้าไฟล์พรีเซ็ต .yml
 Indicator modes: โหมดไฟแสดงสถานะ
 RPM settings: การตั้งค่า RPM
 Timings: จังหวะเวลา
@@ -308,13 +311,15 @@ Throttle blip: เบิ้ลคันเร่ง
 Timeout minutes: หมดเวลา (นาที)
 Unsupported in firmware: ไม่รองรับในเฟิร์มแวร์
 Up/Down instead of discrete buttons: ขึ้น/ลงแทนการใช้ปุ่มแยก
-Use the same buttons as paddle shifters. Works with USB now!: ใช้ปุ่มเดียวกับแป้นเปลี่ยนเกียร์ ใช้งานผ่าน USB ได้แล้ว!
+Use the same buttons as paddle shifters. Works with USB now!: ใช้ปุ่มเดียวกับแป้นเปลี่ยนเกียร์
+  ใช้งานผ่าน USB ได้แล้ว!
 Very loud over 20: ดังมากหากเกิน 20
 We are so in sync!: ซิงค์กันสมบูรณ์แบบ!
 Wheel indicator test: ทดสอบไฟแสดงสถานะพวงมาลัย
 Wipers alternative: ที่ปัดน้ำฝนแบบทางเลือก
 '"Improves" FFB by interpolating between values.': '"ปรับปรุง" FFB โดยการประมาณค่าแทรกระหว่างค่าต่างๆ'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = เซ็นเซอร์มุมเท่านั้น; 100 % = โหลดเซลล์เท่านั้น ตั้งเป็น 100 % หากคุณมีชุดโหลดเซลล์
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = เซ็นเซอร์มุมเท่านั้น; 100 % = โหลดเซลล์เท่านั้น ตั้งเป็น 100 % หากคุณมีชุดโหลดเซลล์
 0 – 30 min: 0 – 30 นาที
 10 for a centered curve.: 10 สำหรับกราฟที่อยู่กึ่งกลาง
 10 for daytime; lower in a dark room.: 10 สำหรับเวลากลางวัน; ลดลงเมื่ออยู่ในห้องมืด
@@ -325,17 +330,22 @@ Wipers alternative: ที่ปัดน้ำฝนแบบทางเลื
 100 % for a linear curve.: 100 % สำหรับกราฟแบบเชิงเส้น
 100 % for a linear throttle curve.: 100 % สำหรับกราฟคันเร่งแบบเชิงเส้น
 100 % for daytime; lower at night.: 100 % สำหรับเวลากลางวัน; ลดลงในเวลากลางคืน
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % สำหรับผู้ใช้ส่วนใหญ่; ลดลงเฉพาะเมื่อรู้สึกว่าพวงมาลัยหนักเกินไป ลอง 95 % หาก FFB ไม่ทำงาน
-100 % if the game uses a centering spring; lower otherwise.: 100 % หากเกมใช้แรงสปริงคืนศูนย์; ลดลงหากไม่ได้ใช้
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % สำหรับผู้ใช้ส่วนใหญ่; ลดลงเฉพาะเมื่อรู้สึกว่าพวงมาลัยหนักเกินไป ลอง 95 % หาก FFB
+  ไม่ทำงาน
+100 % if the game uses a centering spring; lower otherwise.: 100 % หากเกมใช้แรงสปริงคืนศูนย์;
+  ลดลงหากไม่ได้ใช้
 100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms เป็นค่ามาตรฐาน; สั้นลงสำหรับเกียร์ที่เปลี่ยนเร็ว
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 สำหรับพวงมาลัย KS/GS; ปรับให้ตรงกับค่าที่แนะนำสำหรับรุ่นของคุณ
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 สำหรับพวงมาลัย
+  KS/GS; ปรับให้ตรงกับค่าที่แนะนำสำหรับรุ่นของคุณ
 120 kph is a safe starting point.: 120 กม./ชม. เป็นจุดเริ่มต้นที่ปลอดภัย
 15 for daytime; lower at night.: 15 สำหรับเวลากลางวัน; ลดลงในเวลากลางคืน
 20 % for a linear brake curve.: 20 % สำหรับกราฟเบรกแบบเชิงเส้น
 20 % for a linear clutch curve.: 20 % สำหรับกราฟคลัตช์แบบเชิงเส้น
 20 % for a linear curve.: 20 % สำหรับกราฟแบบเชิงเส้น
 20 % for a linear throttle curve.: 20 % สำหรับกราฟคันเร่งแบบเชิงเส้น
-20 or lower; the base speaker can be very loud above 20.: 20 หรือต่ำกว่า; ลำโพงของฐานพวงมาลัยจะดังมากหากเกิน 20
+20 or lower; the base speaker can be very loud above 20.: 20 หรือต่ำกว่า; ลำโพงของฐานพวงมาลัยจะดังมากหากเกิน
+  20
 250 is a balanced starting point.: 250 เป็นจุดเริ่มต้นที่สมดุล
 250 ms for a clear but not distracting blink.: 250 ms เพื่อให้กะพริบชัดเจนแต่ไม่รบกวนสายตา
 2500 ms for a gentle effect.: 2500 ms สำหรับเอฟเฟกต์ที่นุ่มนวล
@@ -344,7 +354,8 @@ Wipers alternative: ที่ปัดน้ำฝนแบบทางเลื
 40 % for a linear clutch curve.: 40 % สำหรับกราฟคลัตช์แบบเชิงเส้น
 40 % for a linear curve.: 40 % สำหรับกราฟแบบเชิงเส้น
 40 % for a linear throttle curve.: 40 % สำหรับกราฟคันเร่งแบบเชิงเส้น
-5 is balanced; lower for smoother feel, higher for more detail.: 5 คือค่าที่สมดุล; ลดลงเพื่อนุ่มนวลขึ้น เพิ่มขึ้นเพื่อรายละเอียดมากขึ้น
+5 is balanced; lower for smoother feel, higher for more detail.: 5 คือค่าที่สมดุล;
+  ลดลงเพื่อนุ่มนวลขึ้น เพิ่มขึ้นเพื่อรายละเอียดมากขึ้น
 50 % is a balanced starting point.: 50 % เป็นจุดเริ่มต้นที่สมดุล
 50 %; adjust to taste.: 50 %; ปรับแต่งตามความชอบ
 50 %; increase for more tire scrub feel.: 50 %; เพิ่มขึ้นเพื่อสัมผัสอาการล้อไถลมากขึ้น
@@ -359,43 +370,59 @@ Wipers alternative: ที่ปัดน้ำฝนแบบทางเลื
 80 % for a linear curve.: 80 % สำหรับกราฟแบบเชิงเส้น
 80 % for a linear throttle curve.: 80 % สำหรับกราฟคันเร่งแบบเชิงเส้น
 Activation threshold when the handbrake is in Button mode.: จุดทำงานเมื่อเบรกมืออยู่ในโหมดปุ่มกด
-Adjust the strength of each force feedback frequency band.: ปรับความแรงของย่านความถี่ Force Feedback แต่ละช่วง
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: ใช้แถบเลื่อนความไวต่อพื้นถนนเพื่อเลือกพรีเซ็ต แล้วปรับละเอียดแต่ละย่านความถี่
+Adjust the strength of each force feedback frequency band.: ปรับความแรงของย่านความถี่
+  Force Feedback แต่ละช่วง
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: ใช้แถบเลื่อนความไวต่อพื้นถนนเพื่อเลือกพรีเซ็ต
+  แล้วปรับละเอียดแต่ละย่านความถี่
 Adjust to match your car's clutch engagement point.: ปรับให้ตรงกับจุดจับคลัตช์ของรถคุณ
 All off: ปิดทั้งหมด
-Automatically blip the throttle on downshifts with an H-pattern shifter.: เบิ้ลคันเร่งอัตโนมัติเมื่อลดเกียร์ด้วยเกียร์แบบ H
-Axis for analog control; Button if your game only supports digital handbrake input.: เลือกแกนแอนะล็อกสำหรับการคุมน้ำหนักมือ; เลือกปุ่มกดหากเกมรองรับเฉพาะเบรกมือแบบดิจิทัล
+Automatically blip the throttle on downshifts with an H-pattern shifter.: เบิ้ลคันเร่งอัตโนมัติเมื่อลดเกียร์ด้วยเกียร์แบบ
+  H
+Axis for analog control; Button if your game only supports digital handbrake input.: เลือกแกนแอนะล็อกสำหรับการคุมน้ำหนักมือ;
+  เลือกปุ่มกดหากเกมรองรับเฉพาะเบรกมือแบบดิจิทัล
 Bite point for the split clutch paddles.: จุดจับคลัตช์สำหรับแป้นคลัตช์แบบแยกแกน
 Blend between angle sensor and load cell for brake input.: ผสมสัญญาณระหว่างเซ็นเซอร์มุมและโหลดเซลล์สำหรับอินพุตเบรก
-Blink interval for the RPM indicator in milliseconds.: ช่วงเวลากะพริบของไฟแสดงสถานะ RPM หน่วยมิลลิวินาที
+Blink interval for the RPM indicator in milliseconds.: ช่วงเวลากะพริบของไฟแสดงสถานะ
+  RPM หน่วยมิลลิวินาที
 Blink interval for the button idle LED effect.: ช่วงเวลากะพริบสำหรับเอฟเฟกต์ LED ปุ่มกดในโหมดว่าง
 Blink interval for the idle LED effect.: ช่วงเวลากะพริบสำหรับเอฟเฟกต์ LED ในโหมดว่าง
-Blink interval for the older wheel's RPM indicator in milliseconds.: ช่วงเวลากะพริบของไฟแสดงสถานะ RPM บนพวงมาลัยรุ่นเก่า หน่วยมิลลิวินาที
-Blink interval for the telemetry idle LED effect.: ช่วงเวลากะพริบสำหรับเอฟเฟกต์ LED เทเลเมทรีในโหมดว่าง
+Blink interval for the older wheel's RPM indicator in milliseconds.: ช่วงเวลากะพริบของไฟแสดงสถานะ
+  RPM บนพวงมาลัยรุ่นเก่า หน่วยมิลลิวินาที
+Blink interval for the telemetry idle LED effect.: ช่วงเวลากะพริบสำหรับเอฟเฟกต์ LED
+  เทเลเมทรีในโหมดว่าง
 Calibrate automatically using the Calibration button.: ปรับเทียบอัตโนมัติโดยใช้ปุ่มปรับเทียบ
 Choose by ear; preview with the Play button.: เลือกฟังตามความชอบ; กดปุ่มเล่นเพื่อฟังตัวอย่าง
 Choose how the RPM LEDs are controlled.: เลือกรูปแบบการควบคุมไฟ LED RPM
 Choose how the clutch paddles behave.: เลือกรูปแบบการทำงานของแป้นคลัตช์
 Choose how the dash RPM LEDs are controlled.: เลือกรูปแบบการควบคุมไฟ LED RPM บนหน้าปัด
 Choose how the dash flag LEDs are controlled.: เลือกรูปแบบการควบคุมไฟ LED ธงสัญญาณบนหน้าปัด
-Choose how the older wheel's RPM LEDs are controlled.: เลือกรูปแบบการควบคุมไฟ LED RPM บนพวงมาลัยรุ่นเก่า
+Choose how the older wheel's RPM LEDs are controlled.: เลือกรูปแบบการควบคุมไฟ LED
+  RPM บนพวงมาลัยรุ่นเก่า
 Choose whether the handbrake is read as an analog axis or a digital button.: เลือกว่าจะอ่านค่าเบรกมือเป็นแกนแอนะล็อกหรือปุ่มกดดิจิทัล
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservative (เป้าหมาย 50 °C) เพื่อความเงียบ; Radical (60 °C) เพื่อประสิทธิภาพต่อเนื่อง
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservative
+  (เป้าหมาย 50 °C) เพื่อความเงียบ; Radical (60 °C) เพื่อประสิทธิภาพต่อเนื่อง
 Constant: คงที่
-Buttons for most sims; Knob if the game supports encoder input.: ใช้ปุ่มกดสำหรับเกมส่วนใหญ่; ใช้ปุ่มหมุนหากเกมรองรับอินพุตแบบ Encoder
+Buttons for most sims; Knob if the game supports encoder input.: ใช้ปุ่มกดสำหรับเกมส่วนใหญ่;
+  ใช้ปุ่มหมุนหากเกมรองรับอินพุตแบบ Encoder
 Cycle through headlight modes instead of using discrete buttons.: วนสลับโหมดไฟหน้าแทนการใช้ปุ่มแยกแต่ละโหมด
 Cycle through wiper modes instead of using discrete buttons.: วนสลับโหมดที่ปัดน้ำฝนแทนการใช้ปุ่มแยกแต่ละโหมด
 D-Pad for menu navigation; Buttons for extra inputs.: D-Pad สำหรับเลื่อนเมนู; ปุ่มกดสำหรับอินพุตเพิ่มเติม
 Damping applied at high wheel speeds.: การหน่วงที่ทำงานเมื่อพวงมาลัยหมุนด้วยความเร็วสูง
 Damping effect generated by the wheel base.: เอฟเฟกต์การหน่วงที่สร้างโดยฐานพวงมาลัย
-Disable if you do not use the MOZA mobile app.: ปิดใช้งานหากคุณไม่ได้ใช้แอปมือถือของ MOZA
-Disable on Linux; only enable if FH5 fails to detect the base.: ปิดไว้บน Linux; เปิดเฉพาะเมื่อ FH5 ตรวจไม่พบฐานพวงมาลัย
-Disable on Linux; only enable if FH5 fails to detect the pedals.: ปิดไว้บน Linux; เปิดเฉพาะเมื่อ FH5 ตรวจไม่พบแป้นเหยียบ
+Disable if you do not use the MOZA mobile app.: ปิดใช้งานหากคุณไม่ได้ใช้แอปมือถือของ
+  MOZA
+Disable on Linux; only enable if FH5 fails to detect the base.: ปิดไว้บน Linux; เปิดเฉพาะเมื่อ
+  FH5 ตรวจไม่พบฐานพวงมาลัย
+Disable on Linux; only enable if FH5 fails to detect the pedals.: ปิดไว้บน Linux;
+  เปิดเฉพาะเมื่อ FH5 ตรวจไม่พบแป้นเหยียบ
 Emulate a single quick wipe when a wiper mode is activated.: จำลองการปัดน้ำฝนเร็วหนึ่งครั้งเมื่อเปิดใช้งานโหมดปัดน้ำฝน
 Enable Bluetooth on the wheel base for the mobile app.: เปิดบลูทูธบนฐานพวงมาลัยสำหรับแอปมือถือ
-Enable Forza Horizon 5 compatibility mode on the pedals.: เปิดโหมดความเข้ากันได้ Forza Horizon 5 บนแป้นเหยียบ
-Enable Forza Horizon 5 compatibility mode on the wheel base.: เปิดโหมดความเข้ากันได้ Forza Horizon 5 บนฐานพวงมาลัย
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'เปิดใช้เอาต์พุต Force Feedback (สถานะสวิตช์ภายในจะกลับด้าน: เปิด หมายถึง FFB ทำงาน)'
+Enable Forza Horizon 5 compatibility mode on the pedals.: เปิดโหมดความเข้ากันได้ Forza
+  Horizon 5 บนแป้นเหยียบ
+Enable Forza Horizon 5 compatibility mode on the wheel base.: เปิดโหมดความเข้ากันได้
+  Forza Horizon 5 บนฐานพวงมาลัย
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'เปิดใช้เอาต์พุต
+  Force Feedback (สถานะสวิตช์ภายในจะกลับด้าน: เปิด หมายถึง FFB ทำงาน)'
 Enable hands-off protection to reduce unwanted wheel movement when you let go.: เปิดระบบป้องกันเมื่อปล่อยมือเพื่อลดการหมุนสะบัดของพวงมาลัย
 Enable the base status LED.: เปิดไฟ LED แสดงสถานะบนฐานพวงมาลัย
 Fan and thermal control strategy.: กลยุทธ์การควบคุมพัดลมและความร้อน
@@ -408,30 +435,40 @@ Global road texture and detail sensitivity.: ความไวโดยรว�
 Keep game FFB active when the soft limit is engaged.: คงการทำงานของ FFB จากเกมไว้เมื่อถึงขอบเขตจำกัดแบบนุ่มนวล
 Maximum rotational speed of the wheel.: ความเร็วการหมุนสูงสุดของพวงมาลัย
 Maximum torque output delivered by the wheel base.: แรงบิดสูงสุดที่ฐานพวงมาลัยส่งออกได้
-NEVER use it. It actually breaks FFB in a lot of games: ห้ามใช้งานเด็ดขาด เพราะจะทำให้ FFB ในหลายเกมเสียหาย
+NEVER use it. It actually breaks FFB in a lot of games: ห้ามใช้งานเด็ดขาด เพราะจะทำให้
+  FFB ในหลายเกมเสียหาย
 Overall strength of game force feedback.: ความแรงโดยรวมของ Force Feedback จากเกม
 Put the wheel base into standby mode.: สลับฐานพวงมาลัยเข้าสู่โหมดสแตนด์บาย
 Reverse the direction of force feedback.: กลับทิศทางของ Force Feedback
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: ตั้งจุดศูนย์กลางพวงมาลัย หมุนพวงมาลัยไปยังตำแหน่งตรงกลางที่ต้องการ แล้วกด ตั้งศูนย์กลาง
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: ตั้งจุดศูนย์กลางพวงมาลัย
+  หมุนพวงมาลัยไปยังตำแหน่งตรงกลางที่ต้องการ แล้วกด ตั้งศูนย์กลาง
 Total rotation angle from lock to lock.: องศาการหมุนทั้งหมดจากซ้ายสุดถึงขวาสุด
 Speed at which high-speed damping begins to apply.: ความเร็วที่การหน่วงความเร็วสูงเริ่มทำงาน
 Spring effect pulling the wheel to center.: เอฟเฟกต์แรงสปริงที่ดึงพวงมาลัยกลับเข้าสู่ศูนย์กลาง
 Stiffness of the soft limit at the rotation boundary.: ความแข็งของขอบเขตจำกัดแบบนุ่มนวลที่ปลายองศาการหมุน
 Strength of the soft limit effect.: ความแรงของเอฟเฟกต์ขอบเขตจำกัดแบบนุ่มนวล
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: ลองโหมด 1 ก่อน; สลับไปโหมด 2 หากพวงมาลัยยังสั่นสะบัด
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: ลองโหมด 1 ก่อน; สลับไปโหมด
+  2 หากพวงมาลัยยังสั่นสะบัด
 Use sparingly; too much damping makes the wheel feel muddy.: ใช้อย่างพอเหมาะ; การหน่วงมากเกินไปจะทำให้พวงมาลัยรู้สึกหนืดทื่อ
 Leave at 0 % unless high-speed rotation feels unstable.: ปล่อยไว้ที่ 0 % เว้นแต่การหมุนด้วยความเร็วสูงจะรู้สึกไม่นิ่ง
 Leave at 100 % unless you need to limit wheel spin.: ปล่อยไว้ที่ 100 % เว้นแต่ต้องการจำกัดความเร็วการหมุนพวงมาลัย
 Start at 100 %.: เริ่มต้นที่ 100 %
-Start at 100 %; cut rumble by lowering this band.: เริ่มต้นที่ 100 %; ลดแรงสั่นสะเทือนทึบๆ โดยลดย่านความถี่นี้
-Start at 100 %; raise slightly for more high-frequency detail.: เริ่มต้นที่ 100 %; เพิ่มขึ้นเล็กน้อยเพื่อรายละเอียดความถี่สูงมากขึ้น
+Start at 100 %; cut rumble by lowering this band.: เริ่มต้นที่ 100 %; ลดแรงสั่นสะเทือนทึบๆ
+  โดยลดย่านความถี่นี้
+Start at 100 %; raise slightly for more high-frequency detail.: เริ่มต้นที่ 100 %;
+  เพิ่มขึ้นเล็กน้อยเพื่อรายละเอียดความถี่สูงมากขึ้น
 Start at 80 % and adjust per game.: เริ่มต้นที่ 80 % และปรับแต่งตามแต่ละเกม
-Keep on unless debugging or using an E-Stop.: เปิดไว้ตลอด ยกเว้นขณะดีบักหรือใช้งานปุ่ม E-Stop
+Keep on unless debugging or using an E-Stop.: เปิดไว้ตลอด ยกเว้นขณะดีบักหรือใช้งานปุ่ม
+  E-Stop
 Keep off during normal use.: ปิดไว้ระหว่างการใช้งานปกติ
-Off; enable only if a specific game inverts FFB.: ปิด; เปิดเฉพาะเมื่อเกมนั้นกลับด้าน FFB
-Off for normal operation; enable only if the pedal input is inverted.: ปิดในการใช้งานปกติ; เปิดเฉพาะเมื่ออินพุตแป้นเหยียบกลับด้าน
-Off for normal operation; enable only if the input is inverted.: ปิดในการใช้งานปกติ; เปิดเฉพาะเมื่ออินพุตกลับด้าน
-Off for normal operation; enable only if upshift/downshift are swapped.: ปิดในการใช้งานปกติ; เปิดเฉพาะเมื่อการเพิ่ม/ลดเกียร์สลับข้างกัน
+Off; enable only if a specific game inverts FFB.: ปิด; เปิดเฉพาะเมื่อเกมนั้นกลับด้าน
+  FFB
+Off for normal operation; enable only if the pedal input is inverted.: ปิดในการใช้งานปกติ;
+  เปิดเฉพาะเมื่ออินพุตแป้นเหยียบกลับด้าน
+Off for normal operation; enable only if the input is inverted.: ปิดในการใช้งานปกติ;
+  เปิดเฉพาะเมื่ออินพุตกลับด้าน
+Off for normal operation; enable only if upshift/downshift are swapped.: ปิดในการใช้งานปกติ;
+  เปิดเฉพาะเมื่อการเพิ่ม/ลดเกียร์สลับข้างกัน
 Reverse the brake pedal direction.: กลับทิศทางแป้นเบรก
 Reverse the clutch pedal direction.: กลับทิศทางแป้นคลัตช์
 Reverse the throttle pedal direction.: กลับทิศทางแป้นคันเร่ง
@@ -450,11 +487,16 @@ FFB equalizer band at 25 Hz.: แถบอีควอไลเซอร์ FFB 
 FFB equalizer band at 40 Hz.: แถบอีควอไลเซอร์ FFB ที่ 40 Hz
 FFB equalizer band at 60 Hz.: แถบอีควอไลเซอร์ FFB ที่ 60 Hz
 FFB equalizer band at 100 Hz.: แถบอีควอไลเซอร์ FFB ที่ 100 Hz
-FFB curve output at 20 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 20 %
-FFB curve output at 40 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 40 %
-FFB curve output at 60 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 60 %
-FFB curve output at 80 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 80 %
-FFB curve output at 100 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 100 %
+FFB curve output at 20 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 20
+  %
+FFB curve output at 40 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 40
+  %
+FFB curve output at 60 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 60
+  %
+FFB curve output at 80 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 80
+  %
+FFB curve output at 100 % game FFB input.: เอาต์พุตกราฟ FFB ที่อินพุต FFB จากเกม 100
+  %
 Brake curve output at 20 % raw input.: เอาต์พุตกราฟเบรกที่อินพุตดิบ 20 %
 Brake curve output at 40 % raw input.: เอาต์พุตกราฟเบรกที่อินพุตดิบ 40 %
 Brake curve output at 60 % raw input.: เอาต์พุตกราฟเบรกที่อินพุตดิบ 60 %
@@ -481,7 +523,8 @@ Brake pedal minimum raw value.: ค่าดิบต่ำสุดของแ
 Brake pedal maximum raw value.: ค่าดิบสูงสุดของแป้นเบรก
 Clutch pedal minimum raw value.: ค่าดิบต่ำสุดของแป้นคลัตช์
 Clutch pedal maximum raw value.: ค่าดิบสูงสุดของแป้นคลัตช์
-RPM at which the first (lowest) LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 1 (ต่ำสุด) ติด
+RPM at which the first (lowest) LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 1 (ต่ำสุด)
+  ติด
 RPM at which the second LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 2 ติด
 RPM at which the third LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 3 ติด
 RPM at which the fourth LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 4 ติด
@@ -490,32 +533,38 @@ RPM at which the sixth LED turns on.: รอบเครื่องยนต์
 RPM at which the seventh LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 7 ติด
 RPM at which the eighth LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 8 ติด
 RPM at which the ninth LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 9 ติด
-RPM at which the tenth (highest) LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 10 (สูงสุด) ติด
+RPM at which the tenth (highest) LED turns on.: รอบเครื่องยนต์ที่ไฟ LED ดวงที่ 10
+  (สูงสุด) ติด
 Brightness of the RGB buttons.: ความสว่างของปุ่มไฟ RGB
 Brightness of the RPM LEDs.: ความสว่างของไฟ LED RPM
 Brightness of the dash RPM LEDs.: ความสว่างของไฟ LED RPM บนหน้าปัด
 Brightness of the dash flag LEDs.: ความสว่างของไฟ LED ธงสัญญาณบนหน้าปัด
 Brightness of the older wheel's RPM LEDs.: ความสว่างของไฟ LED RPM บนพวงมาลัยรุ่นเก่า
 Brightness of the sequential shifter LEDs.: ความสว่างของไฟ LED บนเกียร์ซีเควนเชียล
-Enable for cars without auto-blip if you heel-and-toe manually.: เปิดใช้สำหรับรถที่ไม่มีระบบเบิ้ลคันเร่งอัตโนมัติ หรือเมื่อไม่ได้ทำ heel-and-toe เอง
+Enable for cars without auto-blip if you heel-and-toe manually.: เปิดใช้สำหรับรถที่ไม่มีระบบเบิ้ลคันเร่งอัตโนมัติ
+  หรือเมื่อไม่ได้ทำ heel-and-toe เอง
 Enable for games that have only a simple headlight on/off control.: เปิดใช้สำหรับเกมที่มีเฉพาะการควบคุมเปิด/ปิดไฟหน้าแบบง่าย
 Enable for games that only support a single headlight toggle.: เปิดใช้สำหรับเกมที่รองรับเฉพาะปุ่มสลับไฟหน้าปุ่มเดียว
 Enable for games that only support a single wiper toggle.: เปิดใช้สำหรับเกมที่รองรับเฉพาะปุ่มสลับที่ปัดน้ำฝนปุ่มเดียว
 Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: เปิดใช้เพื่อความสมจริงหากชุดก้านควบคุมของคุณตั้งค่าที่ปัดน้ำฝนหลังเป็นสวิตช์สตาร์ท
 Enable for powerful bases if the wheel oscillates when released.: เปิดใช้สำหรับฐานพวงมาลัยกำลังสูงหากพวงมาลัยสั่นสะบัดเมื่อปล่อยมือ
 Enable if the preset targets a car driven with a sequential shifter.: เปิดใช้หากพรีเซ็ตนี้สำหรับรถที่ขับด้วยเกียร์ซีเควนเชียล
-Enable if the preset targets a car driven with an H-pattern shifter.: เปิดใช้หากพรีเซ็ตนี้สำหรับรถที่ขับด้วยเกียร์แบบ H
+Enable if the preset targets a car driven with an H-pattern shifter.: เปิดใช้หากพรีเซ็ตนี้สำหรับรถที่ขับด้วยเกียร์แบบ
+  H
 Enable if the preset targets a car driven with multifunction stalks.: เปิดใช้หากพรีเซ็ตนี้สำหรับรถที่ใช้ก้านควบคุมอเนกประสงค์
 Enable if the preset targets a car that uses the handbrake.: เปิดใช้หากพรีเซ็ตนี้สำหรับรถที่ใช้เบรกมือ
 Enable if you want the sequential module and paddles to share bindings.: เปิดใช้หากต้องการให้เกียร์ซีเควนเชียลและแป้นเปลี่ยนเกียร์ใช้ปุ่มร่วมกัน
 Enable if you want to retain road feel at the limit.: เปิดใช้หากต้องการคงสัมผัสพื้นถนนไว้เมื่อหมุนถึงขอบเขตจำกัด
-Enable if your car requires a brief wipe input before the selected mode takes over.: เปิดใช้หากรถของคุณต้องส่งสัญญาณปัดน้ำฝนสั้นๆ ก่อนที่โหมดที่เลือกจะทำงาน
+Enable if your car requires a brief wipe input before the selected mode takes over.: เปิดใช้หากรถของคุณต้องส่งสัญญาณปัดน้ำฝนสั้นๆ
+  ก่อนที่โหมดที่เลือกจะทำงาน
 Enable if your game expects a held input for turn signals.: เปิดใช้หากเกมต้องการการกดปุ่มไฟเลี้ยวค้างไว้
 Enable if your game expects a toggle input for turn signals.: เปิดใช้หากเกมต้องการการกดปุ่มไฟเลี้ยวแบบสลับเปิด/ปิด
 Enable only the combinations you use frequently to avoid accidental triggers.: เปิดใช้เฉพาะคีย์ลัดที่ใช้บ่อยเพื่อป้องกันการกดโดนโดยไม่ตั้งใจ
 Enable or disable wheel button combinations for quick settings changes.: เปิดหรือปิดการใช้ปุ่มผสมบนพวงมาลัยเพื่อปรับค่าอย่างรวดเร็ว
-Flags for game telemetry; On for a static display; Off to disable.: ธงสัญญาณสำหรับเทเลเมทรีจากเกม; เปิด เพื่อแสดงผลค้างไว้; ปิด เพื่อปิดใช้งาน
-Games usually provide their own centering spring; set this low.: เกมส่วนใหญ่มักมีแรงสปริงคืนศูนย์ของตัวเองอยู่แล้ว; ควรตั้งค่านี้ให้ต่ำ
+Flags for game telemetry; On for a static display; Off to disable.: ธงสัญญาณสำหรับเทเลเมทรีจากเกม;
+  เปิด เพื่อแสดงผลค้างไว้; ปิด เพื่อปิดใช้งาน
+Games usually provide their own centering spring; set this low.: เกมส่วนใหญ่มักมีแรงสปริงคืนศูนย์ของตัวเองอยู่แล้ว;
+  ควรตั้งค่านี้ให้ต่ำ
 General simulated rotational inertia added to all wheel movement.: ความเฉื่อยการหมุนจำลองโดยรวมที่เพิ่มให้กับการเคลื่อนไหวของพวงมาลัย
 Handbrake range end (maximum value).: จุดสิ้นสุดช่วงเบรกมือ (ค่าสูงสุด)
 Handbrake range start (minimum value).: จุดเริ่มต้นช่วงเบรกมือ (ค่าต่ำสุด)
@@ -532,36 +581,52 @@ Include sequential shifter settings in this preset.: รวมการตั้
 Include wheel LED colors in this preset.: รวมสีไฟ LED พวงมาลัยไว้ในพรีเซ็ตนี้
 Include wheel settings in this preset.: รวมการตั้งค่าพวงมาลัยไว้ในพรีเซ็ตนี้
 Inertia applied by hands-off protection when you release the wheel.: ความเฉื่อยที่ใช้โดยระบบป้องกันเมื่อปล่อยมือขณะคุณปล่อยพวงมาลัย
-LED animation played on the RGB buttons when telemetry shows idle.: แอนิเมชัน LED บนปุ่ม RGB เมื่อเทเลเมทรีอยู่ในโหมดว่าง
-LED animation played on the RPM LEDs when telemetry shows idle.: แอนิเมชัน LED บนไฟ RPM เมื่อเทเลเมทรีอยู่ในโหมดว่าง
+LED animation played on the RGB buttons when telemetry shows idle.: แอนิเมชัน LED
+  บนปุ่ม RGB เมื่อเทเลเมทรีอยู่ในโหมดว่าง
+LED animation played on the RPM LEDs when telemetry shows idle.: แอนิเมชัน LED บนไฟ
+  RPM เมื่อเทเลเมทรีอยู่ในโหมดว่าง
 LED animation played when the wheel is idle.: แอนิเมชัน LED เมื่อพวงมาลัยอยู่ในโหมดว่าง
-Low values add realism; high values can mask details.: ค่าน้อยช่วยเพิ่มความสมจริง; ค่ามากอาจกลบรายละเอียดของถนน
+Low values add realism; high values can mask details.: ค่าน้อยช่วยเพิ่มความสมจริง;
+  ค่ามากอาจกลบรายละเอียดของถนน
 Make the sequential shifter use the same button inputs as the wheel paddle shifters.: ตั้งให้เกียร์ซีเควนเชียลใช้อินพุตปุ่มเดียวกับแป้นเปลี่ยนเกียร์บนพวงมาลัย
 Make turn signals toggle on/off with each press instead of being held.: ตั้งให้ไฟเลี้ยวสลับเปิด/ปิดทุกครั้งที่กดแทนการกดค้าง
 Middle for most users; Soft for quieter operation.: ปานกลางสำหรับผู้ใช้ส่วนใหญ่; นุ่มนวลเพื่อการทำงานที่เงียบกว่า
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: จำนวนนาทีที่ไม่มีการใช้งานก่อนเริ่มไฟโหมดว่าง 0 เพื่อปิดการจับเวลา
-Off by default; enable only if you want per-preset wheel colors.: ปิดเป็นค่าเริ่มต้น; เปิดเฉพาะเมื่อต้องการสีไฟพวงมาลัยแยกตามพรีเซ็ต
-Off to disable idle lighting; Breathing for a subtle effect.: ปิดเพื่อไม่ใช้ไฟโหมดว่าง; กะพริบจังหวะหายใจเพื่อเอฟเฟกต์ที่นุ่มนวล
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: จำนวนนาทีที่ไม่มีการใช้งานก่อนเริ่มไฟโหมดว่าง
+  0 เพื่อปิดการจับเวลา
+Off by default; enable only if you want per-preset wheel colors.: ปิดเป็นค่าเริ่มต้น;
+  เปิดเฉพาะเมื่อต้องการสีไฟพวงมาลัยแยกตามพรีเซ็ต
+Off to disable idle lighting; Breathing for a subtle effect.: ปิดเพื่อไม่ใช้ไฟโหมดว่าง;
+  กะพริบจังหวะหายใจเพื่อเอฟเฟกต์ที่นุ่มนวล
 Off to disable; Color cycle for a rainbow effect.: ปิดเพื่อปิดใช้งาน; วนสีเพื่อเอฟเฟกต์สีรุ้ง
-Off to disable; Color cycle to match the RPM LEDs.: ปิดเพื่อปิดใช้งาน; วนสีให้เข้ากับไฟ LED RPM
+Off to disable; Color cycle to match the RPM LEDs.: ปิดเพื่อปิดใช้งาน; วนสีให้เข้ากับไฟ
+  LED RPM
 Offset the first curve point to the left or right.: เลื่อนจุดแรกของกราฟไปทางซ้ายหรือขวา
 On for a complete car-specific setup.: เปิดสำหรับการตั้งค่าเฉพาะรถแบบครบชุด
-On if the preset should restore dash LED behavior.: เปิดหากต้องการให้พรีเซ็ตคืนค่าพฤติกรรมไฟ LED หน้าปัด
+On if the preset should restore dash LED behavior.: เปิดหากต้องการให้พรีเซ็ตคืนค่าพฤติกรรมไฟ
+  LED หน้าปัด
 On if the preset should restore dash color settings.: เปิดหากต้องการให้พรีเซ็ตคืนค่าการตั้งค่าสีหน้าปัด
 On if your base has the LED.: เปิดหากฐานพวงมาลัยของคุณมีไฟ LED นี้
-Percent is easier to transfer between cars; RPM is more precise.: เปอร์เซ็นต์ปรับใช้ข้ามรถได้ง่ายกว่า; RPM มีความแม่นยำกว่า
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM เพื่อใช้รอบเครื่องจากเกม; ปิด เพื่อปิดใช้งาน; เปิด เพื่อแสดงผลค้างไว้
-Select the RPM LED display layout on older wheels.: เลือกรูปแบบการแสดงผลไฟ LED RPM บนพวงมาลัยรุ่นเก่า
+Percent is easier to transfer between cars; RPM is more precise.: เปอร์เซ็นต์ปรับใช้ข้ามรถได้ง่ายกว่า;
+  RPM มีความแม่นยำกว่า
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM เพื่อใช้รอบเครื่องจากเกม;
+  ปิด เพื่อปิดใช้งาน; เปิด เพื่อแสดงผลค้างไว้
+Select the RPM LED display layout on older wheels.: เลือกรูปแบบการแสดงผลไฟ LED RPM
+  บนพวงมาลัยรุ่นเก่า
 Select the RPM LED display layout.: เลือกรูปแบบการแสดงผลไฟ LED RPM
 Select the hands-off protection algorithm.: เลือกอัลกอริทึมระบบป้องกันเมื่อปล่อยมือ
 Set according to your car's power band.: ตั้งค่าตามช่วงกำลังของเครื่องยนต์รถคุณ
-Set the left analog stick to behave as buttons or as a D-pad.: ตั้งค่าก้านอนาล็อกซ้ายให้ทำงานเป็นปุ่มกดหรือเป็น D-Pad
-Set the rotary encoder to behave as buttons or as a knob.: ตั้งค่าปุ่มหมุนให้ทำงานเป็นปุ่มกดหรือเป็นปุ่มหมุน (Knob)
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: ตั้งค่าอัตราทดพวงมาลัยในเกมก่อน; 540–900 ° เป็นค่าปกติสำหรับรถถนน
+Set the left analog stick to behave as buttons or as a D-pad.: ตั้งค่าก้านอนาล็อกซ้ายให้ทำงานเป็นปุ่มกดหรือเป็น
+  D-Pad
+Set the rotary encoder to behave as buttons or as a knob.: ตั้งค่าปุ่มหมุนให้ทำงานเป็นปุ่มกดหรือเป็นปุ่มหมุน
+  (Knob)
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: ตั้งค่าอัตราทดพวงมาลัยในเกมก่อน;
+  540–900 ° เป็นค่าปกติสำหรับรถถนน
 Skip positional headlight states and use only on/off.: ข้ามสถานะไฟหรี่และใช้เฉพาะเปิด/ปิดเท่านั้น
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: แยกแกนเพื่อคุมจุดจับคลัตช์อิสระ; รวมแกนเพื่อใช้เป็นคลัตช์แอนะล็อกเดียว
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: แยกแกนเพื่อคุมจุดจับคลัตช์อิสระ;
+  รวมแกนเพื่อใช้เป็นคลัตช์แอนะล็อกเดียว
 Start around 50 % and adjust until downshifts are smooth.: เริ่มต้นประมาณ 50 % และปรับจนกว่าการลดเกียร์จะนุ่มนวล
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: เทเลเมทรีสำหรับรอบเครื่องจากเกม; ติดค้างสำหรับสีคงที่; ปิดเพื่อปิดใช้งาน
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: เทเลเมทรีสำหรับรอบเครื่องจากเกม;
+  ติดค้างสำหรับสีคงที่; ปิดเพื่อปิดใช้งาน
 Throttle output level used for the auto blip.: ระดับเอาต์พุตคันเร่งที่ใช้สำหรับการเบิ้ลอัตโนมัติ
 Try both modes to see which matches your dash hardware.: ลองทั้งสองโหมดเพื่อดูว่าโหมดใดตรงกับฮาร์ดแวร์หน้าปัดของคุณ
 Try both modes to see which matches your wheel hardware.: ลองทั้งสองโหมดเพื่อดูว่าโหมดใดตรงกับฮาร์ดแวร์พวงมาลัยของคุณ
@@ -577,8 +642,10 @@ Limit = {limit}°: ขีดจำกัด = {limit}°
 Fully depress throttle once: เหยียบคันเร่งให้สุดหนึ่งครั้ง
 Fully depress brake once: เหยียบเบรกให้สุดหนึ่งครั้ง
 Fully depress clutch once: เหยียบคลัตช์ให้สุดหนึ่งครั้ง
-Fully depress the pedal once, then press Calibrate.: เหยียบแป้นให้สุดหนึ่งครั้ง แล้วกด ปรับเทียบ
-If you don't have ES wheel, please update it to the newest firmware: หากคุณไม่ได้ใช้พวงมาลัย ES โปรดอัปเดตเป็นเฟิร์มแวร์ล่าสุด
+Fully depress the pedal once, then press Calibrate.: เหยียบแป้นให้สุดหนึ่งครั้ง แล้วกด
+  ปรับเทียบ
+If you don't have ES wheel, please update it to the newest firmware: หากคุณไม่ได้ใช้พวงมาลัย
+  ES โปรดอัปเดตเป็นเฟิร์มแวร์ล่าสุด
 These colors are not saved to the dash: สีเหล่านี้จะไม่ถูกบันทึกลงในหน้าปัด
 More to come...: จะมีเพิ่มเติมเร็วๆ นี้...
 Doesn't overwrite unavailable devices: ไม่เขียนทับอุปกรณ์ที่ไม่ได้เชื่อมต่อ
@@ -586,7 +653,8 @@ These colors are not saved to the wheel: สีเหล่านี้จะไ
 'Default: {name}': 'ค่าเริ่มต้น: {name}'
 Rotary {n} mode: โหมดปุ่มหมุน {n}
 Device disconnected...: อุปกรณ์ขาดการเชื่อมต่อ...
-'Device disconnected. Trying wheel id: {id}...': 'อุปกรณ์ขาดการเชื่อมต่อ กำลังลอง ID พวงมาลัย: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'อุปกรณ์ขาดการเชื่อมต่อ กำลังลอง
+  ID พวงมาลัย: {id}...'
 Preset settings: การตั้งค่าพรีเซ็ต
 Preset name: ชื่อพรีเซ็ต
 Automatic activation: การเปิดใช้งานอัตโนมัติ
@@ -601,53 +669,73 @@ Back: กลับ
 Process name filter: ตัวกรองชื่อโปรเซส
 Process list: รายการโปรเซส
 Enter at least three letters: ป้อนอย่างน้อย 3 ตัวอักษร
-Map game force feedback strength to wheel base output strength at different input levels.: จับคู่ความแรง Force Feedback จากเกมกับความแรงเอาต์พุตของฐานพวงมาลัยในระดับอินพุตต่างๆ
+Map game force feedback strength to wheel base output strength at different input levels.: จับคู่ความแรง
+  Force Feedback จากเกมกับความแรงเอาต์พุตของฐานพวงมาลัยในระดับอินพุตต่างๆ
 Reset all base settings to their default values.: รีเซ็ตการตั้งค่าฐานพวงมาลัยทั้งหมดเป็นค่าเริ่มต้น
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: เริ่มต้นด้วยพรีเซ็ตเชิงเส้น (Linear); ใช้พรีเซ็ตอื่นเฉพาะเมื่อต้องการการตอบสนองแบบไม่เชิงเส้น
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: เริ่มต้นด้วยพรีเซ็ตเชิงเส้น
+  (Linear); ใช้พรีเซ็ตอื่นเฉพาะเมื่อต้องการการตอบสนองแบบไม่เชิงเส้น
 Use this if the wheel base behaves unexpectedly after tuning.: ใช้ปุ่มนี้หากฐานพวงมาลัยทำงานผิดปกติหลังจากปรับแต่ง
-Colors of the dash RPM indicator LEDs from low to high engine speed.: สีของไฟ LED แสดง RPM บนหน้าปัดจากรอบเครื่องต่ำไปสูง
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบไฟหน้าปัด สีเหล่านี้ไม่ถูกบันทึกลงในหน้าปัด
+Colors of the dash RPM indicator LEDs from low to high engine speed.: สีของไฟ LED
+  แสดง RPM บนหน้าปัดจากรอบเครื่องต่ำไปสูง
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบไฟหน้าปัด
+  สีเหล่านี้ไม่ถูกบันทึกลงในหน้าปัด
 Default colors for the telemetry flag LEDs on the dash.: สีเริ่มต้นสำหรับไฟ LED ธงสัญญาณเทเลเมทรีบนหน้าปัด
 Green (low), Red (mid), Magenta (high): เขียว (ต่ำ), แดง (กลาง), ม่วงแดง (สูง)
 Only visible in RPM mode; tune per car and track.: มองเห็นได้เฉพาะในโหมด RPM; ปรับแต่งตามรถและสนามแข่ง
 RPM LED activation points as exact RPM values.: จุดติดของไฟ LED RPM เป็นค่ารอบเครื่องยนต์จริง
 RPM LED activation points as percentages of max RPM.: จุดติดของไฟ LED RPM เป็นเปอร์เซ็นต์ของรอบเครื่องยนต์สูงสุด
 Reset all dash indicator settings to their default values.: รีเซ็ตการตั้งค่าไฟแสดงสถานะหน้าปัดทั้งหมดเป็นค่าเริ่มต้น
-Run a preview of the dash RPM and flag indicator patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ RPM และไฟธงสัญญาณบนหน้าปัด
+Run a preview of the dash RPM and flag indicator patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ
+  RPM และไฟธงสัญญาณบนหน้าปัด
 Set colors that match your preferred flag meanings.: ตั้งค่าสีให้ตรงกับความหมายของธงสัญญาณที่คุณต้องการ
-Use distinct colors for each RPM range so they are easy to read at a glance.: ใช้สีที่แตกต่างกันในแต่ละช่วง RPM เพื่อให้อ่านค่าได้ง่ายในพริบตา
+Use distinct colors for each RPM range so they are easy to read at a glance.: ใช้สีที่แตกต่างกันในแต่ละช่วง
+  RPM เพื่อให้อ่านค่าได้ง่ายในพริบตา
 Use the Early/Normal/Late presets as a starting point.: ใช้พรีเซ็ต เร็ว/ปกติ/ช้า เป็นจุดเริ่มต้น
-Use this if LED timing or colors become inconsistent.: ใช้ปุ่มนี้หากจังหวะเวลาหรือสีของไฟ LED ไม่สอดคล้องกัน
-Use to verify LED placement and colors without launching a game.: ใช้เพื่อตรวจสอบตำแหน่งและสีของไฟ LED โดยไม่ต้องเปิดเกม
+Use this if LED timing or colors become inconsistent.: ใช้ปุ่มนี้หากจังหวะเวลาหรือสีของไฟ
+  LED ไม่สอดคล้องกัน
+Use to verify LED placement and colors without launching a game.: ใช้เพื่อตรวจสอบตำแหน่งและสีของไฟ
+  LED โดยไม่ต้องเปิดเกม
 Used only for the Test button preview.: ใช้สำหรับการแสดงตัวอย่างผ่านปุ่มทดสอบเท่านั้น
 No generic devices have been added to the detection fix list yet.: ยังไม่มีอุปกรณ์ทั่วไปถูกเพิ่มในรายการแก้ไขการตรวจจับ
 No suitable generic joysticks were found to add to the detection fix list.: ไม่พบจอยสติ๊กทั่วไปที่เหมาะสมสำหรับเพิ่มในรายการแก้ไขการตรวจจับ
 Return to the list of configured generic devices.: กลับไปยังรายการอุปกรณ์ทั่วไปที่ตั้งค่าไว้
 Use after reviewing available joysticks to add to the detection fix list.: ใช้หลังจากตรวจสอบจอยสติ๊กที่มีอยู่เพื่อเพิ่มลงในรายการแก้ไขการตรวจจับ
-Calibrate the H-pattern shifter gate positions.: ปรับเทียบตำแหน่งช่องเกียร์ของเกียร์แบบ H
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'ทำตามลำดับที่แสดงในแถว: R, 7, R, เกียร์ว่าง'
-Reset the H-pattern auto-blip settings to their default values.: รีเซ็ตการตั้งค่าเบิ้ลคันเร่งอัตโนมัติของเกียร์แบบ H เป็นค่าเริ่มต้น
+Calibrate the H-pattern shifter gate positions.: ปรับเทียบตำแหน่งช่องเกียร์ของเกียร์แบบ
+  H
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'ทำตามลำดับที่แสดงในแถว:
+  R, 7, R, เกียร์ว่าง'
+Reset the H-pattern auto-blip settings to their default values.: รีเซ็ตการตั้งค่าเบิ้ลคันเร่งอัตโนมัติของเกียร์แบบ
+  H เป็นค่าเริ่มต้น
 Use this if throttle blip behavior becomes inconsistent.: ใช้ปุ่มนี้หากการทำงานของการเบิ้ลคันเร่งไม่สม่ำเสมอ
 Calibrate the handbrake input range.: ปรับเทียบช่วงอินพุตของเบรกมือ
 Handbrake response curve from raw input to game output.: กราฟการตอบสนองเบรกมือจากอินพุตดิบไปยังเอาต์พุตในเกม
-Linear for a 1:1 response; use other presets only if you need a specific feel.: เชิงเส้นเพื่อการตอบสนองแบบ 1:1; ใช้พรีเซ็ตอื่นเฉพาะเมื่อต้องการความรู้สึกเฉพาะตัว
+Linear for a 1:1 response; use other presets only if you need a specific feel.: เชิงเส้นเพื่อการตอบสนองแบบ
+  1:1; ใช้พรีเซ็ตอื่นเฉพาะเมื่อต้องการความรู้สึกเฉพาะตัว
 Pull the handbrake fully once when prompted.: ดึงเบรกมือให้สุดหนึ่งครั้งเมื่อระบบแจ้ง
 Reset the handbrake settings to their default values.: รีเซ็ตการตั้งค่าเบรกมือเป็นค่าเริ่มต้น
 Use this if the handbrake response feels wrong after tuning.: ใช้ปุ่มนี้หากการตอบสนองของเบรกมือผิดปกติหลังจากปรับแต่ง
-Show information about the Boxflat application and version.: แสดงข้อมูลเกี่ยวกับแอปพลิเคชัน Boxflat และเวอร์ชัน
+Show information about the Boxflat application and version.: แสดงข้อมูลเกี่ยวกับแอปพลิเคชัน
+  Boxflat และเวอร์ชัน
 Use to check the installed version and project links.: ใช้เพื่อตรวจสอบเวอร์ชันที่ติดตั้งและลิงก์ของโปรเจกต์
-Apply workarounds so some games detect MOZA devices correctly.: ใช้วิธีแก้ไขชั่วคราวเพื่อให้บางเกมตรวจจับอุปกรณ์ MOZA ได้ถูกต้อง
-Automatically load the default preset when Boxflat starts.: โหลดพรีเซ็ตเริ่มต้นอัตโนมัติเมื่อเปิด Boxflat
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: ปิดเมื่อใช้ Proton 10+ หรือ Wine 10+; เปิดเฉพาะเมื่อเกมยังตรวจไม่พบพวงมาลัย
-Enable if you want Boxflat available without manually launching it.: เปิดใช้หากต้องการให้ Boxflat พร้อมใช้งานโดยไม่ต้องเปิดเอง
+Apply workarounds so some games detect MOZA devices correctly.: ใช้วิธีแก้ไขชั่วคราวเพื่อให้บางเกมตรวจจับอุปกรณ์
+  MOZA ได้ถูกต้อง
+Automatically load the default preset when Boxflat starts.: โหลดพรีเซ็ตเริ่มต้นอัตโนมัติเมื่อเปิด
+  Boxflat
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: ปิดเมื่อใช้
+  Proton 10+ หรือ Wine 10+; เปิดเฉพาะเมื่อเกมยังตรวจไม่พบพวงมาลัย
+Enable if you want Boxflat available without manually launching it.: เปิดใช้หากต้องการให้
+  Boxflat พร้อมใช้งานโดยไม่ต้องเปิดเอง
 Enable if you want your default preset applied at startup.: เปิดใช้หากต้องการให้พรีเซ็ตเริ่มต้นทำงานเมื่อเปิดแอป
 Enable only when running on startup with background mode active.: เปิดใช้เฉพาะเมื่อตั้งให้ทำงานตอนเปิดเครื่องร่วมกับโหมดทำงานเบื้องหลัง
 Enable to keep presets and device handling active.: เปิดใช้เพื่อให้พรีเซ็ตและการจัดการอุปกรณ์ทำงานต่อเนื่อง
-Enter a number; click Read first to see the current value.: ป้อนตัวเลข; กด อ่านค่า ก่อนเพื่อดูค่าปัจจุบัน
+Enter a number; click Read first to see the current value.: ป้อนตัวเลข; กด อ่านค่า
+  ก่อนเพื่อดูค่าปัจจุบัน
 Expose brake calibration controls in the Pedals panel.: แสดงตัวควบคุมการปรับเทียบเบรกในหน้าแป้นเหยียบ
 Keep Boxflat running in the background after the window is closed.: ให้ Boxflat ทำงานอยู่เบื้องหลังต่อไปหลังจากปิดหน้าต่างแล้ว
-Only enable if you need to recalibrate brake limits; use with care.: เปิดใช้เฉพาะเมื่อจำเป็นต้องปรับเทียบขีดจำกัดเบรกใหม่; ใช้ด้วยความระมัดระวัง
-Read the current value, write a new value, or open the command database.: อ่านค่าปัจจุบัน เขียนค่าใหม่ หรือเปิดฐานข้อมูลคำสั่ง
+Only enable if you need to recalibrate brake limits; use with care.: เปิดใช้เฉพาะเมื่อจำเป็นต้องปรับเทียบขีดจำกัดเบรกใหม่;
+  ใช้ด้วยความระมัดระวัง
+Read the current value, write a new value, or open the command database.: อ่านค่าปัจจุบัน
+  เขียนค่าใหม่ หรือเปิดฐานข้อมูลคำสั่ง
 Serial command name to read or write.: ชื่อคำสั่งซีเรียลที่ต้องการอ่านหรือเขียน
 Start Boxflat automatically when you log in.: เริ่มการทำงาน Boxflat อัตโนมัติเมื่อคุณเข้าสู่ระบบ
 Start Boxflat without showing the main window.: เริ่มการทำงาน Boxflat โดยไม่แสดงหน้าต่างหลัก
@@ -656,8 +744,10 @@ Use only if you know what the command does.: ใช้เฉพาะเมื�
 Value to send with the write command.: ค่าที่จะส่งพร้อมคำสั่งเขียน
 Use this if the pedal response feels wrong after tuning.: ใช้ปุ่มนี้หากการตอบสนองของแป้นเหยียบผิดปกติหลังจากปรับแต่ง
 Choose which device settings are included when saving or loading this preset.: เลือกว่าจะรวมการตั้งค่าอุปกรณ์ใดบ้างเมื่อบันทึกหรือโหลดพรีเซ็ตนี้
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: นำเข้าไฟล์พรีเซ็ต .yml ของ Boxflat จากเครื่องของคุณ หรือเปิดโฟลเดอร์พรีเซ็ต
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: นำเข้าไฟล์พรีเซ็ต .yml ที่แชร์มา แล้วกด โหลด เพื่อนำไปใช้กับฮาร์ดแวร์ Moza ของคุณ
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: นำเข้าไฟล์พรีเซ็ต
+  .yml ของ Boxflat จากเครื่องของคุณ หรือเปิดโฟลเดอร์พรีเซ็ต
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: นำเข้าไฟล์พรีเซ็ต
+  .yml ที่แชร์มา แล้วกด โหลด เพื่อนำไปใช้กับฮาร์ดแวร์ Moza ของคุณ
 Include only the devices you want the preset to control.: รวมเฉพาะอุปกรณ์ที่คุณต้องการให้พรีเซ็ตนี้ควบคุม
 Make sure the desired devices are included before saving.: ตรวจสอบให้แน่ใจว่าได้รวมอุปกรณ์ที่ต้องการแล้วก่อนบันทึก
 Name for the preset being saved.: ชื่อสำหรับพรีเซ็ตที่กำลังจะบันทึก
@@ -666,52 +756,70 @@ Use a descriptive name that identifies the car or game.: ใช้ชื่อ�
 Color of the first sequential shifter LED.: สีของไฟ LED ดวงแรกบนเกียร์ซีเควนเชียล
 Color of the second sequential shifter LED.: สีของไฟ LED ดวงที่สองบนเกียร์ซีเควนเชียล
 Reset the sequential shifter settings to their default values.: รีเซ็ตการตั้งค่าเกียร์ซีเควนเชียลเป็นค่าเริ่มต้น
-Use this if shift direction or LED behavior becomes inconsistent.: ใช้ปุ่มนี้หากทิศทางการเปลี่ยนเกียร์หรือการทำงานของไฟ LED ผิดปกติ
+Use this if shift direction or LED behavior becomes inconsistent.: ใช้ปุ่มนี้หากทิศทางการเปลี่ยนเกียร์หรือการทำงานของไฟ
+  LED ผิดปกติ
 Reset all multifunction stalk compatibility settings to their default values.: รีเซ็ตการตั้งค่าความเข้ากันได้ของก้านควบคุมอเนกประสงค์ทั้งหมดเป็นค่าเริ่มต้น
-Use this if turn signals, headlights, or wipers behave unexpectedly.: ใช้ปุ่มนี้หากไฟเลี้ยว ไฟหน้า หรือที่ปัดน้ำฝนทำงานผิดปกติ
+Use this if turn signals, headlights, or wipers behave unexpectedly.: ใช้ปุ่มนี้หากไฟเลี้ยว
+  ไฟหน้า หรือที่ปัดน้ำฝนทำงานผิดปกติ
 Calibrate the analog clutch paddle range.: ปรับเทียบช่วงการทำงานของแป้นคลัตช์แบบแอนะล็อก
 Color of the idle LED effect on the wheel.: สีของเอฟเฟกต์ LED โหมดว่างบนพวงมาลัย
 Colors of the RGB buttons on the wheel.: สีของปุ่มไฟ RGB บนพวงมาลัย
-Colors of the RPM indicator LEDs from low to high engine speed.: สีของไฟ LED แสดง RPM จากรอบเครื่องต่ำไปสูง
-Colors of the additional TSW/Racing-style button cluster.: สีของกลุ่มปุ่มเพิ่มเติมแบบ TSW/Racing
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบเทเลเมทรี สีเหล่านี้ไม่ถูกบันทึกลงในพวงมาลัย
+Colors of the RPM indicator LEDs from low to high engine speed.: สีของไฟ LED แสดง
+  RPM จากรอบเครื่องต่ำไปสูง
+Colors of the additional TSW/Racing-style button cluster.: สีของกลุ่มปุ่มเพิ่มเติมแบบ
+  TSW/Racing
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบเทเลเมทรี
+  สีเหล่านี้ไม่ถูกบันทึกลงในพวงมาลัย
 Copy the current telemetry idle effect and interval to the button idle settings.: คัดลอกเอฟเฟกต์และช่วงเวลาโหมดว่างของเทเลเมทรีปัจจุบันไปยังการตั้งค่าโหมดว่างของปุ่ม
 Follow the on-screen instructions and fully depress both paddles.: ทำตามคำแนะนำบนหน้าจอและกดแป้นทั้งสองข้างให้สุด
 Green (low), Red (mid), Blue (high): เขียว (ต่ำ), แดง (กลาง), น้ำเงิน (สูง)
-Only visible on wheels that have the extra TSW buttons.: มองเห็นได้เฉพาะบนพวงมาลัยที่มีปุ่ม TSW เสริมเท่านั้น
+Only visible on wheels that have the extra TSW buttons.: มองเห็นได้เฉพาะบนพวงมาลัยที่มีปุ่ม
+  TSW เสริมเท่านั้น
 Reset all wheel settings to their default values.: รีเซ็ตการตั้งค่าพวงมาลัยทั้งหมดเป็นค่าเริ่มต้น
-Run a preview of the RPM and button LED telemetry patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ LED เทเลเมทรีของ RPM และปุ่มกด
+Run a preview of the RPM and button LED telemetry patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ
+  LED เทเลเมทรีของ RPM และปุ่มกด
 Set per-button colors to help identify controls in the dark.: ตั้งค่าสีแยกแต่ละปุ่มเพื่อช่วยให้มองเห็นปุ่มควบคุมในที่มืด
-Use this if LED, paddle, or button behavior becomes inconsistent.: ใช้ปุ่มนี้หากการทำงานของ LED แป้น หรือปุ่มกดผิดปกติ
-Use this to keep button and RPM idle animations consistent.: ใช้เพื่อให้อนิเมชันโหมดว่างของปุ่มกดและไฟ RPM สอดคล้องกัน
+Use this if LED, paddle, or button behavior becomes inconsistent.: ใช้ปุ่มนี้หากการทำงานของ
+  LED แป้น หรือปุ่มกดผิดปกติ
+Use this to keep button and RPM idle animations consistent.: ใช้เพื่อให้อนิเมชันโหมดว่างของปุ่มกดและไฟ
+  RPM สอดคล้องกัน
 White: สีขาว
 White or any dim color to avoid distraction.: สีขาวหรือสีโทนมืดเพื่อไม่ให้รบกวนสายตา
 Calibrate the analog clutch paddle range for older wheel firmware.: ปรับเทียบช่วงแป้นคลัตช์แอนะล็อกสำหรับเฟิร์มแวร์พวงมาลัยรุ่นเก่า
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: สีของไฟ LED แสดง RPM บนพวงมาลัยรุ่นเก่าจากรอบเครื่องต่ำไปสูง
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบไฟบนพวงมาลัย สีเหล่านี้ไม่ถูกบันทึกลงในพวงมาลัย
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: สีของไฟ
+  LED แสดง RPM บนพวงมาลัยรุ่นเก่าจากรอบเครื่องต่ำไปสูง
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: สีที่ใช้ระหว่างลำดับการทดสอบกะพริบไฟบนพวงมาลัย
+  สีเหล่านี้ไม่ถูกบันทึกลงในพวงมาลัย
 Reset all old-wheel settings to their default values.: รีเซ็ตการตั้งค่าพวงมาลัยรุ่นเก่าทั้งหมดเป็นค่าเริ่มต้น
-Run a preview of the older wheel's RPM LED patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ LED RPM ของพวงมาลัยรุ่นเก่า
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: ใช้ปุ่มนี้หากการทำงานของ LED แป้น หรือปุ่มกดบนพวงมาลัยรุ่นเก่าผิดปกติ
+Run a preview of the older wheel's RPM LED patterns.: เริ่มแสดงตัวอย่างรูปแบบไฟ LED
+  RPM ของพวงมาลัยรุ่นเก่า
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: ใช้ปุ่มนี้หากการทำงานของ
+  LED แป้น หรือปุ่มกดบนพวงมาลัยรุ่นเก่าผิดปกติ
 Language changed: เปลี่ยนภาษาแล้ว
 Restart qBoxflat now to apply the selected language?: รีสตาร์ท qBoxflat ตอนนี้เพื่อใช้งานภาษาที่เลือกหรือไม่?
 You can keep using qBoxflat and restart later.: คุณสามารถใช้งาน qBoxflat ต่อไปและรีสตาร์ทภายหลังได้
 Restart now: รีสตาร์ทตอนนี้
 Later: ภายหลัง
 Restart failed: รีสตาร์ทไม่สำเร็จ
-qBoxflat could not be restarted. Please start it again manually.: ไม่สามารถรีสตาร์ท qBoxflat ได้ โปรดเปิดแอปขึ้นมาใหม่อีกครั้งด้วยตนเอง
+qBoxflat could not be restarted. Please start it again manually.: ไม่สามารถรีสตาร์ท
+  qBoxflat ได้ โปรดเปิดแอปขึ้นมาใหม่อีกครั้งด้วยตนเอง
 Apply the selected language now?: ใช้งานภาษาที่เลือกตอนนี้เลยหรือไม่?
 Apply now: ใช้งานตอนนี้
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +854,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'พอร์ต Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

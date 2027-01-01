@@ -56,7 +56,6 @@ Preset loaded: Пресет загружен
 Running in the background: Работа в фоновом режиме
 You can disable this behavior in Other settings: Это можно отключить в разделе «Прочее»
 Moza Racing software suite — Qt6/KDE edition: Пакет ПО Moza Racing — редакция Qt6/KDE
-'Qt/KDE port: {author}': 'Порт Qt/KDE: {author}'
 'Upstream Boxflat: {author}': 'Оригинальный Boxflat: {author}'
 'License: {license}': 'Лицензия: {license}'
 Links: Ссылки
@@ -74,10 +73,13 @@ Releases: Релизы
 Checking for updates...: Проверка обновлений...
 'Current version: v{version}': 'Текущая версия: v{version}'
 'Update available: v{version}': 'Доступно обновление: v{version}'
-'You are using the latest version (v{version})': 'У вас установлена последняя версия (v{version})'
+You are using the latest version (v{version}): У вас установлена последняя версия
+  (v{version})
 'Could not check for updates: {error}': 'Не удалось проверить обновления: {error}'
-Updates are managed by Snap Store (snap refresh qboxflat): Обновления управляются через Snap Store (snap refresh qboxflat)
-'Updates are managed by Flatpak (flatpak update {app_id})': 'Обновления управляются через Flatpak (flatpak update {app_id})'
+Updates are managed by Snap Store (snap refresh qboxflat): Обновления управляются
+  через Snap Store (snap refresh qboxflat)
+Updates are managed by Flatpak (flatpak update {app_id}): Обновления управляются через
+  Flatpak (flatpak update {app_id})
 Range: Диапазон
 Default: По умолчанию
 Recommended: Рекомендуется
@@ -920,27 +922,34 @@ Run a preview of the older wheel's RPM LED patterns.: Запустить пре�
   оборотов старого руля.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Используйте
   при сбое LED, лепестков или кнопок на старом руле.
-
-"Language changed": "Язык изменён"
-"Restart qBoxflat now to apply the selected language?": "Перезапустить qBoxflat сейчас, чтобы применить выбранный язык?"
-"You can keep using qBoxflat and restart later.": "Можно продолжить работу и перезапустить qBoxflat позже."
-"Restart now": "Перезапустить сейчас"
-"Later": "Позже"
-"Restart failed": "Не удалось перезапустить"
-"qBoxflat could not be restarted. Please start it again manually.": "Не удалось перезапустить qBoxflat. Запустите его вручную."
-"Apply the selected language now?": "Применить выбранный язык сейчас?"
-"Apply now": "Применить сейчас"
-"Filter by Base": "Фильтр по базе"
-"Show presets for a specific wheelbase": "Показать пресеты для конкретной базы"
-"Filter by Game": "Фильтр по игре"
-"Show presets for a specific game": "Показать пресеты для конкретной игры"
-"Filter the preset list by wheel base or device family.": "Отфильтровать список пресетов по рулевой базе или линейке устройств."
-"Select your wheel base to hide unrelated presets.": "Выберите свою рулевую базу, чтобы скрыть неподходящие пресеты."
-"Filter the preset list by game or simulator.": "Отфильтровать список пресетов по игре или симулятору."
-"Select a game to quickly find matching presets.": "Выберите игру, чтобы быстро найти подходящие пресеты."
-"All": "Все"
-"Load or configure the '{name}' preset.": "Загрузить или настроить пресет «{name}»."
-"Load applies settings immediately; Settings changes the preset metadata.": "«Загрузить» сразу применяет настройки; «Настройки» изменяет метаданные пресета."
+Language changed: Язык изменён
+Restart qBoxflat now to apply the selected language?: Перезапустить qBoxflat сейчас,
+  чтобы применить выбранный язык?
+You can keep using qBoxflat and restart later.: Можно продолжить работу и перезапустить
+  qBoxflat позже.
+Restart now: Перезапустить сейчас
+Later: Позже
+Restart failed: Не удалось перезапустить
+qBoxflat could not be restarted. Please start it again manually.: Не удалось перезапустить
+  qBoxflat. Запустите его вручную.
+Apply the selected language now?: Применить выбранный язык сейчас?
+Apply now: Применить сейчас
+Filter by Base: Фильтр по базе
+Show presets for a specific wheelbase: Показать пресеты для конкретной базы
+Filter by Game: Фильтр по игре
+Show presets for a specific game: Показать пресеты для конкретной игры
+Filter the preset list by wheel base or device family.: Отфильтровать список пресетов
+  по рулевой базе или линейке устройств.
+Select your wheel base to hide unrelated presets.: Выберите свою рулевую базу, чтобы
+  скрыть неподходящие пресеты.
+Filter the preset list by game or simulator.: Отфильтровать список пресетов по игре
+  или симулятору.
+Select a game to quickly find matching presets.: Выберите игру, чтобы быстро найти
+  подходящие пресеты.
+All: Все
+Load or configure the '{name}' preset.: Загрузить или настроить пресет «{name}».
+Load applies settings immediately; Settings changes the preset metadata.: «Загрузить»
+  сразу применяет настройки; «Настройки» изменяет метаданные пресета.
 Throttle Curve: Кривая газа
 Brake Curve: Кривая тормоза
 Clutch Curve: Кривая сцепления
@@ -962,3 +971,5 @@ Clutch response curve from raw input to game output.: Кривая отклик�
   мягкий отклик в начале хода для точного дозирования и быстрый рост ближе к концу.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Параболическая:
   быстрый и сильный отклик в начале хода, который сглаживается ближе к полному нажатию.'
+'Qt port: {author}': 'Порт Qt: {author}'
+Community software for Moza Racing: ПО от сообщества для Moza Racing

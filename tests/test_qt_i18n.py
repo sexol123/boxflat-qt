@@ -85,7 +85,7 @@ class TestQtI18n(unittest.TestCase):
                 continue
             with self.subTest(lang=lang):
                 loaded = load_translations(lang, DATA_PATH)
-                self.assertEqual(len(loaded), 734)
+                self.assertEqual(len(loaded), 735)
                 self.assertTrue(all(value.strip() for value in loaded.values()))
                 self.assertTrue(translation_available(lang, DATA_PATH))
         self.assertEqual(normalize_language_code("zh_CN.UTF-8"), "zh")

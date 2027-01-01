@@ -172,3 +172,40 @@ jobs:
           else
             echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
           fi
+
+      - name: Publish APT repository to GitHub Pages
+        env:
+          RPM_SIGNING_KEY: ${{ secrets.RPM_SIGNING_KEY }}
+          RPM_SIGNING_KEY_ID: ${{ secrets.RPM_SIGNING_KEY_ID }}
+        run: |
+          if [ -z "$RPM_SIGNING_KEY" ] || [ -z "$RPM_SIGNING_KEY_ID" ]; then
+            echo "Skipping APT repo publish: RPM_SIGNING_KEY or RPM_SIGNING_KEY_ID is not set."
+            exit 0
+          fi
+          export GNUPGHOME="$RUNNER_TEMP/apt-gnupg"
+          mkdir -m 700 -p "$GNUPGHOME"
+          printf 'no-tty\npinentry-mode loopback\nbatch\n' > "$GNUPGHOME/gpg.conf"
+          printf 'allow-loopback-pinentry\n' > "$GNUPGHOME/gpg-agent.conf"
+          printf '%s' "$RPM_SIGNING_KEY" | gpg --batch --import
+          GH_PAGES_DIR="$RUNNER_TEMP/gh-pages"
+          git fetch origin gh-pages:gh-pages || true
+          if git show-ref --verify --quiet refs/heads/gh-pages; then
+            git worktree add "$GH_PAGES_DIR" gh-pages
+          else
+            git worktree add --orphan -b gh-pages "$GH_PAGES_DIR"
+          fi
+          for deb in dist/qboxflat_*.deb; do
+            python3 tools/build_apt_repo.py \
+              --deb "$deb" \
+              --output-dir "$GH_PAGES_DIR/apt" \
+              --gpg-key-id "$RPM_SIGNING_KEY_ID" \
+              --site-root "$GH_PAGES_DIR"
+          done
+          git -C "$GH_PAGES_DIR" config user.name "github-actions[bot]"
+          git -C "$GH_PAGES_DIR" config user.email "github-actions[bot]@users.noreply.github.com"
+          git -C "$GH_PAGES_DIR" add -A
+          if ! git -C "$GH_PAGES_DIR" diff --cached --quiet; then
+            git -C "$GH_PAGES_DIR" commit -m "apt: publish qboxflat ${GITHUB_REF_NAME#v}"
+            git -C "$GH_PAGES_DIR" push origin gh-pages
+          fi
+          git worktree remove --force "$GH_PAGES_DIR" || true

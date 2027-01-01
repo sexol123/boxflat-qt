@@ -210,6 +210,12 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_deb_package.py",),
     ),
     PolicyEntry(
+        "tools/build_apt_repo.py",
+        CATEGORY_FORK_OWNED,
+        "Generates and GPG-signs the static GitHub Pages APT repository for qBoxflat .deb packages.",
+        ("tests/test_apt_repo.py",),
+    ),
+    PolicyEntry(
         "tools/build_rpm.py",
         CATEGORY_FORK_OWNED,
         "Builds a Qt-only noarch RPM and derives Requires from the host RPM owners of installed Python modules.",

@@ -22,6 +22,7 @@
    - Run `python3 tools/upstream_sync.py --no-fetch` and confirm the sync report is clean (`unclassified=0`, no policy violations).
    - Run `python3 tools/check_project.py` and confirm exit code `0` before finishing any task or preparing a commit.
    - Validate AppStream metadata with `appstreamcli validate --no-net io.github.sexol123.qBoxflat.metainfo.xml`.
+   - **Review documentation manually** (`README.md`, `README-QT.md`, `CONTRIBUTING.md`, and AppStream release notes) for accuracy and logical consistency whenever user-facing behavior, packaging, workflows, or versions change — automated checks alone do not catch stale prose.
    - Do not create release tags or publish GitHub Releases without explicit confirmation.
 7. **Git Flow & lightweight branching (solo-dev friendly):**
    - `main` holds stable releases (`v*` tags); `dev` is the integration branch.

@@ -159,6 +159,7 @@ Whenever fork branding, repository URLs, or release versions change, audit every
 ## 7. Mandatory Testing & Verification Gate
 
 **Rule:** Every new module/helper/widget/installer/Flatpak behavior MUST have automated tests in `tests/` under `QT_QPA_PLATFORM=offscreen` without Moza hardware.
+**Documentation rule:** Before finishing a feature or cutting a release, manually review `README.md`, `README-QT.md`, `CONTRIBUTING.md`, and `io.github.sexol123.qBoxflat.metainfo.xml` for accuracy and logical consistency — automated tests do not catch stale or incomplete prose.
 
 Run before every commit (and after every upstream sync):
 

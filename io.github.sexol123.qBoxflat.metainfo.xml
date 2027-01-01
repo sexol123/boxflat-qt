@@ -104,7 +104,16 @@
   <update_contact>serhii.maleev@gmail.com</update_contact>
 
   <releases>
-    <release version="0.3.0" date="2026-12-30">
+        <release version="0.3.1" date="2027-01-01">
+      <description>
+        <ul>
+          <li>Add a manual Check for updates button in the About tab (with store-managed hints for Snap and Flatpak)</li>
+          <li>Remember the last manually selected preset across restarts and fix default preset switching when filenames share substrings or are renamed</li>
+          <li>Localize pedal curve labels and Input bar, and add distinct tooltips for Linear, S Curve, Exponential, and Parabolic curve presets</li>
+        </ul>
+      </description>
+    </release>
+<release version="0.3.0" date="2026-12-30">
       <description>
         <ul>
           <li>Strict Snap support: snapctl device-access quick-tip dialog, snapd autostart, amd64 platforms, and thread-based SerialHandler fallback.</li>

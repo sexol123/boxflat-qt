@@ -104,7 +104,16 @@
   <update_contact>serhii.maleev@gmail.com</update_contact>
 
   <releases>
-        <release version="0.3.1" date="2027-01-01">
+            <release version="0.3.2" date="2027-01-01">
+      <description>
+        <ul>
+          <li>Enforce a single auto-activated preset per game process and ignore duplicate process links</li>
+          <li>Filter the tray Presets submenu by the active Base and Game filters</li>
+          <li>Update translations across Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Turkish, and Chinese</li>
+        </ul>
+      </description>
+    </release>
+<release version="0.3.1" date="2027-01-01">
       <description>
         <ul>
           <li>Add a manual Check for updates button in the About tab (with store-managed hints for Snap and Flatpak)</li>

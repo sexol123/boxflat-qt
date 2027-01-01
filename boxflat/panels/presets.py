@@ -337,6 +337,7 @@ class PresetSettings(SettingsPanel):
             from boxflat.ui_qt.presets_io import classify_preset_tags, sort_base_tags
 
         preset_count = 0
+        seen_processes: set[str] = set()
         for file in files:
             filepath = os.path.join(self._presets_path, file)
             if not os.path.isfile(filepath):
@@ -358,9 +359,14 @@ class PresetSettings(SettingsPanel):
             self._add_row(row)
 
             pm.set_name(file)
-            process = pm.get_linked_process()
-            self._observer.register_process(process)
-            self._observer.subscribe(process, self._load_preset, preset_name, True)
+            process = pm.get_linked_process().strip()
+            if process:
+                if process in seen_processes:
+                    print(f"Skipping duplicate process link '{process}' on preset '{preset_name}'")
+                else:
+                    seen_processes.add(process)
+                    self._observer.register_process(process)
+                    self._observer.subscribe(process, self._load_preset, preset_name, True)
 
             if os.environ.get("BOXFLAT_UI") == "qt":
                 pdata = pm._get_preset_data()
@@ -484,7 +490,10 @@ class PresetSettings(SettingsPanel):
         pm.set_path(self._presets_path)
         pm.set_name(file_name)
 
-        if not pm.is_default():
+        is_default = pm.is_default()
+        linked_process = pm.get_linked_process().strip()
+
+        if not is_default and not linked_process:
             self.list_presets()
             return
 
@@ -498,7 +507,10 @@ class PresetSettings(SettingsPanel):
                 continue
 
             pm.set_name(file)
-            pm.set_default(False)
+            if is_default:
+                pm.set_default(False)
+            if linked_process and pm.get_linked_process().strip() == linked_process:
+                pm.set_linked_process("")
 
         self.list_presets()
 

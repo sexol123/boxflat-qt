@@ -938,3 +938,23 @@ Updates are managed by Snap Store (snap refresh qboxflat): Updates are managed b
   Snap Store (snap refresh qboxflat)
 Updates are managed by Flatpak (flatpak update {app_id}): Updates are managed by Flatpak
   (flatpak update {app_id})
+Throttle Curve: Throttle Curve
+Brake Curve: Brake Curve
+Clutch Curve: Clutch Curve
+Throttle Range: Throttle Range
+Brake Range: Brake Range
+Clutch Range: Clutch Range
+Throttle response curve from raw input to game output.: Throttle response curve from
+  raw input to game output.
+Brake response curve from raw input to game output.: Brake response curve from raw
+  input to game output.
+Clutch response curve from raw input to game output.: Clutch response curve from raw
+  input to game output.
+'Linear (1:1): output matches physical pedal or lever travel directly.': 'Linear (1:1):
+  output matches physical pedal or lever travel directly.'
+'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'S
+  Curve: softer sensitivity near the start and end, sharper response in the middle.'
+'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Exponential:
+  gentle response at the beginning for fine control, ramping up rapidly later.'
+'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
+  strong, immediate response early in the travel that tapers off toward full press.'

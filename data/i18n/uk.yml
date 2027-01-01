@@ -944,3 +944,23 @@ Use this if LED, paddle, or button behavior becomes inconsistent on an older whe
 "All": "Усі"
 "Load or configure the '{name}' preset.": "Завантажити або налаштувати пресет «{name}»."
 "Load applies settings immediately; Settings changes the preset metadata.": "«Завантажити» одразу застосовує налаштування; «Налаштування» змінює метадані пресета."
+Throttle Curve: Крива газу
+Brake Curve: Крива гальма
+Clutch Curve: Крива зчеплення
+Throttle Range: Діапазон газу
+Brake Range: Діапазон гальма
+Clutch Range: Діапазон зчеплення
+Throttle response curve from raw input to game output.: Крива відгуку педалі газу
+  від фізичного ходу до сигналу в грі.
+Brake response curve from raw input to game output.: Крива відгуку педалі гальма від
+  фізичного ходу до сигналу в грі.
+Clutch response curve from raw input to game output.: Крива відгуку педалі зчеплення
+  від фізичного ходу до сигналу в грі.
+'Linear (1:1): output matches physical pedal or lever travel directly.': 'Лінійна
+  (1:1): вихідний сигнал точно відповідає фізичному ходу педалі чи важеля.'
+'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'S-крива:
+  м’якша чутливість на початку й у кінці ходу та різкіший відгук посередині.'
+'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Експоненційна:
+  плавний відгук на початку ходу для точного дозування та швидке зростання далі.'
+'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Параболічна:
+  швидкий і сильний відгук на початку ходу, що згладжується до повного натискання.'

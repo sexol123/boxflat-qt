@@ -44,7 +44,8 @@ class PresetSettings(SettingsPanel):
         self.list_presets()
 
         if self._settings.read_setting("default-preset-on-startup"):
-            Thread(target=self._load_default, args=[5], daemon=True).start()
+            target = self._load_startup_preset if os.environ.get("BOXFLAT_UI") == "qt" else self._load_default
+            Thread(target=target, args=[5], daemon=True).start()
 
 
     def prepare_ui(self):
@@ -232,6 +233,7 @@ class PresetSettings(SettingsPanel):
 
         if not automatic and not default:
             if os.environ.get("BOXFLAT_UI") == "qt":
+                self._settings.write_setting(preset_name, "last-preset")
                 self.show_toast(f"Loaded preset \"{preset_name}\"", 2)
             return
 
@@ -309,11 +311,14 @@ class PresetSettings(SettingsPanel):
                     "recommended": "Select a game to quickly find matching presets."
                 })
 
+        previous_active = self._active_preset_name
         self._observer.deregister_all_processes()
         self._default_preset = None
         self._last_logged_default = None
         self._active_preset_name = None
         self._preset_load_buttons = []
+        if os.environ.get("BOXFLAT_UI") == "qt" and self._presets_list_group is not None:
+            self._presets_list_group.set_description("")
 
         if not os.path.exists(self._presets_path):
             if os.environ.get("BOXFLAT_UI") == "qt":
@@ -398,10 +403,14 @@ class PresetSettings(SettingsPanel):
             self._empty_filter_row.set_present(0)
             self._add_row(BoxflatLabelRow("No presets saved yet", "Save your current settings above or import a .yml preset"))
 
+        if os.environ.get("BOXFLAT_UI") == "qt":
+            candidate = previous_active or str(self._settings.read_setting("last-preset") or "").removesuffix(".yml")
+            if candidate and os.path.isfile(os.path.join(self._presets_path, f"{candidate}.yml")):
+                self._active_preset_name = candidate
+            self._update_active_preset_buttons()
+
         if self._application is not None and hasattr(self._application, "refresh_tray_presets"):
             GLib.idle_add(self._application.refresh_tray_presets)
-        if os.environ.get("BOXFLAT_UI") == "qt":
-            self._update_active_preset_buttons()
 
     def _update_active_preset_buttons(self):
         for preset_name, load_btn in self._preset_load_buttons:
@@ -479,8 +488,9 @@ class PresetSettings(SettingsPanel):
             self.list_presets()
             return
 
+        target_file = file_name if file_name.endswith(".yml") else f"{file_name}.yml"
         for file in files:
-            if file_name in file:
+            if file == target_file:
                 continue
 
             filepath = os.path.join(self._presets_path, file)
@@ -505,6 +515,16 @@ class PresetSettings(SettingsPanel):
         dialog.subscribe("delete", self._delete_preset)
         dialog.present(self._content)
 
+
+    def _load_startup_preset(self, delay: int = 0) -> None:
+        last_preset = str(self._settings.read_setting("last-preset") or "").removesuffix(".yml")
+        if last_preset and os.path.isfile(os.path.join(self._presets_path, f"{last_preset}.yml")):
+            if delay > 0:
+                sleep(delay)
+            print(f"Loading last selected preset: {last_preset}")
+            self._load_preset(last_preset, default=True)
+            return
+        self._load_default(delay)
 
     def _load_default(self, delay: int=0) -> None:
         if not self._default_preset:

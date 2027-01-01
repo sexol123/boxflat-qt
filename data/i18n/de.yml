@@ -56,7 +56,6 @@ Preset loaded: Voreinstellung geladen
 Running in the background: Läuft im Hintergrund
 You can disable this behavior in Other settings: Sie können dies unter Sonstiges deaktivieren
 Moza Racing software suite — Qt6/KDE edition: Moza Racing Software-Suite — Qt6/KDE-Edition
-'Qt/KDE port: {author}': 'Qt/KDE-Portierung: {author}'
 'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
 'License: {license}': 'Lizenz: {license}'
 Links: Links
@@ -909,27 +908,34 @@ Run a preview of the older wheel's RPM LED patterns.: Vorschau der Drehzahl-LED-
   älterer Lenkräder starten.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Verwenden,
   falls LEDs, Wippen oder Tasten am älteren Lenkrad spinnen.
-
-"Language changed": "Sprache geändert"
-"Restart qBoxflat now to apply the selected language?": "qBoxflat jetzt neu starten, um die gewählte Sprache anzuwenden?"
-"You can keep using qBoxflat and restart later.": "Sie können qBoxflat weiter verwenden und später neu starten."
-"Restart now": "Jetzt neu starten"
-"Later": "Später"
-"Restart failed": "Neustart fehlgeschlagen"
-"qBoxflat could not be restarted. Please start it again manually.": "qBoxflat konnte nicht neu gestartet werden. Bitte starten Sie es manuell erneut."
-"Apply the selected language now?": "Gewählte Sprache jetzt anwenden?"
-"Apply now": "Jetzt anwenden"
-"Filter by Base": "Nach Wheelbase filtern"
-"Show presets for a specific wheelbase": "Presets für eine bestimmte Wheelbase anzeigen"
-"Filter by Game": "Nach Spiel filtern"
-"Show presets for a specific game": "Presets für ein bestimmtes Spiel anzeigen"
-"Filter the preset list by wheel base or device family.": "Preset-Liste nach Wheelbase oder Gerätefamilie filtern."
-"Select your wheel base to hide unrelated presets.": "Wähle deine Wheelbase, um unpassende Presets auszublenden."
-"Filter the preset list by game or simulator.": "Preset-Liste nach Spiel oder Simulator filtern."
-"Select a game to quickly find matching presets.": "Wähle ein Spiel, um schnell passende Presets zu finden."
-"All": "Alle"
-"Load or configure the '{name}' preset.": "Preset „{name}“ laden oder konfigurieren."
-"Load applies settings immediately; Settings changes the preset metadata.": "„Laden“ übernimmt Einstellungen sofort; „Einstellungen“ ändert die Preset-Metadaten."
+Language changed: Sprache geändert
+Restart qBoxflat now to apply the selected language?: qBoxflat jetzt neu starten,
+  um die gewählte Sprache anzuwenden?
+You can keep using qBoxflat and restart later.: Sie können qBoxflat weiter verwenden
+  und später neu starten.
+Restart now: Jetzt neu starten
+Later: Später
+Restart failed: Neustart fehlgeschlagen
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat konnte
+  nicht neu gestartet werden. Bitte starten Sie es manuell erneut.
+Apply the selected language now?: Gewählte Sprache jetzt anwenden?
+Apply now: Jetzt anwenden
+Filter by Base: Nach Wheelbase filtern
+Show presets for a specific wheelbase: Presets für eine bestimmte Wheelbase anzeigen
+Filter by Game: Nach Spiel filtern
+Show presets for a specific game: Presets für ein bestimmtes Spiel anzeigen
+Filter the preset list by wheel base or device family.: Preset-Liste nach Wheelbase
+  oder Gerätefamilie filtern.
+Select your wheel base to hide unrelated presets.: Wähle deine Wheelbase, um unpassende
+  Presets auszublenden.
+Filter the preset list by game or simulator.: Preset-Liste nach Spiel oder Simulator
+  filtern.
+Select a game to quickly find matching presets.: Wähle ein Spiel, um schnell passende
+  Presets zu finden.
+All: Alle
+Load or configure the '{name}' preset.: Preset „{name}“ laden oder konfigurieren.
+Load applies settings immediately; Settings changes the preset metadata.: „Laden“
+  übernimmt Einstellungen sofort; „Einstellungen“ ändert die Preset-Metadaten.
 Updates: Aktualisierungen
 Check for updates: Nach Aktualisierungen suchen
 Check: Prüfen
@@ -965,3 +971,5 @@ Clutch response curve from raw input to game output.: Kupplungs-Ansprechkurve vo
   Sanfte Reaktion am Anfang für feine Kontrolle, später schneller Anstieg.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolisch:
   Starke, sofortige Reaktion zu Beginn, die zum Ende hin abflacht.'
+'Qt port: {author}': 'Qt-Portierung: {author}'
+Community software for Moza Racing: Community-Software für Moza Racing

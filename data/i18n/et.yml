@@ -54,9 +54,10 @@ Quit: Välju
 Preset loaded: Eelseade laaditud
 'Active preset: {preset}': 'Aktiivne eelseade: {preset}'
 Running in the background: Töötab taustal
-You can disable this behavior in Other settings: Saate selle käitumise keelata jaotises Muud seaded
-Moza Racing software suite — Qt6/KDE edition: Moza Racing tarkvarakomplekt — Qt6/KDE väljaanne
-'Qt/KDE port: {author}': 'Qt/KDE port: {author}'
+You can disable this behavior in Other settings: Saate selle käitumise keelata jaotises
+  Muud seaded
+Moza Racing software suite — Qt6/KDE edition: Moza Racing tarkvarakomplekt — Qt6/KDE
+  väljaanne
 'Upstream Boxflat: {author}': 'Algne Boxflat: {author}'
 'License: {license}': 'Litsents: {license}'
 Links: Lingid
@@ -142,18 +143,22 @@ Run in the background: Tööta taustal
 Run on startup: Käivita süsteemi käivitumisel
 Start hidden: Käivita peidetuna
 Language: Keel
-Restart qBoxflat to apply language changes: Keelemuudatuste rakendamiseks taaskäivitage qBoxflat
+Restart qBoxflat to apply language changes: Keelemuudatuste rakendamiseks taaskäivitage
+  qBoxflat
 Automatic (system): Automaatne (süsteem)
 Select the interface language.: Valige kasutajaliidese keel.
-Use Automatic to follow your system locale, or choose a specific language.: Valige Automaatne süsteemi keele järgimiseks või valige kindel keel.
+Use Automatic to follow your system locale, or choose a specific language.: Valige
+  Automaatne süsteemi keele järgimiseks või valige kindel keel.
 Tray icon: Süsteemisalve ikoon
-Match system theme or pick a specific icon: Sobita süsteemi teemaga või vali kindel ikoon
+Match system theme or pick a specific icon: Sobita süsteemi teemaga või vali kindel
+  ikoon
 Automatic (follow theme): Automaatne (järgi teemat)
 Monochrome light: Ühevärviline hele
 Monochrome dark: Ühevärviline tume
 Full color (app icon): Täisvärviline (rakenduse ikoon)
 Select the system tray icon style.: Valige süsteemisalve ikooni stiil.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Automaatne sobitub heledate ja tumedate paneelidega või valige kindel ikoon.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automaatne sobitub
+  heledate ja tumedate paneelidega või valige kindel ikoon.
 Custom command: Kohandatud käsk
 Command name: Käsu nimi
 Value: Väärtus
@@ -181,8 +186,10 @@ Preset Name: Eelseade nimi
 Preset files: Eelseade failid
 Preset list: Eelseadete loend
 No presets saved yet: Ühtegi eelseadet pole veel salvestatud
-Import a .yml preset from disk or open the presets folder: Impordi .yml eelseade kettalt või ava eelseadete kaust
-Save your current settings above or import a .yml preset: Salvestage praegused seaded ülal või importige .yml eelseade
+Import a .yml preset from disk or open the presets folder: Impordi .yml eelseade kettalt
+  või ava eelseadete kaust
+Save your current settings above or import a .yml preset: Salvestage praegused seaded
+  ülal või importige .yml eelseade
 Indicator modes: Näidikurežiimid
 RPM settings: Pöörete seaded
 Timings: Ajastused
@@ -258,7 +265,8 @@ Flag Default Colors: Lippude vaikevärvid
 Flags: Lipud
 Flags Indicator: Lippude näidik
 Follow instructions here: Järgige siinseid juhiseid
-For games that only have on/off headlights: Mängudele, millel on ainult sees/väljas esituled
+For games that only have on/off headlights: Mängudele, millel on ainult sees/väljas
+  esituled
 Game FFB to Output FFB ratio: Mängu FFB ja väljund-FFB suhe
 General mode: Üldine režiim
 Hold button as long as signal is active: Hoidke nuppu all, kuni suunatuli on aktiivne
@@ -278,7 +286,8 @@ Offsets first curve point to the left: Nihutab kõvera esimest punkti vasakule
 One and done: Üks kord ja valmis
 Paddle Shifter Synchronization: Käiguvahetuslabade sünkroonimine
 Percent: Protsent
-Perfectly balanced, as all things should be: Täiuslikult tasakaalus, nagu kõik peaks olema
+Perfectly balanced, as all things should be: Täiuslikult tasakaalus, nagu kõik peaks
+  olema
 Port 1: Port 1
 Port 2: Port 2
 Port 3: Port 3
@@ -292,7 +301,8 @@ RPM Indicator Mode: RPM-näidiku režiim
 RPM Indicator Timing: RPM-näidiku ajastus
 RPM Mode: RPM režiim
 Rear wiper as ignition: Tagaklaasipuhasti süütena
-Repaired non-monotonic handbrake response curve: Parandati mittemonotoonne käsipiduri kõver
+Repaired non-monotonic handbrake response curve: Parandati mittemonotoonne käsipiduri
+  kõver
 Rotary Encoder Mode: Pöördkoodri režiim
 S1 Color: S1 värv
 S2 Color: S2 värv
@@ -308,46 +318,60 @@ Throttle blip: Vahegaas
 Timeout minutes: Ajalõpp (minutit)
 Unsupported in firmware: Püsivara ei toeta
 Up/Down instead of discrete buttons: Üles/alla eraldi nuppude asemel
-Use the same buttons as paddle shifters. Works with USB now!: Kasuta samu nuppe nagu käiguvahetuslabadel. Töötab nüüd ka USB kaudu!
+Use the same buttons as paddle shifters. Works with USB now!: Kasuta samu nuppe nagu
+  käiguvahetuslabadel. Töötab nüüd ka USB kaudu!
 Very loud over 20: Üle 20 väga vali
 We are so in sync!: Täiuslikult sünkroonis!
 Wheel indicator test: Rooli näidikute test
 Wipers alternative: Klaasipuhastite alternatiiv
-'"Improves" FFB by interpolating between values.': '"Parandab" FFB-d väärtuste vahel interpoleerides.'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = ainult nurgaandur; 100 % = ainult koormusandur. Koormusanduri komplekti puhul määrake 100 %.
+'"Improves" FFB by interpolating between values.': '"Parandab" FFB-d väärtuste vahel
+  interpoleerides.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = ainult nurgaandur; 100 % = ainult koormusandur. Koormusanduri komplekti puhul
+  määrake 100 %.
 0 – 30 min: 0 – 30 min
 10 for a centered curve.: 10 tsentreeritud kõvera jaoks.
 10 for daytime; lower in a dark room.: 10 päevavalguses; vähendage pimedas ruumis.
 10 min: 10 min
-10 min, or 0 to keep idle lighting always off.: 10 min või 0, et hoida jõudeoleku valgustus alati väljas.
+10 min, or 0 to keep idle lighting always off.: 10 min või 0, et hoida jõudeoleku
+  valgustus alati väljas.
 100 % for a linear brake curve.: 100 % lineaarse pidurikõvera jaoks.
 100 % for a linear clutch curve.: 100 % lineaarse sidurikõvera jaoks.
 100 % for a linear curve.: 100 % lineaarse kõvera jaoks.
 100 % for a linear throttle curve.: 100 % lineaarse gaasikõvera jaoks.
 100 % for daytime; lower at night.: 100 % päevavalguses; vähendage öösel.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % enamikule kasutajatele; vähendage vaid siis, kui rool tundub liiga tugev. Proovige 95 %, kui FFB ei tööta.
-100 % if the game uses a centering spring; lower otherwise.: 100 %, kui mäng kasutab tsentreerimisvedru; muidu madalam.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms on tavaline; lühem kiirete käigukastide jaoks.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS roolidele; sobitage oma rooli soovitatud märgiga.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % enamikule kasutajatele; vähendage vaid siis, kui rool tundub liiga tugev. Proovige
+  95 %, kui FFB ei tööta.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, kui mäng kasutab
+  tsentreerimisvedru; muidu madalam.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms on tavaline; lühem
+  kiirete käigukastide jaoks.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS roolidele;
+  sobitage oma rooli soovitatud märgiga.
 120 kph is a safe starting point.: 120 km/h on turvaline alguspunkt.
 15 for daytime; lower at night.: 15 päevavalguses; vähendage öösel.
 20 % for a linear brake curve.: 20 % lineaarse pidurikõvera jaoks.
 20 % for a linear clutch curve.: 20 % lineaarse sidurikõvera jaoks.
 20 % for a linear curve.: 20 % lineaarse kõvera jaoks.
 20 % for a linear throttle curve.: 20 % lineaarse gaasikõvera jaoks.
-20 or lower; the base speaker can be very loud above 20.: 20 või madalam; aluse kõlar võib üle 20 olla väga vali.
+20 or lower; the base speaker can be very loud above 20.: 20 või madalam; aluse kõlar
+  võib üle 20 olla väga vali.
 250 is a balanced starting point.: 250 on tasakaalustatud alguspunkt.
-250 ms for a clear but not distracting blink.: 250 ms selge, kuid mitte häiriva vilkumise jaoks.
+250 ms for a clear but not distracting blink.: 250 ms selge, kuid mitte häiriva vilkumise
+  jaoks.
 2500 ms for a gentle effect.: 2500 ms õrna efekti jaoks.
 2500 ms for a gentle pulse.: 2500 ms õrna pulseerimise jaoks.
 40 % for a linear brake curve.: 40 % lineaarse pidurikõvera jaoks.
 40 % for a linear clutch curve.: 40 % lineaarse sidurikõvera jaoks.
 40 % for a linear curve.: 40 % lineaarse kõvera jaoks.
 40 % for a linear throttle curve.: 40 % lineaarse gaasikõvera jaoks.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 on tasakaalustatud; madalam sujuvama tunde, kõrgem suurema detailsuse jaoks.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 on tasakaalustatud;
+  madalam sujuvama tunde, kõrgem suurema detailsuse jaoks.
 50 % is a balanced starting point.: 50 % on tasakaalustatud alguspunkt.
 50 %; adjust to taste.: 50 %; kohandage maitse järgi.
-50 %; increase for more tire scrub feel.: 50 %; suurendage tugevama rehvitunnetuse jaoks.
+50 %; increase for more tire scrub feel.: 50 %; suurendage tugevama rehvitunnetuse
+  jaoks.
 50 %; reduce if effects feel exaggerated.: 50 %; vähendage, kui efektid tunduvad liialdatud.
 6 provides a clear but not harsh limit.: 6 annab selge, kuid mitte järsu piiriku.
 60 % for a linear brake curve.: 60 % lineaarse pidurikõvera jaoks.
@@ -358,45 +382,73 @@ Wipers alternative: Klaasipuhastite alternatiiv
 80 % for a linear clutch curve.: 80 % lineaarse sidurikõvera jaoks.
 80 % for a linear curve.: 80 % lineaarse kõvera jaoks.
 80 % for a linear throttle curve.: 80 % lineaarse gaasikõvera jaoks.
-Activation threshold when the handbrake is in Button mode.: Käivitumislävi, kui käsipidur on nupurežiimis.
-Adjust the strength of each force feedback frequency band.: Reguleerige iga Force Feedbacki sagedusriba tugevust.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Kasutage teetundlikkuse liugurit eelseade rakendamiseks ja peenhäälestage seejärel üksikuid ribasid.
-Adjust to match your car's clutch engagement point.: Reguleerige vastavalt oma auto siduri haardepunktile.
+Activation threshold when the handbrake is in Button mode.: Käivitumislävi, kui käsipidur
+  on nupurežiimis.
+Adjust the strength of each force feedback frequency band.: Reguleerige iga Force
+  Feedbacki sagedusriba tugevust.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Kasutage
+  teetundlikkuse liugurit eelseade rakendamiseks ja peenhäälestage seejärel üksikuid
+  ribasid.
+Adjust to match your car's clutch engagement point.: Reguleerige vastavalt oma auto
+  siduri haardepunktile.
 All off: Kõik väljas
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Anna H-käigukangiga allavahetusel automaatselt vahegaasi.
-Axis for analog control; Button if your game only supports digital handbrake input.: Telg analoogjuhtimiseks; Nupp, kui mäng toetab ainult digitaalset käsipidurit.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Anna H-käigukangiga
+  allavahetusel automaatselt vahegaasi.
+Axis for analog control; Button if your game only supports digital handbrake input.: Telg
+  analoogjuhtimiseks; Nupp, kui mäng toetab ainult digitaalset käsipidurit.
 Bite point for the split clutch paddles.: Jaotatud sidurilabade haardepunkt.
-Blend between angle sensor and load cell for brake input.: Nurgaanduri ja koormusanduri segu pidurisisendi jaoks.
-Blink interval for the RPM indicator in milliseconds.: RPM-näidiku vilgumisintervall millisekundites.
+Blend between angle sensor and load cell for brake input.: Nurgaanduri ja koormusanduri
+  segu pidurisisendi jaoks.
+Blink interval for the RPM indicator in milliseconds.: RPM-näidiku vilgumisintervall
+  millisekundites.
 Blink interval for the button idle LED effect.: Nuppude jõudeoleku LED-efekti vilgumisintervall.
 Blink interval for the idle LED effect.: Jõudeoleku LED-efekti vilgumisintervall.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Vanema rooli RPM-näidiku vilgumisintervall millisekundites.
-Blink interval for the telemetry idle LED effect.: Telemeetria jõudeoleku LED-efekti vilgumisintervall.
-Calibrate automatically using the Calibration button.: Kalibreerige automaatselt nupu Kalibreeri abil.
-Choose by ear; preview with the Play button.: Valige kuulmise järgi; kuulake eelvaadet nupuga Esita.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Vanema rooli
+  RPM-näidiku vilgumisintervall millisekundites.
+Blink interval for the telemetry idle LED effect.: Telemeetria jõudeoleku LED-efekti
+  vilgumisintervall.
+Calibrate automatically using the Calibration button.: Kalibreerige automaatselt nupu
+  Kalibreeri abil.
+Choose by ear; preview with the Play button.: Valige kuulmise järgi; kuulake eelvaadet
+  nupuga Esita.
 Choose how the RPM LEDs are controlled.: Valige, kuidas RPM LED-e juhitakse.
 Choose how the clutch paddles behave.: Valige, kuidas sidurilabad käituvad.
 Choose how the dash RPM LEDs are controlled.: Valige, kuidas ekraani RPM LED-e juhitakse.
 Choose how the dash flag LEDs are controlled.: Valige, kuidas ekraani lipu-LED-e juhitakse.
-Choose how the older wheel's RPM LEDs are controlled.: Valige, kuidas vanema rooli RPM LED-e juhitakse.
-Choose whether the handbrake is read as an analog axis or a digital button.: Valige, kas käsipidurit loetakse analoogteljena või digitaalse nupuna.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatiivne (50 °C) vaiksemaks tööks; Radikaalne (60 °C) püsivaks jõudluseks.
+Choose how the older wheel's RPM LEDs are controlled.: Valige, kuidas vanema rooli
+  RPM LED-e juhitakse.
+Choose whether the handbrake is read as an analog axis or a digital button.: Valige,
+  kas käsipidurit loetakse analoogteljena või digitaalse nupuna.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservatiivne
+  (50 °C) vaiksemaks tööks; Radikaalne (60 °C) püsivaks jõudluseks.
 Constant: Pidev
-Buttons for most sims; Knob if the game supports encoder input.: Nupud enamiku simulaatorite jaoks; Pöördnupp, kui mäng toetab koodrisisendit.
-Cycle through headlight modes instead of using discrete buttons.: Lülitage esitulede režiime järjestikku eraldi nuppude asemel.
-Cycle through wiper modes instead of using discrete buttons.: Lülitage klaasipuhastite režiime järjestikku eraldi nuppude asemel.
-D-Pad for menu navigation; Buttons for extra inputs.: Suunapadi menüüs liikumiseks; Nupud lisanuppude jaoks.
+Buttons for most sims; Knob if the game supports encoder input.: Nupud enamiku simulaatorite
+  jaoks; Pöördnupp, kui mäng toetab koodrisisendit.
+Cycle through headlight modes instead of using discrete buttons.: Lülitage esitulede
+  režiime järjestikku eraldi nuppude asemel.
+Cycle through wiper modes instead of using discrete buttons.: Lülitage klaasipuhastite
+  režiime järjestikku eraldi nuppude asemel.
+D-Pad for menu navigation; Buttons for extra inputs.: Suunapadi menüüs liikumiseks;
+  Nupud lisanuppude jaoks.
 Damping applied at high wheel speeds.: Suurel roolikiirusel rakendatav summutus.
 Damping effect generated by the wheel base.: Roolialuse tekitatud summutusefekt.
 Disable if you do not use the MOZA mobile app.: Keelake, kui te ei kasuta MOZA mobiilirakendust.
-Disable on Linux; only enable if FH5 fails to detect the base.: Keelake Linuxis; lubage ainult siis, kui FH5 ei tuvasta alust.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Keelake Linuxis; lubage ainult siis, kui FH5 ei tuvasta pedaale.
-Emulate a single quick wipe when a wiper mode is activated.: Emuleerib klaasipuhasti režiimi aktiveerimisel ühe kiire pühkimise.
-Enable Bluetooth on the wheel base for the mobile app.: Lubage roolialusel Bluetooth mobiilirakenduse jaoks.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Lubage pedaalidel Forza Horizon 5 ühilduvusrežiim.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Lubage roolialusel Forza Horizon 5 ühilduvusrežiim.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Lubage Force Feedbacki väljund. (SEES tähendab, et FFB on aktiivne.)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Lubage käed-lahti kaitse, et vähendada soovimatut rooli liikumist käte lahtilaskmisel.
+Disable on Linux; only enable if FH5 fails to detect the base.: Keelake Linuxis; lubage
+  ainult siis, kui FH5 ei tuvasta alust.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Keelake Linuxis;
+  lubage ainult siis, kui FH5 ei tuvasta pedaale.
+Emulate a single quick wipe when a wiper mode is activated.: Emuleerib klaasipuhasti
+  režiimi aktiveerimisel ühe kiire pühkimise.
+Enable Bluetooth on the wheel base for the mobile app.: Lubage roolialusel Bluetooth
+  mobiilirakenduse jaoks.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Lubage pedaalidel Forza
+  Horizon 5 ühilduvusrežiim.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Lubage roolialusel Forza
+  Horizon 5 ühilduvusrežiim.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Lubage
+  Force Feedbacki väljund. (SEES tähendab, et FFB on aktiivne.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Lubage
+  käed-lahti kaitse, et vähendada soovimatut rooli liikumist käte lahtilaskmisel.
 Enable the base status LED.: Lubage aluse oleku-LED.
 Fan and thermal control strategy.: Ventilaatori ja soojusjuhtimise strateegia.
 Friction effect generated by the wheel base.: Roolialuse tekitatud hõõrdeefekt.
@@ -404,45 +456,65 @@ Gain for game-generated damper effects.: Mängu tekitatud summutusefektide võim
 Gain for game-generated friction effects.: Mängu tekitatud hõõrdeefektide võimendus.
 Gain for game-generated inertia effects.: Mängu tekitatud inertsefektide võimendus.
 Gain for game-generated spring effects.: Mängu tekitatud vedruefektide võimendus.
-Global road texture and detail sensitivity.: Üldine teekatte tekstuuri ja detailide tundlikkus.
-Keep game FFB active when the soft limit is engaged.: Hoidke mängu FFB aktiivsena, kui pehme piirik on rakendunud.
+Global road texture and detail sensitivity.: Üldine teekatte tekstuuri ja detailide
+  tundlikkus.
+Keep game FFB active when the soft limit is engaged.: Hoidke mängu FFB aktiivsena,
+  kui pehme piirik on rakendunud.
 Maximum rotational speed of the wheel.: Rooli maksimaalne pöörlemiskiirus.
-Maximum torque output delivered by the wheel base.: Roolialuse maksimaalne pöördemomendi väljund.
-NEVER use it. It actually breaks FFB in a lot of games: ÄRGE KUNAGI kasutage seda. See rikub paljudes mängudes FFB ära
+Maximum torque output delivered by the wheel base.: Roolialuse maksimaalne pöördemomendi
+  väljund.
+NEVER use it. It actually breaks FFB in a lot of games: ÄRGE KUNAGI kasutage seda.
+  See rikub paljudes mängudes FFB ära
 Overall strength of game force feedback.: Mängu Force Feedbacki üldine tugevus.
 Put the wheel base into standby mode.: Lülitage roolialus ooterežiimi.
 Reverse the direction of force feedback.: Pöörake Force Feedbacki suund ümber.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Määrake rooli keskpunkt. Keerake rool soovitud keskasendisse ja vajutage Tsentreeri.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Määrake
+  rooli keskpunkt. Keerake rool soovitud keskasendisse ja vajutage Tsentreeri.
 Total rotation angle from lock to lock.: Kogu pöördenurk piirikust piirikuni.
-Speed at which high-speed damping begins to apply.: Kiirus, millest alates rakendub suure kiiruse summutus.
+Speed at which high-speed damping begins to apply.: Kiirus, millest alates rakendub
+  suure kiiruse summutus.
 Spring effect pulling the wheel to center.: Vedruefekt, mis tõmbab rooli keskasendisse.
-Stiffness of the soft limit at the rotation boundary.: Pehme piiriku jäikus pöördenurga lõpus.
+Stiffness of the soft limit at the rotation boundary.: Pehme piiriku jäikus pöördenurga
+  lõpus.
 Strength of the soft limit effect.: Pehme piiriku efekti tugevus.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Proovige esmalt režiimi 1; võnkumise jätkumisel lülituge režiimile 2.
-Use sparingly; too much damping makes the wheel feel muddy.: Kasutage mõõdukalt; liigne summutus muudab rooli tuimaks.
-Leave at 0 % unless high-speed rotation feels unstable.: Jätke 0 %, kui kiire pööramine ei tundu ebastabiilne.
-Leave at 100 % unless you need to limit wheel spin.: Jätke 100 %, kui te ei pea rooli pöörlemist piirama.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Proovige esmalt režiimi
+  1; võnkumise jätkumisel lülituge režiimile 2.
+Use sparingly; too much damping makes the wheel feel muddy.: Kasutage mõõdukalt; liigne
+  summutus muudab rooli tuimaks.
+Leave at 0 % unless high-speed rotation feels unstable.: Jätke 0 %, kui kiire pööramine
+  ei tundu ebastabiilne.
+Leave at 100 % unless you need to limit wheel spin.: Jätke 100 %, kui te ei pea rooli
+  pöörlemist piirama.
 Start at 100 %.: Alustage 100 %-st.
-Start at 100 %; cut rumble by lowering this band.: Alustage 100 %-st; müra vähendamiseks langetage seda riba.
-Start at 100 %; raise slightly for more high-frequency detail.: Alustage 100 %-st; tõstke veidi suurema kõrgsagedusliku detailsuse jaoks.
+Start at 100 %; cut rumble by lowering this band.: Alustage 100 %-st; müra vähendamiseks
+  langetage seda riba.
+Start at 100 %; raise slightly for more high-frequency detail.: Alustage 100 %-st;
+  tõstke veidi suurema kõrgsagedusliku detailsuse jaoks.
 Start at 80 % and adjust per game.: Alustage 80 %-st ja kohandage vastavalt mängule.
-Keep on unless debugging or using an E-Stop.: Hoidke sees, välja arvatud veaotsingul või hädaseiskamise kasutamisel.
+Keep on unless debugging or using an E-Stop.: Hoidke sees, välja arvatud veaotsingul
+  või hädaseiskamise kasutamisel.
 Keep off during normal use.: Hoidke tavakasutusel väljas.
-Off; enable only if a specific game inverts FFB.: Väljas; lubage ainult siis, kui konkreetne mäng pöörab FFB ümber.
-Off for normal operation; enable only if the pedal input is inverted.: Tavakasutusel väljas; lubage ainult siis, kui pedaalisisend on tagurpidi.
-Off for normal operation; enable only if the input is inverted.: Tavakasutusel väljas; lubage ainult siis, kui sisend on tagurpidi.
-Off for normal operation; enable only if upshift/downshift are swapped.: Tavakasutusel väljas; lubage ainult siis, kui üles- ja allavahetus on vahetuses.
+Off; enable only if a specific game inverts FFB.: Väljas; lubage ainult siis, kui
+  konkreetne mäng pöörab FFB ümber.
+Off for normal operation; enable only if the pedal input is inverted.: Tavakasutusel
+  väljas; lubage ainult siis, kui pedaalisisend on tagurpidi.
+Off for normal operation; enable only if the input is inverted.: Tavakasutusel väljas;
+  lubage ainult siis, kui sisend on tagurpidi.
+Off for normal operation; enable only if upshift/downshift are swapped.: Tavakasutusel
+  väljas; lubage ainult siis, kui üles- ja allavahetus on vahetuses.
 Reverse the brake pedal direction.: Pöörake piduripedaali suund ümber.
 Reverse the clutch pedal direction.: Pöörake siduripedaali suund ümber.
 Reverse the throttle pedal direction.: Pöörake gaasipedaali suund ümber.
 Reverse the handbrake input direction.: Pöörake käsipiduri sisendi suund ümber.
-Reverse the shift direction of the sequential shifter.: Pöörake sekventsiaalkäigukangi lülitussuund ümber.
+Reverse the shift direction of the sequential shifter.: Pöörake sekventsiaalkäigukangi
+  lülitussuund ümber.
 'On': Sees
 Play a startup sound when the base powers on.: Esita aluse sisselülitamisel käivitusheli.
 Play the selected startup music track now.: Esita valitud käivitusmuusika pala kohe.
 Select the startup music track.: Valige käivitusmuusika pala.
 Startup music volume.: Käivitusmuusika helitugevus.
-Use to preview the selected track and volume.: Kasutage valitud pala ja helitugevuse eelkuulamiseks.
+Use to preview the selected track and volume.: Kasutage valitud pala ja helitugevuse
+  eelkuulamiseks.
 Off if you prefer a silent startup.: Väljas, kui eelistate vaikset käivitust.
 FFB equalizer band at 10 Hz.: FFB ekvalaiseri riba sagedusel 10 Hz.
 FFB equalizer band at 15 Hz.: FFB ekvalaiseri riba sagedusel 15 Hz.
@@ -450,11 +522,16 @@ FFB equalizer band at 25 Hz.: FFB ekvalaiseri riba sagedusel 25 Hz.
 FFB equalizer band at 40 Hz.: FFB ekvalaiseri riba sagedusel 40 Hz.
 FFB equalizer band at 60 Hz.: FFB ekvalaiseri riba sagedusel 60 Hz.
 FFB equalizer band at 100 Hz.: FFB ekvalaiseri riba sagedusel 100 Hz.
-FFB curve output at 20 % game FFB input.: FFB kõvera väljund 20 % mängu FFB sisendi juures.
-FFB curve output at 40 % game FFB input.: FFB kõvera väljund 40 % mängu FFB sisendi juures.
-FFB curve output at 60 % game FFB input.: FFB kõvera väljund 60 % mängu FFB sisendi juures.
-FFB curve output at 80 % game FFB input.: FFB kõvera väljund 80 % mängu FFB sisendi juures.
-FFB curve output at 100 % game FFB input.: FFB kõvera väljund 100 % mängu FFB sisendi juures.
+FFB curve output at 20 % game FFB input.: FFB kõvera väljund 20 % mängu FFB sisendi
+  juures.
+FFB curve output at 40 % game FFB input.: FFB kõvera väljund 40 % mängu FFB sisendi
+  juures.
+FFB curve output at 60 % game FFB input.: FFB kõvera väljund 60 % mängu FFB sisendi
+  juures.
+FFB curve output at 80 % game FFB input.: FFB kõvera väljund 80 % mängu FFB sisendi
+  juures.
+FFB curve output at 100 % game FFB input.: FFB kõvera väljund 100 % mängu FFB sisendi
+  juures.
 Brake curve output at 20 % raw input.: Pidurikõvera väljund 20 % toorsisendi juures.
 Brake curve output at 40 % raw input.: Pidurikõvera väljund 40 % toorsisendi juures.
 Brake curve output at 60 % raw input.: Pidurikõvera väljund 60 % toorsisendi juures.
@@ -470,18 +547,24 @@ Clutch curve output at 40 % raw input.: Sidurikõvera väljund 40 % toorsisendi 
 Clutch curve output at 60 % raw input.: Sidurikõvera väljund 60 % toorsisendi juures.
 Clutch curve output at 80 % raw input.: Sidurikõvera väljund 80 % toorsisendi juures.
 Clutch curve output at 100 % raw input.: Sidurikõvera väljund 100 % toorsisendi juures.
-Handbrake curve output at 20 % raw input.: Käsipidurikõvera väljund 20 % toorsisendi juures.
-Handbrake curve output at 40 % raw input.: Käsipidurikõvera väljund 40 % toorsisendi juures.
-Handbrake curve output at 60 % raw input.: Käsipidurikõvera väljund 60 % toorsisendi juures.
-Handbrake curve output at 80 % raw input.: Käsipidurikõvera väljund 80 % toorsisendi juures.
-Handbrake curve output at 100 % raw input.: Käsipidurikõvera väljund 100 % toorsisendi juures.
+Handbrake curve output at 20 % raw input.: Käsipidurikõvera väljund 20 % toorsisendi
+  juures.
+Handbrake curve output at 40 % raw input.: Käsipidurikõvera väljund 40 % toorsisendi
+  juures.
+Handbrake curve output at 60 % raw input.: Käsipidurikõvera väljund 60 % toorsisendi
+  juures.
+Handbrake curve output at 80 % raw input.: Käsipidurikõvera väljund 80 % toorsisendi
+  juures.
+Handbrake curve output at 100 % raw input.: Käsipidurikõvera väljund 100 % toorsisendi
+  juures.
 Throttle pedal minimum raw value.: Gaasipedaali minimaalne toorväärtus.
 Throttle pedal maximum raw value.: Gaasipedaali maksimaalne toorväärtus.
 Brake pedal minimum raw value.: Piduripedaali minimaalne toorväärtus.
 Brake pedal maximum raw value.: Piduripedaali maksimaalne toorväärtus.
 Clutch pedal minimum raw value.: Siduripedaali minimaalne toorväärtus.
 Clutch pedal maximum raw value.: Siduripedaali maksimaalne toorväärtus.
-RPM at which the first (lowest) LED turns on.: Pöörded, mille juures süttib esimene (madalaim) LED.
+RPM at which the first (lowest) LED turns on.: Pöörded, mille juures süttib esimene
+  (madalaim) LED.
 RPM at which the second LED turns on.: Pöörded, mille juures süttib teine LED.
 RPM at which the third LED turns on.: Pöörded, mille juures süttib kolmas LED.
 RPM at which the fourth LED turns on.: Pöörded, mille juures süttib neljas LED.
@@ -490,95 +573,159 @@ RPM at which the sixth LED turns on.: Pöörded, mille juures süttib kuues LED.
 RPM at which the seventh LED turns on.: Pöörded, mille juures süttib seitsmes LED.
 RPM at which the eighth LED turns on.: Pöörded, mille juures süttib kaheksas LED.
 RPM at which the ninth LED turns on.: Pöörded, mille juures süttib üheksas LED.
-RPM at which the tenth (highest) LED turns on.: Pöörded, mille juures süttib kümnes (kõrgeim) LED.
+RPM at which the tenth (highest) LED turns on.: Pöörded, mille juures süttib kümnes
+  (kõrgeim) LED.
 Brightness of the RGB buttons.: RGB-nuppude heledus.
 Brightness of the RPM LEDs.: RPM LED-ide heledus.
 Brightness of the dash RPM LEDs.: Ekraani RPM LED-ide heledus.
 Brightness of the dash flag LEDs.: Ekraani lipu-LED-ide heledus.
 Brightness of the older wheel's RPM LEDs.: Vanema rooli RPM LED-ide heledus.
 Brightness of the sequential shifter LEDs.: Sekventsiaalkäigukangi LED-ide heledus.
-Enable for cars without auto-blip if you heel-and-toe manually.: Lubage autodele ilma automaatse vahegaasita.
-Enable for games that have only a simple headlight on/off control.: Lubage mängudele, millel on ainult lihtne esitulede sees/väljas juhtimine.
-Enable for games that only support a single headlight toggle.: Lubage mängudele, mis toetavad ainult ühte esitulede lülitit.
-Enable for games that only support a single wiper toggle.: Lubage mängudele, mis toetavad ainult ühte klaasipuhasti lülitit.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Lubage, kui kasutate tagaklaasipuhasti sisendit süütena.
-Enable for powerful bases if the wheel oscillates when released.: Lubage võimsatel alustel, kui rool käte lahtilaskmisel võngub.
-Enable if the preset targets a car driven with a sequential shifter.: Lubage, kui eelseade on mõeldud sekventsiaalkäigukangiga autole.
-Enable if the preset targets a car driven with an H-pattern shifter.: Lubage, kui eelseade on mõeldud H-käigukangiga autole.
-Enable if the preset targets a car driven with multifunction stalks.: Lubage, kui eelseade on mõeldud roolisamba kangidega autole.
-Enable if the preset targets a car that uses the handbrake.: Lubage, kui eelseade on mõeldud käsipiduriga autole.
-Enable if you want the sequential module and paddles to share bindings.: Lubage, kui soovite, et sekventsiaalkäigukang ja labad jagaksid nuppe.
-Enable if you want to retain road feel at the limit.: Lubage, kui soovite säilitada teetunnetuse piirikul.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Lubage, kui enne režiimi rakendumist on vaja lühikest pühkimist.
-Enable if your game expects a held input for turn signals.: Lubage, kui mäng eeldab suunatulede jaoks allhoitavat sisendit.
-Enable if your game expects a toggle input for turn signals.: Lubage, kui mäng eeldab suunatulede jaoks lülitatavat sisendit.
-Enable only the combinations you use frequently to avoid accidental triggers.: Juhuslike vajutuste vältimiseks lubage ainult sageli kasutatavad kombinatsioonid.
-Enable or disable wheel button combinations for quick settings changes.: Lubage või keelake rooli nupukombinatsioonid kiireks seadete muutmiseks.
-Flags for game telemetry; On for a static display; Off to disable.: Lipud mängu telemeetriaks; Sees staatiliseks kuvaks; Väljas keelamiseks.
-Games usually provide their own centering spring; set this low.: Mängud pakuvad tavaliselt oma tsentreerimisvedru; hoidke see madal.
-General simulated rotational inertia added to all wheel movement.: Üldine simuleeritud pöörlemisinerts kõigile rooliliigutustele.
+Enable for cars without auto-blip if you heel-and-toe manually.: Lubage autodele ilma
+  automaatse vahegaasita.
+Enable for games that have only a simple headlight on/off control.: Lubage mängudele,
+  millel on ainult lihtne esitulede sees/väljas juhtimine.
+Enable for games that only support a single headlight toggle.: Lubage mängudele, mis
+  toetavad ainult ühte esitulede lülitit.
+Enable for games that only support a single wiper toggle.: Lubage mängudele, mis toetavad
+  ainult ühte klaasipuhasti lülitit.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Lubage,
+  kui kasutate tagaklaasipuhasti sisendit süütena.
+Enable for powerful bases if the wheel oscillates when released.: Lubage võimsatel
+  alustel, kui rool käte lahtilaskmisel võngub.
+Enable if the preset targets a car driven with a sequential shifter.: Lubage, kui
+  eelseade on mõeldud sekventsiaalkäigukangiga autole.
+Enable if the preset targets a car driven with an H-pattern shifter.: Lubage, kui
+  eelseade on mõeldud H-käigukangiga autole.
+Enable if the preset targets a car driven with multifunction stalks.: Lubage, kui
+  eelseade on mõeldud roolisamba kangidega autole.
+Enable if the preset targets a car that uses the handbrake.: Lubage, kui eelseade
+  on mõeldud käsipiduriga autole.
+Enable if you want the sequential module and paddles to share bindings.: Lubage, kui
+  soovite, et sekventsiaalkäigukang ja labad jagaksid nuppe.
+Enable if you want to retain road feel at the limit.: Lubage, kui soovite säilitada
+  teetunnetuse piirikul.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Lubage,
+  kui enne režiimi rakendumist on vaja lühikest pühkimist.
+Enable if your game expects a held input for turn signals.: Lubage, kui mäng eeldab
+  suunatulede jaoks allhoitavat sisendit.
+Enable if your game expects a toggle input for turn signals.: Lubage, kui mäng eeldab
+  suunatulede jaoks lülitatavat sisendit.
+Enable only the combinations you use frequently to avoid accidental triggers.: Juhuslike
+  vajutuste vältimiseks lubage ainult sageli kasutatavad kombinatsioonid.
+Enable or disable wheel button combinations for quick settings changes.: Lubage või
+  keelake rooli nupukombinatsioonid kiireks seadete muutmiseks.
+Flags for game telemetry; On for a static display; Off to disable.: Lipud mängu telemeetriaks;
+  Sees staatiliseks kuvaks; Väljas keelamiseks.
+Games usually provide their own centering spring; set this low.: Mängud pakuvad tavaliselt
+  oma tsentreerimisvedru; hoidke see madal.
+General simulated rotational inertia added to all wheel movement.: Üldine simuleeritud
+  pöörlemisinerts kõigile rooliliigutustele.
 Handbrake range end (maximum value).: Käsipiduri vahemiku lõpp (maksimaalväärtus).
 Handbrake range start (minimum value).: Käsipiduri vahemiku algus (minimaalväärtus).
-Hold the turn signal button for as long as the signal should stay active.: Hoidke suunatule nuppu all nii kaua, kuni suunatuli peab põlema.
+Hold the turn signal button for as long as the signal should stay active.: Hoidke
+  suunatule nuppu all nii kaua, kuni suunatuli peab põlema.
 How long the throttle blip lasts.: Vahegaasi kestus.
-Include H-pattern shifter settings in this preset.: Kaasa sellesse eelseadesse H-käigukangi seaded.
-Include base (wheelbase) settings in this preset.: Kaasa sellesse eelseadesse roolialuse seaded.
+Include H-pattern shifter settings in this preset.: Kaasa sellesse eelseadesse H-käigukangi
+  seaded.
+Include base (wheelbase) settings in this preset.: Kaasa sellesse eelseadesse roolialuse
+  seaded.
 Include dash LED colors in this preset.: Kaasa sellesse eelseadesse ekraani LED-värvid.
-Include dash indicator settings in this preset.: Kaasa sellesse eelseadesse ekraani näidikute seaded.
-Include handbrake settings in this preset.: Kaasa sellesse eelseadesse käsipiduri seaded.
-Include multifunction stalk settings in this preset.: Kaasa sellesse eelseadesse roolisamba kangide seaded.
+Include dash indicator settings in this preset.: Kaasa sellesse eelseadesse ekraani
+  näidikute seaded.
+Include handbrake settings in this preset.: Kaasa sellesse eelseadesse käsipiduri
+  seaded.
+Include multifunction stalk settings in this preset.: Kaasa sellesse eelseadesse roolisamba
+  kangide seaded.
 Include pedal settings in this preset.: Kaasa sellesse eelseadesse pedaalide seaded.
-Include sequential shifter settings in this preset.: Kaasa sellesse eelseadesse sekventsiaalkäigukangi seaded.
+Include sequential shifter settings in this preset.: Kaasa sellesse eelseadesse sekventsiaalkäigukangi
+  seaded.
 Include wheel LED colors in this preset.: Kaasa sellesse eelseadesse rooli LED-värvid.
 Include wheel settings in this preset.: Kaasa sellesse eelseadesse rooli seaded.
-Inertia applied by hands-off protection when you release the wheel.: Käed-lahti kaitse rakendatav inerts rooli lahtilaskmisel.
-LED animation played on the RGB buttons when telemetry shows idle.: RGB-nuppude LED-animatsioon telemeetria jõudeolekus.
-LED animation played on the RPM LEDs when telemetry shows idle.: RPM LED-ide animatsioon telemeetria jõudeolekus.
+Inertia applied by hands-off protection when you release the wheel.: Käed-lahti kaitse
+  rakendatav inerts rooli lahtilaskmisel.
+LED animation played on the RGB buttons when telemetry shows idle.: RGB-nuppude LED-animatsioon
+  telemeetria jõudeolekus.
+LED animation played on the RPM LEDs when telemetry shows idle.: RPM LED-ide animatsioon
+  telemeetria jõudeolekus.
 LED animation played when the wheel is idle.: Rooli jõudeoleku LED-animatsioon.
-Low values add realism; high values can mask details.: Madalad väärtused lisavad realismi; kõrged võivad detaile varjutada.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Paneb sekventsiaalkäigukangi kasutama samu nupusisendeid nagu rooli käiguvahetuslabad.
-Make turn signals toggle on/off with each press instead of being held.: Lülitab suunatuled sisse/välja iga vajutusega allhoidmise asemel.
-Middle for most users; Soft for quieter operation.: Keskmine enamikule; Pehme vaiksema töö jaoks.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Tegevusetuse minutid enne jõudeoleku valgustuse algust. 0 keelab ajalõpu.
-Off by default; enable only if you want per-preset wheel colors.: Vaikimisi väljas; lubage ainult eelseadepõhiste roolivärvide jaoks.
-Off to disable idle lighting; Breathing for a subtle effect.: Väljas keelamiseks; Hingav tagasihoidliku efekti jaoks.
-Off to disable; Color cycle for a rainbow effect.: Väljas keelamiseks; Värvitsükkel vikerkaareefekti jaoks.
-Off to disable; Color cycle to match the RPM LEDs.: Väljas keelamiseks; Värvitsükkel RPM LED-idega sobitamiseks.
-Offset the first curve point to the left or right.: Nihutage kõvera esimest punkti vasakule või paremale.
+Low values add realism; high values can mask details.: Madalad väärtused lisavad realismi;
+  kõrged võivad detaile varjutada.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Paneb
+  sekventsiaalkäigukangi kasutama samu nupusisendeid nagu rooli käiguvahetuslabad.
+Make turn signals toggle on/off with each press instead of being held.: Lülitab suunatuled
+  sisse/välja iga vajutusega allhoidmise asemel.
+Middle for most users; Soft for quieter operation.: Keskmine enamikule; Pehme vaiksema
+  töö jaoks.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Tegevusetuse
+  minutid enne jõudeoleku valgustuse algust. 0 keelab ajalõpu.
+Off by default; enable only if you want per-preset wheel colors.: Vaikimisi väljas;
+  lubage ainult eelseadepõhiste roolivärvide jaoks.
+Off to disable idle lighting; Breathing for a subtle effect.: Väljas keelamiseks;
+  Hingav tagasihoidliku efekti jaoks.
+Off to disable; Color cycle for a rainbow effect.: Väljas keelamiseks; Värvitsükkel
+  vikerkaareefekti jaoks.
+Off to disable; Color cycle to match the RPM LEDs.: Väljas keelamiseks; Värvitsükkel
+  RPM LED-idega sobitamiseks.
+Offset the first curve point to the left or right.: Nihutage kõvera esimest punkti
+  vasakule või paremale.
 On for a complete car-specific setup.: Sees täieliku autopõhise seadistuse jaoks.
-On if the preset should restore dash LED behavior.: Sees, kui eelseade peab taastama ekraani LED-käitumise.
-On if the preset should restore dash color settings.: Sees, kui eelseade peab taastama ekraani värviseaded.
+On if the preset should restore dash LED behavior.: Sees, kui eelseade peab taastama
+  ekraani LED-käitumise.
+On if the preset should restore dash color settings.: Sees, kui eelseade peab taastama
+  ekraani värviseaded.
 On if your base has the LED.: Sees, kui teie alusel on see LED.
-Percent is easier to transfer between cars; RPM is more precise.: Protsent on autode vahel lihtsamini ülekantav; RPM on täpsem.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM mängupõhiste pöörete jaoks; Väljas keelamiseks; Sees staatiliseks kuvaks.
-Select the RPM LED display layout on older wheels.: Valige vanemate roolide RPM LED-ide kuvapaigutus.
+Percent is easier to transfer between cars; RPM is more precise.: Protsent on autode
+  vahel lihtsamini ülekantav; RPM on täpsem.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM mängupõhiste
+  pöörete jaoks; Väljas keelamiseks; Sees staatiliseks kuvaks.
+Select the RPM LED display layout on older wheels.: Valige vanemate roolide RPM LED-ide
+  kuvapaigutus.
 Select the RPM LED display layout.: Valige RPM LED-ide kuvapaigutus.
 Select the hands-off protection algorithm.: Valige käed-lahti kaitse algoritm.
 Set according to your car's power band.: Määrake vastavalt oma auto võimsusvahemikule.
-Set the left analog stick to behave as buttons or as a D-pad.: Määrake vasak analoogkang töötama nuppudena või suunapadjana.
-Set the rotary encoder to behave as buttons or as a knob.: Määrake pöördkooder töötama nuppudena või pöördnupuna.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Seadistage esmalt mängusisese rooliülekande järgi; 540–900 ° on tavaautodel tavaline.
-Skip positional headlight states and use only on/off.: Jäta asendipõhised tulede olekud vahele ja kasuta ainult sees/väljas režiimi.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Jaotatud eraldi haardepunkti juhtimiseks; Kombineeritud ühe analoogsiduri jaoks.
-Start around 50 % and adjust until downshifts are smooth.: Alustage umbes 50 %-st ja reguleerige, kuni allavahetused on sujuvad.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemeetria mängupõhiste pöörete jaoks; Staatiline kindla värvi jaoks; Väljas keelamiseks.
-Throttle output level used for the auto blip.: Automaatse vahegaasi jaoks kasutatav gaasiväljundi tase.
-Try both modes to see which matches your dash hardware.: Proovige mõlemat režiimi, et näha, kumb sobib teie ekraani riistvaraga.
-Try both modes to see which matches your wheel hardware.: Proovige mõlemat režiimi, et näha, kumb sobib teie rooli riistvaraga.
-Try this alternative if the standard wiper compatibility does not work.: Proovige seda alternatiivi, kui tavaline klaasipuhastite ühilduvus ei tööta.
-Use only when the in-game wheel does not match your physical wheel.: Kasutage ainult siis, kui mängusisene rool ei ühti teie füüsilise rooliga.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Kasutage vanemate roolide ajastuspunktide jaoks protsenti max pööretest või täpseid RPM-väärtusi.
-Use percentage of max RPM or exact RPM values for timing points.: Kasutage ajastuspunktide jaoks protsenti maksimaalsetest pööretest või täpseid RPM-väärtusi.
-Use the rear wiper stalk input as an ignition/start button.: Kasutage tagaklaasipuhasti kangi sisendit süüte-/käivitusnupuna.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Kasutage klaasipuhastite juhtimiseks üles/alla liigutust eraldi nuppude asemel.
+Set the left analog stick to behave as buttons or as a D-pad.: Määrake vasak analoogkang
+  töötama nuppudena või suunapadjana.
+Set the rotary encoder to behave as buttons or as a knob.: Määrake pöördkooder töötama
+  nuppudena või pöördnupuna.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Seadistage
+  esmalt mängusisese rooliülekande järgi; 540–900 ° on tavaautodel tavaline.
+Skip positional headlight states and use only on/off.: Jäta asendipõhised tulede olekud
+  vahele ja kasuta ainult sees/väljas režiimi.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Jaotatud
+  eraldi haardepunkti juhtimiseks; Kombineeritud ühe analoogsiduri jaoks.
+Start around 50 % and adjust until downshifts are smooth.: Alustage umbes 50 %-st
+  ja reguleerige, kuni allavahetused on sujuvad.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemeetria
+  mängupõhiste pöörete jaoks; Staatiline kindla värvi jaoks; Väljas keelamiseks.
+Throttle output level used for the auto blip.: Automaatse vahegaasi jaoks kasutatav
+  gaasiväljundi tase.
+Try both modes to see which matches your dash hardware.: Proovige mõlemat režiimi,
+  et näha, kumb sobib teie ekraani riistvaraga.
+Try both modes to see which matches your wheel hardware.: Proovige mõlemat režiimi,
+  et näha, kumb sobib teie rooli riistvaraga.
+Try this alternative if the standard wiper compatibility does not work.: Proovige
+  seda alternatiivi, kui tavaline klaasipuhastite ühilduvus ei tööta.
+Use only when the in-game wheel does not match your physical wheel.: Kasutage ainult
+  siis, kui mängusisene rool ei ühti teie füüsilise rooliga.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Kasutage
+  vanemate roolide ajastuspunktide jaoks protsenti max pööretest või täpseid RPM-väärtusi.
+Use percentage of max RPM or exact RPM values for timing points.: Kasutage ajastuspunktide
+  jaoks protsenti maksimaalsetest pööretest või täpseid RPM-väärtusi.
+Use the rear wiper stalk input as an ignition/start button.: Kasutage tagaklaasipuhasti
+  kangi sisendit süüte-/käivitusnupuna.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Kasutage
+  klaasipuhastite juhtimiseks üles/alla liigutust eraldi nuppude asemel.
 Key Combination Settings: Nupukombinatsioonide seaded
 Include Devices: Kaasa seadmed
 Limit = {limit}°: Piirang = {limit}°
 Fully depress throttle once: Vajutage gaasipedaal üks kord lõpuni
 Fully depress brake once: Vajutage piduripedaal üks kord lõpuni
 Fully depress clutch once: Vajutage siduripedaal üks kord lõpuni
-Fully depress the pedal once, then press Calibrate.: Vajutage pedaal üks kord lõpuni ja vajutage seejärel Kalibreeri.
-If you don't have ES wheel, please update it to the newest firmware: Kui teil pole ES-rooli, uuendage see uusimale püsivarale
+Fully depress the pedal once, then press Calibrate.: Vajutage pedaal üks kord lõpuni
+  ja vajutage seejärel Kalibreeri.
+If you don't have ES wheel, please update it to the newest firmware: Kui teil pole
+  ES-rooli, uuendage see uusimale püsivarale
 These colors are not saved to the dash: Neid värve ei salvestata ekraanile
 More to come...: Peagi lisandub veel...
 Doesn't overwrite unavailable devices: Ei kirjuta üle kättesaamatuid seadmeid
@@ -586,7 +733,8 @@ These colors are not saved to the wheel: Neid värve ei salvestata roolile
 'Default: {name}': 'Vaikimisi: {name}'
 Rotary {n} mode: Pöördlüliti {n} režiim
 Device disconnected...: Seade on lahti ühendatud...
-'Device disconnected. Trying wheel id: {id}...': 'Seade on lahti ühendatud. Proovin rooli ID-d: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Seade on lahti ühendatud. Proovin
+  rooli ID-d: {id}...'
 Preset settings: Eelseade seaded
 Preset name: Eelseade nimi
 Automatic activation: Automaatne aktiveerimine
@@ -595,123 +743,205 @@ Apply when selected process is running: Rakenda, kui valitud protsess töötab
 Process name: Protsessi nimi
 Select running process: Vali töötav protsess
 Default preset: Vaikimisi eelseade
-Activate if no other automatic preset applies: Aktiveeri, kui ükski teine automaatne eelseade ei rakendu
+Activate if no other automatic preset applies: Aktiveeri, kui ükski teine automaatne
+  eelseade ei rakendu
 Delete: Kustuta
 Back: Tagasi
 Process name filter: Protsessi nime filter
 Process list: Protsesside loend
 Enter at least three letters: Sisestage vähemalt kolm tähte
-Map game force feedback strength to wheel base output strength at different input levels.: Seob mängu Force Feedbacki tugevuse roolialuse väljundtugevusega erinevatel sisendtasemetel.
+Map game force feedback strength to wheel base output strength at different input levels.: Seob
+  mängu Force Feedbacki tugevuse roolialuse väljundtugevusega erinevatel sisendtasemetel.
 Reset all base settings to their default values.: Lähtesta kõik aluse seaded vaikeväärtustele.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Alustage lineaarsest eelseadest; kasutage teisi vaid kindla mittelineaarse reaktsiooni jaoks.
-Use this if the wheel base behaves unexpectedly after tuning.: Kasutage seda, kui roolialus käitub pärast häälestamist ootamatult.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Ekraani RPM-näidiku LED-ide värvid madalatest pööretest kõrgeteni.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Ekraani näidikute testvilkumisel kasutatavad värvid. Neid ei salvestata ekraanile.
-Default colors for the telemetry flag LEDs on the dash.: Ekraani telemeetria lipu-LED-ide vaikevärvid.
-Green (low), Red (mid), Magenta (high): Roheline (madal), Punane (keskmine), Magenta (kõrge)
-Only visible in RPM mode; tune per car and track.: Nähtav ainult RPM-režiimis; seadistage vastavalt autole ja rajale.
-RPM LED activation points as exact RPM values.: RPM LED-ide süttimispunktid täpsete RPM-väärtustena.
-RPM LED activation points as percentages of max RPM.: RPM LED-ide süttimispunktid protsendina maksimaalsetest pööretest.
-Reset all dash indicator settings to their default values.: Lähtesta kõik ekraani näidikute seaded vaikeväärtustele.
-Run a preview of the dash RPM and flag indicator patterns.: Käivita ekraani RPM- ja lipunäidikute mustrite eelvaade.
-Set colors that match your preferred flag meanings.: Valige värvid, mis vastavad teie eelistatud liputähendustele.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Kasutage iga pööretevahemiku jaoks eristuvaid värve kiireks lugemiseks.
-Use the Early/Normal/Late presets as a starting point.: Kasutage lähtepunktina eelseadeid Varajane/Tavaline/Hiline.
-Use this if LED timing or colors become inconsistent.: Kasutage seda, kui LED-ide ajastus või värvid muutuvad ebajärjekindlaks.
-Use to verify LED placement and colors without launching a game.: Kasutage LED-ide paigutuse ja värvide kontrollimiseks ilma mängu käivitamata.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Alustage
+  lineaarsest eelseadest; kasutage teisi vaid kindla mittelineaarse reaktsiooni jaoks.
+Use this if the wheel base behaves unexpectedly after tuning.: Kasutage seda, kui
+  roolialus käitub pärast häälestamist ootamatult.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Ekraani RPM-näidiku
+  LED-ide värvid madalatest pööretest kõrgeteni.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Ekraani
+  näidikute testvilkumisel kasutatavad värvid. Neid ei salvestata ekraanile.
+Default colors for the telemetry flag LEDs on the dash.: Ekraani telemeetria lipu-LED-ide
+  vaikevärvid.
+Green (low), Red (mid), Magenta (high): Roheline (madal), Punane (keskmine), Magenta
+  (kõrge)
+Only visible in RPM mode; tune per car and track.: Nähtav ainult RPM-režiimis; seadistage
+  vastavalt autole ja rajale.
+RPM LED activation points as exact RPM values.: RPM LED-ide süttimispunktid täpsete
+  RPM-väärtustena.
+RPM LED activation points as percentages of max RPM.: RPM LED-ide süttimispunktid
+  protsendina maksimaalsetest pööretest.
+Reset all dash indicator settings to their default values.: Lähtesta kõik ekraani
+  näidikute seaded vaikeväärtustele.
+Run a preview of the dash RPM and flag indicator patterns.: Käivita ekraani RPM- ja
+  lipunäidikute mustrite eelvaade.
+Set colors that match your preferred flag meanings.: Valige värvid, mis vastavad teie
+  eelistatud liputähendustele.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Kasutage
+  iga pööretevahemiku jaoks eristuvaid värve kiireks lugemiseks.
+Use the Early/Normal/Late presets as a starting point.: Kasutage lähtepunktina eelseadeid
+  Varajane/Tavaline/Hiline.
+Use this if LED timing or colors become inconsistent.: Kasutage seda, kui LED-ide
+  ajastus või värvid muutuvad ebajärjekindlaks.
+Use to verify LED placement and colors without launching a game.: Kasutage LED-ide
+  paigutuse ja värvide kontrollimiseks ilma mängu käivitamata.
 Used only for the Test button preview.: Kasutatakse ainult nupu Testi eelvaate jaoks.
-No generic devices have been added to the detection fix list yet.: Tuvastusparanduste loendisse pole veel ühtegi üldist seadet lisatud.
-No suitable generic joysticks were found to add to the detection fix list.: Tuvastusparanduste loendisse lisamiseks ei leitud sobivaid üldiseid juhtkange.
-Return to the list of configured generic devices.: Naase seadistatud üldiste seadmete loendisse.
-Use after reviewing available joysticks to add to the detection fix list.: Kasutage pärast saadaolevate juhtkangide ülevaatamist loendisse lisamiseks.
-Calibrate the H-pattern shifter gate positions.: Kalibreerige H-käigukangi käigupesade asendid.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Järgige real näidatud järjekorda: R, 7., R, Vaba.'
-Reset the H-pattern auto-blip settings to their default values.: Lähtesta H-käigukangi automaatse vahegaasi seaded vaikeväärtustele.
-Use this if throttle blip behavior becomes inconsistent.: Kasutage seda, kui vahegaasi käitumine muutub ebajärjekindlaks.
+No generic devices have been added to the detection fix list yet.: Tuvastusparanduste
+  loendisse pole veel ühtegi üldist seadet lisatud.
+No suitable generic joysticks were found to add to the detection fix list.: Tuvastusparanduste
+  loendisse lisamiseks ei leitud sobivaid üldiseid juhtkange.
+Return to the list of configured generic devices.: Naase seadistatud üldiste seadmete
+  loendisse.
+Use after reviewing available joysticks to add to the detection fix list.: Kasutage
+  pärast saadaolevate juhtkangide ülevaatamist loendisse lisamiseks.
+Calibrate the H-pattern shifter gate positions.: Kalibreerige H-käigukangi käigupesade
+  asendid.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Järgige real näidatud
+  järjekorda: R, 7., R, Vaba.'
+Reset the H-pattern auto-blip settings to their default values.: Lähtesta H-käigukangi
+  automaatse vahegaasi seaded vaikeväärtustele.
+Use this if throttle blip behavior becomes inconsistent.: Kasutage seda, kui vahegaasi
+  käitumine muutub ebajärjekindlaks.
 Calibrate the handbrake input range.: Kalibreerige käsipiduri sisendvahemik.
-Handbrake response curve from raw input to game output.: Käsipiduri reaktsioonikõver toorsisendist mängu väljundini.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineaarne 1:1 reaktsiooni jaoks; kasutage teisi vaid erilise tunnetuse jaoks.
-Pull the handbrake fully once when prompted.: Tõmmake käsipidur küsimisel üks kord lõpuni.
-Reset the handbrake settings to their default values.: Lähtesta käsipiduri seaded vaikeväärtustele.
-Use this if the handbrake response feels wrong after tuning.: Kasutage seda, kui käsipidur tundub pärast häälestamist vale.
-Show information about the Boxflat application and version.: Kuva teavet rakenduse ja versiooni kohta.
-Use to check the installed version and project links.: Kasutage paigaldatud versiooni ja projekti linkide kontrollimiseks.
-Apply workarounds so some games detect MOZA devices correctly.: Rakenda parandused, et mõned mängud tuvastaksid MOZA seadmed õigesti.
-Automatically load the default preset when Boxflat starts.: Laadi käivitamisel automaatselt vaikimisi eelseade.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Keelake Proton 10+ või Wine 10+ puhul; lubage vaid siis, kui mäng ei tuvasta rooli.
-Enable if you want Boxflat available without manually launching it.: Lubage, kui soovite, et qBoxflat oleks saadaval ilma käsitsi käivitamata.
-Enable if you want your default preset applied at startup.: Lubage, kui soovite vaikimisi eelseade rakendamist käivitamisel.
-Enable only when running on startup with background mode active.: Lubage ainult süsteemi käivitumisel koos aktiivse taustarežiimiga.
-Enable to keep presets and device handling active.: Lubage, et hoida eelseaded ja seadmehaldus aktiivsena.
-Enter a number; click Read first to see the current value.: Sisestage number; praeguse väärtuse nägemiseks klõpsake esmalt Loe.
-Expose brake calibration controls in the Pedals panel.: Kuva piduri kalibreerimise valikud paneelis Pedaalid.
-Keep Boxflat running in the background after the window is closed.: Jätka töötamist taustal pärast akna sulgemist.
-Only enable if you need to recalibrate brake limits; use with care.: Lubage ainult siis, kui peate piduri piire uuesti kalibreerima; kasutage ettevaatlikult.
-Read the current value, write a new value, or open the command database.: Lugege praegust väärtust, kirjutage uus väärtus või avage käskude andmebaas.
+Handbrake response curve from raw input to game output.: Käsipiduri reaktsioonikõver
+  toorsisendist mängu väljundini.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineaarne
+  1:1 reaktsiooni jaoks; kasutage teisi vaid erilise tunnetuse jaoks.
+Pull the handbrake fully once when prompted.: Tõmmake käsipidur küsimisel üks kord
+  lõpuni.
+Reset the handbrake settings to their default values.: Lähtesta käsipiduri seaded
+  vaikeväärtustele.
+Use this if the handbrake response feels wrong after tuning.: Kasutage seda, kui käsipidur
+  tundub pärast häälestamist vale.
+Show information about the Boxflat application and version.: Kuva teavet rakenduse
+  ja versiooni kohta.
+Use to check the installed version and project links.: Kasutage paigaldatud versiooni
+  ja projekti linkide kontrollimiseks.
+Apply workarounds so some games detect MOZA devices correctly.: Rakenda parandused,
+  et mõned mängud tuvastaksid MOZA seadmed õigesti.
+Automatically load the default preset when Boxflat starts.: Laadi käivitamisel automaatselt
+  vaikimisi eelseade.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Keelake
+  Proton 10+ või Wine 10+ puhul; lubage vaid siis, kui mäng ei tuvasta rooli.
+Enable if you want Boxflat available without manually launching it.: Lubage, kui soovite,
+  et qBoxflat oleks saadaval ilma käsitsi käivitamata.
+Enable if you want your default preset applied at startup.: Lubage, kui soovite vaikimisi
+  eelseade rakendamist käivitamisel.
+Enable only when running on startup with background mode active.: Lubage ainult süsteemi
+  käivitumisel koos aktiivse taustarežiimiga.
+Enable to keep presets and device handling active.: Lubage, et hoida eelseaded ja
+  seadmehaldus aktiivsena.
+Enter a number; click Read first to see the current value.: Sisestage number; praeguse
+  väärtuse nägemiseks klõpsake esmalt Loe.
+Expose brake calibration controls in the Pedals panel.: Kuva piduri kalibreerimise
+  valikud paneelis Pedaalid.
+Keep Boxflat running in the background after the window is closed.: Jätka töötamist
+  taustal pärast akna sulgemist.
+Only enable if you need to recalibrate brake limits; use with care.: Lubage ainult
+  siis, kui peate piduri piire uuesti kalibreerima; kasutage ettevaatlikult.
+Read the current value, write a new value, or open the command database.: Lugege praegust
+  väärtust, kirjutage uus väärtus või avage käskude andmebaas.
 Serial command name to read or write.: Jadakäsu nimi lugemiseks või kirjutamiseks.
 Start Boxflat automatically when you log in.: Käivita rakendus sisselogimisel automaatselt.
 Start Boxflat without showing the main window.: Käivita rakendus ilma põhiakent näitamata.
 Use names from the serial command database.: Kasutage nimesid jadakäskude andmebaasist.
-Use only if you know what the command does.: Kasutage ainult siis, kui teate, mida käsk teeb.
+Use only if you know what the command does.: Kasutage ainult siis, kui teate, mida
+  käsk teeb.
 Value to send with the write command.: Kirjutuskäsuga saadetav väärtus.
-Use this if the pedal response feels wrong after tuning.: Kasutage seda, kui pedaali reaktsioon tundub pärast häälestamist vale.
-Choose which device settings are included when saving or loading this preset.: Valige, milliste seadmete seaded selle eelseade salvestamisel või laadimisel kaasatakse.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Impordi .yml eelseade fail arvutist või ava eelseadete kaust.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Impordi jagatud .yml eelseade fail ja klõpsa Laadi, et see oma Moza riistvarale rakendada.
-Include only the devices you want the preset to control.: Kaasake ainult seadmed, mida see eelseade peab juhtima.
-Make sure the desired devices are included before saving.: Veenduge enne salvestamist, et soovitud seadmed on kaasatud.
+Use this if the pedal response feels wrong after tuning.: Kasutage seda, kui pedaali
+  reaktsioon tundub pärast häälestamist vale.
+Choose which device settings are included when saving or loading this preset.: Valige,
+  milliste seadmete seaded selle eelseade salvestamisel või laadimisel kaasatakse.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Impordi
+  .yml eelseade fail arvutist või ava eelseadete kaust.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Impordi
+  jagatud .yml eelseade fail ja klõpsa Laadi, et see oma Moza riistvarale rakendada.
+Include only the devices you want the preset to control.: Kaasake ainult seadmed,
+  mida see eelseade peab juhtima.
+Make sure the desired devices are included before saving.: Veenduge enne salvestamist,
+  et soovitud seadmed on kaasatud.
 Name for the preset being saved.: Salvestatava eelseade nimi.
-Save the current device settings as a preset with the given name.: Salvesta praegused seadme seaded määratud nimega eelseadena.
-Use a descriptive name that identifies the car or game.: Kasutage kirjeldavat nime, mis tähistab autot või mängu.
+Save the current device settings as a preset with the given name.: Salvesta praegused
+  seadme seaded määratud nimega eelseadena.
+Use a descriptive name that identifies the car or game.: Kasutage kirjeldavat nime,
+  mis tähistab autot või mängu.
 Color of the first sequential shifter LED.: Sekventsiaalkäigukangi esimese LED-i värv.
 Color of the second sequential shifter LED.: Sekventsiaalkäigukangi teise LED-i värv.
-Reset the sequential shifter settings to their default values.: Lähtesta sekventsiaalkäigukangi seaded vaikeväärtustele.
-Use this if shift direction or LED behavior becomes inconsistent.: Kasutage seda, kui lülitussuund või LED-ide käitumine muutub ebajärjekindlaks.
-Reset all multifunction stalk compatibility settings to their default values.: Lähtesta kõik roolisamba kangide ühilduvusseaded vaikeväärtustele.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Kasutage seda, kui suunatuled, esituled või klaasipuhastid käituvad ootamatult.
+Reset the sequential shifter settings to their default values.: Lähtesta sekventsiaalkäigukangi
+  seaded vaikeväärtustele.
+Use this if shift direction or LED behavior becomes inconsistent.: Kasutage seda,
+  kui lülitussuund või LED-ide käitumine muutub ebajärjekindlaks.
+Reset all multifunction stalk compatibility settings to their default values.: Lähtesta
+  kõik roolisamba kangide ühilduvusseaded vaikeväärtustele.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Kasutage seda,
+  kui suunatuled, esituled või klaasipuhastid käituvad ootamatult.
 Calibrate the analog clutch paddle range.: Kalibreerige analoogsidurilabade vahemik.
 Color of the idle LED effect on the wheel.: Rooli jõudeoleku LED-efekti värv.
 Colors of the RGB buttons on the wheel.: Rooli RGB-nuppude värvid.
-Colors of the RPM indicator LEDs from low to high engine speed.: RPM-näidiku LED-ide värvid madalatest pööretest kõrgeteni.
-Colors of the additional TSW/Racing-style button cluster.: Täiendava TSW-/Racing-tüüpi nupugrupi värvid.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemeetria testvilkumisel kasutatavad värvid. Neid ei salvestata roolile.
-Copy the current telemetry idle effect and interval to the button idle settings.: Kopeeri praegune telemeetria jõudeoleku efekt ja intervall nuppude jõudeoleku seadetesse.
-Follow the on-screen instructions and fully depress both paddles.: Järgige ekraanil olevaid juhiseid ja vajutage mõlemad labad lõpuni alla.
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM-näidiku LED-ide
+  värvid madalatest pööretest kõrgeteni.
+Colors of the additional TSW/Racing-style button cluster.: Täiendava TSW-/Racing-tüüpi
+  nupugrupi värvid.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemeetria
+  testvilkumisel kasutatavad värvid. Neid ei salvestata roolile.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopeeri
+  praegune telemeetria jõudeoleku efekt ja intervall nuppude jõudeoleku seadetesse.
+Follow the on-screen instructions and fully depress both paddles.: Järgige ekraanil
+  olevaid juhiseid ja vajutage mõlemad labad lõpuni alla.
 Green (low), Red (mid), Blue (high): Roheline (madal), Punane (keskmine), Sinine (kõrge)
-Only visible on wheels that have the extra TSW buttons.: Nähtav ainult roolidel, millel on täiendavad TSW-nupud.
+Only visible on wheels that have the extra TSW buttons.: Nähtav ainult roolidel, millel
+  on täiendavad TSW-nupud.
 Reset all wheel settings to their default values.: Lähtesta kõik rooli seaded vaikeväärtustele.
-Run a preview of the RPM and button LED telemetry patterns.: Käivita RPM- ja nupu-LED-ide telemeetriamustrite eelvaade.
-Set per-button colors to help identify controls in the dark.: Määrake nupupõhised värvid juhtnuppude paremaks eristamiseks pimedas.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Kasutage seda, kui LED-ide, labade või nuppude käitumine muutub ebajärjekindlaks.
-Use this to keep button and RPM idle animations consistent.: Kasutage seda nuppude ja RPM jõudeoleku animatsioonide ühtlustamiseks.
+Run a preview of the RPM and button LED telemetry patterns.: Käivita RPM- ja nupu-LED-ide
+  telemeetriamustrite eelvaade.
+Set per-button colors to help identify controls in the dark.: Määrake nupupõhised
+  värvid juhtnuppude paremaks eristamiseks pimedas.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Kasutage seda,
+  kui LED-ide, labade või nuppude käitumine muutub ebajärjekindlaks.
+Use this to keep button and RPM idle animations consistent.: Kasutage seda nuppude
+  ja RPM jõudeoleku animatsioonide ühtlustamiseks.
 White: Valge
-White or any dim color to avoid distraction.: Valge või mõni mahe värv, et vältida tähelepanu hajumist.
-Calibrate the analog clutch paddle range for older wheel firmware.: Kalibreerige vanema rooli püsivara analoogsidurilabade vahemik.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Vanema rooli RPM-näidiku LED-ide värvid madalatest pööretest kõrgeteni.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Rooli näidikute testvilkumisel kasutatavad värvid. Neid ei salvestata roolile.
-Reset all old-wheel settings to their default values.: Lähtesta kõik vanema rooli seaded vaikeväärtustele.
-Run a preview of the older wheel's RPM LED patterns.: Käivita vanema rooli RPM LED-mustrite eelvaade.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Kasutage seda, kui vanemal roolil muutub LED-ide, labade või nuppude käitumine ebajärjekindlaks.
+White or any dim color to avoid distraction.: Valge või mõni mahe värv, et vältida
+  tähelepanu hajumist.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibreerige vanema
+  rooli püsivara analoogsidurilabade vahemik.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Vanema
+  rooli RPM-näidiku LED-ide värvid madalatest pööretest kõrgeteni.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Rooli
+  näidikute testvilkumisel kasutatavad värvid. Neid ei salvestata roolile.
+Reset all old-wheel settings to their default values.: Lähtesta kõik vanema rooli
+  seaded vaikeväärtustele.
+Run a preview of the older wheel's RPM LED patterns.: Käivita vanema rooli RPM LED-mustrite
+  eelvaade.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Kasutage
+  seda, kui vanemal roolil muutub LED-ide, labade või nuppude käitumine ebajärjekindlaks.
 Language changed: Keel muudetud
-Restart qBoxflat now to apply the selected language?: Kas taaskäivitada qBoxflat kohe valitud keele rakendamiseks?
-You can keep using qBoxflat and restart later.: Võite jätkata qBoxflati kasutamist ja taaskäivitada hiljem.
+Restart qBoxflat now to apply the selected language?: Kas taaskäivitada qBoxflat kohe
+  valitud keele rakendamiseks?
+You can keep using qBoxflat and restart later.: Võite jätkata qBoxflati kasutamist
+  ja taaskäivitada hiljem.
 Restart now: Taaskäivita kohe
 Later: Hiljem
 Restart failed: Taaskäivitamine ebaõnnestus
-qBoxflat could not be restarted. Please start it again manually.: qBoxflati ei õnnestunud taaskäivitada. Palun käivitage see käsitsi uuesti.
+qBoxflat could not be restarted. Please start it again manually.: qBoxflati ei õnnestunud
+  taaskäivitada. Palun käivitage see käsitsi uuesti.
 Apply the selected language now?: Kas rakendada valitud keel kohe?
 Apply now: Rakenda kohe
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +976,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Qt port: {author}'
+Community software for Moza Racing: Community software for Moza Racing

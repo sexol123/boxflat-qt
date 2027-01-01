@@ -56,7 +56,6 @@ Preset loaded: Voreinstellong glada
 Running in the background: Läuft em Hintergrund
 You can disable this behavior in Other settings: Des könnet Se unter Sonschtiges ausschalta
 Moza Racing software suite — Qt6/KDE edition: Moza Racing Software-Suite — Qt6/KDE-Edition
-'Qt/KDE port: {author}': 'Qt/KDE-Portierong: {author}'
 'Upstream Boxflat: {author}': 'Upstream Boxflat: {author}'
 'License: {license}': 'Lizenz: {license}'
 Links: Links
@@ -142,18 +141,22 @@ Run in the background: Em Hintergrund laufa lassa
 Run on startup: Beim Systemstart starta
 Start hidden: Versteckt starta
 Language: Sproch
-Restart qBoxflat to apply language changes: qBoxflat neu starta, damit d' Sproch übernomma wird
+Restart qBoxflat to apply language changes: qBoxflat neu starta, damit d' Sproch übernomma
+  wird
 Automatic (system): Automatisch (System)
 Select the interface language.: Sproch für d' Oberfläch auswähla.
-Use Automatic to follow your system locale, or choose a specific language.: Automatisch folgt dr Systemsproch, odr Se wählet a feste Sproch.
+Use Automatic to follow your system locale, or choose a specific language.: Automatisch
+  folgt dr Systemsproch, odr Se wählet a feste Sproch.
 Tray icon: Systemleistensymbol
-Match system theme or pick a specific icon: Am Systemthema aapassa odr a feschts Symbol wähla
+Match system theme or pick a specific icon: Am Systemthema aapassa odr a feschts Symbol
+  wähla
 Automatic (follow theme): Automatisch (Thema folga)
 Monochrome light: Monochrom hell
 Monochrome dark: Monochrom dunkel
 Full color (app icon): Farbig (App-Symbol)
 Select the system tray icon style.: Stil vom Systemleistensymbol auswähla.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Automatisch passt sich hella ond dunkla Leischta aa.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automatisch passt
+  sich hella ond dunkla Leischta aa.
 Custom command: Eigener Befehl
 Command name: Befehlsnam
 Value: Wert
@@ -181,8 +184,10 @@ Preset Name: Voreinstellongs-Nam
 Preset files: Voreinstellongs-Dateia
 Preset list: Voreinstellongs-Lischt
 No presets saved yet: Noch koi Voreinstellonga gspeichert
-Import a .yml preset from disk or open the presets folder: A .yml-Voreinstellong importiera odr da Ordner aufmacha
-Save your current settings above or import a .yml preset: Aktuelle Einstellonga oba speichera odr .yml importiera
+Import a .yml preset from disk or open the presets folder: A .yml-Voreinstellong importiera
+  odr da Ordner aufmacha
+Save your current settings above or import a .yml preset: Aktuelle Einstellonga oba
+  speichera odr .yml importiera
 Indicator modes: Anzeigemodi
 RPM settings: Drehzahl-Einstellonga
 Timings: Timing
@@ -278,7 +283,8 @@ Offsets first curve point to the left: Verschiebt da erschta Kurvapunkt nach lin
 One and done: Oimol ond ferdig
 Paddle Shifter Synchronization: Schaltwippa-Synchronisation
 Percent: Prozent
-Perfectly balanced, as all things should be: Perfekt ausbalanciert, wia älles sei sott
+Perfectly balanced, as all things should be: Perfekt ausbalanciert, wia älles sei
+  sott
 Port 1: Aaschluss 1
 Port 2: Aaschluss 2
 Port 3: Aaschluss 3
@@ -308,47 +314,59 @@ Throttle blip: Zwischagasstoß
 Timeout minutes: Timeout (Minuta)
 Unsupported in firmware: En dr Firmware net unterstützt
 Up/Down instead of discrete buttons: Nauf/Nunter statt oinzlene Taschta
-Use the same buttons as paddle shifters. Works with USB now!: D' gleiche Taschta wia Schaltwippa. Schafft jetzt au über USB!
+Use the same buttons as paddle shifters. Works with USB now!: D' gleiche Taschta wia
+  Schaltwippa. Schafft jetzt au über USB!
 Very loud over 20: Saugfährlich laut über 20
 We are so in sync!: Mir send so synchron!
 Wheel indicator test: Lenkrad-Anzeigetescht
 Wipers alternative: Alternative Scheibawischer
-'"Improves" FFB by interpolating between values.': '"Verbessert" FFB durch Interpolation zwischa Werta.'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = bloß Winkelsensor; 100 % = bloß Wägezell. Beim Load-Cell-Kit auf 100 % stella.
+'"Improves" FFB by interpolating between values.': '"Verbessert" FFB durch Interpolation
+  zwischa Werta.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = bloß Winkelsensor; 100 % = bloß Wägezell. Beim Load-Cell-Kit auf 100 % stella.
 0 – 30 min: 0 – 30 Min.
 10 for a centered curve.: 10 für a zentrierte Kurv.
 10 for daytime; lower in a dark room.: 10 bei Tageslicht; em dunkla Zimmer ronderdreha.
 10 min: 10 Min.
-10 min, or 0 to keep idle lighting always off.: 10 Min., odr 0 om d' Leerlaufbeleuchtong emmer aus z' lassa.
+10 min, or 0 to keep idle lighting always off.: 10 Min., odr 0 om d' Leerlaufbeleuchtong
+  emmer aus z' lassa.
 100 % for a linear brake curve.: 100 % für a lineare Bremskurv.
 100 % for a linear clutch curve.: 100 % für a lineare Kupplongskurv.
 100 % for a linear curve.: 100 % für a lineare Kurv.
 100 % for a linear throttle curve.: 100 % für a lineare Gaskurv.
 100 % for daytime; lower at night.: 100 % bei Tageslicht; nachts ronderdreha.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % für d' meischte; bloß senka, wenn's z' stark isch. Bei FFB-Problem 95 % probiera.
-100 % if the game uses a centering spring; lower otherwise.: 100 %, wenn s' Spiel a Zentrierfeder nutzt; sonscht weniger.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms send üblich; kürzer für schnelle Getrieb.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 für KS/GS-Lenkräder; passenda Markierong für Ihr Lenkrad wähla.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % für d' meischte; bloß senka, wenn's z' stark isch. Bei FFB-Problem 95 % probiera.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, wenn s' Spiel
+  a Zentrierfeder nutzt; sonscht weniger.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms send üblich; kürzer
+  für schnelle Getrieb.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 für KS/GS-Lenkräder;
+  passenda Markierong für Ihr Lenkrad wähla.
 120 kph is a safe starting point.: 120 kph isch a sichrer Ausgangspunkt.
 15 for daytime; lower at night.: 15 bei Tageslicht; nachts ronderdreha.
 20 % for a linear brake curve.: 20 % für a lineare Bremskurv.
 20 % for a linear clutch curve.: 20 % für a lineare Kupplongskurv.
 20 % for a linear curve.: 20 % für a lineare Kurv.
 20 % for a linear throttle curve.: 20 % für a lineare Gaskurv.
-20 or lower; the base speaker can be very loud above 20.: 20 odr weniger; über 20 ka dr Basislautsprecher arg laut sei.
+20 or lower; the base speaker can be very loud above 20.: 20 odr weniger; über 20
+  ka dr Basislautsprecher arg laut sei.
 250 is a balanced starting point.: 250 isch a ausgwogener Ausgangspunkt.
-250 ms for a clear but not distracting blink.: 250 ms für a deitlichs, aber net nervigs Blinka.
+250 ms for a clear but not distracting blink.: 250 ms für a deitlichs, aber net nervigs
+  Blinka.
 2500 ms for a gentle effect.: 2500 ms für an sanfta Effekt.
 2500 ms for a gentle pulse.: 2500 ms für a sanfts Pulsiera.
 40 % for a linear brake curve.: 40 % für a lineare Bremskurv.
 40 % for a linear clutch curve.: 40 % für a lineare Kupplongskurv.
 40 % for a linear curve.: 40 % für a lineare Kurv.
 40 % for a linear throttle curve.: 40 % für a lineare Gaskurv.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 isch ausgwoga; niedriger für sanfters Gfühl, höher für mehr Details.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 isch ausgwoga;
+  niedriger für sanfters Gfühl, höher für mehr Details.
 50 % is a balanced starting point.: 50 % isch a ausgwogener Ausgangspunkt.
 50 %; adjust to taste.: 50 %; nach Gschmack aapassa.
 50 %; increase for more tire scrub feel.: 50 %; höher stella für mehr Reifarückmeldong.
-50 %; reduce if effects feel exaggerated.: 50 %; ronderstella, wenn Effekt übertrieba wirket.
+50 %; reduce if effects feel exaggerated.: 50 %; ronderstella, wenn Effekt übertrieba
+  wirket.
 6 provides a clear but not harsh limit.: 6 gibt an klara, aber net harta Aaschlag.
 60 % for a linear brake curve.: 60 % für a lineare Bremskurv.
 60 % for a linear clutch curve.: 60 % für a lineare Kupplongskurv.
@@ -358,45 +376,73 @@ Wipers alternative: Alternative Scheibawischer
 80 % for a linear clutch curve.: 80 % für a lineare Kupplongskurv.
 80 % for a linear curve.: 80 % für a lineare Kurv.
 80 % for a linear throttle curve.: 80 % für a lineare Gaskurv.
-Activation threshold when the handbrake is in Button mode.: Auslöseschwell, wenn d' Handbrems em Taschtamodus isch.
-Adjust the strength of each force feedback frequency band.: Stärk vo jedem Force-Feedback-Frequenzband aapassa.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Mit'm Straßaempfindlichkeits-Regler a Voreinstellong wähla ond Bänder feinaapassa.
-Adjust to match your car's clutch engagement point.: An da Schleifpunkt vo Ihrem Auto aapassa.
+Activation threshold when the handbrake is in Button mode.: Auslöseschwell, wenn d'
+  Handbrems em Taschtamodus isch.
+Adjust the strength of each force feedback frequency band.: Stärk vo jedem Force-Feedback-Frequenzband
+  aapassa.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Mit'm
+  Straßaempfindlichkeits-Regler a Voreinstellong wähla ond Bänder feinaapassa.
+Adjust to match your car's clutch engagement point.: An da Schleifpunkt vo Ihrem Auto
+  aapassa.
 All off: Älles aus
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Beim Ronterschalta mit dr H-Schaltong automatisch Zwischagas gäba.
-Axis for analog control; Button if your game only supports digital handbrake input.: Achs für analoge Steurong; Tascht, wenn s' Spiel bloß digitale Eigab ka.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Beim Ronterschalta
+  mit dr H-Schaltong automatisch Zwischagas gäba.
+Axis for analog control; Button if your game only supports digital handbrake input.: Achs
+  für analoge Steurong; Tascht, wenn s' Spiel bloß digitale Eigab ka.
 Bite point for the split clutch paddles.: Schleifpunkt für gteilte Kupplongspedale.
-Blend between angle sensor and load cell for brake input.: Mischong zwischa Winkelsensor ond Wägezell fürs Bremssignal.
-Blink interval for the RPM indicator in milliseconds.: Blinkintervall von dr Drehzahlanzeig en Millisekunda.
+Blend between angle sensor and load cell for brake input.: Mischong zwischa Winkelsensor
+  ond Wägezell fürs Bremssignal.
+Blink interval for the RPM indicator in milliseconds.: Blinkintervall von dr Drehzahlanzeig
+  en Millisekunda.
 Blink interval for the button idle LED effect.: Blinkintervall für da Taschta-Leerlauf-LED-Effekt.
 Blink interval for the idle LED effect.: Blinkintervall für da Leerlauf-LED-Effekt.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Blinkintervall von dr Drehzahlanzeig ältrer Lenkräder en ms.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Blinkintervall
+  von dr Drehzahlanzeig ältrer Lenkräder en ms.
 Blink interval for the telemetry idle LED effect.: Blinkintervall für da Telemetrie-Leerlauf-LED-Effekt.
-Calibrate automatically using the Calibration button.: Automatisch über da Kalibriera-Knopf eimessa.
+Calibrate automatically using the Calibration button.: Automatisch über da Kalibriera-Knopf
+  eimessa.
 Choose by ear; preview with the Play button.: Nach Ghör wähla; mit Abspiela vorhöra.
 Choose how the RPM LEDs are controlled.: Steurongsart von de Drehzahl-LEDs wähla.
 Choose how the clutch paddles behave.: Verhalta von de Kupplongspedale festlega.
-Choose how the dash RPM LEDs are controlled.: Steurongsart von de Display-RPM-LEDs wähla.
-Choose how the dash flag LEDs are controlled.: Steurongsart von de Display-Flagga-LEDs wähla.
-Choose how the older wheel's RPM LEDs are controlled.: Steurongsart von de RPM-LEDs ältrer Lenkräder wähla.
-Choose whether the handbrake is read as an analog axis or a digital button.: Festlega, ob d' Handbrems als analoge Achs odr digitale Tascht schafft.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservativ (50 °C) für leisera Betrieb; Radikal (60 °C) für dauerhafte Leistong.
+Choose how the dash RPM LEDs are controlled.: Steurongsart von de Display-RPM-LEDs
+  wähla.
+Choose how the dash flag LEDs are controlled.: Steurongsart von de Display-Flagga-LEDs
+  wähla.
+Choose how the older wheel's RPM LEDs are controlled.: Steurongsart von de RPM-LEDs
+  ältrer Lenkräder wähla.
+Choose whether the handbrake is read as an analog axis or a digital button.: Festlega,
+  ob d' Handbrems als analoge Achs odr digitale Tascht schafft.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Konservativ
+  (50 °C) für leisera Betrieb; Radikal (60 °C) für dauerhafte Leistong.
 Constant: Konstant
-Buttons for most sims; Knob if the game supports encoder input.: Taschta für d' meischte Simulationa; Drehregler, wenn s' Spiel Encoder unterstützt.
-Cycle through headlight modes instead of using discrete buttons.: Scheinwerfermodi durchschalta statt oinzlene Taschta z' nemma.
-Cycle through wiper modes instead of using discrete buttons.: Wischermodi durchschalta statt oinzlene Taschta z' nemma.
-D-Pad for menu navigation; Buttons for extra inputs.: Steuerkreuz fürs Menü; Taschta für zusätzliche Eigaba.
+Buttons for most sims; Knob if the game supports encoder input.: Taschta für d' meischte
+  Simulationa; Drehregler, wenn s' Spiel Encoder unterstützt.
+Cycle through headlight modes instead of using discrete buttons.: Scheinwerfermodi
+  durchschalta statt oinzlene Taschta z' nemma.
+Cycle through wiper modes instead of using discrete buttons.: Wischermodi durchschalta
+  statt oinzlene Taschta z' nemma.
+D-Pad for menu navigation; Buttons for extra inputs.: Steuerkreuz fürs Menü; Taschta
+  für zusätzliche Eigaba.
 Damping applied at high wheel speeds.: Dämpfong bei hohe Lenkgschwindigkeita.
 Damping effect generated by the wheel base.: Vo dr Lenkradbasis erzeugter Dämpfongseffekt.
-Disable if you do not use the MOZA mobile app.: Ausschalta, wenn Se d' MOZA-App net nutzet.
-Disable on Linux; only enable if FH5 fails to detect the base.: Unter Linux ausschalta; bloß eischalta, wenn FH5 d' Basis net erkennt.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Unter Linux ausschalta; bloß eischalta, wenn FH5 d' Pedale net erkennt.
-Emulate a single quick wipe when a wiper mode is activated.: Beim Eischalta vo am Wischermodus oimol schnell wischa emuliera.
-Enable Bluetooth on the wheel base for the mobile app.: Bluetooth an dr Lenkradbasis für d' mobile App eischalta.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Forza Horizon 5-Kompatibilitätsmodus für d' Pedale eischalta.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Forza Horizon 5-Kompatibilitätsmodus für d' Basis eischalta.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Force-Feedback-Ausgab eischalta. (EI hoißt FFB isch aktiv.)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Hands-Off-Schutz eischalta, om ugewollte Lenkbewegonga beim Loslassa z' mindera.
+Disable if you do not use the MOZA mobile app.: Ausschalta, wenn Se d' MOZA-App net
+  nutzet.
+Disable on Linux; only enable if FH5 fails to detect the base.: Unter Linux ausschalta;
+  bloß eischalta, wenn FH5 d' Basis net erkennt.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Unter Linux ausschalta;
+  bloß eischalta, wenn FH5 d' Pedale net erkennt.
+Emulate a single quick wipe when a wiper mode is activated.: Beim Eischalta vo am
+  Wischermodus oimol schnell wischa emuliera.
+Enable Bluetooth on the wheel base for the mobile app.: Bluetooth an dr Lenkradbasis
+  für d' mobile App eischalta.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Forza Horizon 5-Kompatibilitätsmodus
+  für d' Pedale eischalta.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Forza Horizon 5-Kompatibilitätsmodus
+  für d' Basis eischalta.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Force-Feedback-Ausgab
+  eischalta. (EI hoißt FFB isch aktiv.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Hands-Off-Schutz
+  eischalta, om ugewollte Lenkbewegonga beim Loslassa z' mindera.
 Enable the base status LED.: Status-LED von dr Lenkradbasis eischalta.
 Fan and thermal control strategy.: Lüfter- ond Temperaturregelongs-Strategie.
 Friction effect generated by the wheel base.: Vo dr Basis erzeugter Reibongseffekt.
@@ -404,41 +450,60 @@ Gain for game-generated damper effects.: Verstärkong für vom Spiel erzeugte D�
 Gain for game-generated friction effects.: Verstärkong für vom Spiel erzeugte Reibongseffekt.
 Gain for game-generated inertia effects.: Verstärkong für vom Spiel erzeugte Trägheitseffekt.
 Gain for game-generated spring effects.: Verstärkong für vom Spiel erzeugte Federeffekt.
-Global road texture and detail sensitivity.: Globale Empfindlichkeit für Fahrbahntextur ond Details.
-Keep game FFB active when the soft limit is engaged.: Spiel-FFB aktiv halta, wenn dr weiche Aaschlag greift.
+Global road texture and detail sensitivity.: Globale Empfindlichkeit für Fahrbahntextur
+  ond Details.
+Keep game FFB active when the soft limit is engaged.: Spiel-FFB aktiv halta, wenn
+  dr weiche Aaschlag greift.
 Maximum rotational speed of the wheel.: Maximale Drehgschwindigkeit vom Lenkrad.
 Maximum torque output delivered by the wheel base.: Maximals Drehmoment von dr Lenkradbasis.
-NEVER use it. It actually breaks FFB in a lot of games: NIA nemma! Des macht en viele Spiel s' FFB he
+NEVER use it. It actually breaks FFB in a lot of games: NIA nemma! Des macht en viele
+  Spiel s' FFB he
 Overall strength of game force feedback.: Gsamtstärk vom Spiel-Force-Feedback.
 Put the wheel base into standby mode.: Lenkradbasis en da Standby-Modus schicka.
 Reverse the direction of force feedback.: Richtong vom Force Feedback umkehra.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Mittelpunkt setza: Lenkrad grad stella ond Zentriera drücka.'
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Mittelpunkt
+  setza: Lenkrad grad stella ond Zentriera drücka.'
 Total rotation angle from lock to lock.: Gsamtdrehwinkel vo Aaschlag zu Aaschlag.
-Speed at which high-speed damping begins to apply.: Gschwindigkeit, ab der d' Hochgschwindigkeits-Dämpfong greift.
+Speed at which high-speed damping begins to apply.: Gschwindigkeit, ab der d' Hochgschwindigkeits-Dämpfong
+  greift.
 Spring effect pulling the wheel to center.: Federeffekt, der s' Lenkrad zur Mitt zieht.
-Stiffness of the soft limit at the rotation boundary.: Steifigkeit vom weicha Aaschlag am Lenkwinkel-End.
+Stiffness of the soft limit at the rotation boundary.: Steifigkeit vom weicha Aaschlag
+  am Lenkwinkel-End.
 Strength of the soft limit effect.: Stärk vom weicha Aaschlageffekt.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Zerscht Modus 1 probiera; wenn's weiter wackelt, zu Modus 2 wechsla.
-Use sparingly; too much damping makes the wheel feel muddy.: Sparsam nemma; z' viel Dämpfong macht s' Lenkrad träg.
-Leave at 0 % unless high-speed rotation feels unstable.: Auf 0 % lassa, außer schnelle Lenkbewegonga fühlet sich wackelig aa.
-Leave at 100 % unless you need to limit wheel spin.: Auf 100 % lassa, außer d' Drehgschwindigkeit muss begrenzt werda.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Zerscht Modus 1 probiera;
+  wenn's weiter wackelt, zu Modus 2 wechsla.
+Use sparingly; too much damping makes the wheel feel muddy.: Sparsam nemma; z' viel
+  Dämpfong macht s' Lenkrad träg.
+Leave at 0 % unless high-speed rotation feels unstable.: Auf 0 % lassa, außer schnelle
+  Lenkbewegonga fühlet sich wackelig aa.
+Leave at 100 % unless you need to limit wheel spin.: Auf 100 % lassa, außer d' Drehgschwindigkeit
+  muss begrenzt werda.
 Start at 100 %.: Mit 100 % aafanga.
-Start at 100 %; cut rumble by lowering this band.: Mit 100 % aafanga; Dröhna durch Ronderstella reduzier.
-Start at 100 %; raise slightly for more high-frequency detail.: Mit 100 % aafanga; für mehr Hochfrequenzdetails a bissle aahöha.
+Start at 100 %; cut rumble by lowering this band.: Mit 100 % aafanga; Dröhna durch
+  Ronderstella reduzier.
+Start at 100 %; raise slightly for more high-frequency detail.: Mit 100 % aafanga;
+  für mehr Hochfrequenzdetails a bissle aahöha.
 Start at 80 % and adjust per game.: Mit 80 % starta ond je Spiel aapassa.
-Keep on unless debugging or using an E-Stop.: Eigschaltet lassa, außer zum Debugga odr mit Not-Aus.
+Keep on unless debugging or using an E-Stop.: Eigschaltet lassa, außer zum Debugga
+  odr mit Not-Aus.
 Keep off during normal use.: Em Normalbetrieb ausgschaltet lassa.
-Off; enable only if a specific game inverts FFB.: Aus; bloß eischalta, wenn a Spiel FFB invertiert.
-Off for normal operation; enable only if the pedal input is inverted.: Em Normalbetrieb aus; bloß eischalta, wenn s' Pedal invertiert isch.
-Off for normal operation; enable only if the input is inverted.: Em Normalbetrieb aus; bloß eischalta, wenn dr Eigang invertiert isch.
-Off for normal operation; enable only if upshift/downshift are swapped.: Em Normalbetrieb aus; bloß eischalta, wenn Nauf-/Ronterschalta vertauscht send.
+Off; enable only if a specific game inverts FFB.: Aus; bloß eischalta, wenn a Spiel
+  FFB invertiert.
+Off for normal operation; enable only if the pedal input is inverted.: Em Normalbetrieb
+  aus; bloß eischalta, wenn s' Pedal invertiert isch.
+Off for normal operation; enable only if the input is inverted.: Em Normalbetrieb
+  aus; bloß eischalta, wenn dr Eigang invertiert isch.
+Off for normal operation; enable only if upshift/downshift are swapped.: Em Normalbetrieb
+  aus; bloß eischalta, wenn Nauf-/Ronterschalta vertauscht send.
 Reverse the brake pedal direction.: Bremspedal-Richtong umkehra.
 Reverse the clutch pedal direction.: Kupplongspedal-Richtong umkehra.
 Reverse the throttle pedal direction.: Gaspedal-Richtong umkehra.
 Reverse the handbrake input direction.: Handbrems-Eigangsrichtong umkehra.
-Reverse the shift direction of the sequential shifter.: Schaltrichtong von dr sequenziella Schaltong umkehra.
+Reverse the shift direction of the sequential shifter.: Schaltrichtong von dr sequenziella
+  Schaltong umkehra.
 'On': Ei
-Play a startup sound when the base powers on.: Startton abspiela, wenn d' Basis eigschaltet wird.
+Play a startup sound when the base powers on.: Startton abspiela, wenn d' Basis eigschaltet
+  wird.
 Play the selected startup music track now.: Ausgwählte Startmusik jetzt abspiela.
 Select the startup music track.: Startmusik-Titel wähla.
 Startup music volume.: Lautstärk von dr Startmusik.
@@ -481,7 +546,8 @@ Brake pedal minimum raw value.: Roh-Minimalwert fürs Bremspedal.
 Brake pedal maximum raw value.: Roh-Maximalwert fürs Bremspedal.
 Clutch pedal minimum raw value.: Roh-Minimalwert fürs Kupplongspedal.
 Clutch pedal maximum raw value.: Roh-Maximalwert fürs Kupplongspedal.
-RPM at which the first (lowest) LED turns on.: Drehzahl, bei der d' erscht (niedrigscht) LED aageht.
+RPM at which the first (lowest) LED turns on.: Drehzahl, bei der d' erscht (niedrigscht)
+  LED aageht.
 RPM at which the second LED turns on.: Drehzahl, bei der d' zwoit LED aageht.
 RPM at which the third LED turns on.: Drehzahl, bei der d' dritt LED aageht.
 RPM at which the fourth LED turns on.: Drehzahl, bei der d' viert LED aageht.
@@ -490,95 +556,160 @@ RPM at which the sixth LED turns on.: Drehzahl, bei der d' sechst LED aageht.
 RPM at which the seventh LED turns on.: Drehzahl, bei der d' siebt LED aageht.
 RPM at which the eighth LED turns on.: Drehzahl, bei der d' acht LED aageht.
 RPM at which the ninth LED turns on.: Drehzahl, bei der d' neunt LED aageht.
-RPM at which the tenth (highest) LED turns on.: Drehzahl, bei der d' zehnt (höchscht) LED aageht.
+RPM at which the tenth (highest) LED turns on.: Drehzahl, bei der d' zehnt (höchscht)
+  LED aageht.
 Brightness of the RGB buttons.: Helligkeit von de RGB-Taschta.
 Brightness of the RPM LEDs.: Helligkeit von de Drehzahl-LEDs.
 Brightness of the dash RPM LEDs.: Helligkeit von de Display-RPM-LEDs.
 Brightness of the dash flag LEDs.: Helligkeit von de Display-Flagga-LEDs.
 Brightness of the older wheel's RPM LEDs.: Helligkeit von de RPM-LEDs ältrer Lenkräder.
-Brightness of the sequential shifter LEDs.: Helligkeit von de LEDs von dr sequenziella Schaltong.
-Enable for cars without auto-blip if you heel-and-toe manually.: Für Autos ohne Auto-Zwischagas eischalta.
-Enable for games that have only a simple headlight on/off control.: Für Spiel mit oifacher Ei/Aus-Lichtsteurong eischalta.
-Enable for games that only support a single headlight toggle.: Für Spiel mit bloß oiner Scheinwerfer-Umschalttascht eischalta.
-Enable for games that only support a single wiper toggle.: Für Spiel mit bloß oiner Wischer-Umschalttascht eischalta.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Eischalta, wenn dr Heckwischer als Zündong gnutzt wird.
-Enable for powerful bases if the wheel oscillates when released.: Für starke Basen eischalta, falls s' Lenkrad beim Loslassa wackelt.
-Enable if the preset targets a car driven with a sequential shifter.: Eischalta, wenn s' Auto sequenziell gschaltet wird.
-Enable if the preset targets a car driven with an H-pattern shifter.: Eischalta, wenn s' Auto mit H-Schaltong gfahra wird.
-Enable if the preset targets a car driven with multifunction stalks.: Eischalta, wenn s' Auto Lenkstockhebel nutzt.
-Enable if the preset targets a car that uses the handbrake.: Eischalta, wenn s' Auto a Handbrems nutzt.
-Enable if you want the sequential module and paddles to share bindings.: Eischalta, damit Schaltong ond Schaltwippa Taschta teilet.
-Enable if you want to retain road feel at the limit.: Eischalta, om s' Fahrbahngfühl am Aaschlag z' bhalta.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Eischalta, falls vorm Moduswechsel a kurzer Wisch nötig isch.
-Enable if your game expects a held input for turn signals.: Eischalta, wenn Blinker ghalta werda müsset.
-Enable if your game expects a toggle input for turn signals.: Eischalta, wenn Blinker per Taschtadruck umgschaltet werdet.
-Enable only the combinations you use frequently to avoid accidental triggers.: Bloß häufig gnutzte Kombinationa eischalta.
-Enable or disable wheel button combinations for quick settings changes.: Taschtakombinationa am Lenkrad eischalta odr ausschalta.
-Flags for game telemetry; On for a static display; Off to disable.: Flagga für Spiel-Telemetrie; Ei für statisch; Aus zum Ausschalta.
-Games usually provide their own centering spring; set this low.: Spiel bringet meist a eigene Feder mit; niedrig eistella.
-General simulated rotational inertia added to all wheel movement.: Allgmoine simulierte Rotationsträgheit für älle Lenkbewegonga.
+Brightness of the sequential shifter LEDs.: Helligkeit von de LEDs von dr sequenziella
+  Schaltong.
+Enable for cars without auto-blip if you heel-and-toe manually.: Für Autos ohne Auto-Zwischagas
+  eischalta.
+Enable for games that have only a simple headlight on/off control.: Für Spiel mit
+  oifacher Ei/Aus-Lichtsteurong eischalta.
+Enable for games that only support a single headlight toggle.: Für Spiel mit bloß
+  oiner Scheinwerfer-Umschalttascht eischalta.
+Enable for games that only support a single wiper toggle.: Für Spiel mit bloß oiner
+  Wischer-Umschalttascht eischalta.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Eischalta,
+  wenn dr Heckwischer als Zündong gnutzt wird.
+Enable for powerful bases if the wheel oscillates when released.: Für starke Basen
+  eischalta, falls s' Lenkrad beim Loslassa wackelt.
+Enable if the preset targets a car driven with a sequential shifter.: Eischalta, wenn
+  s' Auto sequenziell gschaltet wird.
+Enable if the preset targets a car driven with an H-pattern shifter.: Eischalta, wenn
+  s' Auto mit H-Schaltong gfahra wird.
+Enable if the preset targets a car driven with multifunction stalks.: Eischalta, wenn
+  s' Auto Lenkstockhebel nutzt.
+Enable if the preset targets a car that uses the handbrake.: Eischalta, wenn s' Auto
+  a Handbrems nutzt.
+Enable if you want the sequential module and paddles to share bindings.: Eischalta,
+  damit Schaltong ond Schaltwippa Taschta teilet.
+Enable if you want to retain road feel at the limit.: Eischalta, om s' Fahrbahngfühl
+  am Aaschlag z' bhalta.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Eischalta,
+  falls vorm Moduswechsel a kurzer Wisch nötig isch.
+Enable if your game expects a held input for turn signals.: Eischalta, wenn Blinker
+  ghalta werda müsset.
+Enable if your game expects a toggle input for turn signals.: Eischalta, wenn Blinker
+  per Taschtadruck umgschaltet werdet.
+Enable only the combinations you use frequently to avoid accidental triggers.: Bloß
+  häufig gnutzte Kombinationa eischalta.
+Enable or disable wheel button combinations for quick settings changes.: Taschtakombinationa
+  am Lenkrad eischalta odr ausschalta.
+Flags for game telemetry; On for a static display; Off to disable.: Flagga für Spiel-Telemetrie;
+  Ei für statisch; Aus zum Ausschalta.
+Games usually provide their own centering spring; set this low.: Spiel bringet meist
+  a eigene Feder mit; niedrig eistella.
+General simulated rotational inertia added to all wheel movement.: Allgmoine simulierte
+  Rotationsträgheit für älle Lenkbewegonga.
 Handbrake range end (maximum value).: Handbremsbereich End (Maximalwert).
 Handbrake range start (minimum value).: Handbremsbereich Aafang (Minimalwert).
-Hold the turn signal button for as long as the signal should stay active.: Blinkertascht drückt halta, solang s' Signal aktiv sei soll.
+Hold the turn signal button for as long as the signal should stay active.: Blinkertascht
+  drückt halta, solang s' Signal aktiv sei soll.
 How long the throttle blip lasts.: Wia lang dr Zwischagasstoß dauert.
-Include H-pattern shifter settings in this preset.: Einstellonga von dr H-Schaltong en d' Voreinstellong aufnemma.
-Include base (wheelbase) settings in this preset.: Basis-Einstellonga en d' Voreinstellong aufnemma.
+Include H-pattern shifter settings in this preset.: Einstellonga von dr H-Schaltong
+  en d' Voreinstellong aufnemma.
+Include base (wheelbase) settings in this preset.: Basis-Einstellonga en d' Voreinstellong
+  aufnemma.
 Include dash LED colors in this preset.: Display-LED-Farba en d' Voreinstellong aufnemma.
-Include dash indicator settings in this preset.: Display-Anzeigeeinstellonga en d' Voreinstellong aufnemma.
-Include handbrake settings in this preset.: Handbrems-Einstellonga en d' Voreinstellong aufnemma.
-Include multifunction stalk settings in this preset.: Lenkstockhebel-Einstellonga en d' Voreinstellong aufnemma.
+Include dash indicator settings in this preset.: Display-Anzeigeeinstellonga en d'
+  Voreinstellong aufnemma.
+Include handbrake settings in this preset.: Handbrems-Einstellonga en d' Voreinstellong
+  aufnemma.
+Include multifunction stalk settings in this preset.: Lenkstockhebel-Einstellonga
+  en d' Voreinstellong aufnemma.
 Include pedal settings in this preset.: Pedal-Einstellonga en d' Voreinstellong aufnemma.
-Include sequential shifter settings in this preset.: Einstellonga von dr sequenziella Schaltong aufnemma.
+Include sequential shifter settings in this preset.: Einstellonga von dr sequenziella
+  Schaltong aufnemma.
 Include wheel LED colors in this preset.: Lenkrad-LED-Farba en d' Voreinstellong aufnemma.
-Include wheel settings in this preset.: Lenkrad-Einstellonga en d' Voreinstellong aufnemma.
-Inertia applied by hands-off protection when you release the wheel.: Trägheit vom Hands-Off-Schutz beim Loslassa.
-LED animation played on the RGB buttons when telemetry shows idle.: LED-Animation von de RGB-Taschta em Leerlauf.
-LED animation played on the RPM LEDs when telemetry shows idle.: LED-Animation von de RPM-LEDs em Leerlauf.
+Include wheel settings in this preset.: Lenkrad-Einstellonga en d' Voreinstellong
+  aufnemma.
+Inertia applied by hands-off protection when you release the wheel.: Trägheit vom
+  Hands-Off-Schutz beim Loslassa.
+LED animation played on the RGB buttons when telemetry shows idle.: LED-Animation
+  von de RGB-Taschta em Leerlauf.
+LED animation played on the RPM LEDs when telemetry shows idle.: LED-Animation von
+  de RPM-LEDs em Leerlauf.
 LED animation played when the wheel is idle.: LED-Animation em Leerlauf vom Lenkrad.
-Low values add realism; high values can mask details.: Niedrige Wert gebet mehr Realismus; hohe Wert verdecket Details.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sequenzielle Schaltong nutzt d' gleiche Taschta wia d' Schaltwippa.
-Make turn signals toggle on/off with each press instead of being held.: Blinker per Druck ei-/ausschalta statt drückt z' halta.
-Middle for most users; Soft for quieter operation.: Mittel für d' meischte; Weich für leisera Betrieb.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuta bis zur Leerlaufbeleuchtong. 0 schaltet's aus.
-Off by default; enable only if you want per-preset wheel colors.: Standardmäßig aus; bloß für Lenkradfarba pro Preset eischalta.
-Off to disable idle lighting; Breathing for a subtle effect.: Aus zum Ausschalta; Atma für an dezenta Effekt.
-Off to disable; Color cycle for a rainbow effect.: Aus zum Ausschalta; Farbzyklus für Regaboga-Effekt.
-Off to disable; Color cycle to match the RPM LEDs.: Aus zum Ausschalta; Farbzyklus passend zu de RPM-LEDs.
-Offset the first curve point to the left or right.: Da erschta Kurvapunkt nach links odr rechts verschieba.
+Low values add realism; high values can mask details.: Niedrige Wert gebet mehr Realismus;
+  hohe Wert verdecket Details.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Sequenzielle
+  Schaltong nutzt d' gleiche Taschta wia d' Schaltwippa.
+Make turn signals toggle on/off with each press instead of being held.: Blinker per
+  Druck ei-/ausschalta statt drückt z' halta.
+Middle for most users; Soft for quieter operation.: Mittel für d' meischte; Weich
+  für leisera Betrieb.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuta
+  bis zur Leerlaufbeleuchtong. 0 schaltet's aus.
+Off by default; enable only if you want per-preset wheel colors.: Standardmäßig aus;
+  bloß für Lenkradfarba pro Preset eischalta.
+Off to disable idle lighting; Breathing for a subtle effect.: Aus zum Ausschalta;
+  Atma für an dezenta Effekt.
+Off to disable; Color cycle for a rainbow effect.: Aus zum Ausschalta; Farbzyklus
+  für Regaboga-Effekt.
+Off to disable; Color cycle to match the RPM LEDs.: Aus zum Ausschalta; Farbzyklus
+  passend zu de RPM-LEDs.
+Offset the first curve point to the left or right.: Da erschta Kurvapunkt nach links
+  odr rechts verschieba.
 On for a complete car-specific setup.: Ei für a komplett fahrzeugspezifischs Setup.
-On if the preset should restore dash LED behavior.: Ei, wenn s' Display-LED-Verhalta gspeichert wird.
-On if the preset should restore dash color settings.: Ei, wenn d' Display-Farba gspeichert werdet.
+On if the preset should restore dash LED behavior.: Ei, wenn s' Display-LED-Verhalta
+  gspeichert wird.
+On if the preset should restore dash color settings.: Ei, wenn d' Display-Farba gspeichert
+  werdet.
 On if your base has the LED.: Ei, wenn Ihr Basis dia LED hot.
-Percent is easier to transfer between cars; RPM is more precise.: Prozent isch universeller; RPM isch genauer.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM für Spiel-RPM; Aus zum Ausschalta; Ei für statisch.
-Select the RPM LED display layout on older wheels.: RPM-LED-Anzeigelayout ältrer Lenkräder wähla.
+Percent is easier to transfer between cars; RPM is more precise.: Prozent isch universeller;
+  RPM isch genauer.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM für Spiel-RPM;
+  Aus zum Ausschalta; Ei für statisch.
+Select the RPM LED display layout on older wheels.: RPM-LED-Anzeigelayout ältrer Lenkräder
+  wähla.
 Select the RPM LED display layout.: RPM-LED-Anzeigelayout wähla.
 Select the hands-off protection algorithm.: Hands-Off-Schutz-Algorithmus wähla.
 Set according to your car's power band.: Entsprechend em Drehzahlband vom Auto eistella.
-Set the left analog stick to behave as buttons or as a D-pad.: Linka Analogstick als Taschta odr Steuerkreuz nutza.
-Set the rotary encoder to behave as buttons or as a knob.: Drehgeber als Taschta odr Drehregler nutza.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Zerscht em Spiel eistella; 540–900 ° isch üblich für Straßawäga.
-Skip positional headlight states and use only on/off.: Positionslicht übersprenga ond bloß Ei/Aus nemma.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Gteilt für Schleifpunkt; Kombiniert für oine analoge Kupplong.
-Start around 50 % and adjust until downshifts are smooth.: Mit ca. 50 % starta ond für saubere Ronterschaltonga aapassa.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrie für Spiel-RPM; Statisch für feste Farb; Aus zum Ausschalta.
+Set the left analog stick to behave as buttons or as a D-pad.: Linka Analogstick als
+  Taschta odr Steuerkreuz nutza.
+Set the rotary encoder to behave as buttons or as a knob.: Drehgeber als Taschta odr
+  Drehregler nutza.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Zerscht
+  em Spiel eistella; 540–900 ° isch üblich für Straßawäga.
+Skip positional headlight states and use only on/off.: Positionslicht übersprenga
+  ond bloß Ei/Aus nemma.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Gteilt
+  für Schleifpunkt; Kombiniert für oine analoge Kupplong.
+Start around 50 % and adjust until downshifts are smooth.: Mit ca. 50 % starta ond
+  für saubere Ronterschaltonga aapassa.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetrie
+  für Spiel-RPM; Statisch für feste Farb; Aus zum Ausschalta.
 Throttle output level used for the auto blip.: Gasstärk fürs automatische Zwischagas.
-Try both modes to see which matches your dash hardware.: Boide Modi probiera, om da passenda für Ihr Display z' fenda.
-Try both modes to see which matches your wheel hardware.: Boide Modi probiera, om da passenda für Ihr Lenkrad z' fenda.
-Try this alternative if the standard wiper compatibility does not work.: Dia Alternativ probiera, wenn dr Standardmodus net schafft.
-Use only when the in-game wheel does not match your physical wheel.: Bloß nutza, wenn s' virtuelle Lenkrad net zum echta passt.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Prozent odr exakte RPM-Wert für ältre Lenkräder nutza.
-Use percentage of max RPM or exact RPM values for timing points.: Prozent von dr max. Drehzahl odr exakte RPM-Wert nemma.
-Use the rear wiper stalk input as an ignition/start button.: Heckwischer-Eigang als Zündongs-/Starttascht nemma.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Nauf-/Nunter-Wippbewegong für Scheibawischer statt oinzlene Taschta nutza.
+Try both modes to see which matches your dash hardware.: Boide Modi probiera, om da
+  passenda für Ihr Display z' fenda.
+Try both modes to see which matches your wheel hardware.: Boide Modi probiera, om
+  da passenda für Ihr Lenkrad z' fenda.
+Try this alternative if the standard wiper compatibility does not work.: Dia Alternativ
+  probiera, wenn dr Standardmodus net schafft.
+Use only when the in-game wheel does not match your physical wheel.: Bloß nutza, wenn
+  s' virtuelle Lenkrad net zum echta passt.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Prozent
+  odr exakte RPM-Wert für ältre Lenkräder nutza.
+Use percentage of max RPM or exact RPM values for timing points.: Prozent von dr max.
+  Drehzahl odr exakte RPM-Wert nemma.
+Use the rear wiper stalk input as an ignition/start button.: Heckwischer-Eigang als
+  Zündongs-/Starttascht nemma.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Nauf-/Nunter-Wippbewegong
+  für Scheibawischer statt oinzlene Taschta nutza.
 Key Combination Settings: Taschtakombinationa
 Include Devices: Gerät eischließa
 Limit = {limit}°: Limit = {limit}°
 Fully depress throttle once: Gaspedal oimol ganz durchtreta
 Fully depress brake once: Bremspedal oimol ganz durchtreta
 Fully depress clutch once: Kupplongspedal oimol ganz durchtreta
-Fully depress the pedal once, then press Calibrate.: Pedal oimol ganz durchtreta ond no Kalibriera drücka.
-If you don't have ES wheel, please update it to the newest firmware: Falls Se koi ES-Lenkrad hend, bitte auf d' neuscht Firmware aktualisiera
+Fully depress the pedal once, then press Calibrate.: Pedal oimol ganz durchtreta ond
+  no Kalibriera drücka.
+If you don't have ES wheel, please update it to the newest firmware: Falls Se koi
+  ES-Lenkrad hend, bitte auf d' neuscht Firmware aktualisiera
 These colors are not saved to the dash: Dia Farba werdet net em Display gspeichert
 More to come...: Bald kommt noch mehr...
 Doesn't overwrite unavailable devices: Überschreibt koine net verfügbare Gerät
@@ -586,7 +717,8 @@ These colors are not saved to the wheel: Dia Farba werdet net em Lenkrad gspeich
 'Default: {name}': 'Standard: {name}'
 Rotary {n} mode: Drehgeber {n} Modus
 Device disconnected...: Gerät trennt...
-'Device disconnected. Trying wheel id: {id}...': 'Gerät trennt. Probier Lenkrad-ID: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Gerät trennt. Probier Lenkrad-ID:
+  {id}...'
 Preset settings: Voreinstellongs-Einstellonga
 Preset name: Voreinstellongs-Nam
 Automatic activation: Automatische Aktivierong
@@ -595,123 +727,209 @@ Apply when selected process is running: Aawenda, wenn dr gwählte Prozess läuft
 Process name: Prozessnam
 Select running process: Laufenda Prozess wähla
 Default preset: Standard-Voreinstellong
-Activate if no other automatic preset applies: Aktivier, wenn koi anders automatischs Preset greift
+Activate if no other automatic preset applies: Aktivier, wenn koi anders automatischs
+  Preset greift
 Delete: Löscha
 Back: Zruck
 Process name filter: Prozessnam-Filter
 Process list: Prozesslischt
 Enter at least three letters: Mindeschtens drei Buchstaba eigeba
-Map game force feedback strength to wheel base output strength at different input levels.: Ordnet d' Spiel-FFB-Stärk dr Basis-Ausgangsstärk bei verschiedena Eigangspegel zua.
-Reset all base settings to their default values.: Älle Basis-Einstellonga auf Standardwert zrucksetza.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Mit Linear aafanga; andre bloß für netlinears Aasprechverhalta wähla.
-Use this if the wheel base behaves unexpectedly after tuning.: Nemma, falls sich d' Lenkradbasis nach'm Aapassa komisch verhält.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Farba von de Display-Drehzahl-LEDs vo niedriger bis hoher Drehzahl.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Farba für d' Display-Teschtsequenz. Werdet net auf'm Display gspeichert.
-Default colors for the telemetry flag LEDs on the dash.: Standardfarba für d' Telemetrie-Flagga-LEDs am Display.
+Map game force feedback strength to wheel base output strength at different input levels.: Ordnet
+  d' Spiel-FFB-Stärk dr Basis-Ausgangsstärk bei verschiedena Eigangspegel zua.
+Reset all base settings to their default values.: Älle Basis-Einstellonga auf Standardwert
+  zrucksetza.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Mit
+  Linear aafanga; andre bloß für netlinears Aasprechverhalta wähla.
+Use this if the wheel base behaves unexpectedly after tuning.: Nemma, falls sich d'
+  Lenkradbasis nach'm Aapassa komisch verhält.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Farba von de
+  Display-Drehzahl-LEDs vo niedriger bis hoher Drehzahl.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Farba
+  für d' Display-Teschtsequenz. Werdet net auf'm Display gspeichert.
+Default colors for the telemetry flag LEDs on the dash.: Standardfarba für d' Telemetrie-Flagga-LEDs
+  am Display.
 Green (low), Red (mid), Magenta (high): Grüa (niedrig), Rot (mittel), Magenta (hoch)
-Only visible in RPM mode; tune per car and track.: Bloß em RPM-Modus sichtbar; je Auto ond Streck aapassa.
-RPM LED activation points as exact RPM values.: Schaltpunkt von de Drehzahl-LEDs als exakte RPM-Wert.
-RPM LED activation points as percentages of max RPM.: Schaltpunkt von de Drehzahl-LEDs en Prozent von dr Maximaldrehzahl.
-Reset all dash indicator settings to their default values.: Älle Display-Anzeigeeinstellonga auf Standardwert zrucksetza.
-Run a preview of the dash RPM and flag indicator patterns.: Vorschau von de Display-Drehzahl- ond Flaggamuster starta.
-Set colors that match your preferred flag meanings.: Farba passend zu Ihre bevorzugte Flaggabedeutonga wähla.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Deitliche Farba je Drehzahlbereich für schnells Ablesa wähla.
-Use the Early/Normal/Late presets as a starting point.: D' Voreinstellonga Früh/Normal/Spät als Ausgangspunkt nutza.
-Use this if LED timing or colors become inconsistent.: Nemma, falls LED-Timing odr Farba spinnat.
-Use to verify LED placement and colors without launching a game.: Zum Prüfa von de LED-Positiona ond -Farba ohne Spielstart.
+Only visible in RPM mode; tune per car and track.: Bloß em RPM-Modus sichtbar; je
+  Auto ond Streck aapassa.
+RPM LED activation points as exact RPM values.: Schaltpunkt von de Drehzahl-LEDs als
+  exakte RPM-Wert.
+RPM LED activation points as percentages of max RPM.: Schaltpunkt von de Drehzahl-LEDs
+  en Prozent von dr Maximaldrehzahl.
+Reset all dash indicator settings to their default values.: Älle Display-Anzeigeeinstellonga
+  auf Standardwert zrucksetza.
+Run a preview of the dash RPM and flag indicator patterns.: Vorschau von de Display-Drehzahl-
+  ond Flaggamuster starta.
+Set colors that match your preferred flag meanings.: Farba passend zu Ihre bevorzugte
+  Flaggabedeutonga wähla.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Deitliche
+  Farba je Drehzahlbereich für schnells Ablesa wähla.
+Use the Early/Normal/Late presets as a starting point.: D' Voreinstellonga Früh/Normal/Spät
+  als Ausgangspunkt nutza.
+Use this if LED timing or colors become inconsistent.: Nemma, falls LED-Timing odr
+  Farba spinnat.
+Use to verify LED placement and colors without launching a game.: Zum Prüfa von de
+  LED-Positiona ond -Farba ohne Spielstart.
 Used only for the Test button preview.: Bloß für d' Vorschau über da Tescht-Knopf.
-No generic devices have been added to the detection fix list yet.: Es send noch koine allgmoine Gerät zur Korrekturlischt dazuagschrieba worda.
-No suitable generic joysticks were found to add to the detection fix list.: Koine passende generische Joysticks gfonda.
-Return to the list of configured generic devices.: Zur Lischt von de eigrichtete allgmoina Gerät zruck.
-Use after reviewing available joysticks to add to the detection fix list.: Nach Auswahle verfügbarer Joysticks zum Dazua-Tua nemma.
-Calibrate the H-pattern shifter gate positions.: Schaltgassa-Positiona von dr H-Schaltong kalibriera.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Folget Se dr aazeigta Reihafolg: R, 7., R, Leerlauf.'
-Reset the H-pattern auto-blip settings to their default values.: Zwischagas-Einstellonga von dr H-Schaltong zrucksetza.
-Use this if throttle blip behavior becomes inconsistent.: Nemma, falls s' Zwischagas uregelmäßig reagiert.
+No generic devices have been added to the detection fix list yet.: Es send noch koine
+  allgmoine Gerät zur Korrekturlischt dazuagschrieba worda.
+No suitable generic joysticks were found to add to the detection fix list.: Koine
+  passende generische Joysticks gfonda.
+Return to the list of configured generic devices.: Zur Lischt von de eigrichtete allgmoina
+  Gerät zruck.
+Use after reviewing available joysticks to add to the detection fix list.: Nach Auswahle
+  verfügbarer Joysticks zum Dazua-Tua nemma.
+Calibrate the H-pattern shifter gate positions.: Schaltgassa-Positiona von dr H-Schaltong
+  kalibriera.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Folget Se dr aazeigta
+  Reihafolg: R, 7., R, Leerlauf.'
+Reset the H-pattern auto-blip settings to their default values.: Zwischagas-Einstellonga
+  von dr H-Schaltong zrucksetza.
+Use this if throttle blip behavior becomes inconsistent.: Nemma, falls s' Zwischagas
+  uregelmäßig reagiert.
 Calibrate the handbrake input range.: Eigangsbereich von dr Handbrems kalibriera.
-Handbrake response curve from raw input to game output.: Handbrems-Aasprechkurv vom Rohsignal zur Spielausgab.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Linear für a 1:1-Aasprecha; andre bloß für a speziells Gfühl.
-Pull the handbrake fully once when prompted.: Handbrems oimol ganz aazieha, wenn's gfordert wird.
-Reset the handbrake settings to their default values.: Handbrems-Einstellonga auf Standardwert zrucksetza.
-Use this if the handbrake response feels wrong after tuning.: Nemma, falls sich d' Handbrems nach'm Aapassa falsch aafühlt.
-Show information about the Boxflat application and version.: Informationa zur Anwendong ond Version aazeiga.
-Use to check the installed version and project links.: Zum Prüfa von dr installierta Version ond Projektlinks.
-Apply workarounds so some games detect MOZA devices correctly.: Korrektura aawenda, damit Spiel MOZA-Gerät richtig erkennet.
-Automatically load the default preset when Boxflat starts.: Standard-Voreinstellong beim Start automatisch lada.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Mit Proton 10+/Wine 10+ ausschalta; bloß eischalta, wenn a Spiel s' Lenkrad net erkennt.
-Enable if you want Boxflat available without manually launching it.: Eischalta, damit qBoxflat automatisch parat stoht.
-Enable if you want your default preset applied at startup.: Eischalta, wenn s' Standard-Preset beim Start glada werda soll.
-Enable only when running on startup with background mode active.: Bloß eischalta beim Autostart mit aktivem Hintergrundmodus.
-Enable to keep presets and device handling active.: Eischalta, om Voreinstellonga ond Geräteverwaltong aktiv z' halta.
-Enter a number; click Read first to see the current value.: A Zahl eigeba; zerscht Lesa klicka, om da aktuella Wert z' seha.
-Expose brake calibration controls in the Pedals panel.: Bremskalibrierongs-Optiona em Bereich Pedale aazeiga.
-Keep Boxflat running in the background after the window is closed.: Anwendong nach'm Zuamacha vom Fensterle em Hintergrund weiterlaufa lassa.
-Only enable if you need to recalibrate brake limits; use with care.: Bloß eischalta, wenn Bremslimits neu kalibriert werda müsset.
-Read the current value, write a new value, or open the command database.: Aktuella Wert lesa, neu schreiba odr Befehlsdatenbank aufmacha.
+Handbrake response curve from raw input to game output.: Handbrems-Aasprechkurv vom
+  Rohsignal zur Spielausgab.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Linear
+  für a 1:1-Aasprecha; andre bloß für a speziells Gfühl.
+Pull the handbrake fully once when prompted.: Handbrems oimol ganz aazieha, wenn's
+  gfordert wird.
+Reset the handbrake settings to their default values.: Handbrems-Einstellonga auf
+  Standardwert zrucksetza.
+Use this if the handbrake response feels wrong after tuning.: Nemma, falls sich d'
+  Handbrems nach'm Aapassa falsch aafühlt.
+Show information about the Boxflat application and version.: Informationa zur Anwendong
+  ond Version aazeiga.
+Use to check the installed version and project links.: Zum Prüfa von dr installierta
+  Version ond Projektlinks.
+Apply workarounds so some games detect MOZA devices correctly.: Korrektura aawenda,
+  damit Spiel MOZA-Gerät richtig erkennet.
+Automatically load the default preset when Boxflat starts.: Standard-Voreinstellong
+  beim Start automatisch lada.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Mit
+  Proton 10+/Wine 10+ ausschalta; bloß eischalta, wenn a Spiel s' Lenkrad net erkennt.
+Enable if you want Boxflat available without manually launching it.: Eischalta, damit
+  qBoxflat automatisch parat stoht.
+Enable if you want your default preset applied at startup.: Eischalta, wenn s' Standard-Preset
+  beim Start glada werda soll.
+Enable only when running on startup with background mode active.: Bloß eischalta beim
+  Autostart mit aktivem Hintergrundmodus.
+Enable to keep presets and device handling active.: Eischalta, om Voreinstellonga
+  ond Geräteverwaltong aktiv z' halta.
+Enter a number; click Read first to see the current value.: A Zahl eigeba; zerscht
+  Lesa klicka, om da aktuella Wert z' seha.
+Expose brake calibration controls in the Pedals panel.: Bremskalibrierongs-Optiona
+  em Bereich Pedale aazeiga.
+Keep Boxflat running in the background after the window is closed.: Anwendong nach'm
+  Zuamacha vom Fensterle em Hintergrund weiterlaufa lassa.
+Only enable if you need to recalibrate brake limits; use with care.: Bloß eischalta,
+  wenn Bremslimits neu kalibriert werda müsset.
+Read the current value, write a new value, or open the command database.: Aktuella
+  Wert lesa, neu schreiba odr Befehlsdatenbank aufmacha.
 Serial command name to read or write.: Nam vom seriella Befehl zum Lesa odr Schreiba.
 Start Boxflat automatically when you log in.: Anwendong beim Aamelda automatisch starta.
 Start Boxflat without showing the main window.: Anwendong ohne Hauptfenster starta.
-Use names from the serial command database.: Nama aus dr seriella Befehlsdatenbank nemma.
-Use only if you know what the command does.: Bloß nemma, wenn Se wissat, was dr Befehl macht.
+Use names from the serial command database.: Nama aus dr seriella Befehlsdatenbank
+  nemma.
+Use only if you know what the command does.: Bloß nemma, wenn Se wissat, was dr Befehl
+  macht.
 Value to send with the write command.: Wert, der mit'm Schreibbefehl gsendet wird.
-Use this if the pedal response feels wrong after tuning.: Nemma, falls sich s' Pedal nach'm Aapassa falsch aafühlt.
-Choose which device settings are included when saving or loading this preset.: Gerät auswähla, dere Einstellonga gspeichert odr glada werdet.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: A .yml-Voreinstellong importiera odr da Preset-Ordner aufmacha.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Gteilte .yml-Datei importiera ond mit Lada aawenda.
-Include only the devices you want the preset to control.: Bloß d' Gerät eischließa, dia des Preset steura soll.
-Make sure the desired devices are included before saving.: Vorm Speichera gucka, ob d' gwünschte Gerät eigschaltet send.
+Use this if the pedal response feels wrong after tuning.: Nemma, falls sich s' Pedal
+  nach'm Aapassa falsch aafühlt.
+Choose which device settings are included when saving or loading this preset.: Gerät
+  auswähla, dere Einstellonga gspeichert odr glada werdet.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: A
+  .yml-Voreinstellong importiera odr da Preset-Ordner aufmacha.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Gteilte
+  .yml-Datei importiera ond mit Lada aawenda.
+Include only the devices you want the preset to control.: Bloß d' Gerät eischließa,
+  dia des Preset steura soll.
+Make sure the desired devices are included before saving.: Vorm Speichera gucka, ob
+  d' gwünschte Gerät eigschaltet send.
 Name for the preset being saved.: Nam für d' Voreinstellong, dia gspeichert wird.
-Save the current device settings as a preset with the given name.: Aktuelle Geräteeinstellonga unter dem Nam speichera.
-Use a descriptive name that identifies the car or game.: An aussagekräftiga Nam für Auto odr Spiel wähla.
-Color of the first sequential shifter LED.: Farb von dr erschta LED von dr sequenziella Schaltong.
-Color of the second sequential shifter LED.: Farb von dr zwoita LED von dr sequenziella Schaltong.
-Reset the sequential shifter settings to their default values.: Einstellonga von dr sequenziella Schaltong zrucksetza.
-Use this if shift direction or LED behavior becomes inconsistent.: Nemma, falls Schaltrichtong odr LEDs spinnat.
-Reset all multifunction stalk compatibility settings to their default values.: Älle Kompatibilitätseinstellonga von de Lenkstockhebel zrucksetza.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Nemma, falls Blinker, Licht odr Wischer komisch reagieret.
-Calibrate the analog clutch paddle range.: Bereich von de analoge Kupplongspedale kalibriera.
+Save the current device settings as a preset with the given name.: Aktuelle Geräteeinstellonga
+  unter dem Nam speichera.
+Use a descriptive name that identifies the car or game.: An aussagekräftiga Nam für
+  Auto odr Spiel wähla.
+Color of the first sequential shifter LED.: Farb von dr erschta LED von dr sequenziella
+  Schaltong.
+Color of the second sequential shifter LED.: Farb von dr zwoita LED von dr sequenziella
+  Schaltong.
+Reset the sequential shifter settings to their default values.: Einstellonga von dr
+  sequenziella Schaltong zrucksetza.
+Use this if shift direction or LED behavior becomes inconsistent.: Nemma, falls Schaltrichtong
+  odr LEDs spinnat.
+Reset all multifunction stalk compatibility settings to their default values.: Älle
+  Kompatibilitätseinstellonga von de Lenkstockhebel zrucksetza.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Nemma, falls
+  Blinker, Licht odr Wischer komisch reagieret.
+Calibrate the analog clutch paddle range.: Bereich von de analoge Kupplongspedale
+  kalibriera.
 Color of the idle LED effect on the wheel.: Farb vom Leerlauf-LED-Effekt am Lenkrad.
 Colors of the RGB buttons on the wheel.: Farba von de RGB-Taschta am Lenkrad.
-Colors of the RPM indicator LEDs from low to high engine speed.: Farba von de Drehzahl-LEDs vo niedriger bis hoher Drehzahl.
-Colors of the additional TSW/Racing-style button cluster.: Farba von dr zusätzlicha TSW-/Racing-Taschtagrupp.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Farba für d' Telemetrie-Teschtsequenz. Werdet net am Lenkrad gspeichert.
-Copy the current telemetry idle effect and interval to the button idle settings.: Aktuella Telemetrie-Leerlaufeffekt ond Intervall auf d' Taschta kopiera.
-Follow the on-screen instructions and fully depress both paddles.: Aweisonga folga ond boide Schaltwippa ganz durchdrücka.
+Colors of the RPM indicator LEDs from low to high engine speed.: Farba von de Drehzahl-LEDs
+  vo niedriger bis hoher Drehzahl.
+Colors of the additional TSW/Racing-style button cluster.: Farba von dr zusätzlicha
+  TSW-/Racing-Taschtagrupp.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Farba
+  für d' Telemetrie-Teschtsequenz. Werdet net am Lenkrad gspeichert.
+Copy the current telemetry idle effect and interval to the button idle settings.: Aktuella
+  Telemetrie-Leerlaufeffekt ond Intervall auf d' Taschta kopiera.
+Follow the on-screen instructions and fully depress both paddles.: Aweisonga folga
+  ond boide Schaltwippa ganz durchdrücka.
 Green (low), Red (mid), Blue (high): Grüa (niedrig), Rot (mittel), Blau (hoch)
-Only visible on wheels that have the extra TSW buttons.: Bloß bei Lenkräder mit zusätzlicha TSW-Taschta sichtbar.
-Reset all wheel settings to their default values.: Älle Lenkrad-Einstellonga auf Standardwert zrucksetza.
-Run a preview of the RPM and button LED telemetry patterns.: Vorschau von de Drehzahl- ond Taschta-LED-Muster starta.
-Set per-button colors to help identify controls in the dark.: Taschtafarba für bessre Erkennbarkeit em Dunkla festlega.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Nemma, falls LEDs, Wippa odr Taschta spinnat.
-Use this to keep button and RPM idle animations consistent.: Für einheitliche Leerlauf-Animationa bei Taschta ond Drehzahl.
+Only visible on wheels that have the extra TSW buttons.: Bloß bei Lenkräder mit zusätzlicha
+  TSW-Taschta sichtbar.
+Reset all wheel settings to their default values.: Älle Lenkrad-Einstellonga auf Standardwert
+  zrucksetza.
+Run a preview of the RPM and button LED telemetry patterns.: Vorschau von de Drehzahl-
+  ond Taschta-LED-Muster starta.
+Set per-button colors to help identify controls in the dark.: Taschtafarba für bessre
+  Erkennbarkeit em Dunkla festlega.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Nemma, falls LEDs,
+  Wippa odr Taschta spinnat.
+Use this to keep button and RPM idle animations consistent.: Für einheitliche Leerlauf-Animationa
+  bei Taschta ond Drehzahl.
 White: Weiß
 White or any dim color to avoid distraction.: Weiß odr a dezente Farb, om net abzlenka.
-Calibrate the analog clutch paddle range for older wheel firmware.: Kupplongspedal-Bereich für ältre Lenkrad-Firmware kalibriera.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Farba von de Drehzahl-LEDs ältrer Lenkräder vo niedrig bis hoch.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Farba für da Lenkrad-Anzeigetescht. Werdet net gspeichert.
-Reset all old-wheel settings to their default values.: Älle Einstellonga vom ältra Lenkrad zrucksetza.
-Run a preview of the older wheel's RPM LED patterns.: Vorschau von de Drehzahl-LED-Muster ältrer Lenkräder starta.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Nemma, falls LEDs, Wippa odr Taschta am ältra Lenkrad spinnat.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kupplongspedal-Bereich
+  für ältre Lenkrad-Firmware kalibriera.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Farba
+  von de Drehzahl-LEDs ältrer Lenkräder vo niedrig bis hoch.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Farba
+  für da Lenkrad-Anzeigetescht. Werdet net gspeichert.
+Reset all old-wheel settings to their default values.: Älle Einstellonga vom ältra
+  Lenkrad zrucksetza.
+Run a preview of the older wheel's RPM LED patterns.: Vorschau von de Drehzahl-LED-Muster
+  ältrer Lenkräder starta.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Nemma,
+  falls LEDs, Wippa odr Taschta am ältra Lenkrad spinnat.
 Language changed: Sproch gändert
-Restart qBoxflat now to apply the selected language?: qBoxflat jetzt neu starta, om d' gwählte Sproch aazwenda?
-You can keep using qBoxflat and restart later.: Se könnet qBoxflat weiter nutza ond später neu starta.
+Restart qBoxflat now to apply the selected language?: qBoxflat jetzt neu starta, om
+  d' gwählte Sproch aazwenda?
+You can keep using qBoxflat and restart later.: Se könnet qBoxflat weiter nutza ond
+  später neu starta.
 Restart now: Jetzt neu starta
 Later: Später
 Restart failed: Neustart fehlgschlaga
-qBoxflat could not be restarted. Please start it again manually.: qBoxflat hot net neu gstartet werda könna. Bitte startat Se's vo Hand nomol.
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat hot net
+  neu gstartet werda könna. Bitte startat Se's vo Hand nomol.
 Apply the selected language now?: Gwählte Sproch jetzt aawenda?
 Apply now: Jetzt aawenda
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +964,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Qt-Portierong: {author}'
+Community software for Moza Racing: Community software for Moza Racing

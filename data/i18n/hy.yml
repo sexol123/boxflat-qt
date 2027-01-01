@@ -54,9 +54,10 @@ Quit: Դուրս գալ
 Preset loaded: Նախադրյալը բեռնված է
 'Active preset: {preset}': Ակտիվ նախադրյալ․ {preset}
 Running in the background: Աշխատում է ֆոնային ռեժիմում
-You can disable this behavior in Other settings: Կարող եք անջատել այս վարքագիծը «Այլ» կարգավորումներում
-Moza Racing software suite — Qt6/KDE edition: Moza Racing ծրագրային փաթեթ — Qt6/KDE տարբերակ
-'Qt/KDE port: {author}': Qt/KDE տեղափոխում․ {author}
+You can disable this behavior in Other settings: Կարող եք անջատել այս վարքագիծը «Այլ»
+  կարգավորումներում
+Moza Racing software suite — Qt6/KDE edition: Moza Racing ծրագրային փաթեթ — Qt6/KDE
+  տարբերակ
 'Upstream Boxflat: {author}': Հիմնական Boxflat․ {author}
 'License: {license}': Արտոնագիր․ {license}
 Links: Հղումներ
@@ -142,18 +143,22 @@ Run in the background: Աշխատել ֆոնային ռեժիմում
 Run on startup: Գործարկել համակարգի մեկնարկին
 Start hidden: Մեկնարկել թաքնված
 Language: Լեզու
-Restart qBoxflat to apply language changes: Վերագործարկեք qBoxflat-ը՝ լեզվի փոփոխությունները կիրառելու համար
+Restart qBoxflat to apply language changes: Վերագործարկեք qBoxflat-ը՝ լեզվի փոփոխությունները
+  կիրառելու համար
 Automatic (system): Ավտոմատ (համակարգային)
 Select the interface language.: Ընտրեք միջերեսի լեզուն։
-Use Automatic to follow your system locale, or choose a specific language.: Ընտրեք «Ավտոմատ»՝ համակարգի լեզվին հետևելու համար, կամ ընտրեք կոնկրետ լեզու։
+Use Automatic to follow your system locale, or choose a specific language.: Ընտրեք
+  «Ավտոմատ»՝ համակարգի լեզվին հետևելու համար, կամ ընտրեք կոնկրետ լեզու։
 Tray icon: Համակարգային սկուտեղի պատկերակ
-Match system theme or pick a specific icon: Համապատասխանեցնել համակարգի թեմային կամ ընտրել կոնկրետ պատկերակ
+Match system theme or pick a specific icon: Համապատասխանեցնել համակարգի թեմային կամ
+  ընտրել կոնկրետ պատկերակ
 Automatic (follow theme): Ավտոմատ (հետևել թեմային)
 Monochrome light: Միագույն բաց
 Monochrome dark: Միագույն մուգ
 Full color (app icon): Գունավոր (հավելվածի պատկերակ)
 Select the system tray icon style.: Ընտրեք համակարգային սկուտեղի պատկերակի ոճը։
-Use Automatic to match light and dark panels, or pick a fixed icon.: Ընտրեք «Ավտոմատ»՝ բաց և մուգ վահանակներին հարմարվելու համար, կամ ընտրեք ֆիքսված պատկերակ։
+Use Automatic to match light and dark panels, or pick a fixed icon.: Ընտրեք «Ավտոմատ»՝
+  բաց և մուգ վահանակներին հարմարվելու համար, կամ ընտրեք ֆիքսված պատկերակ։
 Custom command: Հատուկ հրաման
 Command name: Հրամանի անվանում
 Value: Արժեք
@@ -181,8 +186,10 @@ Preset Name: Նախադրյալի անվանում
 Preset files: Նախադրյալների ֆայլեր
 Preset list: Նախադրյալների ցանկ
 No presets saved yet: Դեռ պահպանված նախադրյալներ չկան
-Import a .yml preset from disk or open the presets folder: Ներմուծեք .yml նախադրյալ սկավառակից կամ բացեք նախադրյալների թղթապանակը
-Save your current settings above or import a .yml preset: Պահպանեք ընթացիկ կարգավորումները վերևում կամ ներմուծեք .yml նախադրյալ
+Import a .yml preset from disk or open the presets folder: Ներմուծեք .yml նախադրյալ
+  սկավառակից կամ բացեք նախադրյալների թղթապանակը
+Save your current settings above or import a .yml preset: Պահպանեք ընթացիկ կարգավորումները
+  վերևում կամ ներմուծեք .yml նախադրյալ
 Indicator modes: Ցուցիչների ռեժիմներ
 RPM settings: RPM կարգավորումներ
 Timings: Ժամանակացույց
@@ -258,10 +265,12 @@ Flag Default Colors: Դրոշների լռելյայն գույներ
 Flags: Դրոշներ
 Flags Indicator: Դրոշների ցուցիչ
 Follow instructions here: Հետևեք հրահանգներին այստեղ
-For games that only have on/off headlights: Այն խաղերի համար, որոնք ունեն միայն միացնել/անջատել լուսարձակներ
+For games that only have on/off headlights: Այն խաղերի համար, որոնք ունեն միայն միացնել/անջատել
+  լուսարձակներ
 Game FFB to Output FFB ratio: Խաղի FFB-ի և ելքային FFB-ի հարաբերակցություն
 General mode: Ընդհանուր ռեժիմ
-Hold button as long as signal is active: Պահել կոճակը սեղմված, քանի դեռ ազդանշանն ակտիվ է
+Hold button as long as signal is active: Պահել կոճակը սեղմված, քանի դեռ ազդանշանն
+  ակտիվ է
 Idle: Անգործություն
 Idle effect: Անգործության էֆեկտ
 Indicator settings: Ցուցիչի կարգավորումներ
@@ -278,7 +287,8 @@ Offsets first curve point to the left: Տեղաշարժում է կորի առա
 One and done: Մեկ անգամ և վերջ
 Paddle Shifter Synchronization: Լեպեստոկների համաժամեցում
 Percent: Տոկոս
-Perfectly balanced, as all things should be: Կատարյալ հավասարակշռված, ինչպես ամեն ինչ պետք է լինի
+Perfectly balanced, as all things should be: Կատարյալ հավասարակշռված, ինչպես ամեն
+  ինչ պետք է լինի
 Port 1: Պորտ 1
 Port 2: Պորտ 2
 Port 3: Պորտ 3
@@ -292,7 +302,8 @@ RPM Indicator Mode: RPM ցուցիչի ռեժիմ
 RPM Indicator Timing: RPM ցուցիչի ժամանակացույց
 RPM Mode: RPM ռեժիմ
 Rear wiper as ignition: Հետևի ապակեմաքրիչը որպես բռնկում
-Repaired non-monotonic handbrake response curve: Ուղղվել է ձեռքի արգելակի ոչ մոնոտոն արձագանքման կորը
+Repaired non-monotonic handbrake response curve: Ուղղվել է ձեռքի արգելակի ոչ մոնոտոն
+  արձագանքման կորը
 Rotary Encoder Mode: Պտտվող էնկոդերի ռեժիմ
 S1 Color: S1 գույն
 S2 Color: S2 գույն
@@ -308,47 +319,62 @@ Throttle blip: Գազի հարված
 Timeout minutes: Սպասման ժամանակ (րոպե)
 Unsupported in firmware: Չի աջակցվում ներկառուցված ծրագրում
 Up/Down instead of discrete buttons: Վերև/Ներքև՝ առանձին կոճակների փոխարեն
-Use the same buttons as paddle shifters. Works with USB now!: Օգտագործել նույն կոճակները, ինչ լեպեստոկները։ Այժմ աշխատում է նաև USB-ով։
+Use the same buttons as paddle shifters. Works with USB now!: Օգտագործել նույն կոճակները,
+  ինչ լեպեստոկները։ Այժմ աշխատում է նաև USB-ով։
 Very loud over 20: 20-ից բարձր շատ բարձր է
 We are so in sync!: Կատարյալ համաժամեցված է։
 Wheel indicator test: Ղեկի ցուցիչի թեստ
 Wipers alternative: Այլընտրանքային ապակեմաքրիչներ
-'"Improves" FFB by interpolating between values.': «Բարելավում է» FFB-ն՝ արժեքների միջև ինտերպոլյացիայի միջոցով։
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = միայն անկյուն, 100 % = միայն load cell։ Սահմանեք 100 %, եթե ունեք load cell հավաքածու։
+'"Improves" FFB by interpolating between values.': «Բարելավում է» FFB-ն՝ արժեքների
+  միջև ինտերպոլյացիայի միջոցով։
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = միայն անկյուն, 100 % = միայն load cell։ Սահմանեք 100 %, եթե ունեք load cell
+  հավաքածու։
 0 – 30 min: 0 – 30 րոպե
 10 for a centered curve.: 10՝ կենտրոնացված կորի համար։
 10 for daytime; lower in a dark room.: 10՝ ցերեկային լույսի համար, ցածր՝ մութ սենյակում։
 10 min: 10 րոպե
-10 min, or 0 to keep idle lighting always off.: 10 րոպե, կամ 0՝ անգործության լուսավորությունը միշտ անջատված պահելու համար։
+10 min, or 0 to keep idle lighting always off.: 10 րոպե, կամ 0՝ անգործության լուսավորությունը
+  միշտ անջատված պահելու համար։
 100 % for a linear brake curve.: 100 %՝ գծային արգելակի կորի համար։
 100 % for a linear clutch curve.: 100 %՝ գծային կցորդիչի կորի համար։
 100 % for a linear curve.: 100 %՝ գծային կորի համար։
 100 % for a linear throttle curve.: 100 %՝ գծային գազի կորի համար։
 100 % for daytime; lower at night.: 100 %՝ ցերեկը, ցածր՝ գիշերը։
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 %՝ օգտատերերի մեծամասնության համար. նվազեցրեք միայն եթե ղեկը չափազանց ուժեղ է։ Փորձեք 95 %, եթե FFB-ն չի աշխատում։
-100 % if the game uses a centering spring; lower otherwise.: 100 %, եթե խաղն օգտագործում է կենտրոնացնող զսպանակ, հակառակ դեպքում՝ ավելի ցածր։
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 մվ՝ սովորական է, ավելի կարճ՝ արագ փոխանցման տուփերի համար։
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100՝ KS/GS ղեկերի համար. ընտրեք ձեր ղեկի առաջարկվող նշումը։
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  %՝ օգտատերերի մեծամասնության համար. նվազեցրեք միայն եթե ղեկը չափազանց ուժեղ է։ Փորձեք
+  95 %, եթե FFB-ն չի աշխատում։
+100 % if the game uses a centering spring; lower otherwise.: 100 %, եթե խաղն օգտագործում
+  է կենտրոնացնող զսպանակ, հակառակ դեպքում՝ ավելի ցածր։
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 մվ՝ սովորական է, ավելի
+  կարճ՝ արագ փոխանցման տուփերի համար։
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100՝ KS/GS ղեկերի
+  համար. ընտրեք ձեր ղեկի առաջարկվող նշումը։
 120 kph is a safe starting point.: 120 կմ/ժ-ը անվտանգ մեկնարկային կետ է։
 15 for daytime; lower at night.: 15՝ ցերեկը, ցածր՝ գիշերը։
 20 % for a linear brake curve.: 20 %՝ գծային արգելակի կորի համար։
 20 % for a linear clutch curve.: 20 %՝ գծային կցորդիչի կորի համար։
 20 % for a linear curve.: 20 %՝ գծային կորի համար։
 20 % for a linear throttle curve.: 20 %՝ գծային գազի կորի համար։
-20 or lower; the base speaker can be very loud above 20.: 20 կամ պակաս. բազայի բարձրախոսը 20-ից բարձր կարող է շատ բարձր լինել։
+20 or lower; the base speaker can be very loud above 20.: 20 կամ պակաս. բազայի բարձրախոսը
+  20-ից բարձր կարող է շատ բարձր լինել։
 250 is a balanced starting point.: 250-ը հավասարակշռված մեկնարկային կետ է։
-250 ms for a clear but not distracting blink.: 250 մվ՝ հստակ, բայց չշեղող թարթման համար։
+250 ms for a clear but not distracting blink.: 250 մվ՝ հստակ, բայց չշեղող թարթման
+  համար։
 2500 ms for a gentle effect.: 2500 մվ՝ մեղմ էֆեկտի համար։
 2500 ms for a gentle pulse.: 2500 մվ՝ մեղմ զարկերակման համար։
 40 % for a linear brake curve.: 40 %՝ գծային արգելակի կորի համար։
 40 % for a linear clutch curve.: 40 %՝ գծային կցորդիչի կորի համար։
 40 % for a linear curve.: 40 %՝ գծային կորի համար։
 40 % for a linear throttle curve.: 40 %՝ գծային գազի կորի համար։
-5 is balanced; lower for smoother feel, higher for more detail.: 5-ը հավասարակշռված է. ցածր՝ ավելի սահուն զգացողության, բարձր՝ ավելի շատ մանրամասների համար։
+5 is balanced; lower for smoother feel, higher for more detail.: 5-ը հավասարակշռված
+  է. ցածր՝ ավելի սահուն զգացողության, բարձր՝ ավելի շատ մանրամասների համար։
 50 % is a balanced starting point.: 50 %-ը հավասարակշռված մեկնարկային կետ է։
 50 %; adjust to taste.: 50 %. կարգավորեք ըստ նախասիրության։
-50 %; increase for more tire scrub feel.: 50 %. ավելացրեք՝ անվադողերի սահքի ավելի ուժեղ զգացողության համար։
-50 %; reduce if effects feel exaggerated.: 50 %. նվազեցրեք, եթե էֆեկտները չափազանցված են թվում։
+50 %; increase for more tire scrub feel.: 50 %. ավելացրեք՝ անվադողերի սահքի ավելի
+  ուժեղ զգացողության համար։
+50 %; reduce if effects feel exaggerated.: 50 %. նվազեցրեք, եթե էֆեկտները չափազանցված
+  են թվում։
 6 provides a clear but not harsh limit.: 6-ը ապահովում է հստակ, բայց ոչ կոշտ սահմանափակում։
 60 % for a linear brake curve.: 60 %՝ գծային արգելակի կորի համար։
 60 % for a linear clutch curve.: 60 %՝ գծային կցորդիչի կորի համար։
@@ -358,91 +384,154 @@ Wipers alternative: Այլընտրանքային ապակեմաքրիչներ
 80 % for a linear clutch curve.: 80 %՝ գծային կցորդիչի կորի համար։
 80 % for a linear curve.: 80 %՝ գծային կորի համար։
 80 % for a linear throttle curve.: 80 %՝ գծային գազի կորի համար։
-Activation threshold when the handbrake is in Button mode.: Գործարկման շեմ, երբ ձեռքի արգելակը «Կոճակ» ռեժիմում է։
-Adjust the strength of each force feedback frequency band.: Կարգավորեք ուժային հետադարձ կապի յուրաքանչյուր հաճախականության տիրույթի ուժգնությունը։
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Օգտագործեք «Ճանապարհի զգայունություն» սահիչը՝ նախադրյալ կիրառելու համար, ապա ճշգրտեք առանձին տիրույթները։
-Adjust to match your car's clutch engagement point.: Կարգավորեք՝ ձեր մեքենայի կցորդիչի կառչման կետին համապատասխանեցնելու համար։
+Activation threshold when the handbrake is in Button mode.: Գործարկման շեմ, երբ ձեռքի
+  արգելակը «Կոճակ» ռեժիմում է։
+Adjust the strength of each force feedback frequency band.: Կարգավորեք ուժային հետադարձ
+  կապի յուրաքանչյուր հաճախականության տիրույթի ուժգնությունը։
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Օգտագործեք
+  «Ճանապարհի զգայունություն» սահիչը՝ նախադրյալ կիրառելու համար, ապա ճշգրտեք առանձին
+  տիրույթները։
+Adjust to match your car's clutch engagement point.: Կարգավորեք՝ ձեր մեքենայի կցորդիչի
+  կառչման կետին համապատասխանեցնելու համար։
 All off: Բոլորն անջատված են
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Ավտոմատ կատարել գազի հարված՝ H-աձև փոխանցման տուփով ներքև փոխանցելիս։
-Axis for analog control; Button if your game only supports digital handbrake input.: Առանցք՝ անալոգային կառավարման համար, Կոճակ՝ եթե խաղն աջակցում է միայն թվային ձեռքի արգելակ։
-Bite point for the split clutch paddles.: Կառչման կետ՝ բաժանված կցորդիչի լեպեստոկների համար։
-Blend between angle sensor and load cell for brake input.: Արգելակի մուտքի խառնում անկյան տվիչի և load cell-ի միջև։
-Blink interval for the RPM indicator in milliseconds.: RPM ցուցիչի թարթման միջակայքը միլիվայրկյաններով։
-Blink interval for the button idle LED effect.: Կոճակների անգործության LED էֆեկտի թարթման միջակայքը։
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Ավտոմատ
+  կատարել գազի հարված՝ H-աձև փոխանցման տուփով ներքև փոխանցելիս։
+Axis for analog control; Button if your game only supports digital handbrake input.: Առանցք՝
+  անալոգային կառավարման համար, Կոճակ՝ եթե խաղն աջակցում է միայն թվային ձեռքի արգելակ։
+Bite point for the split clutch paddles.: Կառչման կետ՝ բաժանված կցորդիչի լեպեստոկների
+  համար։
+Blend between angle sensor and load cell for brake input.: Արգելակի մուտքի խառնում
+  անկյան տվիչի և load cell-ի միջև։
+Blink interval for the RPM indicator in milliseconds.: RPM ցուցիչի թարթման միջակայքը
+  միլիվայրկյաններով։
+Blink interval for the button idle LED effect.: Կոճակների անգործության LED էֆեկտի
+  թարթման միջակայքը։
 Blink interval for the idle LED effect.: Անգործության LED էֆեկտի թարթման միջակայքը։
-Blink interval for the older wheel's RPM indicator in milliseconds.: Հին ղեկի RPM ցուցիչի թարթման միջակայքը միլիվայրկյաններով։
-Blink interval for the telemetry idle LED effect.: Հեռաչափության անգործության LED էֆեկտի թարթման միջակայքը։
-Calibrate automatically using the Calibration button.: Կալիբրացրեք ավտոմատ կերպով՝ «Կալիբրացիա» կոճակի միջոցով։
-Choose by ear; preview with the Play button.: Ընտրեք լսողությամբ. նախադիտեք «Նվագարկել» կոճակով։
+Blink interval for the older wheel's RPM indicator in milliseconds.: Հին ղեկի RPM
+  ցուցիչի թարթման միջակայքը միլիվայրկյաններով։
+Blink interval for the telemetry idle LED effect.: Հեռաչափության անգործության LED
+  էֆեկտի թարթման միջակայքը։
+Calibrate automatically using the Calibration button.: Կալիբրացրեք ավտոմատ կերպով՝
+  «Կալիբրացիա» կոճակի միջոցով։
+Choose by ear; preview with the Play button.: Ընտրեք լսողությամբ. նախադիտեք «Նվագարկել»
+  կոճակով։
 Choose how the RPM LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում RPM լուսադիոդները։
 Choose how the clutch paddles behave.: Ընտրեք կցորդիչի լեպեստոկների վարքագիծը։
-Choose how the dash RPM LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում էկրանի RPM լուսադիոդները։
-Choose how the dash flag LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում էկրանի դրոշների լուսադիոդները։
-Choose how the older wheel's RPM LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում հին ղեկի RPM լուսադիոդները։
-Choose whether the handbrake is read as an analog axis or a digital button.: Ընտրեք՝ ձեռքի արգելակը կարդացվի որպես անալոգային առանցք, թե թվային կոճակ։
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Պահպանողական (50 °C)՝ ավելի հանգիստ աշխատանքի համար, Արմատական (60 °C)՝ կայուն արտադրողականության համար։
+Choose how the dash RPM LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում էկրանի
+  RPM լուսադիոդները։
+Choose how the dash flag LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում էկրանի
+  դրոշների լուսադիոդները։
+Choose how the older wheel's RPM LEDs are controlled.: Ընտրեք, թե ինչպես են կառավարվում
+  հին ղեկի RPM լուսադիոդները։
+Choose whether the handbrake is read as an analog axis or a digital button.: Ընտրեք՝
+  ձեռքի արգելակը կարդացվի որպես անալոգային առանցք, թե թվային կոճակ։
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Պահպանողական
+  (50 °C)՝ ավելի հանգիստ աշխատանքի համար, Արմատական (60 °C)՝ կայուն արտադրողականության
+  համար։
 Constant: Հաստատուն
-Buttons for most sims; Knob if the game supports encoder input.: Կոճակներ՝ սիմուլյատորների մեծամասնության համար, Կարգավորիչ՝ եթե խաղն աջակցում է էնկոդերի մուտք։
-Cycle through headlight modes instead of using discrete buttons.: Շրջանաձև փոխարկել լուսարձակների ռեժիմները՝ առանձին կոճակների փոխարեն։
-Cycle through wiper modes instead of using discrete buttons.: Շրջանաձև փոխարկել ապակեմաքրիչների ռեժիմները՝ առանձին կոճակների փոխարեն։
-D-Pad for menu navigation; Buttons for extra inputs.: D-Pad՝ ընտրացանկում նավարկելու, Կոճակներ՝ լրացուցիչ մուտքերի համար։
-Damping applied at high wheel speeds.: Մարում, որը կիրառվում է ղեկի բարձր արագությունների դեպքում։
-Damping effect generated by the wheel base.: Ղեկային բազայի կողմից ստեղծվող մարման էֆեկտ։
-Disable if you do not use the MOZA mobile app.: Անջատեք, եթե չեք օգտագործում MOZA բջջային հավելվածը։
-Disable on Linux; only enable if FH5 fails to detect the base.: Անջատեք Linux-ում. միացրեք միայն եթե FH5-ը չի հայտնաբերում բազան։
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Անջատեք Linux-ում. միացրեք միայն եթե FH5-ը չի հայտնաբերում պեդալները։
-Emulate a single quick wipe when a wiper mode is activated.: Ապակեմաքրիչի ռեժիմը միացնելիս էմուլացնել մեկ արագ մաքրում։
-Enable Bluetooth on the wheel base for the mobile app.: Միացնել Bluetooth-ը ղեկային բազայում՝ բջջային հավելվածի համար։
-Enable Forza Horizon 5 compatibility mode on the pedals.: Միացնել Forza Horizon 5 համատեղելիության ռեժիմը պեդալների վրա։
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Միացնել Forza Horizon 5 համատեղելիության ռեժիմը ղեկային բազայի վրա։
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Միացնել FFB ելքը։ (ՄԻԱՑՎԱԾ նշանակում է FFB-ն ակտիվ է։)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Միացնել ձեռքերը բաց թողնելու պաշտպանությունը՝ ղեկը բաց թողնելիս անցանկալի շարժումները նվազեցնելու համար։
+Buttons for most sims; Knob if the game supports encoder input.: Կոճակներ՝ սիմուլյատորների
+  մեծամասնության համար, Կարգավորիչ՝ եթե խաղն աջակցում է էնկոդերի մուտք։
+Cycle through headlight modes instead of using discrete buttons.: Շրջանաձև փոխարկել
+  լուսարձակների ռեժիմները՝ առանձին կոճակների փոխարեն։
+Cycle through wiper modes instead of using discrete buttons.: Շրջանաձև փոխարկել ապակեմաքրիչների
+  ռեժիմները՝ առանձին կոճակների փոխարեն։
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad՝ ընտրացանկում նավարկելու,
+  Կոճակներ՝ լրացուցիչ մուտքերի համար։
+Damping applied at high wheel speeds.: Մարում, որը կիրառվում է ղեկի բարձր արագությունների
+  դեպքում։
+Damping effect generated by the wheel base.: Ղեկային բազայի կողմից ստեղծվող մարման
+  էֆեկտ։
+Disable if you do not use the MOZA mobile app.: Անջատեք, եթե չեք օգտագործում MOZA
+  բջջային հավելվածը։
+Disable on Linux; only enable if FH5 fails to detect the base.: Անջատեք Linux-ում.
+  միացրեք միայն եթե FH5-ը չի հայտնաբերում բազան։
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Անջատեք Linux-ում.
+  միացրեք միայն եթե FH5-ը չի հայտնաբերում պեդալները։
+Emulate a single quick wipe when a wiper mode is activated.: Ապակեմաքրիչի ռեժիմը միացնելիս
+  էմուլացնել մեկ արագ մաքրում։
+Enable Bluetooth on the wheel base for the mobile app.: Միացնել Bluetooth-ը ղեկային
+  բազայում՝ բջջային հավելվածի համար։
+Enable Forza Horizon 5 compatibility mode on the pedals.: Միացնել Forza Horizon 5
+  համատեղելիության ռեժիմը պեդալների վրա։
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Միացնել Forza Horizon
+  5 համատեղելիության ռեժիմը ղեկային բազայի վրա։
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Միացնել
+  FFB ելքը։ (ՄԻԱՑՎԱԾ նշանակում է FFB-ն ակտիվ է։)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Միացնել
+  ձեռքերը բաց թողնելու պաշտպանությունը՝ ղեկը բաց թողնելիս անցանկալի շարժումները նվազեցնելու
+  համար։
 Enable the base status LED.: Միացնել բազայի կարգավիճակի լուսադիոդը։
 Fan and thermal control strategy.: Հովացուցիչի և ջերմաստիճանի վերահսկման ռազմավարություն։
-Friction effect generated by the wheel base.: Ղեկային բազայի կողմից ստեղծվող շփման էֆեկտ։
+Friction effect generated by the wheel base.: Ղեկային բազայի կողմից ստեղծվող շփման
+  էֆեկտ։
 Gain for game-generated damper effects.: Խաղի կողմից ստեղծվող մարման էֆեկտների ուժեղացում։
 Gain for game-generated friction effects.: Խաղի կողմից ստեղծվող շփման էֆեկտների ուժեղացում։
-Gain for game-generated inertia effects.: Խաղի կողմից ստեղծվող իներցիայի էֆեկտների ուժեղացում։
-Gain for game-generated spring effects.: Խաղի կողմից ստեղծվող զսպանակային էֆեկտների ուժեղացում։
-Global road texture and detail sensitivity.: Ճանապարհի հյուսվածքի և մանրամասների ընդհանուր զգայունություն։
-Keep game FFB active when the soft limit is engaged.: Պահպանել խաղի FFB-ն ակտիվ, երբ փափուկ սահմանափակիչը գործում է։
+Gain for game-generated inertia effects.: Խաղի կողմից ստեղծվող իներցիայի էֆեկտների
+  ուժեղացում։
+Gain for game-generated spring effects.: Խաղի կողմից ստեղծվող զսպանակային էֆեկտների
+  ուժեղացում։
+Global road texture and detail sensitivity.: Ճանապարհի հյուսվածքի և մանրամասների ընդհանուր
+  զգայունություն։
+Keep game FFB active when the soft limit is engaged.: Պահպանել խաղի FFB-ն ակտիվ, երբ
+  փափուկ սահմանափակիչը գործում է։
 Maximum rotational speed of the wheel.: Ղեկի պտտման առավելագույն արագություն։
-Maximum torque output delivered by the wheel base.: Ղեկային բազայի տրամադրած առավելագույն ոլորող մոմենտ։
-NEVER use it. It actually breaks FFB in a lot of games: ԵՐԲԵՔ մի օգտագործեք սա։ Այն փչացնում է FFB-ն շատ խաղերում
+Maximum torque output delivered by the wheel base.: Ղեկային բազայի տրամադրած առավելագույն
+  ոլորող մոմենտ։
+NEVER use it. It actually breaks FFB in a lot of games: ԵՐԲԵՔ մի օգտագործեք սա։ Այն
+  փչացնում է FFB-ն շատ խաղերում
 Overall strength of game force feedback.: Խաղի ուժային հետադարձ կապի ընդհանուր ուժգնություն։
 Put the wheel base into standby mode.: Տեղափոխել ղեկային բազան սպասման ռեժիմ։
 Reverse the direction of force feedback.: Շրջել ուժային հետադարձ կապի ուղղությունը։
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Սահմանել ղեկի կենտրոնական կետը։ Պտտեք ղեկը դեպի ցանկալի կենտրոնը, ապա սեղմեք «Կենտրոնացնել»։
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Սահմանել
+  ղեկի կենտրոնական կետը։ Պտտեք ղեկը դեպի ցանկալի կենտրոնը, ապա սեղմեք «Կենտրոնացնել»։
 Total rotation angle from lock to lock.: Պտտման ընդհանուր անկյունը՝ կանգառից կանգառ։
-Speed at which high-speed damping begins to apply.: Արագություն, որից սկսած կիրառվում է բարձր արագության մարումը։
-Spring effect pulling the wheel to center.: Զսպանակային էֆեկտ, որը քաշում է ղեկը դեպի կենտրոն։
-Stiffness of the soft limit at the rotation boundary.: Փափուկ սահմանափակչի կոշտությունը պտտման սահմանին։
+Speed at which high-speed damping begins to apply.: Արագություն, որից սկսած կիրառվում
+  է բարձր արագության մարումը։
+Spring effect pulling the wheel to center.: Զսպանակային էֆեկտ, որը քաշում է ղեկը դեպի
+  կենտրոն։
+Stiffness of the soft limit at the rotation boundary.: Փափուկ սահմանափակչի կոշտությունը
+  պտտման սահմանին։
 Strength of the soft limit effect.: Փափուկ սահմանափակչի էֆեկտի ուժգնությունը։
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Նախ փորձեք Ռեժիմ 1-ը. անցեք Ռեժիմ 2-ի, եթե տատանումները պահպանվեն։
-Use sparingly; too much damping makes the wheel feel muddy.: Օգտագործեք չափավոր. չափից շատ մարումը ղեկը դարձնում է ծանր ու անհստակ։
-Leave at 0 % unless high-speed rotation feels unstable.: Թողեք 0 %, եթե բարձր արագությամբ պտույտը անկայուն չէ։
-Leave at 100 % unless you need to limit wheel spin.: Թողեք 100 %, եթե կարիք չկա սահմանափակելու ղեկի պտույտը։
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Նախ փորձեք Ռեժիմ 1-ը.
+  անցեք Ռեժիմ 2-ի, եթե տատանումները պահպանվեն։
+Use sparingly; too much damping makes the wheel feel muddy.: Օգտագործեք չափավոր. չափից
+  շատ մարումը ղեկը դարձնում է ծանր ու անհստակ։
+Leave at 0 % unless high-speed rotation feels unstable.: Թողեք 0 %, եթե բարձր արագությամբ
+  պտույտը անկայուն չէ։
+Leave at 100 % unless you need to limit wheel spin.: Թողեք 100 %, եթե կարիք չկա սահմանափակելու
+  ղեկի պտույտը։
 Start at 100 %.: Սկսեք 100 %-ից։
-Start at 100 %; cut rumble by lowering this band.: Սկսեք 100 %-ից. նվազեցրեք դղրդոցը՝ իջեցնելով այս տիրույթը։
-Start at 100 %; raise slightly for more high-frequency detail.: Սկսեք 100 %-ից. թեթևակի բարձրացրեք՝ բարձր հաճախականության մանրամասների համար։
+Start at 100 %; cut rumble by lowering this band.: Սկսեք 100 %-ից. նվազեցրեք դղրդոցը՝
+  իջեցնելով այս տիրույթը։
+Start at 100 %; raise slightly for more high-frequency detail.: Սկսեք 100 %-ից. թեթևակի
+  բարձրացրեք՝ բարձր հաճախականության մանրամասների համար։
 Start at 80 % and adjust per game.: Սկսեք 80 %-ից և կարգավորեք ըստ խաղի։
-Keep on unless debugging or using an E-Stop.: Պահեք միացված, բացառությամբ կարգաբերման կամ E-Stop օգտագործելու դեպքերի։
+Keep on unless debugging or using an E-Stop.: Պահեք միացված, բացառությամբ կարգաբերման
+  կամ E-Stop օգտագործելու դեպքերի։
 Keep off during normal use.: Սովորական օգտագործման ժամանակ պահեք անջատված։
-Off; enable only if a specific game inverts FFB.: Անջատված. միացրեք միայն եթե կոնկրետ խաղ շրջում է FFB-ն։
-Off for normal operation; enable only if the pedal input is inverted.: Անջատված՝ նորմալ աշխատանքի համար. միացրեք միայն եթե պեդալի մուտքը շրջված է։
-Off for normal operation; enable only if the input is inverted.: Անջատված՝ նորմալ աշխատանքի համար. միացրեք միայն եթե մուտքը շրջված է։
-Off for normal operation; enable only if upshift/downshift are swapped.: Անջատված՝ նորմալ աշխատանքի համար. միացրեք միայն եթե վերև/ներքև փոխանցումները տեղերով փոխված են։
+Off; enable only if a specific game inverts FFB.: Անջատված. միացրեք միայն եթե կոնկրետ
+  խաղ շրջում է FFB-ն։
+Off for normal operation; enable only if the pedal input is inverted.: Անջատված՝ նորմալ
+  աշխատանքի համար. միացրեք միայն եթե պեդալի մուտքը շրջված է։
+Off for normal operation; enable only if the input is inverted.: Անջատված՝ նորմալ
+  աշխատանքի համար. միացրեք միայն եթե մուտքը շրջված է։
+Off for normal operation; enable only if upshift/downshift are swapped.: Անջատված՝
+  նորմալ աշխատանքի համար. միացրեք միայն եթե վերև/ներքև փոխանցումները տեղերով փոխված
+  են։
 Reverse the brake pedal direction.: Շրջել արգելակի պեդալի ուղղությունը։
 Reverse the clutch pedal direction.: Շրջել կցորդիչի պեդալի ուղղությունը։
 Reverse the throttle pedal direction.: Շրջել գազի պեդալի ուղղությունը։
 Reverse the handbrake input direction.: Շրջել ձեռքի արգելակի մուտքի ուղղությունը։
-Reverse the shift direction of the sequential shifter.: Շրջել հաջորդական փոխանցման տուփի ուղղությունը։
+Reverse the shift direction of the sequential shifter.: Շրջել հաջորդական փոխանցման
+  տուփի ուղղությունը։
 'On': Միացված
 Play a startup sound when the base powers on.: Նվագարկել մեկնարկի ձայն՝ բազան միացնելիս։
-Play the selected startup music track now.: Նվագարկել ընտրված մեկնարկի երաժշտությունը հիմա։
+Play the selected startup music track now.: Նվագարկել ընտրված մեկնարկի երաժշտությունը
+  հիմա։
 Select the startup music track.: Ընտրել մեկնարկի երաժշտական կատարումը։
 Startup music volume.: Մեկնարկի երաժշտության ձայնի ուժգնությունը։
-Use to preview the selected track and volume.: Օգտագործեք՝ ընտրված կատարումը և ձայնի ուժգնությունը նախադիտելու համար։
+Use to preview the selected track and volume.: Օգտագործեք՝ ընտրված կատարումը և ձայնի
+  ուժգնությունը նախադիտելու համար։
 Off if you prefer a silent startup.: Անջատեք, եթե նախընտրում եք անձայն մեկնարկ։
 FFB equalizer band at 10 Hz.: FFB հավասարակշռիչի տիրույթ՝ 10 Հց։
 FFB equalizer band at 15 Hz.: FFB հավասարակշռիչի տիրույթ՝ 15 Հց։
@@ -470,115 +559,200 @@ Clutch curve output at 40 % raw input.: Կցորդիչի կորի ելք՝ 40 % 
 Clutch curve output at 60 % raw input.: Կցորդիչի կորի ելք՝ 60 % հում մուտքի դեպքում։
 Clutch curve output at 80 % raw input.: Կցորդիչի կորի ելք՝ 80 % հում մուտքի դեպքում։
 Clutch curve output at 100 % raw input.: Կցորդիչի կորի ելք՝ 100 % հում մուտքի դեպքում։
-Handbrake curve output at 20 % raw input.: Ձեռքի արգելակի կորի ելք՝ 20 % հում մուտքի դեպքում։
-Handbrake curve output at 40 % raw input.: Ձեռքի արգելակի կորի ելք՝ 40 % հում մուտքի դեպքում։
-Handbrake curve output at 60 % raw input.: Ձեռքի արգելակի կորի ելք՝ 60 % հում մուտքի դեպքում։
-Handbrake curve output at 80 % raw input.: Ձեռքի արգելակի կորի ելք՝ 80 % հում մուտքի դեպքում։
-Handbrake curve output at 100 % raw input.: Ձեռքի արգելակի կորի ելք՝ 100 % հում մուտքի դեպքում։
+Handbrake curve output at 20 % raw input.: Ձեռքի արգելակի կորի ելք՝ 20 % հում մուտքի
+  դեպքում։
+Handbrake curve output at 40 % raw input.: Ձեռքի արգելակի կորի ելք՝ 40 % հում մուտքի
+  դեպքում։
+Handbrake curve output at 60 % raw input.: Ձեռքի արգելակի կորի ելք՝ 60 % հում մուտքի
+  դեպքում։
+Handbrake curve output at 80 % raw input.: Ձեռքի արգելակի կորի ելք՝ 80 % հում մուտքի
+  դեպքում։
+Handbrake curve output at 100 % raw input.: Ձեռքի արգելակի կորի ելք՝ 100 % հում մուտքի
+  դեպքում։
 Throttle pedal minimum raw value.: Գազի պեդալի նվազագույն հում արժեք։
 Throttle pedal maximum raw value.: Գազի պեդալի առավելագույն հում արժեք։
 Brake pedal minimum raw value.: Արգելակի պեդալի նվազագույն հում արժեք։
 Brake pedal maximum raw value.: Արգելակի պեդալի առավելագույն հում արժեք։
 Clutch pedal minimum raw value.: Կցորդիչի պեդալի նվազագույն հում արժեք։
 Clutch pedal maximum raw value.: Կցորդիչի պեդալի առավելագույն հում արժեք։
-RPM at which the first (lowest) LED turns on.: Պտույտների թիվը, որի դեպքում միանում է առաջին (ամենացածր) լուսադիոդը։
-RPM at which the second LED turns on.: Պտույտների թիվը, որի դեպքում միանում է երկրորդ լուսադիոդը։
-RPM at which the third LED turns on.: Պտույտների թիվը, որի դեպքում միանում է երրորդ լուսադիոդը։
-RPM at which the fourth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է չորրորդ լուսադիոդը։
-RPM at which the fifth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է հինգերորդ լուսադիոդը։
-RPM at which the sixth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է վեցերորդ լուսադիոդը։
-RPM at which the seventh LED turns on.: Պտույտների թիվը, որի դեպքում միանում է յոթերորդ լուսադիոդը։
-RPM at which the eighth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է ութերորդ լուսադիոդը։
-RPM at which the ninth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է իններորդ լուսադիոդը։
-RPM at which the tenth (highest) LED turns on.: Պտույտների թիվը, որի դեպքում միանում է տասներորդ (ամենաբարձր) լուսադիոդը։
+RPM at which the first (lowest) LED turns on.: Պտույտների թիվը, որի դեպքում միանում
+  է առաջին (ամենացածր) լուսադիոդը։
+RPM at which the second LED turns on.: Պտույտների թիվը, որի դեպքում միանում է երկրորդ
+  լուսադիոդը։
+RPM at which the third LED turns on.: Պտույտների թիվը, որի դեպքում միանում է երրորդ
+  լուսադիոդը։
+RPM at which the fourth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է չորրորդ
+  լուսադիոդը։
+RPM at which the fifth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է հինգերորդ
+  լուսադիոդը։
+RPM at which the sixth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է վեցերորդ
+  լուսադիոդը։
+RPM at which the seventh LED turns on.: Պտույտների թիվը, որի դեպքում միանում է յոթերորդ
+  լուսադիոդը։
+RPM at which the eighth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է ութերորդ
+  լուսադիոդը։
+RPM at which the ninth LED turns on.: Պտույտների թիվը, որի դեպքում միանում է իններորդ
+  լուսադիոդը։
+RPM at which the tenth (highest) LED turns on.: Պտույտների թիվը, որի դեպքում միանում
+  է տասներորդ (ամենաբարձր) լուսադիոդը։
 Brightness of the RGB buttons.: RGB կոճակների պայծառությունը։
 Brightness of the RPM LEDs.: RPM լուսադիոդների պայծառությունը։
 Brightness of the dash RPM LEDs.: Էկրանի RPM լուսադիոդների պայծառությունը։
 Brightness of the dash flag LEDs.: Էկրանի դրոշների լուսադիոդների պայծառությունը։
 Brightness of the older wheel's RPM LEDs.: Հին ղեկի RPM լուսադիոդների պայծառությունը։
-Brightness of the sequential shifter LEDs.: Հաջորդական փոխանցման տուփի լուսադիոդների պայծառությունը։
-Enable for cars without auto-blip if you heel-and-toe manually.: Միացրեք առանց ավտոմատ գազի հարվածի մեքենաների համար, եթե ինքնուրույն եք կատարում heel-and-toe։
-Enable for games that have only a simple headlight on/off control.: Միացրեք այն խաղերի համար, որոնք ունեն լուսարձակների միայն պարզ միացում/անջատում։
-Enable for games that only support a single headlight toggle.: Միացրեք այն խաղերի համար, որոնք աջակցում են լուսարձակների միայն մեկ փոխարկիչ կոճակ։
-Enable for games that only support a single wiper toggle.: Միացրեք այն խաղերի համար, որոնք աջակցում են ապակեմաքրիչների միայն մեկ փոխարկիչ կոճակ։
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Միացրեք՝ եթե ձեր լծակի հետևի ապակեմաքրիչը նշանակված է որպես բռնկում։
-Enable for powerful bases if the wheel oscillates when released.: Միացրեք հզոր բազաների համար, եթե ղեկը բաց թողնելիս տատանվում է։
-Enable if the preset targets a car driven with a sequential shifter.: Միացրեք, եթե նախադրյալը նախատեսված է հաջորդական փոխանցման տուփով մեքենայի համար։
-Enable if the preset targets a car driven with an H-pattern shifter.: Միացրեք, եթե նախադրյալը նախատեսված է H-աձև փոխանցման տուփով մեքենայի համար։
-Enable if the preset targets a car driven with multifunction stalks.: Միացրեք, եթե նախադրյալը նախատեսված է բազմաֆունկցիոնալ լծակներով մեքենայի համար։
-Enable if the preset targets a car that uses the handbrake.: Միացրեք, եթե նախադրյալը նախատեսված է ձեռքի արգելակ օգտագործող մեքենայի համար։
-Enable if you want the sequential module and paddles to share bindings.: Միացրեք, եթե ցանկանում եք, որ հաջորդական տուփն ու լեպեստոկները կիսեն նույն կոճակները։
-Enable if you want to retain road feel at the limit.: Միացրեք, եթե ցանկանում եք պահպանել ճանապարհի զգացողությունը սահմանագծին։
-Enable if your car requires a brief wipe input before the selected mode takes over.: Միացրեք, եթե մեքենան պահանջում է կարճ մաքրման ազդանշան՝ ռեժիմը միանալուց առաջ։
-Enable if your game expects a held input for turn signals.: Միացրեք, եթե խաղը պահանջում է շրջադարձի ազդանշանի կոճակը սեղմած պահել։
-Enable if your game expects a toggle input for turn signals.: Միացրեք, եթե խաղը պահանջում է շրջադարձի ազդանշանի փոխարկում մեկ սեղմումով։
-Enable only the combinations you use frequently to avoid accidental triggers.: Միացրեք միայն հաճախ օգտագործվող համադրությունները՝ պատահական գործարկումներից խուսափելու համար։
-Enable or disable wheel button combinations for quick settings changes.: Միացրեք կամ անջատեք ղեկի կոճակների համադրությունները՝ արագ կարգավորումների համար։
-Flags for game telemetry; On for a static display; Off to disable.: Դրոշներ՝ խաղի հեռաչափության համար, Միացված՝ ստատիկ ցուցադրման, Անջատված՝ անջատելու համար։
-Games usually provide their own centering spring; set this low.: Խաղերը սովորաբար ունեն սեփական կենտրոնացնող զսպանակ. սահմանեք ցածր արժեք։
-General simulated rotational inertia added to all wheel movement.: Ընդհանուր սիմուլացված պտտական իներցիա՝ ավելացված ղեկի բոլոր շարժումներին։
+Brightness of the sequential shifter LEDs.: Հաջորդական փոխանցման տուփի լուսադիոդների
+  պայծառությունը։
+Enable for cars without auto-blip if you heel-and-toe manually.: Միացրեք առանց ավտոմատ
+  գազի հարվածի մեքենաների համար, եթե ինքնուրույն եք կատարում heel-and-toe։
+Enable for games that have only a simple headlight on/off control.: Միացրեք այն խաղերի
+  համար, որոնք ունեն լուսարձակների միայն պարզ միացում/անջատում։
+Enable for games that only support a single headlight toggle.: Միացրեք այն խաղերի
+  համար, որոնք աջակցում են լուսարձակների միայն մեկ փոխարկիչ կոճակ։
+Enable for games that only support a single wiper toggle.: Միացրեք այն խաղերի համար,
+  որոնք աջակցում են ապակեմաքրիչների միայն մեկ փոխարկիչ կոճակ։
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Միացրեք՝
+  եթե ձեր լծակի հետևի ապակեմաքրիչը նշանակված է որպես բռնկում։
+Enable for powerful bases if the wheel oscillates when released.: Միացրեք հզոր բազաների
+  համար, եթե ղեկը բաց թողնելիս տատանվում է։
+Enable if the preset targets a car driven with a sequential shifter.: Միացրեք, եթե
+  նախադրյալը նախատեսված է հաջորդական փոխանցման տուփով մեքենայի համար։
+Enable if the preset targets a car driven with an H-pattern shifter.: Միացրեք, եթե
+  նախադրյալը նախատեսված է H-աձև փոխանցման տուփով մեքենայի համար։
+Enable if the preset targets a car driven with multifunction stalks.: Միացրեք, եթե
+  նախադրյալը նախատեսված է բազմաֆունկցիոնալ լծակներով մեքենայի համար։
+Enable if the preset targets a car that uses the handbrake.: Միացրեք, եթե նախադրյալը
+  նախատեսված է ձեռքի արգելակ օգտագործող մեքենայի համար։
+Enable if you want the sequential module and paddles to share bindings.: Միացրեք,
+  եթե ցանկանում եք, որ հաջորդական տուփն ու լեպեստոկները կիսեն նույն կոճակները։
+Enable if you want to retain road feel at the limit.: Միացրեք, եթե ցանկանում եք պահպանել
+  ճանապարհի զգացողությունը սահմանագծին։
+Enable if your car requires a brief wipe input before the selected mode takes over.: Միացրեք,
+  եթե մեքենան պահանջում է կարճ մաքրման ազդանշան՝ ռեժիմը միանալուց առաջ։
+Enable if your game expects a held input for turn signals.: Միացրեք, եթե խաղը պահանջում
+  է շրջադարձի ազդանշանի կոճակը սեղմած պահել։
+Enable if your game expects a toggle input for turn signals.: Միացրեք, եթե խաղը պահանջում
+  է շրջադարձի ազդանշանի փոխարկում մեկ սեղմումով։
+Enable only the combinations you use frequently to avoid accidental triggers.: Միացրեք
+  միայն հաճախ օգտագործվող համադրությունները՝ պատահական գործարկումներից խուսափելու
+  համար։
+Enable or disable wheel button combinations for quick settings changes.: Միացրեք կամ
+  անջատեք ղեկի կոճակների համադրությունները՝ արագ կարգավորումների համար։
+Flags for game telemetry; On for a static display; Off to disable.: Դրոշներ՝ խաղի
+  հեռաչափության համար, Միացված՝ ստատիկ ցուցադրման, Անջատված՝ անջատելու համար։
+Games usually provide their own centering spring; set this low.: Խաղերը սովորաբար
+  ունեն սեփական կենտրոնացնող զսպանակ. սահմանեք ցածր արժեք։
+General simulated rotational inertia added to all wheel movement.: Ընդհանուր սիմուլացված
+  պտտական իներցիա՝ ավելացված ղեկի բոլոր շարժումներին։
 Handbrake range end (maximum value).: Ձեռքի արգելակի տիրույթի վերջ (առավելագույն արժեք)։
-Handbrake range start (minimum value).: Ձեռքի արգելակի տիրույթի սկիզբ (նվազագույն արժեք)։
-Hold the turn signal button for as long as the signal should stay active.: Պահեք շրջադարձի ազդանշանի կոճակը սեղմված, քանի դեռ ազդանշանը պետք է ակտիվ մնա։
+Handbrake range start (minimum value).: Ձեռքի արգելակի տիրույթի սկիզբ (նվազագույն
+  արժեք)։
+Hold the turn signal button for as long as the signal should stay active.: Պահեք շրջադարձի
+  ազդանշանի կոճակը սեղմված, քանի դեռ ազդանշանը պետք է ակտիվ մնա։
 How long the throttle blip lasts.: Գազի հարվածի տևողությունը։
-Include H-pattern shifter settings in this preset.: Ներառել H-աձև փոխանցման տուփի կարգավորումները այս նախադրյալում։
-Include base (wheelbase) settings in this preset.: Ներառել բազայի կարգավորումները այս նախադրյալում։
+Include H-pattern shifter settings in this preset.: Ներառել H-աձև փոխանցման տուփի
+  կարգավորումները այս նախադրյալում։
+Include base (wheelbase) settings in this preset.: Ներառել բազայի կարգավորումները
+  այս նախադրյալում։
 Include dash LED colors in this preset.: Ներառել էկրանի LED գույները այս նախադրյալում։
-Include dash indicator settings in this preset.: Ներառել էկրանի ցուցիչների կարգավորումները այս նախադրյալում։
-Include handbrake settings in this preset.: Ներառել ձեռքի արգելակի կարգավորումները այս նախադրյալում։
-Include multifunction stalk settings in this preset.: Ներառել բազմաֆունկցիոնալ լծակների կարգավորումները այս նախադրյալում։
+Include dash indicator settings in this preset.: Ներառել էկրանի ցուցիչների կարգավորումները
+  այս նախադրյալում։
+Include handbrake settings in this preset.: Ներառել ձեռքի արգելակի կարգավորումները
+  այս նախադրյալում։
+Include multifunction stalk settings in this preset.: Ներառել բազմաֆունկցիոնալ լծակների
+  կարգավորումները այս նախադրյալում։
 Include pedal settings in this preset.: Ներառել պեդալների կարգավորումները այս նախադրյալում։
-Include sequential shifter settings in this preset.: Ներառել հաջորդական փոխանցման տուփի կարգավորումները այս նախադրյալում։
+Include sequential shifter settings in this preset.: Ներառել հաջորդական փոխանցման
+  տուփի կարգավորումները այս նախադրյալում։
 Include wheel LED colors in this preset.: Ներառել ղեկի LED գույները այս նախադրյալում։
 Include wheel settings in this preset.: Ներառել ղեկի կարգավորումները այս նախադրյալում։
-Inertia applied by hands-off protection when you release the wheel.: Իներցիա, որը կիրառվում է ձեռքերը բաց թողնելու պաշտպանության կողմից։
-LED animation played on the RGB buttons when telemetry shows idle.: LED անիմացիա RGB կոճակների վրա, երբ հեռաչափությունը ցույց է տալիս անգործություն։
-LED animation played on the RPM LEDs when telemetry shows idle.: LED անիմացիա RPM լուսադիոդների վրա, երբ հեռաչափությունը ցույց է տալիս անգործություն։
-LED animation played when the wheel is idle.: LED անիմացիա, երբ ղեկը անգործության մեջ է։
-Low values add realism; high values can mask details.: Ցածր արժեքներն ավելացնում են իրատեսություն, բարձր արժեքները կարող են քողարկել մանրամասները։
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Անել այնպես, որ հաջորդական տուփն օգտագործի նույն կոճակները, ինչ ղեկի լեպեստոկները։
-Make turn signals toggle on/off with each press instead of being held.: Շրջադարձի ազդանշանները միացնել/անջատել յուրաքանչյուր սեղմումով՝ սեղմած պահելու փոխարեն։
-Middle for most users; Soft for quieter operation.: Միջին՝ օգտատերերի մեծամասնության համար, Փափուկ՝ ավելի անձայն աշխատանքի համար։
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Անգործության րոպեները՝ լուսավորությունը մեկնարկելուց առաջ։ 0-ն անջատում է սպասումը։
-Off by default; enable only if you want per-preset wheel colors.: Լռելյայն անջատված է. միացրեք միայն եթե ցանկանում եք ղեկի գույներ ըստ նախադրյալի։
-Off to disable idle lighting; Breathing for a subtle effect.: Անջատված՝ անգործության լուսավորությունն անջատելու համար, Շնչող՝ մեղմ էֆեկտի համար։
-Off to disable; Color cycle for a rainbow effect.: Անջատված՝ անջատելու համար, Գունային ցիկլ՝ ծիածանային էֆեկտի համար։
-Off to disable; Color cycle to match the RPM LEDs.: Անջատված՝ անջատելու համար, Գունային ցիկլ՝ RPM լուսադիոդներին համապատասխանելու համար։
-Offset the first curve point to the left or right.: Տեղաշարժել կորի առաջին կետը ձախ կամ աջ։
-On for a complete car-specific setup.: Միացված՝ մեքենային հատուկ ամբողջական կարգավորման համար։
-On if the preset should restore dash LED behavior.: Միացված՝ եթե նախադրյալը պետք է վերականգնի էկրանի LED վարքագիծը։
-On if the preset should restore dash color settings.: Միացված՝ եթե նախադրյալը պետք է վերականգնի էկրանի գույների կարգավորումները։
+Inertia applied by hands-off protection when you release the wheel.: Իներցիա, որը
+  կիրառվում է ձեռքերը բաց թողնելու պաշտպանության կողմից։
+LED animation played on the RGB buttons when telemetry shows idle.: LED անիմացիա RGB
+  կոճակների վրա, երբ հեռաչափությունը ցույց է տալիս անգործություն։
+LED animation played on the RPM LEDs when telemetry shows idle.: LED անիմացիա RPM
+  լուսադիոդների վրա, երբ հեռաչափությունը ցույց է տալիս անգործություն։
+LED animation played when the wheel is idle.: LED անիմացիա, երբ ղեկը անգործության
+  մեջ է։
+Low values add realism; high values can mask details.: Ցածր արժեքներն ավելացնում են
+  իրատեսություն, բարձր արժեքները կարող են քողարկել մանրամասները։
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Անել
+  այնպես, որ հաջորդական տուփն օգտագործի նույն կոճակները, ինչ ղեկի լեպեստոկները։
+Make turn signals toggle on/off with each press instead of being held.: Շրջադարձի
+  ազդանշանները միացնել/անջատել յուրաքանչյուր սեղմումով՝ սեղմած պահելու փոխարեն։
+Middle for most users; Soft for quieter operation.: Միջին՝ օգտատերերի մեծամասնության
+  համար, Փափուկ՝ ավելի անձայն աշխատանքի համար։
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Անգործության
+  րոպեները՝ լուսավորությունը մեկնարկելուց առաջ։ 0-ն անջատում է սպասումը։
+Off by default; enable only if you want per-preset wheel colors.: Լռելյայն անջատված
+  է. միացրեք միայն եթե ցանկանում եք ղեկի գույներ ըստ նախադրյալի։
+Off to disable idle lighting; Breathing for a subtle effect.: Անջատված՝ անգործության
+  լուսավորությունն անջատելու համար, Շնչող՝ մեղմ էֆեկտի համար։
+Off to disable; Color cycle for a rainbow effect.: Անջատված՝ անջատելու համար, Գունային
+  ցիկլ՝ ծիածանային էֆեկտի համար։
+Off to disable; Color cycle to match the RPM LEDs.: Անջատված՝ անջատելու համար, Գունային
+  ցիկլ՝ RPM լուսադիոդներին համապատասխանելու համար։
+Offset the first curve point to the left or right.: Տեղաշարժել կորի առաջին կետը ձախ
+  կամ աջ։
+On for a complete car-specific setup.: Միացված՝ մեքենային հատուկ ամբողջական կարգավորման
+  համար։
+On if the preset should restore dash LED behavior.: Միացված՝ եթե նախադրյալը պետք է
+  վերականգնի էկրանի LED վարքագիծը։
+On if the preset should restore dash color settings.: Միացված՝ եթե նախադրյալը պետք
+  է վերականգնի էկրանի գույների կարգավորումները։
 On if your base has the LED.: Միացված՝ եթե ձեր բազան ունի այդ լուսադիոդը։
-Percent is easier to transfer between cars; RPM is more precise.: Տոկոսը հեշտ է տեղափոխել մեքենաների միջև, RPM-ը ավելի ճշգրիտ է։
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM՝ խաղի տվյալներով, Անջատված՝ անջատելու, Միացված՝ ստատիկ ցուցադրման համար։
-Select the RPM LED display layout on older wheels.: Ընտրեք RPM LED ցուցադրման դասավորությունը հին ղեկերի վրա։
+Percent is easier to transfer between cars; RPM is more precise.: Տոկոսը հեշտ է տեղափոխել
+  մեքենաների միջև, RPM-ը ավելի ճշգրիտ է։
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM՝ խաղի տվյալներով,
+  Անջատված՝ անջատելու, Միացված՝ ստատիկ ցուցադրման համար։
+Select the RPM LED display layout on older wheels.: Ընտրեք RPM LED ցուցադրման դասավորությունը
+  հին ղեկերի վրա։
 Select the RPM LED display layout.: Ընտրեք RPM LED ցուցադրման դասավորությունը։
-Select the hands-off protection algorithm.: Ընտրեք ձեռքերը բաց թողնելու պաշտպանության ալգորիթմը։
+Select the hands-off protection algorithm.: Ընտրեք ձեռքերը բաց թողնելու պաշտպանության
+  ալգորիթմը։
 Set according to your car's power band.: Սահմանեք՝ ըստ ձեր մեքենայի հզորության տիրույթի։
-Set the left analog stick to behave as buttons or as a D-pad.: Սահմանեք ձախ անալոգային սթիքը որպես կոճակներ կամ D-Pad։
-Set the rotary encoder to behave as buttons or as a knob.: Սահմանեք պտտվող էնկոդերը որպես կոճակներ կամ կարգավորիչ։
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Նախ կարգավորեք խաղի ներսում. 540–900° սովորական է ճանապարհային մեքենաների համար։
-Skip positional headlight states and use only on/off.: Բաց թողնել լուսարձակների դիրքային վիճակները և օգտագործել միայն միացված/անջատված։
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Բաժանված՝ կառչման կետի անկախ կառավարման, Միավորված՝ մեկ անալոգային կցորդիչի համար։
-Start around 50 % and adjust until downshifts are smooth.: Սկսեք մոտ 50 %-ից և կարգավորեք, մինչև ներքև փոխանցումները դառնան սահուն։
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Հեռաչափություն՝ խաղի RPM-ի, Ստատիկ՝ ֆիքսված գույնի, Անջատված՝ անջատելու համար։
-Throttle output level used for the auto blip.: Գազի ելքային մակարդակը՝ ավտոմատ գազի հարվածի համար։
-Try both modes to see which matches your dash hardware.: Փորձեք երկու ռեժիմն էլ՝ տեսնելու համար, թե որն է համապատասխանում ձեր էկրանին։
-Try both modes to see which matches your wheel hardware.: Փորձեք երկու ռեժիմն էլ՝ տեսնելու համար, թե որն է համապատասխանում ձեր ղեկին։
-Try this alternative if the standard wiper compatibility does not work.: Փորձեք այս տարբերակը, եթե ստանդարտ ապակեմաքրիչների համատեղելիությունը չի աշխատում։
-Use only when the in-game wheel does not match your physical wheel.: Օգտագործեք միայն այն դեպքում, երբ խաղի ղեկը չի համապատասխանում ձեր ֆիզիկական ղեկին։
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Օգտագործեք առավելագույն RPM-ի տոկոսը կամ ճշգրիտ RPM արժեքներ՝ հին ղեկի ժամանակացույցի կետերի համար։
-Use percentage of max RPM or exact RPM values for timing points.: Օգտագործեք առավելագույն RPM-ի տոկոսը կամ ճշգրիտ RPM արժեքներ՝ ժամանակացույցի կետերի համար։
-Use the rear wiper stalk input as an ignition/start button.: Օգտագործել հետևի ապակեմաքրիչի լծակի մուտքը որպես բռնկման/մեկնարկի կոճակ։
-Use up/down rocker motion for wiper control instead of discrete buttons.: Օգտագործել վերև/ներքև շարժումը ապակեմաքրիչների կառավարման համար՝ առանձին կոճակների փոխարեն։
+Set the left analog stick to behave as buttons or as a D-pad.: Սահմանեք ձախ անալոգային
+  սթիքը որպես կոճակներ կամ D-Pad։
+Set the rotary encoder to behave as buttons or as a knob.: Սահմանեք պտտվող էնկոդերը
+  որպես կոճակներ կամ կարգավորիչ։
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Նախ կարգավորեք
+  խաղի ներսում. 540–900° սովորական է ճանապարհային մեքենաների համար։
+Skip positional headlight states and use only on/off.: Բաց թողնել լուսարձակների դիրքային
+  վիճակները և օգտագործել միայն միացված/անջատված։
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Բաժանված՝
+  կառչման կետի անկախ կառավարման, Միավորված՝ մեկ անալոգային կցորդիչի համար։
+Start around 50 % and adjust until downshifts are smooth.: Սկսեք մոտ 50 %-ից և կարգավորեք,
+  մինչև ներքև փոխանցումները դառնան սահուն։
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Հեռաչափություն՝
+  խաղի RPM-ի, Ստատիկ՝ ֆիքսված գույնի, Անջատված՝ անջատելու համար։
+Throttle output level used for the auto blip.: Գազի ելքային մակարդակը՝ ավտոմատ գազի
+  հարվածի համար։
+Try both modes to see which matches your dash hardware.: Փորձեք երկու ռեժիմն էլ՝ տեսնելու
+  համար, թե որն է համապատասխանում ձեր էկրանին։
+Try both modes to see which matches your wheel hardware.: Փորձեք երկու ռեժիմն էլ՝
+  տեսնելու համար, թե որն է համապատասխանում ձեր ղեկին։
+Try this alternative if the standard wiper compatibility does not work.: Փորձեք այս
+  տարբերակը, եթե ստանդարտ ապակեմաքրիչների համատեղելիությունը չի աշխատում։
+Use only when the in-game wheel does not match your physical wheel.: Օգտագործեք միայն
+  այն դեպքում, երբ խաղի ղեկը չի համապատասխանում ձեր ֆիզիկական ղեկին։
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Օգտագործեք
+  առավելագույն RPM-ի տոկոսը կամ ճշգրիտ RPM արժեքներ՝ հին ղեկի ժամանակացույցի կետերի
+  համար։
+Use percentage of max RPM or exact RPM values for timing points.: Օգտագործեք առավելագույն
+  RPM-ի տոկոսը կամ ճշգրիտ RPM արժեքներ՝ ժամանակացույցի կետերի համար։
+Use the rear wiper stalk input as an ignition/start button.: Օգտագործել հետևի ապակեմաքրիչի
+  լծակի մուտքը որպես բռնկման/մեկնարկի կոճակ։
+Use up/down rocker motion for wiper control instead of discrete buttons.: Օգտագործել
+  վերև/ներքև շարժումը ապակեմաքրիչների կառավարման համար՝ առանձին կոճակների փոխարեն։
 Key Combination Settings: Կոճակների համադրության կարգավորումներ
 Include Devices: Ներառել սարքերը
 Limit = {limit}°: Սահման = {limit}°
 Fully depress throttle once: Մեկ անգամ լիովին սեղմեք գազի պեդալը
 Fully depress brake once: Մեկ անգամ լիովին սեղմեք արգելակի պեդալը
 Fully depress clutch once: Մեկ անգամ լիովին սեղմեք կցորդիչի պեդալը
-Fully depress the pedal once, then press Calibrate.: Մեկ անգամ լիովին սեղմեք պեդալը, ապա սեղմեք «Կալիբրացնել»։
-If you don't have ES wheel, please update it to the newest firmware: Եթե չունեք ES ղեկ, խնդրում ենք թարմացնել այն մինչև ամենանոր ներկառուցված ծրագիրը
+Fully depress the pedal once, then press Calibrate.: Մեկ անգամ լիովին սեղմեք պեդալը,
+  ապա սեղմեք «Կալիբրացնել»։
+If you don't have ES wheel, please update it to the newest firmware: Եթե չունեք ES
+  ղեկ, խնդրում ենք թարմացնել այն մինչև ամենանոր ներկառուցված ծրագիրը
 These colors are not saved to the dash: Այս գույները չեն պահպանվում էկրանում
 More to come...: Շուտով՝ ավելին...
 Doesn't overwrite unavailable devices: Չի վերագրում անհասանելի սարքերը
@@ -586,7 +760,8 @@ These colors are not saved to the wheel: Այս գույները չեն պահպ
 'Default: {name}': Լռելյայն․ {name}
 Rotary {n} mode: Պտտվող կարգավորիչ {n}-ի ռեժիմ
 Device disconnected...: Սարքն անջատված է...
-'Device disconnected. Trying wheel id: {id}...': Սարքն անջատված է։ Փորձվում է ղեկի ID․ {id}...
+'Device disconnected. Trying wheel id: {id}...': Սարքն անջատված է։ Փորձվում է ղեկի
+  ID․ {id}...
 Preset settings: Նախադրյալի կարգավորումներ
 Preset name: Նախադրյալի անվանում
 Automatic activation: Ավտոմատ ակտիվացում
@@ -595,123 +770,216 @@ Apply when selected process is running: Կիրառել, երբ ընտրված գ
 Process name: Գործընթացի անվանում
 Select running process: Ընտրել աշխատող գործընթաց
 Default preset: Լռելյայն նախադրյալ
-Activate if no other automatic preset applies: Ակտիվացնել, եթե այլ ավտոմատ նախադրյալ չի կիրառվում
+Activate if no other automatic preset applies: Ակտիվացնել, եթե այլ ավտոմատ նախադրյալ
+  չի կիրառվում
 Delete: Ջնջել
 Back: Հետ
 Process name filter: Գործընթացի անվան զտիչ
 Process list: Գործընթացների ցանկ
 Enter at least three letters: Մուտքագրեք առնվազն երեք տառ
-Map game force feedback strength to wheel base output strength at different input levels.: Համապատասխանեցնում է խաղի FFB ուժգնությունը ղեկային բազայի ելքային ուժգնությանը՝ տարբեր մուտքային մակարդակներում։
-Reset all base settings to their default values.: Վերակայել բազայի բոլոր կարգավորումները լռելյայն արժեքներին։
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Սկսեք «Գծային» նախադրյալից. օգտագործեք այլ նախադրյալներ միայն հատուկ ոչ գծային արձագանքի համար։
-Use this if the wheel base behaves unexpectedly after tuning.: Օգտագործեք սա, եթե կարգավորումից հետո ղեկային բազան անկանխատեսելի է աշխատում։
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Էկրանի RPM ցուցիչի լուսադիոդների գույները՝ ցածրից բարձր պտույտներ։
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Էկրանի ցուցիչի թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում էկրանում։
-Default colors for the telemetry flag LEDs on the dash.: Էկրանի հեռաչափության դրոշների լուսադիոդների լռելյայն գույները։
-Green (low), Red (mid), Magenta (high): Կանաչ (ցածր), Կարմիր (միջին), Մանուշակագույն (բարձր)
-Only visible in RPM mode; tune per car and track.: Տեսանելի է միայն RPM ռեժիմում. կարգավորեք ըստ մեքենայի և մրցուղու։
-RPM LED activation points as exact RPM values.: RPM լուսադիոդների միացման կետերը՝ ճշգրիտ RPM արժեքներով։
-RPM LED activation points as percentages of max RPM.: RPM լուսադիոդների միացման կետերը՝ առավելագույն RPM-ի տոկոսներով։
-Reset all dash indicator settings to their default values.: Վերակայել էկրանի ցուցիչի բոլոր կարգավորումները լռելյայն արժեքներին։
-Run a preview of the dash RPM and flag indicator patterns.: Գործարկել էկրանի RPM և դրոշների ցուցիչների նախադիտումը։
-Set colors that match your preferred flag meanings.: Սահմանեք գույներ, որոնք համապատասխանում են ձեր նախընտրած դրոշների նշանակությանը։
-Use distinct colors for each RPM range so they are easy to read at a glance.: Օգտագործեք տարբերվող գույներ յուրաքանչյուր RPM տիրույթի համար՝ արագ ընթերցման համար։
-Use the Early/Normal/Late presets as a starting point.: Օգտագործեք Վաղ/Նորմալ/Ուշ նախադրյալները որպես մեկնարկային կետ։
-Use this if LED timing or colors become inconsistent.: Օգտագործեք սա, եթե LED ժամանակացույցը կամ գույները դառնան անհամապատասխան։
-Use to verify LED placement and colors without launching a game.: Օգտագործեք՝ LED-ների դասավորությունն ու գույները ստուգելու համար՝ առանց խաղ գործարկելու։
-Used only for the Test button preview.: Օգտագործվում է միայն «Թեստ» կոճակի նախադիտման համար։
-No generic devices have been added to the detection fix list yet.: Հայտնաբերման ուղղման ցանկում դեռ ընդհանուր սարքեր չեն ավելացվել։
-No suitable generic joysticks were found to add to the detection fix list.: Հայտնաբերման ուղղման ցանկում ավելացնելու համար հարմար ջոյսթիքներ չեն գտնվել։
-Return to the list of configured generic devices.: Վերադառնալ կարգավորված ընդհանուր սարքերի ցանկ։
-Use after reviewing available joysticks to add to the detection fix list.: Օգտագործեք՝ հասանելի ջոյսթիքները դիտելուց և ցանկին ավելացնելուց հետո։
-Calibrate the H-pattern shifter gate positions.: Կալիբրացնել H-աձև փոխանցման տուփի դիրքերը։
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': Հետևեք տողում ցուցադրված հաջորդականությանը․ R, 7-րդ, R, Չեզոք։
-Reset the H-pattern auto-blip settings to their default values.: Վերակայել H-աձև տուփի ավտոմատ գազի հարվածի կարգավորումները լռելյայն արժեքներին։
-Use this if throttle blip behavior becomes inconsistent.: Օգտագործեք սա, եթե գազի հարվածի վարքագիծը դառնա անկայուն։
+Map game force feedback strength to wheel base output strength at different input levels.: Համապատասխանեցնում
+  է խաղի FFB ուժգնությունը ղեկային բազայի ելքային ուժգնությանը՝ տարբեր մուտքային մակարդակներում։
+Reset all base settings to their default values.: Վերակայել բազայի բոլոր կարգավորումները
+  լռելյայն արժեքներին։
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Սկսեք
+  «Գծային» նախադրյալից. օգտագործեք այլ նախադրյալներ միայն հատուկ ոչ գծային արձագանքի
+  համար։
+Use this if the wheel base behaves unexpectedly after tuning.: Օգտագործեք սա, եթե
+  կարգավորումից հետո ղեկային բազան անկանխատեսելի է աշխատում։
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Էկրանի RPM ցուցիչի
+  լուսադիոդների գույները՝ ցածրից բարձր պտույտներ։
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Էկրանի
+  ցուցիչի թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում էկրանում։
+Default colors for the telemetry flag LEDs on the dash.: Էկրանի հեռաչափության դրոշների
+  լուսադիոդների լռելյայն գույները։
+Green (low), Red (mid), Magenta (high): Կանաչ (ցածր), Կարմիր (միջին), Մանուշակագույն
+  (բարձր)
+Only visible in RPM mode; tune per car and track.: Տեսանելի է միայն RPM ռեժիմում.
+  կարգավորեք ըստ մեքենայի և մրցուղու։
+RPM LED activation points as exact RPM values.: RPM լուսադիոդների միացման կետերը՝
+  ճշգրիտ RPM արժեքներով։
+RPM LED activation points as percentages of max RPM.: RPM լուսադիոդների միացման կետերը՝
+  առավելագույն RPM-ի տոկոսներով։
+Reset all dash indicator settings to their default values.: Վերակայել էկրանի ցուցիչի
+  բոլոր կարգավորումները լռելյայն արժեքներին։
+Run a preview of the dash RPM and flag indicator patterns.: Գործարկել էկրանի RPM և
+  դրոշների ցուցիչների նախադիտումը։
+Set colors that match your preferred flag meanings.: Սահմանեք գույներ, որոնք համապատասխանում
+  են ձեր նախընտրած դրոշների նշանակությանը։
+Use distinct colors for each RPM range so they are easy to read at a glance.: Օգտագործեք
+  տարբերվող գույներ յուրաքանչյուր RPM տիրույթի համար՝ արագ ընթերցման համար։
+Use the Early/Normal/Late presets as a starting point.: Օգտագործեք Վաղ/Նորմալ/Ուշ
+  նախադրյալները որպես մեկնարկային կետ։
+Use this if LED timing or colors become inconsistent.: Օգտագործեք սա, եթե LED ժամանակացույցը
+  կամ գույները դառնան անհամապատասխան։
+Use to verify LED placement and colors without launching a game.: Օգտագործեք՝ LED-ների
+  դասավորությունն ու գույները ստուգելու համար՝ առանց խաղ գործարկելու։
+Used only for the Test button preview.: Օգտագործվում է միայն «Թեստ» կոճակի նախադիտման
+  համար։
+No generic devices have been added to the detection fix list yet.: Հայտնաբերման ուղղման
+  ցանկում դեռ ընդհանուր սարքեր չեն ավելացվել։
+No suitable generic joysticks were found to add to the detection fix list.: Հայտնաբերման
+  ուղղման ցանկում ավելացնելու համար հարմար ջոյսթիքներ չեն գտնվել։
+Return to the list of configured generic devices.: Վերադառնալ կարգավորված ընդհանուր
+  սարքերի ցանկ։
+Use after reviewing available joysticks to add to the detection fix list.: Օգտագործեք՝
+  հասանելի ջոյսթիքները դիտելուց և ցանկին ավելացնելուց հետո։
+Calibrate the H-pattern shifter gate positions.: Կալիբրացնել H-աձև փոխանցման տուփի
+  դիրքերը։
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': Հետևեք տողում ցուցադրված
+  հաջորդականությանը․ R, 7-րդ, R, Չեզոք։
+Reset the H-pattern auto-blip settings to their default values.: Վերակայել H-աձև տուփի
+  ավտոմատ գազի հարվածի կարգավորումները լռելյայն արժեքներին։
+Use this if throttle blip behavior becomes inconsistent.: Օգտագործեք սա, եթե գազի
+  հարվածի վարքագիծը դառնա անկայուն։
 Calibrate the handbrake input range.: Կալիբրացնել ձեռքի արգելակի մուտքային տիրույթը։
-Handbrake response curve from raw input to game output.: Ձեռքի արգելակի արձագանքման կոր՝ հում մուտքից դեպի խաղային ելք։
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Գծային՝ 1:1 արձագանքի համար. օգտագործեք այլ նախադրյալներ միայն հատուկ զգացողության համար։
-Pull the handbrake fully once when prompted.: Պահանջի դեպքում մեկ անգամ լիովին քաշեք ձեռքի արգելակը։
-Reset the handbrake settings to their default values.: Վերակայել ձեռքի արգելակի կարգավորումները լռելյայն արժեքներին։
-Use this if the handbrake response feels wrong after tuning.: Օգտագործեք սա, եթե կարգավորումից հետո ձեռքի արգելակի արձագանքը սխալ է թվում։
-Show information about the Boxflat application and version.: Ցուցադրել տեղեկություն հավելվածի և տարբերակի մասին։
-Use to check the installed version and project links.: Օգտագործեք՝ տեղադրված տարբերակը և նախագծի հղումները ստուգելու համար։
-Apply workarounds so some games detect MOZA devices correctly.: Կիրառել լուծումներ, որպեսզի որոշ խաղեր ճիշտ հայտնաբերեն MOZA սարքերը։
-Automatically load the default preset when Boxflat starts.: Ավտոմատ բեռնել լռելյայն նախադրյալը՝ ծրագրի մեկնարկին։
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Անջատեք Proton 10+ կամ Wine 10+ դեպքում. միացրեք միայն եթե խաղը դեռ չի հայտնաբերում ղեկը։
-Enable if you want Boxflat available without manually launching it.: Միացրեք, եթե ցանկանում եք, որ ծրագիրը հասանելի լինի առանց ձեռքով գործարկելու։
-Enable if you want your default preset applied at startup.: Միացրեք, եթե ցանկանում եք, որ լռելյայն նախադրյալը կիրառվի մեկնարկին։
-Enable only when running on startup with background mode active.: Միացրեք միայն ավտոմատ մեկնարկի և ակտիվ ֆոնային ռեժիմի դեպքում։
-Enable to keep presets and device handling active.: Միացրեք՝ նախադրյալները և սարքերի կառավարումը ակտիվ պահելու համար։
-Enter a number; click Read first to see the current value.: Մուտքագրեք թիվ. ընթացիկ արժեքը տեսնելու համար նախ սեղմեք «Կարդալ»։
-Expose brake calibration controls in the Pedals panel.: Ցուցադրել արգելակի կալիբրացիայի կառավարիչները «Պեդալներ» վահանակում։
-Keep Boxflat running in the background after the window is closed.: Պատուհանը փակելուց հետո շարունակել աշխատանքը ֆոնային ռեժիմում։
-Only enable if you need to recalibrate brake limits; use with care.: Միացրեք միայն արգելակի սահմանները վերակալիբրացնելու անհրաժեշտության դեպքում. օգտագործեք զգուշությամբ։
-Read the current value, write a new value, or open the command database.: Կարդալ ընթացիկ արժեքը, գրել նոր արժեք կամ բացել հրամանների բազան։
-Serial command name to read or write.: Սերիական հրամանի անվանումը՝ կարդալու կամ գրելու համար։
-Start Boxflat automatically when you log in.: Ավտոմատ գործարկել ծրագիրը համակարգ մուտք գործելիս։
-Start Boxflat without showing the main window.: Գործարկել ծրագիրը՝ առանց հիմնական պատուհանը ցուցադրելու։
-Use names from the serial command database.: Օգտագործեք անվանումներ սերիական հրամանների տվյալների բազայից։
-Use only if you know what the command does.: Օգտագործեք միայն եթե գիտեք, թե ինչ է անում հրամանը։
+Handbrake response curve from raw input to game output.: Ձեռքի արգելակի արձագանքման
+  կոր՝ հում մուտքից դեպի խաղային ելք։
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Գծային՝
+  1:1 արձագանքի համար. օգտագործեք այլ նախադրյալներ միայն հատուկ զգացողության համար։
+Pull the handbrake fully once when prompted.: Պահանջի դեպքում մեկ անգամ լիովին քաշեք
+  ձեռքի արգելակը։
+Reset the handbrake settings to their default values.: Վերակայել ձեռքի արգելակի կարգավորումները
+  լռելյայն արժեքներին։
+Use this if the handbrake response feels wrong after tuning.: Օգտագործեք սա, եթե կարգավորումից
+  հետո ձեռքի արգելակի արձագանքը սխալ է թվում։
+Show information about the Boxflat application and version.: Ցուցադրել տեղեկություն
+  հավելվածի և տարբերակի մասին։
+Use to check the installed version and project links.: Օգտագործեք՝ տեղադրված տարբերակը
+  և նախագծի հղումները ստուգելու համար։
+Apply workarounds so some games detect MOZA devices correctly.: Կիրառել լուծումներ,
+  որպեսզի որոշ խաղեր ճիշտ հայտնաբերեն MOZA սարքերը։
+Automatically load the default preset when Boxflat starts.: Ավտոմատ բեռնել լռելյայն
+  նախադրյալը՝ ծրագրի մեկնարկին։
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Անջատեք
+  Proton 10+ կամ Wine 10+ դեպքում. միացրեք միայն եթե խաղը դեռ չի հայտնաբերում ղեկը։
+Enable if you want Boxflat available without manually launching it.: Միացրեք, եթե
+  ցանկանում եք, որ ծրագիրը հասանելի լինի առանց ձեռքով գործարկելու։
+Enable if you want your default preset applied at startup.: Միացրեք, եթե ցանկանում
+  եք, որ լռելյայն նախադրյալը կիրառվի մեկնարկին։
+Enable only when running on startup with background mode active.: Միացրեք միայն ավտոմատ
+  մեկնարկի և ակտիվ ֆոնային ռեժիմի դեպքում։
+Enable to keep presets and device handling active.: Միացրեք՝ նախադրյալները և սարքերի
+  կառավարումը ակտիվ պահելու համար։
+Enter a number; click Read first to see the current value.: Մուտքագրեք թիվ. ընթացիկ
+  արժեքը տեսնելու համար նախ սեղմեք «Կարդալ»։
+Expose brake calibration controls in the Pedals panel.: Ցուցադրել արգելակի կալիբրացիայի
+  կառավարիչները «Պեդալներ» վահանակում։
+Keep Boxflat running in the background after the window is closed.: Պատուհանը փակելուց
+  հետո շարունակել աշխատանքը ֆոնային ռեժիմում։
+Only enable if you need to recalibrate brake limits; use with care.: Միացրեք միայն
+  արգելակի սահմանները վերակալիբրացնելու անհրաժեշտության դեպքում. օգտագործեք զգուշությամբ։
+Read the current value, write a new value, or open the command database.: Կարդալ ընթացիկ
+  արժեքը, գրել նոր արժեք կամ բացել հրամանների բազան։
+Serial command name to read or write.: Սերիական հրամանի անվանումը՝ կարդալու կամ գրելու
+  համար։
+Start Boxflat automatically when you log in.: Ավտոմատ գործարկել ծրագիրը համակարգ մուտք
+  գործելիս։
+Start Boxflat without showing the main window.: Գործարկել ծրագիրը՝ առանց հիմնական
+  պատուհանը ցուցադրելու։
+Use names from the serial command database.: Օգտագործեք անվանումներ սերիական հրամանների
+  տվյալների բազայից։
+Use only if you know what the command does.: Օգտագործեք միայն եթե գիտեք, թե ինչ է
+  անում հրամանը։
 Value to send with the write command.: Արժեք, որը կուղարկվի գրելու հրամանի հետ։
-Use this if the pedal response feels wrong after tuning.: Օգտագործեք սա, եթե կարգավորումից հետո պեդալների արձագանքը սխալ է թվում։
-Choose which device settings are included when saving or loading this preset.: Ընտրեք, թե որ սարքերի կարգավորումներն են ներառվում այս նախադրյալը պահպանելիս կամ բեռնելիս։
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Ներմուծեք .yml նախադրյալ ֆայլ համակարգչի ցանկացած վայրից կամ բացեք նախադրյալների թղթապանակը։
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Ներմուծեք կիսված .yml նախադրյալ ֆայլը, ապա սեղմեք «Բեռնել»՝ այն ձեր Moza սարքավորումներին կիրառելու համար։
-Include only the devices you want the preset to control.: Ներառեք միայն այն սարքերը, որոնք պետք է կառավարի այս նախադրյալը։
-Make sure the desired devices are included before saving.: Պահպանելուց առաջ համոզվեք, որ ցանկալի սարքերը ներառված են։
+Use this if the pedal response feels wrong after tuning.: Օգտագործեք սա, եթե կարգավորումից
+  հետո պեդալների արձագանքը սխալ է թվում։
+Choose which device settings are included when saving or loading this preset.: Ընտրեք,
+  թե որ սարքերի կարգավորումներն են ներառվում այս նախադրյալը պահպանելիս կամ բեռնելիս։
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Ներմուծեք
+  .yml նախադրյալ ֆայլ համակարգչի ցանկացած վայրից կամ բացեք նախադրյալների թղթապանակը։
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Ներմուծեք
+  կիսված .yml նախադրյալ ֆայլը, ապա սեղմեք «Բեռնել»՝ այն ձեր Moza սարքավորումներին
+  կիրառելու համար։
+Include only the devices you want the preset to control.: Ներառեք միայն այն սարքերը,
+  որոնք պետք է կառավարի այս նախադրյալը։
+Make sure the desired devices are included before saving.: Պահպանելուց առաջ համոզվեք,
+  որ ցանկալի սարքերը ներառված են։
 Name for the preset being saved.: Պահպանվող նախադրյալի անվանումը։
-Save the current device settings as a preset with the given name.: Պահպանել սարքերի ընթացիկ կարգավորումները որպես նախադրյալ՝ նշված անվամբ։
-Use a descriptive name that identifies the car or game.: Օգտագործեք նկարագրական անվանում, որը նշում է մեքենան կամ խաղը։
-Color of the first sequential shifter LED.: Հաջորդական փոխանցման տուփի առաջին լուսադիոդի գույնը։
-Color of the second sequential shifter LED.: Հաջորդական փոխանցման տուփի երկրորդ լուսադիոդի գույնը։
-Reset the sequential shifter settings to their default values.: Վերակայել հաջորդական փոխանցման տուփի կարգավորումները լռելյայն արժեքներին։
-Use this if shift direction or LED behavior becomes inconsistent.: Օգտագործեք սա, եթե փոխանցման ուղղությունը կամ լուսադիոդների վարքագիծը դառնան անհամապատասխան։
-Reset all multifunction stalk compatibility settings to their default values.: Վերակայել բազմաֆունկցիոնալ լծակների համատեղելիության բոլոր կարգավորումները լռելյայն արժեքներին։
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Օգտագործեք սա, եթե շրջադարձի ազդանշանները, լուսարձակները կամ ապակեմաքրիչներն անկանխատեսելի են աշխատում։
-Calibrate the analog clutch paddle range.: Կալիբրացնել անալոգային կցորդիչի լեպեստոկների տիրույթը։
+Save the current device settings as a preset with the given name.: Պահպանել սարքերի
+  ընթացիկ կարգավորումները որպես նախադրյալ՝ նշված անվամբ։
+Use a descriptive name that identifies the car or game.: Օգտագործեք նկարագրական անվանում,
+  որը նշում է մեքենան կամ խաղը։
+Color of the first sequential shifter LED.: Հաջորդական փոխանցման տուփի առաջին լուսադիոդի
+  գույնը։
+Color of the second sequential shifter LED.: Հաջորդական փոխանցման տուփի երկրորդ լուսադիոդի
+  գույնը։
+Reset the sequential shifter settings to their default values.: Վերակայել հաջորդական
+  փոխանցման տուփի կարգավորումները լռելյայն արժեքներին։
+Use this if shift direction or LED behavior becomes inconsistent.: Օգտագործեք սա,
+  եթե փոխանցման ուղղությունը կամ լուսադիոդների վարքագիծը դառնան անհամապատասխան։
+Reset all multifunction stalk compatibility settings to their default values.: Վերակայել
+  բազմաֆունկցիոնալ լծակների համատեղելիության բոլոր կարգավորումները լռելյայն արժեքներին։
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Օգտագործեք սա,
+  եթե շրջադարձի ազդանշանները, լուսարձակները կամ ապակեմաքրիչներն անկանխատեսելի են աշխատում։
+Calibrate the analog clutch paddle range.: Կալիբրացնել անալոգային կցորդիչի լեպեստոկների
+  տիրույթը։
 Color of the idle LED effect on the wheel.: Ղեկի անգործության LED էֆեկտի գույնը։
 Colors of the RGB buttons on the wheel.: Ղեկի RGB կոճակների գույները։
-Colors of the RPM indicator LEDs from low to high engine speed.: RPM ցուցիչի լուսադիոդների գույները՝ ցածրից բարձր պտույտներ։
-Colors of the additional TSW/Racing-style button cluster.: Լրացուցիչ TSW/Racing ոճի կոճակների խմբի գույները։
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Հեռաչափության թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում ղեկում։
-Copy the current telemetry idle effect and interval to the button idle settings.: Պատճենել հեռաչափության ընթացիկ անգործության էֆեկտը և միջակայքը կոճակների կարգավորումներում։
-Follow the on-screen instructions and fully depress both paddles.: Հետևեք էկրանի հրահանգներին և լիովին սեղմեք երկու լեպեստոկները։
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM ցուցիչի լուսադիոդների
+  գույները՝ ցածրից բարձր պտույտներ։
+Colors of the additional TSW/Racing-style button cluster.: Լրացուցիչ TSW/Racing ոճի
+  կոճակների խմբի գույները։
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Հեռաչափության
+  թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում ղեկում։
+Copy the current telemetry idle effect and interval to the button idle settings.: Պատճենել
+  հեռաչափության ընթացիկ անգործության էֆեկտը և միջակայքը կոճակների կարգավորումներում։
+Follow the on-screen instructions and fully depress both paddles.: Հետևեք էկրանի հրահանգներին
+  և լիովին սեղմեք երկու լեպեստոկները։
 Green (low), Red (mid), Blue (high): Կանաչ (ցածր), Կարմիր (միջին), Կապույտ (բարձր)
-Only visible on wheels that have the extra TSW buttons.: Տեսանելի է միայն լրացուցիչ TSW կոճակներ ունեցող ղեկերի վրա։
-Reset all wheel settings to their default values.: Վերակայել ղեկի բոլոր կարգավորումները լռելյայն արժեքներին։
-Run a preview of the RPM and button LED telemetry patterns.: Գործարկել RPM և կոճակների LED հեռաչափության նախադիտումը։
-Set per-button colors to help identify controls in the dark.: Սահմանեք առանձին կոճակների գույներ՝ մթության մեջ հեշտ կողմնորոշվելու համար։
-Use this if LED, paddle, or button behavior becomes inconsistent.: Օգտագործեք սա, եթե LED-ների, լեպեստոկների կամ կոճակների վարքագիծը դառնա անհամապատասխան։
-Use this to keep button and RPM idle animations consistent.: Օգտագործեք՝ կոճակների և RPM անգործության անիմացիաները համաձայնեցված պահելու համար։
+Only visible on wheels that have the extra TSW buttons.: Տեսանելի է միայն լրացուցիչ
+  TSW կոճակներ ունեցող ղեկերի վրա։
+Reset all wheel settings to their default values.: Վերակայել ղեկի բոլոր կարգավորումները
+  լռելյայն արժեքներին։
+Run a preview of the RPM and button LED telemetry patterns.: Գործարկել RPM և կոճակների
+  LED հեռաչափության նախադիտումը։
+Set per-button colors to help identify controls in the dark.: Սահմանեք առանձին կոճակների
+  գույներ՝ մթության մեջ հեշտ կողմնորոշվելու համար։
+Use this if LED, paddle, or button behavior becomes inconsistent.: Օգտագործեք սա,
+  եթե LED-ների, լեպեստոկների կամ կոճակների վարքագիծը դառնա անհամապատասխան։
+Use this to keep button and RPM idle animations consistent.: Օգտագործեք՝ կոճակների
+  և RPM անգործության անիմացիաները համաձայնեցված պահելու համար։
 White: Սպիտակ
-White or any dim color to avoid distraction.: Սպիտակ կամ ցանկացած մեղմ գույն՝ ուշադրությունը չշեղելու համար։
-Calibrate the analog clutch paddle range for older wheel firmware.: Կալիբրացնել անալոգային կցորդիչի լեպեստոկների տիրույթը՝ հին ղեկի ներկառուցված ծրագրի համար։
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Հին ղեկի RPM ցուցիչի լուսադիոդների գույները՝ ցածրից բարձր պտույտներ։
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Ղեկի ցուցիչի թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում ղեկում։
-Reset all old-wheel settings to their default values.: Վերակայել հին ղեկի բոլոր կարգավորումները լռելյայն արժեքներին։
+White or any dim color to avoid distraction.: Սպիտակ կամ ցանկացած մեղմ գույն՝ ուշադրությունը
+  չշեղելու համար։
+Calibrate the analog clutch paddle range for older wheel firmware.: Կալիբրացնել անալոգային
+  կցորդիչի լեպեստոկների տիրույթը՝ հին ղեկի ներկառուցված ծրագրի համար։
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Հին
+  ղեկի RPM ցուցիչի լուսադիոդների գույները՝ ցածրից բարձր պտույտներ։
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Ղեկի
+  ցուցիչի թեստային թարթման ընթացքում օգտագործվող գույները։ Չեն պահպանվում ղեկում։
+Reset all old-wheel settings to their default values.: Վերակայել հին ղեկի բոլոր կարգավորումները
+  լռելյայն արժեքներին։
 Run a preview of the older wheel's RPM LED patterns.: Գործարկել հին ղեկի RPM LED նախադիտումը։
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Օգտագործեք սա, եթե հին ղեկի LED-ների, լեպեստոկների կամ կոճակների վարքագիծը դառնա անհամապատասխան։
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Օգտագործեք
+  սա, եթե հին ղեկի LED-ների, լեպեստոկների կամ կոճակների վարքագիծը դառնա անհամապատասխան։
 Language changed: Լեզուն փոխված է
-Restart qBoxflat now to apply the selected language?: Վերագործարկե՞լ qBoxflat-ը հիմա՝ ընտրված լեզուն կիրառելու համար։
-You can keep using qBoxflat and restart later.: Կարող եք շարունակել օգտագործել qBoxflat-ը և վերագործարկել ավելի ուշ։
+Restart qBoxflat now to apply the selected language?: Վերագործարկե՞լ qBoxflat-ը հիմա՝
+  ընտրված լեզուն կիրառելու համար։
+You can keep using qBoxflat and restart later.: Կարող եք շարունակել օգտագործել qBoxflat-ը
+  և վերագործարկել ավելի ուշ։
 Restart now: Վերագործարկել հիմա
 Later: Ավելի ուշ
 Restart failed: Վերագործարկումը ձախողվեց
-qBoxflat could not be restarted. Please start it again manually.: Չհաջողվեց վերագործարկել qBoxflat-ը։ Խնդրում ենք կրկին գործարկել այն ձեռքով։
+qBoxflat could not be restarted. Please start it again manually.: Չհաջողվեց վերագործարկել
+  qBoxflat-ը։ Խնդրում ենք կրկին գործարկել այն ձեռքով։
 Apply the selected language now?: Կիրառե՞լ ընտրված լեզուն հիմա։
 Apply now: Կիրառել հիմա
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +1014,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': Qt տեղափոխում․ {author}
+Community software for Moza Racing: Community software for Moza Racing

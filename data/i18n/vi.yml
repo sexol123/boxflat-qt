@@ -54,9 +54,10 @@ Quit: Thoát
 Preset loaded: Đã tải cấu hình mẫu
 'Active preset: {preset}': 'Cấu hình mẫu đang dùng: {preset}'
 Running in the background: Đang chạy ngầm
-You can disable this behavior in Other settings: Bạn có thể tắt hành vi này trong Cài đặt khác
-Moza Racing software suite — Qt6/KDE edition: Bộ phần mềm Moza Racing — phiên bản Qt6/KDE
-'Qt/KDE port: {author}': 'Bản chuyển Qt/KDE: {author}'
+You can disable this behavior in Other settings: Bạn có thể tắt hành vi này trong
+  Cài đặt khác
+Moza Racing software suite — Qt6/KDE edition: Bộ phần mềm Moza Racing — phiên bản
+  Qt6/KDE
 'Upstream Boxflat: {author}': 'Boxflat gốc: {author}'
 'License: {license}': 'Giấy phép: {license}'
 Links: Liên kết
@@ -142,18 +143,22 @@ Run in the background: Chạy ngầm
 Run on startup: Khởi động cùng hệ thống
 Start hidden: Khởi động ở chế độ ẩn
 Language: Ngôn ngữ
-Restart qBoxflat to apply language changes: Khởi động lại qBoxflat để áp dụng thay đổi ngôn ngữ
+Restart qBoxflat to apply language changes: Khởi động lại qBoxflat để áp dụng thay
+  đổi ngôn ngữ
 Automatic (system): Tự động (hệ thống)
 Select the interface language.: Chọn ngôn ngữ giao diện.
-Use Automatic to follow your system locale, or choose a specific language.: Chọn Tự động để theo ngôn ngữ hệ thống hoặc chọn một ngôn ngữ cụ thể.
+Use Automatic to follow your system locale, or choose a specific language.: Chọn Tự
+  động để theo ngôn ngữ hệ thống hoặc chọn một ngôn ngữ cụ thể.
 Tray icon: Biểu tượng khay hệ thống
-Match system theme or pick a specific icon: Khớp giao diện hệ thống hoặc chọn biểu tượng cố định
+Match system theme or pick a specific icon: Khớp giao diện hệ thống hoặc chọn biểu
+  tượng cố định
 Automatic (follow theme): Tự động (theo giao diện)
 Monochrome light: Đơn sắc sáng
 Monochrome dark: Đơn sắc tối
 Full color (app icon): Đầy đủ màu (biểu tượng ứng dụng)
 Select the system tray icon style.: Chọn kiểu biểu tượng khay hệ thống.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Chọn Tự động để khớp thanh bảng sáng và tối, hoặc chọn biểu tượng cố định.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Chọn Tự động
+  để khớp thanh bảng sáng và tối, hoặc chọn biểu tượng cố định.
 Custom command: Lệnh tùy chỉnh
 Command name: Tên lệnh
 Value: Giá trị
@@ -181,8 +186,10 @@ Preset Name: Tên cấu hình mẫu
 Preset files: Tệp cấu hình mẫu
 Preset list: Danh sách cấu hình mẫu
 No presets saved yet: Chưa có cấu hình mẫu nào được lưu
-Import a .yml preset from disk or open the presets folder: Nhập tệp cấu hình .yml từ ổ đĩa hoặc mở thư mục cấu hình mẫu
-Save your current settings above or import a .yml preset: Lưu cài đặt hiện tại ở trên hoặc nhập tệp .yml
+Import a .yml preset from disk or open the presets folder: Nhập tệp cấu hình .yml
+  từ ổ đĩa hoặc mở thư mục cấu hình mẫu
+Save your current settings above or import a .yml preset: Lưu cài đặt hiện tại ở trên
+  hoặc nhập tệp .yml
 Indicator modes: Chế độ đèn báo
 RPM settings: Cài đặt RPM
 Timings: Thời điểm chuyển số
@@ -292,7 +299,8 @@ RPM Indicator Mode: Chế độ đèn báo RPM
 RPM Indicator Timing: Thời điểm sáng đèn RPM
 RPM Mode: Chế độ RPM
 Rear wiper as ignition: Dùng gạt mưa sau làm nút đề máy
-Repaired non-monotonic handbrake response curve: Đã sửa đường cong phản hồi phanh tay không đơn điệu
+Repaired non-monotonic handbrake response curve: Đã sửa đường cong phản hồi phanh
+  tay không đơn điệu
 Rotary Encoder Mode: Chế độ núm xoay mã hóa
 S1 Color: Màu S1
 S2 Color: Màu S2
@@ -308,13 +316,16 @@ Throttle blip: Vê ga
 Timeout minutes: Thời gian chờ (phút)
 Unsupported in firmware: Firmware không hỗ trợ
 Up/Down instead of discrete buttons: Lên/Xuống thay vì nút riêng biệt
-Use the same buttons as paddle shifters. Works with USB now!: Dùng chung nút với lẫy chuyển số. Nay đã hoạt động qua USB!
+Use the same buttons as paddle shifters. Works with USB now!: Dùng chung nút với lẫy
+  chuyển số. Nay đã hoạt động qua USB!
 Very loud over 20: Rất to nếu vượt quá 20
 We are so in sync!: Đồng bộ hoàn hảo!
 Wheel indicator test: Kiểm tra đèn vô lăng
 Wipers alternative: Gạt mưa thay thế
-'"Improves" FFB by interpolating between values.': '"Cải thiện" FFB bằng cách nội suy giữa các giá trị.'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = chỉ cảm biến góc; 100 % = chỉ load cell. Đặt 100 % nếu bạn có bộ load cell.
+'"Improves" FFB by interpolating between values.': '"Cải thiện" FFB bằng cách nội
+  suy giữa các giá trị.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = chỉ cảm biến góc; 100 % = chỉ load cell. Đặt 100 % nếu bạn có bộ load cell.
 0 – 30 min: 0 – 30 phút
 10 for a centered curve.: 10 cho đường cong cân đối.
 10 for daytime; lower in a dark room.: 10 cho ban ngày; giảm xuống trong phòng tối.
@@ -325,26 +336,34 @@ Wipers alternative: Gạt mưa thay thế
 100 % for a linear curve.: 100 % cho đường cong tuyến tính.
 100 % for a linear throttle curve.: 100 % cho đường cong ga tuyến tính.
 100 % for daytime; lower at night.: 100 % cho ban ngày; giảm vào ban đêm.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % cho đa số người dùng; chỉ giảm nếu thấy quá nặng. Thử 95 % nếu FFB không hoạt động.
-100 % if the game uses a centering spring; lower otherwise.: 100 % nếu game dùng lò xo căn giữa; giảm nếu không.
-100–300 ms is typical; shorter for fast gearboxes.: Thường là 100–300 ms; ngắn hơn cho hộp số nhanh.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 cho vô lăng KS/GS; chọn mức gợi ý cho vô lăng của bạn.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % cho đa số người dùng; chỉ giảm nếu thấy quá nặng. Thử 95 % nếu FFB không hoạt
+  động.
+100 % if the game uses a centering spring; lower otherwise.: 100 % nếu game dùng lò
+  xo căn giữa; giảm nếu không.
+100–300 ms is typical; shorter for fast gearboxes.: Thường là 100–300 ms; ngắn hơn
+  cho hộp số nhanh.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 cho vô lăng
+  KS/GS; chọn mức gợi ý cho vô lăng của bạn.
 120 kph is a safe starting point.: 120 km/h là điểm khởi đầu an toàn.
 15 for daytime; lower at night.: 15 cho ban ngày; giảm vào ban đêm.
 20 % for a linear brake curve.: 20 % cho đường cong phanh tuyến tính.
 20 % for a linear clutch curve.: 20 % cho đường cong côn tuyến tính.
 20 % for a linear curve.: 20 % cho đường cong tuyến tính.
 20 % for a linear throttle curve.: 20 % cho đường cong ga tuyến tính.
-20 or lower; the base speaker can be very loud above 20.: 20 hoặc thấp hơn; loa đế lái có thể rất to khi trên 20.
+20 or lower; the base speaker can be very loud above 20.: 20 hoặc thấp hơn; loa đế
+  lái có thể rất to khi trên 20.
 250 is a balanced starting point.: 250 là điểm khởi đầu cân bằng.
-250 ms for a clear but not distracting blink.: 250 ms để nháy rõ ràng mà không gây mất tập trung.
+250 ms for a clear but not distracting blink.: 250 ms để nháy rõ ràng mà không gây
+  mất tập trung.
 2500 ms for a gentle effect.: 2500 ms cho hiệu ứng nhẹ nhàng.
 2500 ms for a gentle pulse.: 2500 ms cho nhịp nháy êm dịu.
 40 % for a linear brake curve.: 40 % cho đường cong phanh tuyến tính.
 40 % for a linear clutch curve.: 40 % cho đường cong côn tuyến tính.
 40 % for a linear curve.: 40 % cho đường cong tuyến tính.
 40 % for a linear throttle curve.: 40 % cho đường cong ga tuyến tính.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 là mức cân bằng; thấp hơn để mượt hơn, cao hơn để nhiều chi tiết hơn.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 là mức cân bằng;
+  thấp hơn để mượt hơn, cao hơn để nhiều chi tiết hơn.
 50 % is a balanced starting point.: 50 % là điểm khởi đầu cân bằng.
 50 %; adjust to taste.: 50 %; điều chỉnh theo sở thích.
 50 %; increase for more tire scrub feel.: 50 %; tăng để cảm nhận độ trượt lốp rõ hơn.
@@ -358,45 +377,79 @@ Wipers alternative: Gạt mưa thay thế
 80 % for a linear clutch curve.: 80 % cho đường cong côn tuyến tính.
 80 % for a linear curve.: 80 % cho đường cong tuyến tính.
 80 % for a linear throttle curve.: 80 % cho đường cong ga tuyến tính.
-Activation threshold when the handbrake is in Button mode.: Ngưỡng kích hoạt khi phanh tay ở chế độ Nút bấm.
-Adjust the strength of each force feedback frequency band.: Điều chỉnh cường độ của từng dải tần số phản hồi lực.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Dùng thanh trượt Độ nhạy mặt đường để áp dụng mẫu sẵn, sau đó tinh chỉnh từng dải.
-Adjust to match your car's clutch engagement point.: Điều chỉnh cho khớp với điểm bắt côn của xe.
+Activation threshold when the handbrake is in Button mode.: Ngưỡng kích hoạt khi phanh
+  tay ở chế độ Nút bấm.
+Adjust the strength of each force feedback frequency band.: Điều chỉnh cường độ của
+  từng dải tần số phản hồi lực.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Dùng
+  thanh trượt Độ nhạy mặt đường để áp dụng mẫu sẵn, sau đó tinh chỉnh từng dải.
+Adjust to match your car's clutch engagement point.: Điều chỉnh cho khớp với điểm
+  bắt côn của xe.
 All off: Tắt tất cả
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Tự động vê ga khi về số bằng cần số chữ H.
-Axis for analog control; Button if your game only supports digital handbrake input.: Trục để điều khiển tuyến tính; Nút bấm nếu game chỉ hỗ trợ phanh tay kỹ thuật số.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Tự động
+  vê ga khi về số bằng cần số chữ H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Trục
+  để điều khiển tuyến tính; Nút bấm nếu game chỉ hỗ trợ phanh tay kỹ thuật số.
 Bite point for the split clutch paddles.: Điểm bám côn cho lẫy côn tách rời.
-Blend between angle sensor and load cell for brake input.: Pha trộn giữa cảm biến góc và load cell cho tín hiệu phanh.
-Blink interval for the RPM indicator in milliseconds.: Chu kỳ nháy đèn báo RPM tính bằng mili-giây.
-Blink interval for the button idle LED effect.: Chu kỳ nháy cho hiệu ứng LED nút bấm khi chờ.
+Blend between angle sensor and load cell for brake input.: Pha trộn giữa cảm biến
+  góc và load cell cho tín hiệu phanh.
+Blink interval for the RPM indicator in milliseconds.: Chu kỳ nháy đèn báo RPM tính
+  bằng mili-giây.
+Blink interval for the button idle LED effect.: Chu kỳ nháy cho hiệu ứng LED nút bấm
+  khi chờ.
 Blink interval for the idle LED effect.: Chu kỳ nháy cho hiệu ứng LED khi chờ.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Chu kỳ nháy đèn RPM cho vô lăng đời cũ tính bằng mili-giây.
-Blink interval for the telemetry idle LED effect.: Chu kỳ nháy cho hiệu ứng LED telemetry khi chờ.
-Calibrate automatically using the Calibration button.: Hiệu chuẩn tự động bằng nút Hiệu chuẩn.
-Choose by ear; preview with the Play button.: Chọn theo tai nghe; nghe thử bằng nút Phát.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Chu kỳ nháy đèn
+  RPM cho vô lăng đời cũ tính bằng mili-giây.
+Blink interval for the telemetry idle LED effect.: Chu kỳ nháy cho hiệu ứng LED telemetry
+  khi chờ.
+Calibrate automatically using the Calibration button.: Hiệu chuẩn tự động bằng nút
+  Hiệu chuẩn.
+Choose by ear; preview with the Play button.: Chọn theo tai nghe; nghe thử bằng nút
+  Phát.
 Choose how the RPM LEDs are controlled.: Chọn cách điều khiển đèn LED RPM.
 Choose how the clutch paddles behave.: Chọn cách hoạt động của lẫy côn.
-Choose how the dash RPM LEDs are controlled.: Chọn cách điều khiển đèn LED RPM trên màn hình.
-Choose how the dash flag LEDs are controlled.: Chọn cách điều khiển đèn LED cờ trên màn hình.
-Choose how the older wheel's RPM LEDs are controlled.: Chọn cách điều khiển đèn LED RPM của vô lăng đời cũ.
-Choose whether the handbrake is read as an analog axis or a digital button.: Chọn đọc phanh tay dưới dạng trục analog hay nút bấm kỹ thuật số.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: An toàn (mục tiêu 50 °C) để chạy êm hơn; Hiệu năng cao (60 °C) để duy trì hiệu suất lâu dài.
+Choose how the dash RPM LEDs are controlled.: Chọn cách điều khiển đèn LED RPM trên
+  màn hình.
+Choose how the dash flag LEDs are controlled.: Chọn cách điều khiển đèn LED cờ trên
+  màn hình.
+Choose how the older wheel's RPM LEDs are controlled.: Chọn cách điều khiển đèn LED
+  RPM của vô lăng đời cũ.
+Choose whether the handbrake is read as an analog axis or a digital button.: Chọn
+  đọc phanh tay dưới dạng trục analog hay nút bấm kỹ thuật số.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: An
+  toàn (mục tiêu 50 °C) để chạy êm hơn; Hiệu năng cao (60 °C) để duy trì hiệu suất
+  lâu dài.
 Constant: Liên tục
-Buttons for most sims; Knob if the game supports encoder input.: Nút bấm cho đa số game mô phỏng; Núm xoay nếu game hỗ trợ bộ mã hóa.
-Cycle through headlight modes instead of using discrete buttons.: Chuyển tuần tự các chế độ đèn pha thay vì dùng nút riêng biệt.
-Cycle through wiper modes instead of using discrete buttons.: Chuyển tuần tự các chế độ gạt nước thay vì dùng nút riêng biệt.
-D-Pad for menu navigation; Buttons for extra inputs.: D-Pad để điều hướng menu; Nút bấm để thêm nút chức năng.
-Damping applied at high wheel speeds.: Giảm chấn áp dụng khi vô lăng xoay ở tốc độ cao.
+Buttons for most sims; Knob if the game supports encoder input.: Nút bấm cho đa số
+  game mô phỏng; Núm xoay nếu game hỗ trợ bộ mã hóa.
+Cycle through headlight modes instead of using discrete buttons.: Chuyển tuần tự các
+  chế độ đèn pha thay vì dùng nút riêng biệt.
+Cycle through wiper modes instead of using discrete buttons.: Chuyển tuần tự các chế
+  độ gạt nước thay vì dùng nút riêng biệt.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad để điều hướng menu; Nút
+  bấm để thêm nút chức năng.
+Damping applied at high wheel speeds.: Giảm chấn áp dụng khi vô lăng xoay ở tốc độ
+  cao.
 Damping effect generated by the wheel base.: Hiệu ứng giảm chấn do đế lái tạo ra.
-Disable if you do not use the MOZA mobile app.: Tắt nếu bạn không dùng ứng dụng di động MOZA.
-Disable on Linux; only enable if FH5 fails to detect the base.: Tắt trên Linux; chỉ bật nếu FH5 không nhận diện được đế lái.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Tắt trên Linux; chỉ bật nếu FH5 không nhận diện được bàn đạp.
-Emulate a single quick wipe when a wiper mode is activated.: Giả lập một lần gạt nhanh khi kích hoạt chế độ gạt nước.
-Enable Bluetooth on the wheel base for the mobile app.: Bật Bluetooth trên đế lái cho ứng dụng di động.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Bật chế độ tương thích Forza Horizon 5 cho bàn đạp.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Bật chế độ tương thích Forza Horizon 5 cho đế lái.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Bật xuất phản hồi lực. (Trạng thái công tắc bị đảo bên trong: BẬT nghĩa là FFB đang hoạt động.)'
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Bật bảo vệ khi buông tay để giảm chuyển động ngoài ý muốn của vô lăng.
+Disable if you do not use the MOZA mobile app.: Tắt nếu bạn không dùng ứng dụng di
+  động MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Tắt trên Linux; chỉ
+  bật nếu FH5 không nhận diện được đế lái.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Tắt trên Linux;
+  chỉ bật nếu FH5 không nhận diện được bàn đạp.
+Emulate a single quick wipe when a wiper mode is activated.: Giả lập một lần gạt nhanh
+  khi kích hoạt chế độ gạt nước.
+Enable Bluetooth on the wheel base for the mobile app.: Bật Bluetooth trên đế lái
+  cho ứng dụng di động.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Bật chế độ tương thích Forza
+  Horizon 5 cho bàn đạp.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Bật chế độ tương thích
+  Forza Horizon 5 cho đế lái.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'Bật
+  xuất phản hồi lực. (Trạng thái công tắc bị đảo bên trong: BẬT nghĩa là FFB đang
+  hoạt động.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Bật
+  bảo vệ khi buông tay để giảm chuyển động ngoài ý muốn của vô lăng.
 Enable the base status LED.: Bật đèn LED trạng thái của đế lái.
 Fan and thermal control strategy.: Chiến lược điều khiển quạt và nhiệt độ.
 Friction effect generated by the wheel base.: Hiệu ứng ma sát do đế lái tạo ra.
@@ -404,45 +457,67 @@ Gain for game-generated damper effects.: Độ lợi cho hiệu ứng giảm ch�
 Gain for game-generated friction effects.: Độ lợi cho hiệu ứng ma sát từ game.
 Gain for game-generated inertia effects.: Độ lợi cho hiệu ứng quán tính từ game.
 Gain for game-generated spring effects.: Độ lợi cho hiệu ứng lò xo từ game.
-Global road texture and detail sensitivity.: Độ nhạy tổng thể với bề mặt đường và chi tiết.
-Keep game FFB active when the soft limit is engaged.: Giữ FFB từ game hoạt động khi chạm giới hạn mềm.
+Global road texture and detail sensitivity.: Độ nhạy tổng thể với bề mặt đường và
+  chi tiết.
+Keep game FFB active when the soft limit is engaged.: Giữ FFB từ game hoạt động khi
+  chạm giới hạn mềm.
 Maximum rotational speed of the wheel.: Tốc độ xoay tối đa của vô lăng.
-Maximum torque output delivered by the wheel base.: Mô-men xoắn cực đại do đế lái cung cấp.
-NEVER use it. It actually breaks FFB in a lot of games: KHÔNG BAO GIỜ dùng. Nó thực sự làm hỏng FFB trong rất nhiều game
+Maximum torque output delivered by the wheel base.: Mô-men xoắn cực đại do đế lái
+  cung cấp.
+NEVER use it. It actually breaks FFB in a lot of games: KHÔNG BAO GIỜ dùng. Nó thực
+  sự làm hỏng FFB trong rất nhiều game
 Overall strength of game force feedback.: Cường độ tổng thể của phản hồi lực từ game.
 Put the wheel base into standby mode.: Đưa đế lái vào chế độ chờ.
 Reverse the direction of force feedback.: Đảo chiều phản hồi lực.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Đặt điểm giữa vô lăng. Xoay vô lăng về vị trí thẳng mong muốn rồi nhấn Căn giữa.
-Total rotation angle from lock to lock.: Tổng góc xoay từ hết lái trái sang hết lái phải.
-Speed at which high-speed damping begins to apply.: Tốc độ bắt đầu áp dụng giảm chấn tốc độ cao.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Đặt
+  điểm giữa vô lăng. Xoay vô lăng về vị trí thẳng mong muốn rồi nhấn Căn giữa.
+Total rotation angle from lock to lock.: Tổng góc xoay từ hết lái trái sang hết lái
+  phải.
+Speed at which high-speed damping begins to apply.: Tốc độ bắt đầu áp dụng giảm chấn
+  tốc độ cao.
 Spring effect pulling the wheel to center.: Hiệu ứng lò xo kéo vô lăng về chính giữa.
-Stiffness of the soft limit at the rotation boundary.: Độ cứng của giới hạn mềm tại ngưỡng góc xoay.
+Stiffness of the soft limit at the rotation boundary.: Độ cứng của giới hạn mềm tại
+  ngưỡng góc xoay.
 Strength of the soft limit effect.: Độ mạnh của hiệu ứng giới hạn mềm.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Thử Chế độ 1 trước; chuyển sang Chế độ 2 nếu vẫn bị rung lắc.
-Use sparingly; too much damping makes the wheel feel muddy.: Dùng vừa phải; giảm chấn quá nhiều sẽ làm vô lăng bị ì.
-Leave at 0 % unless high-speed rotation feels unstable.: Để ở 0 % trừ khi xoay tốc độ cao bị mất ổn định.
-Leave at 100 % unless you need to limit wheel spin.: Để ở 100 % trừ khi cần giới hạn tốc độ xoay vô lăng.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Thử Chế độ 1 trước; chuyển
+  sang Chế độ 2 nếu vẫn bị rung lắc.
+Use sparingly; too much damping makes the wheel feel muddy.: Dùng vừa phải; giảm chấn
+  quá nhiều sẽ làm vô lăng bị ì.
+Leave at 0 % unless high-speed rotation feels unstable.: Để ở 0 % trừ khi xoay tốc
+  độ cao bị mất ổn định.
+Leave at 100 % unless you need to limit wheel spin.: Để ở 100 % trừ khi cần giới hạn
+  tốc độ xoay vô lăng.
 Start at 100 %.: Bắt đầu ở 100 %.
-Start at 100 %; cut rumble by lowering this band.: Bắt đầu ở 100 %; giảm dải này để bớt rung ù.
-Start at 100 %; raise slightly for more high-frequency detail.: Bắt đầu ở 100 %; tăng nhẹ để có thêm chi tiết tần số cao.
+Start at 100 %; cut rumble by lowering this band.: Bắt đầu ở 100 %; giảm dải này để
+  bớt rung ù.
+Start at 100 %; raise slightly for more high-frequency detail.: Bắt đầu ở 100 %; tăng
+  nhẹ để có thêm chi tiết tần số cao.
 Start at 80 % and adjust per game.: Bắt đầu ở 80 % và chỉnh theo từng game.
-Keep on unless debugging or using an E-Stop.: Giữ bật trừ khi đang gỡ lỗi hoặc dùng nút dừng khẩn cấp.
+Keep on unless debugging or using an E-Stop.: Giữ bật trừ khi đang gỡ lỗi hoặc dùng
+  nút dừng khẩn cấp.
 Keep off during normal use.: Giữ tắt khi sử dụng bình thường.
-Off; enable only if a specific game inverts FFB.: Tắt; chỉ bật nếu một game cụ thể bị ngược FFB.
-Off for normal operation; enable only if the pedal input is inverted.: Tắt khi dùng bình thường; chỉ bật nếu tín hiệu bàn đạp bị ngược.
-Off for normal operation; enable only if the input is inverted.: Tắt khi dùng bình thường; chỉ bật nếu tín hiệu đầu vào bị ngược.
-Off for normal operation; enable only if upshift/downshift are swapped.: Tắt khi dùng bình thường; chỉ bật nếu lên số và về số bị đổi chỗ.
+Off; enable only if a specific game inverts FFB.: Tắt; chỉ bật nếu một game cụ thể
+  bị ngược FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Tắt khi dùng
+  bình thường; chỉ bật nếu tín hiệu bàn đạp bị ngược.
+Off for normal operation; enable only if the input is inverted.: Tắt khi dùng bình
+  thường; chỉ bật nếu tín hiệu đầu vào bị ngược.
+Off for normal operation; enable only if upshift/downshift are swapped.: Tắt khi dùng
+  bình thường; chỉ bật nếu lên số và về số bị đổi chỗ.
 Reverse the brake pedal direction.: Đảo chiều bàn đạp phanh.
 Reverse the clutch pedal direction.: Đảo chiều bàn đạp côn.
 Reverse the throttle pedal direction.: Đảo chiều bàn đạp ga.
 Reverse the handbrake input direction.: Đảo chiều tín hiệu phanh tay.
-Reverse the shift direction of the sequential shifter.: Đảo chiều sang số của cần số tuần tự.
+Reverse the shift direction of the sequential shifter.: Đảo chiều sang số của cần
+  số tuần tự.
 'On': Bật
-Play a startup sound when the base powers on.: Phát âm thanh khởi động khi bật nguồn đế lái.
+Play a startup sound when the base powers on.: Phát âm thanh khởi động khi bật nguồn
+  đế lái.
 Play the selected startup music track now.: Phát ngay bản nhạc khởi động đã chọn.
 Select the startup music track.: Chọn bản nhạc khởi động.
 Startup music volume.: Âm lượng nhạc khởi động.
-Use to preview the selected track and volume.: Dùng để nghe thử bản nhạc và âm lượng đã chọn.
+Use to preview the selected track and volume.: Dùng để nghe thử bản nhạc và âm lượng
+  đã chọn.
 Off if you prefer a silent startup.: Tắt nếu bạn muốn khởi động yên tĩnh.
 FFB equalizer band at 10 Hz.: Dải cân bằng FFB ở 10 Hz.
 FFB equalizer band at 15 Hz.: Dải cân bằng FFB ở 15 Hz.
@@ -454,34 +529,44 @@ FFB curve output at 20 % game FFB input.: Đầu ra đường cong FFB tại 20 
 FFB curve output at 40 % game FFB input.: Đầu ra đường cong FFB tại 40 % FFB từ game.
 FFB curve output at 60 % game FFB input.: Đầu ra đường cong FFB tại 60 % FFB từ game.
 FFB curve output at 80 % game FFB input.: Đầu ra đường cong FFB tại 80 % FFB từ game.
-FFB curve output at 100 % game FFB input.: Đầu ra đường cong FFB tại 100 % FFB từ game.
+FFB curve output at 100 % game FFB input.: Đầu ra đường cong FFB tại 100 % FFB từ
+  game.
 Brake curve output at 20 % raw input.: Đầu ra đường cong phanh tại 20 % tín hiệu thô.
 Brake curve output at 40 % raw input.: Đầu ra đường cong phanh tại 40 % tín hiệu thô.
 Brake curve output at 60 % raw input.: Đầu ra đường cong phanh tại 60 % tín hiệu thô.
 Brake curve output at 80 % raw input.: Đầu ra đường cong phanh tại 80 % tín hiệu thô.
-Brake curve output at 100 % raw input.: Đầu ra đường cong phanh tại 100 % tín hiệu thô.
+Brake curve output at 100 % raw input.: Đầu ra đường cong phanh tại 100 % tín hiệu
+  thô.
 Throttle curve output at 20 % raw input.: Đầu ra đường cong ga tại 20 % tín hiệu thô.
 Throttle curve output at 40 % raw input.: Đầu ra đường cong ga tại 40 % tín hiệu thô.
 Throttle curve output at 60 % raw input.: Đầu ra đường cong ga tại 60 % tín hiệu thô.
 Throttle curve output at 80 % raw input.: Đầu ra đường cong ga tại 80 % tín hiệu thô.
-Throttle curve output at 100 % raw input.: Đầu ra đường cong ga tại 100 % tín hiệu thô.
+Throttle curve output at 100 % raw input.: Đầu ra đường cong ga tại 100 % tín hiệu
+  thô.
 Clutch curve output at 20 % raw input.: Đầu ra đường cong côn tại 20 % tín hiệu thô.
 Clutch curve output at 40 % raw input.: Đầu ra đường cong côn tại 40 % tín hiệu thô.
 Clutch curve output at 60 % raw input.: Đầu ra đường cong côn tại 60 % tín hiệu thô.
 Clutch curve output at 80 % raw input.: Đầu ra đường cong côn tại 80 % tín hiệu thô.
-Clutch curve output at 100 % raw input.: Đầu ra đường cong côn tại 100 % tín hiệu thô.
-Handbrake curve output at 20 % raw input.: Đầu ra đường cong phanh tay tại 20 % tín hiệu thô.
-Handbrake curve output at 40 % raw input.: Đầu ra đường cong phanh tay tại 40 % tín hiệu thô.
-Handbrake curve output at 60 % raw input.: Đầu ra đường cong phanh tay tại 60 % tín hiệu thô.
-Handbrake curve output at 80 % raw input.: Đầu ra đường cong phanh tay tại 80 % tín hiệu thô.
-Handbrake curve output at 100 % raw input.: Đầu ra đường cong phanh tay tại 100 % tín hiệu thô.
+Clutch curve output at 100 % raw input.: Đầu ra đường cong côn tại 100 % tín hiệu
+  thô.
+Handbrake curve output at 20 % raw input.: Đầu ra đường cong phanh tay tại 20 % tín
+  hiệu thô.
+Handbrake curve output at 40 % raw input.: Đầu ra đường cong phanh tay tại 40 % tín
+  hiệu thô.
+Handbrake curve output at 60 % raw input.: Đầu ra đường cong phanh tay tại 60 % tín
+  hiệu thô.
+Handbrake curve output at 80 % raw input.: Đầu ra đường cong phanh tay tại 80 % tín
+  hiệu thô.
+Handbrake curve output at 100 % raw input.: Đầu ra đường cong phanh tay tại 100 %
+  tín hiệu thô.
 Throttle pedal minimum raw value.: Giá trị thô tối thiểu của bàn đạp ga.
 Throttle pedal maximum raw value.: Giá trị thô tối đa của bàn đạp ga.
 Brake pedal minimum raw value.: Giá trị thô tối thiểu của bàn đạp phanh.
 Brake pedal maximum raw value.: Giá trị thô tối đa của bàn đạp phanh.
 Clutch pedal minimum raw value.: Giá trị thô tối thiểu của bàn đạp côn.
 Clutch pedal maximum raw value.: Giá trị thô tối đa của bàn đạp côn.
-RPM at which the first (lowest) LED turns on.: Mức RPM để bật đèn LED đầu tiên (thấp nhất).
+RPM at which the first (lowest) LED turns on.: Mức RPM để bật đèn LED đầu tiên (thấp
+  nhất).
 RPM at which the second LED turns on.: Mức RPM để bật đèn LED thứ hai.
 RPM at which the third LED turns on.: Mức RPM để bật đèn LED thứ ba.
 RPM at which the fourth LED turns on.: Mức RPM để bật đèn LED thứ tư.
@@ -490,95 +575,166 @@ RPM at which the sixth LED turns on.: Mức RPM để bật đèn LED thứ sáu
 RPM at which the seventh LED turns on.: Mức RPM để bật đèn LED thứ bảy.
 RPM at which the eighth LED turns on.: Mức RPM để bật đèn LED thứ tám.
 RPM at which the ninth LED turns on.: Mức RPM để bật đèn LED thứ chín.
-RPM at which the tenth (highest) LED turns on.: Mức RPM để bật đèn LED thứ mười (cao nhất).
+RPM at which the tenth (highest) LED turns on.: Mức RPM để bật đèn LED thứ mười (cao
+  nhất).
 Brightness of the RGB buttons.: Độ sáng của các nút RGB.
 Brightness of the RPM LEDs.: Độ sáng của đèn LED RPM.
 Brightness of the dash RPM LEDs.: Độ sáng của đèn LED RPM trên màn hình.
 Brightness of the dash flag LEDs.: Độ sáng của đèn LED cờ trên màn hình.
-Brightness of the older wheel's RPM LEDs.: Độ sáng của đèn LED RPM trên vô lăng đời cũ.
+Brightness of the older wheel's RPM LEDs.: Độ sáng của đèn LED RPM trên vô lăng đời
+  cũ.
 Brightness of the sequential shifter LEDs.: Độ sáng của đèn LED trên cần số tuần tự.
-Enable for cars without auto-blip if you heel-and-toe manually.: Bật cho xe không có tự động vê ga nếu bạn không đạp gót-mũi thủ công.
-Enable for games that have only a simple headlight on/off control.: Bật cho game chỉ có điều khiển bật/tắt đèn pha đơn giản.
-Enable for games that only support a single headlight toggle.: Bật cho game chỉ hỗ trợ một nút bật/tắt đèn pha duy nhất.
-Enable for games that only support a single wiper toggle.: Bật cho game chỉ hỗ trợ một nút bật/tắt gạt nước duy nhất.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Bật để tăng độ chân thực nếu cần gạt mưa sau được gán làm nút đề máy.
-Enable for powerful bases if the wheel oscillates when released.: Bật cho đế lái công suất lớn nếu vô lăng bị rung lắc khi buông tay.
-Enable if the preset targets a car driven with a sequential shifter.: Bật nếu cấu hình mẫu dành cho xe dùng cần số tuần tự.
-Enable if the preset targets a car driven with an H-pattern shifter.: Bật nếu cấu hình mẫu dành cho xe dùng cần số chữ H.
-Enable if the preset targets a car driven with multifunction stalks.: Bật nếu cấu hình mẫu dành cho xe dùng cần gạt đa năng.
-Enable if the preset targets a car that uses the handbrake.: Bật nếu cấu hình mẫu dành cho xe có dùng phanh tay.
-Enable if you want the sequential module and paddles to share bindings.: Bật nếu muốn cần số tuần tự và lẫy chuyển số dùng chung phím.
-Enable if you want to retain road feel at the limit.: Bật nếu bạn muốn giữ cảm giác mặt đường khi chạm giới hạn.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Bật nếu xe cần một nhịp gạt ngắn trước khi chế độ đã chọn có hiệu lực.
-Enable if your game expects a held input for turn signals.: Bật nếu game yêu cầu giữ nút để bật xi-nhan.
-Enable if your game expects a toggle input for turn signals.: Bật nếu game yêu cầu nhấn một lần để bật/tắt xi-nhan.
-Enable only the combinations you use frequently to avoid accidental triggers.: Chỉ bật các tổ hợp phím hay dùng để tránh bấm nhầm.
-Enable or disable wheel button combinations for quick settings changes.: Bật hoặc tắt các tổ hợp nút trên vô lăng để chỉnh nhanh cài đặt.
-Flags for game telemetry; On for a static display; Off to disable.: Đèn cờ theo telemetry game; Bật để hiển thị tĩnh; Tắt để vô hiệu hóa.
-Games usually provide their own centering spring; set this low.: Game thường tự cung cấp lò xo căn giữa; hãy đặt mức này thấp.
-General simulated rotational inertia added to all wheel movement.: Quán tính xoay mô phỏng chung áp dụng cho mọi chuyển động vô lăng.
+Enable for cars without auto-blip if you heel-and-toe manually.: Bật cho xe không
+  có tự động vê ga nếu bạn không đạp gót-mũi thủ công.
+Enable for games that have only a simple headlight on/off control.: Bật cho game chỉ
+  có điều khiển bật/tắt đèn pha đơn giản.
+Enable for games that only support a single headlight toggle.: Bật cho game chỉ hỗ
+  trợ một nút bật/tắt đèn pha duy nhất.
+Enable for games that only support a single wiper toggle.: Bật cho game chỉ hỗ trợ
+  một nút bật/tắt gạt nước duy nhất.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Bật
+  để tăng độ chân thực nếu cần gạt mưa sau được gán làm nút đề máy.
+Enable for powerful bases if the wheel oscillates when released.: Bật cho đế lái công
+  suất lớn nếu vô lăng bị rung lắc khi buông tay.
+Enable if the preset targets a car driven with a sequential shifter.: Bật nếu cấu
+  hình mẫu dành cho xe dùng cần số tuần tự.
+Enable if the preset targets a car driven with an H-pattern shifter.: Bật nếu cấu
+  hình mẫu dành cho xe dùng cần số chữ H.
+Enable if the preset targets a car driven with multifunction stalks.: Bật nếu cấu
+  hình mẫu dành cho xe dùng cần gạt đa năng.
+Enable if the preset targets a car that uses the handbrake.: Bật nếu cấu hình mẫu
+  dành cho xe có dùng phanh tay.
+Enable if you want the sequential module and paddles to share bindings.: Bật nếu muốn
+  cần số tuần tự và lẫy chuyển số dùng chung phím.
+Enable if you want to retain road feel at the limit.: Bật nếu bạn muốn giữ cảm giác
+  mặt đường khi chạm giới hạn.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Bật
+  nếu xe cần một nhịp gạt ngắn trước khi chế độ đã chọn có hiệu lực.
+Enable if your game expects a held input for turn signals.: Bật nếu game yêu cầu giữ
+  nút để bật xi-nhan.
+Enable if your game expects a toggle input for turn signals.: Bật nếu game yêu cầu
+  nhấn một lần để bật/tắt xi-nhan.
+Enable only the combinations you use frequently to avoid accidental triggers.: Chỉ
+  bật các tổ hợp phím hay dùng để tránh bấm nhầm.
+Enable or disable wheel button combinations for quick settings changes.: Bật hoặc
+  tắt các tổ hợp nút trên vô lăng để chỉnh nhanh cài đặt.
+Flags for game telemetry; On for a static display; Off to disable.: Đèn cờ theo telemetry
+  game; Bật để hiển thị tĩnh; Tắt để vô hiệu hóa.
+Games usually provide their own centering spring; set this low.: Game thường tự cung
+  cấp lò xo căn giữa; hãy đặt mức này thấp.
+General simulated rotational inertia added to all wheel movement.: Quán tính xoay
+  mô phỏng chung áp dụng cho mọi chuyển động vô lăng.
 Handbrake range end (maximum value).: Điểm cuối phạm vi phanh tay (giá trị tối đa).
 Handbrake range start (minimum value).: Điểm đầu phạm vi phanh tay (giá trị tối thiểu).
-Hold the turn signal button for as long as the signal should stay active.: Giữ nút xi-nhan trong suốt thời gian muốn đèn xi-nhan sáng.
+Hold the turn signal button for as long as the signal should stay active.: Giữ nút
+  xi-nhan trong suốt thời gian muốn đèn xi-nhan sáng.
 How long the throttle blip lasts.: Thời gian kéo dài của nhịp vê ga.
-Include H-pattern shifter settings in this preset.: Bao gồm cài đặt cần số chữ H trong cấu hình mẫu này.
-Include base (wheelbase) settings in this preset.: Bao gồm cài đặt đế lái trong cấu hình mẫu này.
-Include dash LED colors in this preset.: Bao gồm màu đèn LED màn hình trong cấu hình mẫu này.
-Include dash indicator settings in this preset.: Bao gồm cài đặt đèn báo màn hình trong cấu hình mẫu này.
-Include handbrake settings in this preset.: Bao gồm cài đặt phanh tay trong cấu hình mẫu này.
-Include multifunction stalk settings in this preset.: Bao gồm cài đặt cần gạt đa năng trong cấu hình mẫu này.
-Include pedal settings in this preset.: Bao gồm cài đặt bàn đạp trong cấu hình mẫu này.
-Include sequential shifter settings in this preset.: Bao gồm cài đặt cần số tuần tự trong cấu hình mẫu này.
-Include wheel LED colors in this preset.: Bao gồm màu đèn LED vô lăng trong cấu hình mẫu này.
-Include wheel settings in this preset.: Bao gồm cài đặt vô lăng trong cấu hình mẫu này.
-Inertia applied by hands-off protection when you release the wheel.: Quán tính do tính năng bảo vệ khi buông tay áp dụng khi bạn thả vô lăng.
-LED animation played on the RGB buttons when telemetry shows idle.: Hiệu ứng LED trên các nút RGB khi telemetry ở trạng thái chờ.
-LED animation played on the RPM LEDs when telemetry shows idle.: Hiệu ứng LED trên dải đèn RPM khi telemetry ở trạng thái chờ.
-LED animation played when the wheel is idle.: Hiệu ứng LED phát khi vô lăng ở trạng thái chờ.
-Low values add realism; high values can mask details.: Giá trị thấp tăng độ chân thực; giá trị cao có thể làm mờ chi tiết.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Để cần số tuần tự dùng chung tín hiệu nút với lẫy chuyển số trên vô lăng.
-Make turn signals toggle on/off with each press instead of being held.: Đặt xi-nhan bật/tắt sau mỗi lần nhấn thay vì phải nhấn giữ.
-Middle for most users; Soft for quieter operation.: Trung bình cho đa số người dùng; Nhẹ để hoạt động êm hơn.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Số phút không hoạt động trước khi bật đèn chờ. Đặt 0 để tắt hẹn giờ.
-Off by default; enable only if you want per-preset wheel colors.: Mặc định tắt; chỉ bật nếu muốn lưu màu vô lăng riêng cho từng cấu hình mẫu.
-Off to disable idle lighting; Breathing for a subtle effect.: Tắt để vô hiệu hóa đèn chờ; Nhịp thở cho hiệu ứng dịu nhẹ.
-Off to disable; Color cycle for a rainbow effect.: Tắt để vô hiệu hóa; Chu kỳ màu cho hiệu ứng cầu vồng.
-Off to disable; Color cycle to match the RPM LEDs.: Tắt để vô hiệu hóa; Chu kỳ màu để đồng bộ với đèn LED RPM.
-Offset the first curve point to the left or right.: Dịch chuyển điểm đầu tiên của đường cong sang trái hoặc phải.
+Include H-pattern shifter settings in this preset.: Bao gồm cài đặt cần số chữ H trong
+  cấu hình mẫu này.
+Include base (wheelbase) settings in this preset.: Bao gồm cài đặt đế lái trong cấu
+  hình mẫu này.
+Include dash LED colors in this preset.: Bao gồm màu đèn LED màn hình trong cấu hình
+  mẫu này.
+Include dash indicator settings in this preset.: Bao gồm cài đặt đèn báo màn hình
+  trong cấu hình mẫu này.
+Include handbrake settings in this preset.: Bao gồm cài đặt phanh tay trong cấu hình
+  mẫu này.
+Include multifunction stalk settings in this preset.: Bao gồm cài đặt cần gạt đa năng
+  trong cấu hình mẫu này.
+Include pedal settings in this preset.: Bao gồm cài đặt bàn đạp trong cấu hình mẫu
+  này.
+Include sequential shifter settings in this preset.: Bao gồm cài đặt cần số tuần tự
+  trong cấu hình mẫu này.
+Include wheel LED colors in this preset.: Bao gồm màu đèn LED vô lăng trong cấu hình
+  mẫu này.
+Include wheel settings in this preset.: Bao gồm cài đặt vô lăng trong cấu hình mẫu
+  này.
+Inertia applied by hands-off protection when you release the wheel.: Quán tính do
+  tính năng bảo vệ khi buông tay áp dụng khi bạn thả vô lăng.
+LED animation played on the RGB buttons when telemetry shows idle.: Hiệu ứng LED trên
+  các nút RGB khi telemetry ở trạng thái chờ.
+LED animation played on the RPM LEDs when telemetry shows idle.: Hiệu ứng LED trên
+  dải đèn RPM khi telemetry ở trạng thái chờ.
+LED animation played when the wheel is idle.: Hiệu ứng LED phát khi vô lăng ở trạng
+  thái chờ.
+Low values add realism; high values can mask details.: Giá trị thấp tăng độ chân thực;
+  giá trị cao có thể làm mờ chi tiết.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Để
+  cần số tuần tự dùng chung tín hiệu nút với lẫy chuyển số trên vô lăng.
+Make turn signals toggle on/off with each press instead of being held.: Đặt xi-nhan
+  bật/tắt sau mỗi lần nhấn thay vì phải nhấn giữ.
+Middle for most users; Soft for quieter operation.: Trung bình cho đa số người dùng;
+  Nhẹ để hoạt động êm hơn.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Số phút
+  không hoạt động trước khi bật đèn chờ. Đặt 0 để tắt hẹn giờ.
+Off by default; enable only if you want per-preset wheel colors.: Mặc định tắt; chỉ
+  bật nếu muốn lưu màu vô lăng riêng cho từng cấu hình mẫu.
+Off to disable idle lighting; Breathing for a subtle effect.: Tắt để vô hiệu hóa đèn
+  chờ; Nhịp thở cho hiệu ứng dịu nhẹ.
+Off to disable; Color cycle for a rainbow effect.: Tắt để vô hiệu hóa; Chu kỳ màu
+  cho hiệu ứng cầu vồng.
+Off to disable; Color cycle to match the RPM LEDs.: Tắt để vô hiệu hóa; Chu kỳ màu
+  để đồng bộ với đèn LED RPM.
+Offset the first curve point to the left or right.: Dịch chuyển điểm đầu tiên của
+  đường cong sang trái hoặc phải.
 On for a complete car-specific setup.: Bật để có cấu hình đầy đủ theo từng xe.
-On if the preset should restore dash LED behavior.: Bật nếu cấu hình mẫu cần khôi phục hành vi đèn LED màn hình.
-On if the preset should restore dash color settings.: Bật nếu cấu hình mẫu cần khôi phục cài đặt màu màn hình.
+On if the preset should restore dash LED behavior.: Bật nếu cấu hình mẫu cần khôi
+  phục hành vi đèn LED màn hình.
+On if the preset should restore dash color settings.: Bật nếu cấu hình mẫu cần khôi
+  phục cài đặt màu màn hình.
 On if your base has the LED.: Bật nếu đế lái của bạn có đèn LED này.
-Percent is easier to transfer between cars; RPM is more precise.: Phần trăm dễ dùng chung giữa các xe; RPM chính xác hơn.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM để hiển thị theo game; Tắt để vô hiệu hóa; Bật để hiển thị tĩnh.
-Select the RPM LED display layout on older wheels.: Chọn kiểu hiển thị đèn LED RPM trên vô lăng đời cũ.
+Percent is easier to transfer between cars; RPM is more precise.: Phần trăm dễ dùng
+  chung giữa các xe; RPM chính xác hơn.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM để hiển thị
+  theo game; Tắt để vô hiệu hóa; Bật để hiển thị tĩnh.
+Select the RPM LED display layout on older wheels.: Chọn kiểu hiển thị đèn LED RPM
+  trên vô lăng đời cũ.
 Select the RPM LED display layout.: Chọn kiểu hiển thị đèn LED RPM.
 Select the hands-off protection algorithm.: Chọn thuật toán bảo vệ khi buông tay.
-Set according to your car's power band.: Thiết lập theo dải công suất động cơ của xe.
-Set the left analog stick to behave as buttons or as a D-pad.: Đặt cần gạt trái hoạt động như các nút bấm hoặc phím điều hướng D-Pad.
-Set the rotary encoder to behave as buttons or as a knob.: Đặt núm xoay hoạt động như các nút bấm hoặc núm xoay liên tục.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Chỉnh tỷ lệ lái trong game trước; 540–900° là mức phổ biến cho xe đường phố.
-Skip positional headlight states and use only on/off.: Bỏ qua các nấc đèn định vị và chỉ dùng bật/tắt.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Tách rời để chỉnh côn/điểm bám độc lập; Kết hợp để dùng như một bàn đạp côn đơn.
-Start around 50 % and adjust until downshifts are smooth.: Bắt đầu khoảng 50 % và điều chỉnh đến khi về số mượt mà.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetry để chạy theo game; Tĩnh để giữ màu cố định; Tắt để vô hiệu hóa.
-Throttle output level used for the auto blip.: Mức ga đầu ra dùng cho tính năng tự động vê ga.
-Try both modes to see which matches your dash hardware.: Thử cả hai chế độ để xem chế độ nào khớp với màn hình của bạn.
-Try both modes to see which matches your wheel hardware.: Thử cả hai chế độ để xem chế độ nào khớp với vô lăng của bạn.
-Try this alternative if the standard wiper compatibility does not work.: Thử chế độ thay thế này nếu chế độ gạt nước tiêu chuẩn không hoạt động.
-Use only when the in-game wheel does not match your physical wheel.: Chỉ dùng khi vô lăng trong game quay ngược với vô lăng thực tế.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Dùng phần trăm RPM tối đa hoặc giá trị RPM chính xác cho vô lăng đời cũ.
-Use percentage of max RPM or exact RPM values for timing points.: Dùng phần trăm RPM tối đa hoặc giá trị RPM chính xác cho các mốc chuyển số.
-Use the rear wiper stalk input as an ignition/start button.: Dùng tín hiệu cần gạt mưa sau làm nút bật khóa điện/đề máy.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Dùng thao tác gạt lên/xuống cho cần gạt nước thay vì các nút riêng biệt.
+Set according to your car's power band.: Thiết lập theo dải công suất động cơ của
+  xe.
+Set the left analog stick to behave as buttons or as a D-pad.: Đặt cần gạt trái hoạt
+  động như các nút bấm hoặc phím điều hướng D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: Đặt núm xoay hoạt động
+  như các nút bấm hoặc núm xoay liên tục.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Chỉnh tỷ
+  lệ lái trong game trước; 540–900° là mức phổ biến cho xe đường phố.
+Skip positional headlight states and use only on/off.: Bỏ qua các nấc đèn định vị
+  và chỉ dùng bật/tắt.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Tách
+  rời để chỉnh côn/điểm bám độc lập; Kết hợp để dùng như một bàn đạp côn đơn.
+Start around 50 % and adjust until downshifts are smooth.: Bắt đầu khoảng 50 % và
+  điều chỉnh đến khi về số mượt mà.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetry
+  để chạy theo game; Tĩnh để giữ màu cố định; Tắt để vô hiệu hóa.
+Throttle output level used for the auto blip.: Mức ga đầu ra dùng cho tính năng tự
+  động vê ga.
+Try both modes to see which matches your dash hardware.: Thử cả hai chế độ để xem
+  chế độ nào khớp với màn hình của bạn.
+Try both modes to see which matches your wheel hardware.: Thử cả hai chế độ để xem
+  chế độ nào khớp với vô lăng của bạn.
+Try this alternative if the standard wiper compatibility does not work.: Thử chế độ
+  thay thế này nếu chế độ gạt nước tiêu chuẩn không hoạt động.
+Use only when the in-game wheel does not match your physical wheel.: Chỉ dùng khi
+  vô lăng trong game quay ngược với vô lăng thực tế.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Dùng
+  phần trăm RPM tối đa hoặc giá trị RPM chính xác cho vô lăng đời cũ.
+Use percentage of max RPM or exact RPM values for timing points.: Dùng phần trăm RPM
+  tối đa hoặc giá trị RPM chính xác cho các mốc chuyển số.
+Use the rear wiper stalk input as an ignition/start button.: Dùng tín hiệu cần gạt
+  mưa sau làm nút bật khóa điện/đề máy.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Dùng thao
+  tác gạt lên/xuống cho cần gạt nước thay vì các nút riêng biệt.
 Key Combination Settings: Cài đặt tổ hợp phím
 Include Devices: Bao gồm thiết bị
 Limit = {limit}°: Giới hạn = {limit}°
 Fully depress throttle once: Đạp hết cỡ chân ga một lần
 Fully depress brake once: Đạp hết cỡ chân phanh một lần
 Fully depress clutch once: Đạp hết cỡ chân côn một lần
-Fully depress the pedal once, then press Calibrate.: Đạp hết cỡ bàn đạp một lần rồi nhấn Hiệu chuẩn.
-If you don't have ES wheel, please update it to the newest firmware: Nếu bạn không dùng vô lăng ES, vui lòng cập nhật lên firmware mới nhất
+Fully depress the pedal once, then press Calibrate.: Đạp hết cỡ bàn đạp một lần rồi
+  nhấn Hiệu chuẩn.
+If you don't have ES wheel, please update it to the newest firmware: Nếu bạn không
+  dùng vô lăng ES, vui lòng cập nhật lên firmware mới nhất
 These colors are not saved to the dash: Các màu này không được lưu vào màn hình
 More to come...: Sắp có thêm...
 Doesn't overwrite unavailable devices: Không ghi đè lên các thiết bị không khả dụng
@@ -586,7 +742,8 @@ These colors are not saved to the wheel: Các màu này không được lưu và
 'Default: {name}': 'Mặc định: {name}'
 Rotary {n} mode: Chế độ núm xoay {n}
 Device disconnected...: Thiết bị đã ngắt kết nối...
-'Device disconnected. Trying wheel id: {id}...': 'Thiết bị đã ngắt kết nối. Đang thử ID vô lăng: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Thiết bị đã ngắt kết nối. Đang thử
+  ID vô lăng: {id}...'
 Preset settings: Cài đặt cấu hình mẫu
 Preset name: Tên cấu hình mẫu
 Automatic activation: Tự động kích hoạt
@@ -595,123 +752,214 @@ Apply when selected process is running: Áp dụng khi tiến trình đã chọn
 Process name: Tên tiến trình
 Select running process: Chọn tiến trình đang chạy
 Default preset: Cấu hình mẫu mặc định
-Activate if no other automatic preset applies: Kích hoạt nếu không có cấu hình mẫu tự động nào khác khớp
+Activate if no other automatic preset applies: Kích hoạt nếu không có cấu hình mẫu
+  tự động nào khác khớp
 Delete: Xóa
 Back: Quay lại
 Process name filter: Lọc tên tiến trình
 Process list: Danh sách tiến trình
 Enter at least three letters: Nhập ít nhất ba ký tự
-Map game force feedback strength to wheel base output strength at different input levels.: Ánh xạ cường độ FFB từ game sang cường độ đầu ra của đế lái ở các mức tín hiệu khác nhau.
-Reset all base settings to their default values.: Đặt lại toàn bộ cài đặt đế lái về giá trị mặc định.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Bắt đầu với mẫu Tuyến tính; chỉ dùng mẫu khác nếu bạn muốn phản hồi phi tuyến tính.
-Use this if the wheel base behaves unexpectedly after tuning.: Dùng tùy chọn này nếu đế lái hoạt động bất thường sau khi tinh chỉnh.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Màu của đèn LED báo RPM trên màn hình từ vòng tua thấp đến cao.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Màu dùng trong chuỗi nháy kiểm tra đèn màn hình. Không lưu vào màn hình.
-Default colors for the telemetry flag LEDs on the dash.: Màu mặc định cho đèn LED cờ telemetry trên màn hình.
-Green (low), Red (mid), Magenta (high): Xanh lá (thấp), Đỏ (trung bình), Tím hồng (cao)
-Only visible in RPM mode; tune per car and track.: Chỉ hiển thị ở chế độ RPM; tinh chỉnh theo từng xe và đường đua.
-RPM LED activation points as exact RPM values.: Mốc bật đèn LED RPM theo giá trị RPM chính xác.
-RPM LED activation points as percentages of max RPM.: Mốc bật đèn LED RPM theo phần trăm vòng tua tối đa.
-Reset all dash indicator settings to their default values.: Đặt lại toàn bộ cài đặt đèn báo màn hình về mặc định.
-Run a preview of the dash RPM and flag indicator patterns.: Chạy thử mẫu nháy đèn RPM và đèn cờ trên màn hình.
-Set colors that match your preferred flag meanings.: Đặt màu sắc phù hợp với ý nghĩa các loại cờ bạn muốn.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Dùng màu rõ ràng cho từng dải RPM để dễ quan sát nhanh.
-Use the Early/Normal/Late presets as a starting point.: Dùng các mẫu Sớm/Bình thường/Muộn làm điểm khởi đầu.
-Use this if LED timing or colors become inconsistent.: Dùng tùy chọn này nếu thời điểm sáng hoặc màu LED bị sai lệch.
-Use to verify LED placement and colors without launching a game.: Dùng để kiểm tra vị trí và màu LED mà không cần mở game.
+Map game force feedback strength to wheel base output strength at different input levels.: Ánh
+  xạ cường độ FFB từ game sang cường độ đầu ra của đế lái ở các mức tín hiệu khác
+  nhau.
+Reset all base settings to their default values.: Đặt lại toàn bộ cài đặt đế lái về
+  giá trị mặc định.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Bắt
+  đầu với mẫu Tuyến tính; chỉ dùng mẫu khác nếu bạn muốn phản hồi phi tuyến tính.
+Use this if the wheel base behaves unexpectedly after tuning.: Dùng tùy chọn này nếu
+  đế lái hoạt động bất thường sau khi tinh chỉnh.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Màu của đèn
+  LED báo RPM trên màn hình từ vòng tua thấp đến cao.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Màu
+  dùng trong chuỗi nháy kiểm tra đèn màn hình. Không lưu vào màn hình.
+Default colors for the telemetry flag LEDs on the dash.: Màu mặc định cho đèn LED
+  cờ telemetry trên màn hình.
+Green (low), Red (mid), Magenta (high): Xanh lá (thấp), Đỏ (trung bình), Tím hồng
+  (cao)
+Only visible in RPM mode; tune per car and track.: Chỉ hiển thị ở chế độ RPM; tinh
+  chỉnh theo từng xe và đường đua.
+RPM LED activation points as exact RPM values.: Mốc bật đèn LED RPM theo giá trị RPM
+  chính xác.
+RPM LED activation points as percentages of max RPM.: Mốc bật đèn LED RPM theo phần
+  trăm vòng tua tối đa.
+Reset all dash indicator settings to their default values.: Đặt lại toàn bộ cài đặt
+  đèn báo màn hình về mặc định.
+Run a preview of the dash RPM and flag indicator patterns.: Chạy thử mẫu nháy đèn
+  RPM và đèn cờ trên màn hình.
+Set colors that match your preferred flag meanings.: Đặt màu sắc phù hợp với ý nghĩa
+  các loại cờ bạn muốn.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Dùng
+  màu rõ ràng cho từng dải RPM để dễ quan sát nhanh.
+Use the Early/Normal/Late presets as a starting point.: Dùng các mẫu Sớm/Bình thường/Muộn
+  làm điểm khởi đầu.
+Use this if LED timing or colors become inconsistent.: Dùng tùy chọn này nếu thời
+  điểm sáng hoặc màu LED bị sai lệch.
+Use to verify LED placement and colors without launching a game.: Dùng để kiểm tra
+  vị trí và màu LED mà không cần mở game.
 Used only for the Test button preview.: Chỉ dùng để xem trước khi nhấn nút Kiểm tra.
-No generic devices have been added to the detection fix list yet.: Chưa có thiết bị chung nào được thêm vào danh sách sửa lỗi nhận diện.
-No suitable generic joysticks were found to add to the detection fix list.: Không tìm thấy tay cầm chung phù hợp để thêm vào danh sách sửa lỗi nhận diện.
-Return to the list of configured generic devices.: Quay lại danh sách các thiết bị chung đã cấu hình.
-Use after reviewing available joysticks to add to the detection fix list.: Dùng sau khi xem các tay cầm khả dụng để thêm vào danh sách sửa lỗi nhận diện.
-Calibrate the H-pattern shifter gate positions.: Hiệu chuẩn vị trí các cửa số của cần số chữ H.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Thực hiện theo trình tự hiển thị trên dòng: R, Số 7, R, Mo.'
-Reset the H-pattern auto-blip settings to their default values.: Đặt lại cài đặt tự động vê ga của cần số chữ H về mặc định.
-Use this if throttle blip behavior becomes inconsistent.: Dùng tùy chọn này nếu tính năng tự động vê ga hoạt động không ổn định.
-Calibrate the handbrake input range.: Hiệu chuẩn phạm vi tín hiệu đầu vào của phanh tay.
-Handbrake response curve from raw input to game output.: Đường cong phản hồi phanh tay từ tín hiệu thô đến đầu ra game.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Tuyến tính để phản hồi 1:1; chỉ dùng mẫu khác nếu cần cảm giác riêng.
-Pull the handbrake fully once when prompted.: Kéo hết cỡ phanh tay một lần khi có hướng dẫn.
-Reset the handbrake settings to their default values.: Đặt lại cài đặt phanh tay về giá trị mặc định.
-Use this if the handbrake response feels wrong after tuning.: Dùng tùy chọn này nếu cảm giác phanh tay bị sai sau khi tinh chỉnh.
-Show information about the Boxflat application and version.: Hiển thị thông tin về ứng dụng Boxflat và phiên bản.
-Use to check the installed version and project links.: Dùng để kiểm tra phiên bản đã cài đặt và các liên kết dự án.
-Apply workarounds so some games detect MOZA devices correctly.: Áp dụng bản vá để một số game nhận diện đúng thiết bị MOZA.
-Automatically load the default preset when Boxflat starts.: Tự động tải cấu hình mẫu mặc định khi Boxflat khởi động.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Tắt với Proton 10+ hoặc Wine 10+; chỉ bật nếu game vẫn không nhận vô lăng.
-Enable if you want Boxflat available without manually launching it.: Bật nếu bạn muốn Boxflat tự chạy sẵn mà không cần mở thủ công.
-Enable if you want your default preset applied at startup.: Bật nếu muốn tự động áp dụng cấu hình mẫu mặc định khi khởi động.
-Enable only when running on startup with background mode active.: Chỉ bật khi khởi động cùng hệ thống ở chế độ chạy ngầm.
-Enable to keep presets and device handling active.: Bật để duy trì cấu hình mẫu và quản lý thiết bị hoạt động liên tục.
-Enter a number; click Read first to see the current value.: Nhập một số; nhấn Đọc trước để xem giá trị hiện tại.
-Expose brake calibration controls in the Pedals panel.: Hiện các tùy chọn hiệu chuẩn phanh trong mục Bàn đạp.
-Keep Boxflat running in the background after the window is closed.: Giữ Boxflat chạy ngầm sau khi đóng cửa sổ.
-Only enable if you need to recalibrate brake limits; use with care.: Chỉ bật nếu cần hiệu chuẩn lại giới hạn phanh; sử dụng cẩn thận.
-Read the current value, write a new value, or open the command database.: Đọc giá trị hiện tại, ghi giá trị mới hoặc mở cơ sở dữ liệu lệnh.
+No generic devices have been added to the detection fix list yet.: Chưa có thiết bị
+  chung nào được thêm vào danh sách sửa lỗi nhận diện.
+No suitable generic joysticks were found to add to the detection fix list.: Không
+  tìm thấy tay cầm chung phù hợp để thêm vào danh sách sửa lỗi nhận diện.
+Return to the list of configured generic devices.: Quay lại danh sách các thiết bị
+  chung đã cấu hình.
+Use after reviewing available joysticks to add to the detection fix list.: Dùng sau
+  khi xem các tay cầm khả dụng để thêm vào danh sách sửa lỗi nhận diện.
+Calibrate the H-pattern shifter gate positions.: Hiệu chuẩn vị trí các cửa số của
+  cần số chữ H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Thực hiện theo trình
+  tự hiển thị trên dòng: R, Số 7, R, Mo.'
+Reset the H-pattern auto-blip settings to their default values.: Đặt lại cài đặt tự
+  động vê ga của cần số chữ H về mặc định.
+Use this if throttle blip behavior becomes inconsistent.: Dùng tùy chọn này nếu tính
+  năng tự động vê ga hoạt động không ổn định.
+Calibrate the handbrake input range.: Hiệu chuẩn phạm vi tín hiệu đầu vào của phanh
+  tay.
+Handbrake response curve from raw input to game output.: Đường cong phản hồi phanh
+  tay từ tín hiệu thô đến đầu ra game.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Tuyến
+  tính để phản hồi 1:1; chỉ dùng mẫu khác nếu cần cảm giác riêng.
+Pull the handbrake fully once when prompted.: Kéo hết cỡ phanh tay một lần khi có
+  hướng dẫn.
+Reset the handbrake settings to their default values.: Đặt lại cài đặt phanh tay về
+  giá trị mặc định.
+Use this if the handbrake response feels wrong after tuning.: Dùng tùy chọn này nếu
+  cảm giác phanh tay bị sai sau khi tinh chỉnh.
+Show information about the Boxflat application and version.: Hiển thị thông tin về
+  ứng dụng Boxflat và phiên bản.
+Use to check the installed version and project links.: Dùng để kiểm tra phiên bản
+  đã cài đặt và các liên kết dự án.
+Apply workarounds so some games detect MOZA devices correctly.: Áp dụng bản vá để
+  một số game nhận diện đúng thiết bị MOZA.
+Automatically load the default preset when Boxflat starts.: Tự động tải cấu hình mẫu
+  mặc định khi Boxflat khởi động.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Tắt
+  với Proton 10+ hoặc Wine 10+; chỉ bật nếu game vẫn không nhận vô lăng.
+Enable if you want Boxflat available without manually launching it.: Bật nếu bạn muốn
+  Boxflat tự chạy sẵn mà không cần mở thủ công.
+Enable if you want your default preset applied at startup.: Bật nếu muốn tự động áp
+  dụng cấu hình mẫu mặc định khi khởi động.
+Enable only when running on startup with background mode active.: Chỉ bật khi khởi
+  động cùng hệ thống ở chế độ chạy ngầm.
+Enable to keep presets and device handling active.: Bật để duy trì cấu hình mẫu và
+  quản lý thiết bị hoạt động liên tục.
+Enter a number; click Read first to see the current value.: Nhập một số; nhấn Đọc
+  trước để xem giá trị hiện tại.
+Expose brake calibration controls in the Pedals panel.: Hiện các tùy chọn hiệu chuẩn
+  phanh trong mục Bàn đạp.
+Keep Boxflat running in the background after the window is closed.: Giữ Boxflat chạy
+  ngầm sau khi đóng cửa sổ.
+Only enable if you need to recalibrate brake limits; use with care.: Chỉ bật nếu cần
+  hiệu chuẩn lại giới hạn phanh; sử dụng cẩn thận.
+Read the current value, write a new value, or open the command database.: Đọc giá
+  trị hiện tại, ghi giá trị mới hoặc mở cơ sở dữ liệu lệnh.
 Serial command name to read or write.: Tên lệnh nối tiếp để đọc hoặc ghi.
-Start Boxflat automatically when you log in.: Tự động khởi động Boxflat khi bạn đăng nhập.
-Start Boxflat without showing the main window.: Khởi động Boxflat mà không hiện cửa sổ chính.
-Use names from the serial command database.: Sử dụng tên từ cơ sở dữ liệu lệnh nối tiếp.
-Use only if you know what the command does.: Chỉ sử dụng khi bạn biết rõ tác dụng của lệnh.
+Start Boxflat automatically when you log in.: Tự động khởi động Boxflat khi bạn đăng
+  nhập.
+Start Boxflat without showing the main window.: Khởi động Boxflat mà không hiện cửa
+  sổ chính.
+Use names from the serial command database.: Sử dụng tên từ cơ sở dữ liệu lệnh nối
+  tiếp.
+Use only if you know what the command does.: Chỉ sử dụng khi bạn biết rõ tác dụng
+  của lệnh.
 Value to send with the write command.: Giá trị gửi kèm lệnh ghi.
-Use this if the pedal response feels wrong after tuning.: Dùng tùy chọn này nếu phản hồi bàn đạp bị sai sau khi tinh chỉnh.
-Choose which device settings are included when saving or loading this preset.: Chọn cài đặt thiết bị nào sẽ được lưu hoặc tải trong cấu hình mẫu này.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Nhập tệp cấu hình .yml Boxflat từ máy tính hoặc mở thư mục cấu hình mẫu.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Nhập tệp cấu hình .yml được chia sẻ rồi nhấn Tải để áp dụng cho phần cứng Moza.
-Include only the devices you want the preset to control.: Chỉ bao gồm các thiết bị bạn muốn cấu hình mẫu này điều khiển.
-Make sure the desired devices are included before saving.: Đảm bảo đã chọn đủ các thiết bị mong muốn trước khi lưu.
+Use this if the pedal response feels wrong after tuning.: Dùng tùy chọn này nếu phản
+  hồi bàn đạp bị sai sau khi tinh chỉnh.
+Choose which device settings are included when saving or loading this preset.: Chọn
+  cài đặt thiết bị nào sẽ được lưu hoặc tải trong cấu hình mẫu này.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Nhập
+  tệp cấu hình .yml Boxflat từ máy tính hoặc mở thư mục cấu hình mẫu.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Nhập
+  tệp cấu hình .yml được chia sẻ rồi nhấn Tải để áp dụng cho phần cứng Moza.
+Include only the devices you want the preset to control.: Chỉ bao gồm các thiết bị
+  bạn muốn cấu hình mẫu này điều khiển.
+Make sure the desired devices are included before saving.: Đảm bảo đã chọn đủ các
+  thiết bị mong muốn trước khi lưu.
 Name for the preset being saved.: Tên cho cấu hình mẫu sắp lưu.
-Save the current device settings as a preset with the given name.: Lưu cài đặt thiết bị hiện tại thành cấu hình mẫu với tên đã nhập.
-Use a descriptive name that identifies the car or game.: Đặt tên dễ nhớ theo tên xe hoặc tên game.
-Color of the first sequential shifter LED.: Màu của đèn LED thứ nhất trên cần số tuần tự.
-Color of the second sequential shifter LED.: Màu của đèn LED thứ hai trên cần số tuần tự.
-Reset the sequential shifter settings to their default values.: Đặt lại cài đặt cần số tuần tự về giá trị mặc định.
-Use this if shift direction or LED behavior becomes inconsistent.: Dùng tùy chọn này nếu chiều sang số hoặc đèn LED hoạt động không ổn định.
-Reset all multifunction stalk compatibility settings to their default values.: Đặt lại toàn bộ cài đặt tương thích cần gạt đa năng về mặc định.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Dùng tùy chọn này nếu xi-nhan, đèn pha hoặc gạt nước hoạt động bất thường.
+Save the current device settings as a preset with the given name.: Lưu cài đặt thiết
+  bị hiện tại thành cấu hình mẫu với tên đã nhập.
+Use a descriptive name that identifies the car or game.: Đặt tên dễ nhớ theo tên xe
+  hoặc tên game.
+Color of the first sequential shifter LED.: Màu của đèn LED thứ nhất trên cần số tuần
+  tự.
+Color of the second sequential shifter LED.: Màu của đèn LED thứ hai trên cần số tuần
+  tự.
+Reset the sequential shifter settings to their default values.: Đặt lại cài đặt cần
+  số tuần tự về giá trị mặc định.
+Use this if shift direction or LED behavior becomes inconsistent.: Dùng tùy chọn này
+  nếu chiều sang số hoặc đèn LED hoạt động không ổn định.
+Reset all multifunction stalk compatibility settings to their default values.: Đặt
+  lại toàn bộ cài đặt tương thích cần gạt đa năng về mặc định.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Dùng tùy chọn
+  này nếu xi-nhan, đèn pha hoặc gạt nước hoạt động bất thường.
 Calibrate the analog clutch paddle range.: Hiệu chuẩn phạm vi lẫy côn analog.
 Color of the idle LED effect on the wheel.: Màu của hiệu ứng LED khi chờ trên vô lăng.
 Colors of the RGB buttons on the wheel.: Màu của các nút RGB trên vô lăng.
-Colors of the RPM indicator LEDs from low to high engine speed.: Màu của đèn LED báo RPM từ vòng tua thấp đến cao.
-Colors of the additional TSW/Racing-style button cluster.: Màu của cụm nút phụ kiểu TSW/Racing.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Màu dùng trong chuỗi nháy kiểm tra telemetry. Không lưu vào vô lăng.
-Copy the current telemetry idle effect and interval to the button idle settings.: Sao chép hiệu ứng chờ và chu kỳ telemetry hiện tại sang cài đặt chờ của nút bấm.
-Follow the on-screen instructions and fully depress both paddles.: Làm theo hướng dẫn trên màn hình và bóp hết cỡ cả hai lẫy.
+Colors of the RPM indicator LEDs from low to high engine speed.: Màu của đèn LED báo
+  RPM từ vòng tua thấp đến cao.
+Colors of the additional TSW/Racing-style button cluster.: Màu của cụm nút phụ kiểu
+  TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Màu
+  dùng trong chuỗi nháy kiểm tra telemetry. Không lưu vào vô lăng.
+Copy the current telemetry idle effect and interval to the button idle settings.: Sao
+  chép hiệu ứng chờ và chu kỳ telemetry hiện tại sang cài đặt chờ của nút bấm.
+Follow the on-screen instructions and fully depress both paddles.: Làm theo hướng
+  dẫn trên màn hình và bóp hết cỡ cả hai lẫy.
 Green (low), Red (mid), Blue (high): Xanh lá (thấp), Đỏ (trung bình), Xanh dương (cao)
-Only visible on wheels that have the extra TSW buttons.: Chỉ hiển thị trên vô lăng có thêm cụm nút TSW.
-Reset all wheel settings to their default values.: Đặt lại toàn bộ cài đặt vô lăng về giá trị mặc định.
-Run a preview of the RPM and button LED telemetry patterns.: Chạy thử mẫu đèn LED RPM và nút bấm theo telemetry.
-Set per-button colors to help identify controls in the dark.: Đặt màu cho từng nút để dễ nhận biết khi chơi trong tối.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Dùng tùy chọn này nếu đèn LED, lẫy hoặc nút bấm hoạt động không ổn định.
-Use this to keep button and RPM idle animations consistent.: Dùng để giữ hiệu ứng chờ của nút bấm và đèn RPM đồng nhất.
+Only visible on wheels that have the extra TSW buttons.: Chỉ hiển thị trên vô lăng
+  có thêm cụm nút TSW.
+Reset all wheel settings to their default values.: Đặt lại toàn bộ cài đặt vô lăng
+  về giá trị mặc định.
+Run a preview of the RPM and button LED telemetry patterns.: Chạy thử mẫu đèn LED
+  RPM và nút bấm theo telemetry.
+Set per-button colors to help identify controls in the dark.: Đặt màu cho từng nút
+  để dễ nhận biết khi chơi trong tối.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Dùng tùy chọn này
+  nếu đèn LED, lẫy hoặc nút bấm hoạt động không ổn định.
+Use this to keep button and RPM idle animations consistent.: Dùng để giữ hiệu ứng
+  chờ của nút bấm và đèn RPM đồng nhất.
 White: Trắng
-White or any dim color to avoid distraction.: Màu trắng hoặc màu dịu nhẹ để tránh gây mất tập trung.
-Calibrate the analog clutch paddle range for older wheel firmware.: Hiệu chuẩn phạm vi lẫy côn analog cho firmware vô lăng đời cũ.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Màu đèn LED báo RPM của vô lăng đời cũ từ vòng tua thấp đến cao.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Màu dùng trong chuỗi nháy kiểm tra đèn vô lăng. Không lưu vào vô lăng.
-Reset all old-wheel settings to their default values.: Đặt lại toàn bộ cài đặt vô lăng đời cũ về mặc định.
-Run a preview of the older wheel's RPM LED patterns.: Chạy thử mẫu đèn LED RPM của vô lăng đời cũ.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Dùng tùy chọn này nếu LED, lẫy hoặc nút bấm trên vô lăng đời cũ hoạt động không ổn định.
+White or any dim color to avoid distraction.: Màu trắng hoặc màu dịu nhẹ để tránh
+  gây mất tập trung.
+Calibrate the analog clutch paddle range for older wheel firmware.: Hiệu chuẩn phạm
+  vi lẫy côn analog cho firmware vô lăng đời cũ.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Màu
+  đèn LED báo RPM của vô lăng đời cũ từ vòng tua thấp đến cao.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Màu
+  dùng trong chuỗi nháy kiểm tra đèn vô lăng. Không lưu vào vô lăng.
+Reset all old-wheel settings to their default values.: Đặt lại toàn bộ cài đặt vô
+  lăng đời cũ về mặc định.
+Run a preview of the older wheel's RPM LED patterns.: Chạy thử mẫu đèn LED RPM của
+  vô lăng đời cũ.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Dùng
+  tùy chọn này nếu LED, lẫy hoặc nút bấm trên vô lăng đời cũ hoạt động không ổn định.
 Language changed: Đã thay đổi ngôn ngữ
-Restart qBoxflat now to apply the selected language?: Khởi động lại qBoxflat ngay để áp dụng ngôn ngữ đã chọn?
-You can keep using qBoxflat and restart later.: Bạn có thể tiếp tục dùng qBoxflat và khởi động lại sau.
+Restart qBoxflat now to apply the selected language?: Khởi động lại qBoxflat ngay
+  để áp dụng ngôn ngữ đã chọn?
+You can keep using qBoxflat and restart later.: Bạn có thể tiếp tục dùng qBoxflat
+  và khởi động lại sau.
 Restart now: Khởi động lại ngay
 Later: Để sau
 Restart failed: Khởi động lại thất bại
-qBoxflat could not be restarted. Please start it again manually.: Không thể khởi động lại qBoxflat. Vui lòng tự mở lại ứng dụng.
+qBoxflat could not be restarted. Please start it again manually.: Không thể khởi động
+  lại qBoxflat. Vui lòng tự mở lại ứng dụng.
 Apply the selected language now?: Áp dụng ngôn ngữ đã chọn ngay?
 Apply now: Áp dụng ngay
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +994,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Bản chuyển Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

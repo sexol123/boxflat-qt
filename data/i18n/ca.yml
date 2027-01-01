@@ -54,9 +54,10 @@ Quit: Surt
 Preset loaded: Preselecció carregada
 'Active preset: {preset}': 'Preselecció activa: {preset}'
 Running in the background: Executant-se en segon pla
-You can disable this behavior in Other settings: Podeu desactivar aquest comportament a Altres configuracions
-Moza Racing software suite — Qt6/KDE edition: Paquet de programari Moza Racing — edició Qt6/KDE
-'Qt/KDE port: {author}': 'Adaptació Qt/KDE: {author}'
+You can disable this behavior in Other settings: Podeu desactivar aquest comportament
+  a Altres configuracions
+Moza Racing software suite — Qt6/KDE edition: Paquet de programari Moza Racing — edició
+  Qt6/KDE
 'Upstream Boxflat: {author}': 'Boxflat original: {author}'
 'License: {license}': 'Llicència: {license}'
 Links: Enllaços
@@ -133,7 +134,8 @@ For the mobile app: Per a l'aplicació mòbil
 Base FH5 compatibility mode: Mode de compatibilitat FH5 de la base
 Pedals FH5 compatibility mode: Mode de compatibilitat FH5 dels pedals
 Please, disable this on Linux: Desactiveu això a Linux
-Load default preset on application startup: Carrega la preselecció per defecte en iniciar
+Load default preset on application startup: Carrega la preselecció per defecte en
+  iniciar
 Enable Brake Calibration: Activa el calibratge del fre
 Do it at your own risk: Feu-ho sota la vostra responsabilitat
 Enable Moza detection fixes: Activa les correccions de detecció Moza
@@ -142,18 +144,23 @@ Run in the background: Executa en segon pla
 Run on startup: Executa en iniciar el sistema
 Start hidden: Inicia amagat
 Language: Idioma
-Restart qBoxflat to apply language changes: Reinicieu qBoxflat per aplicar els canvis d'idioma
+Restart qBoxflat to apply language changes: Reinicieu qBoxflat per aplicar els canvis
+  d'idioma
 Automatic (system): Automàtic (sistema)
 Select the interface language.: Seleccioneu l'idioma de la interfície.
-Use Automatic to follow your system locale, or choose a specific language.: Useu Automàtic per seguir l'idioma del sistema o trieu-ne un d'específic.
+Use Automatic to follow your system locale, or choose a specific language.: Useu Automàtic
+  per seguir l'idioma del sistema o trieu-ne un d'específic.
 Tray icon: Icona de la safata
-Match system theme or pick a specific icon: Adapta al tema del sistema o tria una icona
+Match system theme or pick a specific icon: Adapta al tema del sistema o tria una
+  icona
 Automatic (follow theme): Automàtic (segueix el tema)
 Monochrome light: Monocroma clara
 Monochrome dark: Monocroma fosca
 Full color (app icon): Color complet (icona de l'app)
-Select the system tray icon style.: Seleccioneu l'estil de la icona de la safata del sistema.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Automàtic s'adapta a panells clars i foscos, o trieu una icona fixa.
+Select the system tray icon style.: Seleccioneu l'estil de la icona de la safata del
+  sistema.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automàtic s'adapta
+  a panells clars i foscos, o trieu una icona fixa.
 Custom command: Ordre personalitzada
 Command name: Nom de l'ordre
 Value: Valor
@@ -181,8 +188,10 @@ Preset Name: Nom de la preselecció
 Preset files: Fitxers de preselecció
 Preset list: Llista de preseleccions
 No presets saved yet: Encara no hi ha cap preselecció desada
-Import a .yml preset from disk or open the presets folder: Importeu una preselecció .yml o obriu la carpeta de preseleccions
-Save your current settings above or import a .yml preset: Deseu la configuració actual a dalt o importeu un fitxer .yml
+Import a .yml preset from disk or open the presets folder: Importeu una preselecció
+  .yml o obriu la carpeta de preseleccions
+Save your current settings above or import a .yml preset: Deseu la configuració actual
+  a dalt o importeu un fitxer .yml
 Indicator modes: Modes d'indicador
 RPM settings: Configuració de RPM
 Timings: Temporitzacions
@@ -258,7 +267,8 @@ Flag Default Colors: Colors per defecte de banderes
 Flags: Banderes
 Flags Indicator: Indicador de banderes
 Follow instructions here: Seguiu les instruccions aquí
-For games that only have on/off headlights: Per a jocs amb només encesa/apagada de fars
+For games that only have on/off headlights: Per a jocs amb només encesa/apagada de
+  fars
 Game FFB to Output FFB ratio: Relació entre FFB del joc i FFB de sortida
 General mode: Mode general
 Hold button as long as signal is active: Mantén el botó mentre el senyal estigui actiu
@@ -278,7 +288,8 @@ Offsets first curve point to the left: Desplaça el primer punt de la corba a l'
 One and done: Un cop i llest
 Paddle Shifter Synchronization: Sincronització de lleves de canvi
 Percent: Percentatge
-Perfectly balanced, as all things should be: Perfectament equilibrat, com tot hauria de ser
+Perfectly balanced, as all things should be: Perfectament equilibrat, com tot hauria
+  de ser
 Port 1: Port 1
 Port 2: Port 2
 Port 3: Port 3
@@ -292,7 +303,8 @@ RPM Indicator Mode: Mode de l'indicador RPM
 RPM Indicator Timing: Temporització de l'indicador RPM
 RPM Mode: Mode de RPM
 Rear wiper as ignition: Eixugaparabrises posterior com a ignició
-Repaired non-monotonic handbrake response curve: Corba de resposta no monòtona del fre de mà reparada
+Repaired non-monotonic handbrake response curve: Corba de resposta no monòtona del
+  fre de mà reparada
 Rotary Encoder Mode: Mode del codificador rotatiu
 S1 Color: Color S1
 S2 Color: Color S2
@@ -308,46 +320,59 @@ Throttle blip: Cop de gas
 Timeout minutes: Temps d'espera (minuts)
 Unsupported in firmware: No compatible amb el firmware
 Up/Down instead of discrete buttons: Amunt/Avall en lloc de botons individuals
-Use the same buttons as paddle shifters. Works with USB now!: Usa els mateixos botons que les lleves. Ara funciona per USB!
+Use the same buttons as paddle shifters. Works with USB now!: Usa els mateixos botons
+  que les lleves. Ara funciona per USB!
 Very loud over 20: Molt fort per sobre de 20
 We are so in sync!: Totalment sincronitzats!
 Wheel indicator test: Prova d'indicadors del volant
 Wipers alternative: Eixugaparabrises alternatiu
-'"Improves" FFB by interpolating between values.': «Millora» el FFB interpolant entre valors.
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = només angle; 100 % = només cèl·lula de càrrega. Poseu 100 % si teniu kit de cèl·lula de càrrega.
+'"Improves" FFB by interpolating between values.': «Millora» el FFB interpolant entre
+  valors.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = només angle; 100 % = només cèl·lula de càrrega. Poseu 100 % si teniu kit de
+  cèl·lula de càrrega.
 0 – 30 min: 0 – 30 min
 10 for a centered curve.: 10 per a una corba centrada.
 10 for daytime; lower in a dark room.: 10 de dia; reduïu en una habitació fosca.
 10 min: 10 min
-10 min, or 0 to keep idle lighting always off.: 10 min, o 0 per mantenir la il·luminació en repòs sempre apagada.
+10 min, or 0 to keep idle lighting always off.: 10 min, o 0 per mantenir la il·luminació
+  en repòs sempre apagada.
 100 % for a linear brake curve.: 100 % per a una corba de fre lineal.
 100 % for a linear clutch curve.: 100 % per a una corba d'embragatge lineal.
 100 % for a linear curve.: 100 % per a una corba lineal.
 100 % for a linear throttle curve.: 100 % per a una corba d'accelerador lineal.
 100 % for daytime; lower at night.: 100 % de dia; reduïu de nit.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % per a la majoria; reduïu només si és massa fort. Proveu 95 % si el FFB no us funciona.
-100 % if the game uses a centering spring; lower otherwise.: 100 % si el joc usa molla de centrat; més baix en cas contrari.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms és habitual; més curt per a caixes ràpides.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 per a volants KS/GS; ajusteu a la marca suggerida pel vostre volant.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % per a la majoria; reduïu només si és massa fort. Proveu 95 % si el FFB no us funciona.
+100 % if the game uses a centering spring; lower otherwise.: 100 % si el joc usa molla
+  de centrat; més baix en cas contrari.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms és habitual; més curt
+  per a caixes ràpides.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 per a volants
+  KS/GS; ajusteu a la marca suggerida pel vostre volant.
 120 kph is a safe starting point.: 120 km/h és un punt de partida segur.
 15 for daytime; lower at night.: 15 de dia; reduïu de nit.
 20 % for a linear brake curve.: 20 % per a una corba de fre lineal.
 20 % for a linear clutch curve.: 20 % per a una corba d'embragatge lineal.
 20 % for a linear curve.: 20 % per a una corba lineal.
 20 % for a linear throttle curve.: 20 % per a una corba d'accelerador lineal.
-20 or lower; the base speaker can be very loud above 20.: 20 o menys; l'altaveu de la base pot sonar molt fort per sobre de 20.
+20 or lower; the base speaker can be very loud above 20.: 20 o menys; l'altaveu de
+  la base pot sonar molt fort per sobre de 20.
 250 is a balanced starting point.: 250 és un punt de partida equilibrat.
-250 ms for a clear but not distracting blink.: 250 ms per a un parpelleig clar però no molest.
+250 ms for a clear but not distracting blink.: 250 ms per a un parpelleig clar però
+  no molest.
 2500 ms for a gentle effect.: 2500 ms per a un efecte suau.
 2500 ms for a gentle pulse.: 2500 ms per a un batec suau.
 40 % for a linear brake curve.: 40 % per a una corba de fre lineal.
 40 % for a linear clutch curve.: 40 % per a una corba d'embragatge lineal.
 40 % for a linear curve.: 40 % per a una corba lineal.
 40 % for a linear throttle curve.: 40 % per a una corba d'accelerador lineal.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 és equilibrat; més baix per a suavitat, més alt per a més detall.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 és equilibrat;
+  més baix per a suavitat, més alt per a més detall.
 50 % is a balanced starting point.: 50 % és un punt de partida equilibrat.
 50 %; adjust to taste.: 50 %; ajusteu al gust.
-50 %; increase for more tire scrub feel.: 50 %; augmenteu per notar més el lliscament dels pneumàtics.
+50 %; increase for more tire scrub feel.: 50 %; augmenteu per notar més el lliscament
+  dels pneumàtics.
 50 %; reduce if effects feel exaggerated.: 50 %; reduïu si els efectes semblen exagerats.
 6 provides a clear but not harsh limit.: 6 ofereix un límit clar però no brusc.
 60 % for a linear brake curve.: 60 % per a una corba de fre lineal.
@@ -358,91 +383,155 @@ Wipers alternative: Eixugaparabrises alternatiu
 80 % for a linear clutch curve.: 80 % per a una corba d'embragatge lineal.
 80 % for a linear curve.: 80 % per a una corba lineal.
 80 % for a linear throttle curve.: 80 % per a una corba d'accelerador lineal.
-Activation threshold when the handbrake is in Button mode.: Llindar d'activació quan el fre de mà és en mode Botó.
-Adjust the strength of each force feedback frequency band.: Ajusteu la intensitat de cada banda de freqüència del Force Feedback.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Useu el control lliscant de Sensibilitat de carretera i després ajusteu cada banda.
-Adjust to match your car's clutch engagement point.: Ajusteu perquè coincideixi amb el punt de fricció del vostre cotxe.
+Activation threshold when the handbrake is in Button mode.: Llindar d'activació quan
+  el fre de mà és en mode Botó.
+Adjust the strength of each force feedback frequency band.: Ajusteu la intensitat
+  de cada banda de freqüència del Force Feedback.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Useu
+  el control lliscant de Sensibilitat de carretera i després ajusteu cada banda.
+Adjust to match your car's clutch engagement point.: Ajusteu perquè coincideixi amb
+  el punt de fricció del vostre cotxe.
 All off: Tot apagat
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Dona un cop de gas automàtic en reduir amb un canvi en H.
-Axis for analog control; Button if your game only supports digital handbrake input.: Eix per a control analògic; Botó si el joc només admet entrada digital.
-Bite point for the split clutch paddles.: Punt de fricció per a les lleves d'embragatge dividides.
-Blend between angle sensor and load cell for brake input.: Mescla entre sensor d'angle i cèl·lula de càrrega per al fre.
-Blink interval for the RPM indicator in milliseconds.: Interval de parpelleig de l'indicador de RPM en mil·lisegons.
-Blink interval for the button idle LED effect.: Interval de parpelleig de l'efecte LED en repòs dels botons.
-Blink interval for the idle LED effect.: Interval de parpelleig de l'efecte LED en repòs.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Interval de parpelleig de l'indicador RPM del volant antic en ms.
-Blink interval for the telemetry idle LED effect.: Interval de parpelleig de l'efecte LED en repòs de telemetria.
-Calibrate automatically using the Calibration button.: Calibreu automàticament amb el botó Calibrar.
-Choose by ear; preview with the Play button.: Trieu d'oïda; previsualitzeu amb el botó Reproduir.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Dona un
+  cop de gas automàtic en reduir amb un canvi en H.
+Axis for analog control; Button if your game only supports digital handbrake input.: Eix
+  per a control analògic; Botó si el joc només admet entrada digital.
+Bite point for the split clutch paddles.: Punt de fricció per a les lleves d'embragatge
+  dividides.
+Blend between angle sensor and load cell for brake input.: Mescla entre sensor d'angle
+  i cèl·lula de càrrega per al fre.
+Blink interval for the RPM indicator in milliseconds.: Interval de parpelleig de l'indicador
+  de RPM en mil·lisegons.
+Blink interval for the button idle LED effect.: Interval de parpelleig de l'efecte
+  LED en repòs dels botons.
+Blink interval for the idle LED effect.: Interval de parpelleig de l'efecte LED en
+  repòs.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Interval de parpelleig
+  de l'indicador RPM del volant antic en ms.
+Blink interval for the telemetry idle LED effect.: Interval de parpelleig de l'efecte
+  LED en repòs de telemetria.
+Calibrate automatically using the Calibration button.: Calibreu automàticament amb
+  el botó Calibrar.
+Choose by ear; preview with the Play button.: Trieu d'oïda; previsualitzeu amb el
+  botó Reproduir.
 Choose how the RPM LEDs are controlled.: Trieu com es controlen els LED de RPM.
 Choose how the clutch paddles behave.: Trieu com es comporten les lleves d'embragatge.
-Choose how the dash RPM LEDs are controlled.: Trieu com es controlen els LED de RPM de la pantalla.
-Choose how the dash flag LEDs are controlled.: Trieu com es controlen els LED de banderes de la pantalla.
-Choose how the older wheel's RPM LEDs are controlled.: Trieu com es controlen els LED de RPM del volant antic.
-Choose whether the handbrake is read as an analog axis or a digital button.: Trieu si el fre de mà es llegeix com a eix analògic o botó digital.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservadora (objectiu 50 °C) per a menys soroll; Radical (60 °C) per a rendiment sostingut.
+Choose how the dash RPM LEDs are controlled.: Trieu com es controlen els LED de RPM
+  de la pantalla.
+Choose how the dash flag LEDs are controlled.: Trieu com es controlen els LED de banderes
+  de la pantalla.
+Choose how the older wheel's RPM LEDs are controlled.: Trieu com es controlen els
+  LED de RPM del volant antic.
+Choose whether the handbrake is read as an analog axis or a digital button.: Trieu
+  si el fre de mà es llegeix com a eix analògic o botó digital.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Conservadora
+  (objectiu 50 °C) per a menys soroll; Radical (60 °C) per a rendiment sostingut.
 Constant: Constant
-Buttons for most sims; Knob if the game supports encoder input.: Botons per a la majoria de simuladors; Selector si el joc admet codificadors.
-Cycle through headlight modes instead of using discrete buttons.: Recorre els modes dels fars en lloc d'usar botons individuals.
-Cycle through wiper modes instead of using discrete buttons.: Recorre els modes d'eixugaparabrises en lloc d'usar botons individuals.
-D-Pad for menu navigation; Buttons for extra inputs.: Creueta per navegar per menús; Botons per a entrades addicionals.
-Damping applied at high wheel speeds.: Esmorteïment aplicat a velocitats altes de gir del volant.
-Damping effect generated by the wheel base.: Efecte d'esmorteïment generat per la base del volant.
-Disable if you do not use the MOZA mobile app.: Desactiveu-ho si no useu l'aplicació mòbil de MOZA.
-Disable on Linux; only enable if FH5 fails to detect the base.: Desactiveu-ho a Linux; activeu-ho només si FH5 no detecta la base.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Desactiveu-ho a Linux; activeu-ho només si FH5 no detecta els pedals.
-Emulate a single quick wipe when a wiper mode is activated.: Emula un sol escombrat ràpid en activar un mode d'eixugaparabrises.
-Enable Bluetooth on the wheel base for the mobile app.: Activa el Bluetooth a la base del volant per a l'aplicació mòbil.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Activa el mode de compatibilitat amb Forza Horizon 5 als pedals.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Activa el mode de compatibilitat amb Forza Horizon 5 a la base.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Activa la sortida de Force Feedback. (ACTIVAT vol dir que el FFB és actiu.)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Activa la protecció sense mans per reduir moviments no desitjats en deixar anar el volant.
+Buttons for most sims; Knob if the game supports encoder input.: Botons per a la majoria
+  de simuladors; Selector si el joc admet codificadors.
+Cycle through headlight modes instead of using discrete buttons.: Recorre els modes
+  dels fars en lloc d'usar botons individuals.
+Cycle through wiper modes instead of using discrete buttons.: Recorre els modes d'eixugaparabrises
+  en lloc d'usar botons individuals.
+D-Pad for menu navigation; Buttons for extra inputs.: Creueta per navegar per menús;
+  Botons per a entrades addicionals.
+Damping applied at high wheel speeds.: Esmorteïment aplicat a velocitats altes de
+  gir del volant.
+Damping effect generated by the wheel base.: Efecte d'esmorteïment generat per la
+  base del volant.
+Disable if you do not use the MOZA mobile app.: Desactiveu-ho si no useu l'aplicació
+  mòbil de MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Desactiveu-ho a Linux;
+  activeu-ho només si FH5 no detecta la base.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Desactiveu-ho a
+  Linux; activeu-ho només si FH5 no detecta els pedals.
+Emulate a single quick wipe when a wiper mode is activated.: Emula un sol escombrat
+  ràpid en activar un mode d'eixugaparabrises.
+Enable Bluetooth on the wheel base for the mobile app.: Activa el Bluetooth a la base
+  del volant per a l'aplicació mòbil.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Activa el mode de compatibilitat
+  amb Forza Horizon 5 als pedals.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Activa el mode de compatibilitat
+  amb Forza Horizon 5 a la base.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Activa
+  la sortida de Force Feedback. (ACTIVAT vol dir que el FFB és actiu.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Activa
+  la protecció sense mans per reduir moviments no desitjats en deixar anar el volant.
 Enable the base status LED.: Activa el LED d'estat de la base del volant.
 Fan and thermal control strategy.: Estratègia de control tèrmic i del ventilador.
-Friction effect generated by the wheel base.: Efecte de fricció generat per la base del volant.
-Gain for game-generated damper effects.: Guany dels efectes d'esmorteïment generats pel joc.
-Gain for game-generated friction effects.: Guany dels efectes de fricció generats pel joc.
-Gain for game-generated inertia effects.: Guany dels efectes d'inèrcia generats pel joc.
-Gain for game-generated spring effects.: Guany dels efectes de molla generats pel joc.
-Global road texture and detail sensitivity.: Sensibilitat global de textura i detalls de la carretera.
-Keep game FFB active when the soft limit is engaged.: Mantén el FFB del joc actiu quan s'arriba al límit suau.
+Friction effect generated by the wheel base.: Efecte de fricció generat per la base
+  del volant.
+Gain for game-generated damper effects.: Guany dels efectes d'esmorteïment generats
+  pel joc.
+Gain for game-generated friction effects.: Guany dels efectes de fricció generats
+  pel joc.
+Gain for game-generated inertia effects.: Guany dels efectes d'inèrcia generats pel
+  joc.
+Gain for game-generated spring effects.: Guany dels efectes de molla generats pel
+  joc.
+Global road texture and detail sensitivity.: Sensibilitat global de textura i detalls
+  de la carretera.
+Keep game FFB active when the soft limit is engaged.: Mantén el FFB del joc actiu
+  quan s'arriba al límit suau.
 Maximum rotational speed of the wheel.: Velocitat màxima de rotació del volant.
-Maximum torque output delivered by the wheel base.: Parell màxim de sortida entregat per la base.
-NEVER use it. It actually breaks FFB in a lot of games: NO ho useu MAI. Trenca el FFB en molts jocs
-Overall strength of game force feedback.: Intensitat general del Force Feedback del joc.
+Maximum torque output delivered by the wheel base.: Parell màxim de sortida entregat
+  per la base.
+NEVER use it. It actually breaks FFB in a lot of games: NO ho useu MAI. Trenca el
+  FFB en molts jocs
+Overall strength of game force feedback.: Intensitat general del Force Feedback del
+  joc.
 Put the wheel base into standby mode.: Posa la base del volant en mode d'espera.
 Reverse the direction of force feedback.: Inverteix la direcció del Force Feedback.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Defineix el punt central del volant. Gireu-lo al centre desitjat i premeu Centrar.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Defineix
+  el punt central del volant. Gireu-lo al centre desitjat i premeu Centrar.
 Total rotation angle from lock to lock.: Angle total de gir de topall a topall.
-Speed at which high-speed damping begins to apply.: Velocitat a partir de la qual s'aplica l'esmorteïment d'alta velocitat.
-Spring effect pulling the wheel to center.: Efecte de molla que torna el volant al centre.
-Stiffness of the soft limit at the rotation boundary.: Rigidesa del límit suau al final del recorregut de gir.
+Speed at which high-speed damping begins to apply.: Velocitat a partir de la qual
+  s'aplica l'esmorteïment d'alta velocitat.
+Spring effect pulling the wheel to center.: Efecte de molla que torna el volant al
+  centre.
+Stiffness of the soft limit at the rotation boundary.: Rigidesa del límit suau al
+  final del recorregut de gir.
 Strength of the soft limit effect.: Intensitat de l'efecte del límit suau.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Proveu primer el Mode 1; canvieu al Mode 2 si continuen les oscil·lacions.
-Use sparingly; too much damping makes the wheel feel muddy.: Useu-ho amb moderació; massa esmorteïment fa el volant pesat.
-Leave at 0 % unless high-speed rotation feels unstable.: Deixeu-ho al 0 % tret que el gir ràpid sembli inestable.
-Leave at 100 % unless you need to limit wheel spin.: Deixeu-ho al 100 % tret que necessiteu limitar la velocitat de gir.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Proveu primer el Mode
+  1; canvieu al Mode 2 si continuen les oscil·lacions.
+Use sparingly; too much damping makes the wheel feel muddy.: Useu-ho amb moderació;
+  massa esmorteïment fa el volant pesat.
+Leave at 0 % unless high-speed rotation feels unstable.: Deixeu-ho al 0 % tret que
+  el gir ràpid sembli inestable.
+Leave at 100 % unless you need to limit wheel spin.: Deixeu-ho al 100 % tret que necessiteu
+  limitar la velocitat de gir.
 Start at 100 %.: Comenceu al 100 %.
-Start at 100 %; cut rumble by lowering this band.: Comenceu al 100 %; reduïu les vibracions baixant aquesta banda.
-Start at 100 %; raise slightly for more high-frequency detail.: Comenceu al 100 %; pugeu-ho lleugerament per a més detall d'alta freqüència.
+Start at 100 %; cut rumble by lowering this band.: Comenceu al 100 %; reduïu les vibracions
+  baixant aquesta banda.
+Start at 100 %; raise slightly for more high-frequency detail.: Comenceu al 100 %;
+  pugeu-ho lleugerament per a més detall d'alta freqüència.
 Start at 80 % and adjust per game.: Comenceu al 80 % i ajusteu per a cada joc.
-Keep on unless debugging or using an E-Stop.: Manteniu-ho activat tret que depureu o useu una parada d'emergència.
+Keep on unless debugging or using an E-Stop.: Manteniu-ho activat tret que depureu
+  o useu una parada d'emergència.
 Keep off during normal use.: Manteniu-ho desactivat en ús normal.
-Off; enable only if a specific game inverts FFB.: Desactivat; activeu-ho només si un joc inverteix el FFB.
-Off for normal operation; enable only if the pedal input is inverted.: Desactivat en ús normal; activeu-ho només si el pedal està invertit.
-Off for normal operation; enable only if the input is inverted.: Desactivat en ús normal; activeu-ho només si l'entrada està invertida.
-Off for normal operation; enable only if upshift/downshift are swapped.: Desactivat en ús normal; activeu-ho només si pujar/baixar marxes està intercanviat.
+Off; enable only if a specific game inverts FFB.: Desactivat; activeu-ho només si
+  un joc inverteix el FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Desactivat
+  en ús normal; activeu-ho només si el pedal està invertit.
+Off for normal operation; enable only if the input is inverted.: Desactivat en ús
+  normal; activeu-ho només si l'entrada està invertida.
+Off for normal operation; enable only if upshift/downshift are swapped.: Desactivat
+  en ús normal; activeu-ho només si pujar/baixar marxes està intercanviat.
 Reverse the brake pedal direction.: Inverteix la direcció del pedal de fre.
 Reverse the clutch pedal direction.: Inverteix la direcció del pedal d'embragatge.
 Reverse the throttle pedal direction.: Inverteix la direcció del pedal d'accelerador.
-Reverse the handbrake input direction.: Inverteix la direcció d'entrada del fre de mà.
-Reverse the shift direction of the sequential shifter.: Inverteix la direcció del canvi seqüencial.
+Reverse the handbrake input direction.: Inverteix la direcció d'entrada del fre de
+  mà.
+Reverse the shift direction of the sequential shifter.: Inverteix la direcció del
+  canvi seqüencial.
 'On': Activat
-Play a startup sound when the base powers on.: Reprodueix un so d'inici quan s'encén la base.
+Play a startup sound when the base powers on.: Reprodueix un so d'inici quan s'encén
+  la base.
 Play the selected startup music track now.: Reprodueix ara la música d'inici seleccionada.
 Select the startup music track.: Seleccioneu la pista de música d'inici.
 Startup music volume.: Volum de la música d'inici.
-Use to preview the selected track and volume.: Useu-ho per escoltar la pista i el volum seleccionats.
+Use to preview the selected track and volume.: Useu-ho per escoltar la pista i el
+  volum seleccionats.
 Off if you prefer a silent startup.: Desactivat si preferiu una encesa silenciosa.
 FFB equalizer band at 10 Hz.: Banda de l'equalitzador FFB a 10 Hz.
 FFB equalizer band at 15 Hz.: Banda de l'equalitzador FFB a 15 Hz.
@@ -450,38 +539,64 @@ FFB equalizer band at 25 Hz.: Banda de l'equalitzador FFB a 25 Hz.
 FFB equalizer band at 40 Hz.: Banda de l'equalitzador FFB a 40 Hz.
 FFB equalizer band at 60 Hz.: Banda de l'equalitzador FFB a 60 Hz.
 FFB equalizer band at 100 Hz.: Banda de l'equalitzador FFB a 100 Hz.
-FFB curve output at 20 % game FFB input.: Sortida de la corba FFB al 20 % d'entrada del joc.
-FFB curve output at 40 % game FFB input.: Sortida de la corba FFB al 40 % d'entrada del joc.
-FFB curve output at 60 % game FFB input.: Sortida de la corba FFB al 60 % d'entrada del joc.
-FFB curve output at 80 % game FFB input.: Sortida de la corba FFB al 80 % d'entrada del joc.
-FFB curve output at 100 % game FFB input.: Sortida de la corba FFB al 100 % d'entrada del joc.
-Brake curve output at 20 % raw input.: Sortida de la corba de fre al 20 % d'entrada bruta.
-Brake curve output at 40 % raw input.: Sortida de la corba de fre al 40 % d'entrada bruta.
-Brake curve output at 60 % raw input.: Sortida de la corba de fre al 60 % d'entrada bruta.
-Brake curve output at 80 % raw input.: Sortida de la corba de fre al 80 % d'entrada bruta.
-Brake curve output at 100 % raw input.: Sortida de la corba de fre al 100 % d'entrada bruta.
-Throttle curve output at 20 % raw input.: Sortida de la corba d'accelerador al 20 % d'entrada bruta.
-Throttle curve output at 40 % raw input.: Sortida de la corba d'accelerador al 40 % d'entrada bruta.
-Throttle curve output at 60 % raw input.: Sortida de la corba d'accelerador al 60 % d'entrada bruta.
-Throttle curve output at 80 % raw input.: Sortida de la corba d'accelerador al 80 % d'entrada bruta.
-Throttle curve output at 100 % raw input.: Sortida de la corba d'accelerador al 100 % d'entrada bruta.
-Clutch curve output at 20 % raw input.: Sortida de la corba d'embragatge al 20 % d'entrada bruta.
-Clutch curve output at 40 % raw input.: Sortida de la corba d'embragatge al 40 % d'entrada bruta.
-Clutch curve output at 60 % raw input.: Sortida de la corba d'embragatge al 60 % d'entrada bruta.
-Clutch curve output at 80 % raw input.: Sortida de la corba d'embragatge al 80 % d'entrada bruta.
-Clutch curve output at 100 % raw input.: Sortida de la corba d'embragatge al 100 % d'entrada bruta.
-Handbrake curve output at 20 % raw input.: Sortida de la corba de fre de mà al 20 % d'entrada bruta.
-Handbrake curve output at 40 % raw input.: Sortida de la corba de fre de mà al 40 % d'entrada bruta.
-Handbrake curve output at 60 % raw input.: Sortida de la corba de fre de mà al 60 % d'entrada bruta.
-Handbrake curve output at 80 % raw input.: Sortida de la corba de fre de mà al 80 % d'entrada bruta.
-Handbrake curve output at 100 % raw input.: Sortida de la corba de fre de mà al 100 % d'entrada bruta.
+FFB curve output at 20 % game FFB input.: Sortida de la corba FFB al 20 % d'entrada
+  del joc.
+FFB curve output at 40 % game FFB input.: Sortida de la corba FFB al 40 % d'entrada
+  del joc.
+FFB curve output at 60 % game FFB input.: Sortida de la corba FFB al 60 % d'entrada
+  del joc.
+FFB curve output at 80 % game FFB input.: Sortida de la corba FFB al 80 % d'entrada
+  del joc.
+FFB curve output at 100 % game FFB input.: Sortida de la corba FFB al 100 % d'entrada
+  del joc.
+Brake curve output at 20 % raw input.: Sortida de la corba de fre al 20 % d'entrada
+  bruta.
+Brake curve output at 40 % raw input.: Sortida de la corba de fre al 40 % d'entrada
+  bruta.
+Brake curve output at 60 % raw input.: Sortida de la corba de fre al 60 % d'entrada
+  bruta.
+Brake curve output at 80 % raw input.: Sortida de la corba de fre al 80 % d'entrada
+  bruta.
+Brake curve output at 100 % raw input.: Sortida de la corba de fre al 100 % d'entrada
+  bruta.
+Throttle curve output at 20 % raw input.: Sortida de la corba d'accelerador al 20
+  % d'entrada bruta.
+Throttle curve output at 40 % raw input.: Sortida de la corba d'accelerador al 40
+  % d'entrada bruta.
+Throttle curve output at 60 % raw input.: Sortida de la corba d'accelerador al 60
+  % d'entrada bruta.
+Throttle curve output at 80 % raw input.: Sortida de la corba d'accelerador al 80
+  % d'entrada bruta.
+Throttle curve output at 100 % raw input.: Sortida de la corba d'accelerador al 100
+  % d'entrada bruta.
+Clutch curve output at 20 % raw input.: Sortida de la corba d'embragatge al 20 % d'entrada
+  bruta.
+Clutch curve output at 40 % raw input.: Sortida de la corba d'embragatge al 40 % d'entrada
+  bruta.
+Clutch curve output at 60 % raw input.: Sortida de la corba d'embragatge al 60 % d'entrada
+  bruta.
+Clutch curve output at 80 % raw input.: Sortida de la corba d'embragatge al 80 % d'entrada
+  bruta.
+Clutch curve output at 100 % raw input.: Sortida de la corba d'embragatge al 100 %
+  d'entrada bruta.
+Handbrake curve output at 20 % raw input.: Sortida de la corba de fre de mà al 20
+  % d'entrada bruta.
+Handbrake curve output at 40 % raw input.: Sortida de la corba de fre de mà al 40
+  % d'entrada bruta.
+Handbrake curve output at 60 % raw input.: Sortida de la corba de fre de mà al 60
+  % d'entrada bruta.
+Handbrake curve output at 80 % raw input.: Sortida de la corba de fre de mà al 80
+  % d'entrada bruta.
+Handbrake curve output at 100 % raw input.: Sortida de la corba de fre de mà al 100
+  % d'entrada bruta.
 Throttle pedal minimum raw value.: Valor brut mínim del pedal d'accelerador.
 Throttle pedal maximum raw value.: Valor brut màxim del pedal d'accelerador.
 Brake pedal minimum raw value.: Valor brut mínim del pedal de fre.
 Brake pedal maximum raw value.: Valor brut màxim del pedal de fre.
 Clutch pedal minimum raw value.: Valor brut mínim del pedal d'embragatge.
 Clutch pedal maximum raw value.: Valor brut màxim del pedal d'embragatge.
-RPM at which the first (lowest) LED turns on.: RPM a les quals s'encén el primer LED (el més baix).
+RPM at which the first (lowest) LED turns on.: RPM a les quals s'encén el primer LED
+  (el més baix).
 RPM at which the second LED turns on.: RPM a les quals s'encén el segon LED.
 RPM at which the third LED turns on.: RPM a les quals s'encén el tercer LED.
 RPM at which the fourth LED turns on.: RPM a les quals s'encén el quart LED.
@@ -490,95 +605,167 @@ RPM at which the sixth LED turns on.: RPM a les quals s'encén el sisè LED.
 RPM at which the seventh LED turns on.: RPM a les quals s'encén el setè LED.
 RPM at which the eighth LED turns on.: RPM a les quals s'encén el vuitè LED.
 RPM at which the ninth LED turns on.: RPM a les quals s'encén el novè LED.
-RPM at which the tenth (highest) LED turns on.: RPM a les quals s'encén el desè LED (el més alt).
+RPM at which the tenth (highest) LED turns on.: RPM a les quals s'encén el desè LED
+  (el més alt).
 Brightness of the RGB buttons.: Brillantor dels botons RGB.
 Brightness of the RPM LEDs.: Brillantor dels LED de RPM.
 Brightness of the dash RPM LEDs.: Brillantor dels LED de RPM de la pantalla.
 Brightness of the dash flag LEDs.: Brillantor dels LED de banderes de la pantalla.
 Brightness of the older wheel's RPM LEDs.: Brillantor dels LED de RPM del volant antic.
 Brightness of the sequential shifter LEDs.: Brillantor dels LED del canvi seqüencial.
-Enable for cars without auto-blip if you heel-and-toe manually.: Activeu-ho en cotxes sense cop de gas automàtic si feu punta-tacó manualment.
-Enable for games that have only a simple headlight on/off control.: Activeu-ho per a jocs amb només control simple d'encesa/apagada de fars.
-Enable for games that only support a single headlight toggle.: Activeu-ho per a jocs que només admeten un commutador de fars.
-Enable for games that only support a single wiper toggle.: Activeu-ho per a jocs que només admeten un commutador d'eixugaparabrises.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Activeu-ho per a més immersió si useu l'eixugaparabrises posterior com a ignició.
-Enable for powerful bases if the wheel oscillates when released.: Activeu-ho en bases potents si el volant oscil·la en deixar-lo anar.
-Enable if the preset targets a car driven with a sequential shifter.: Activeu-ho si la preselecció és per a un cotxe amb canvi seqüencial.
-Enable if the preset targets a car driven with an H-pattern shifter.: Activeu-ho si la preselecció és per a un cotxe amb canvi en H.
-Enable if the preset targets a car driven with multifunction stalks.: Activeu-ho si la preselecció és per a un cotxe amb palanques multifunció.
-Enable if the preset targets a car that uses the handbrake.: Activeu-ho si la preselecció és per a un cotxe que usa fre de mà.
-Enable if you want the sequential module and paddles to share bindings.: Activeu-ho si voleu que el canvi seqüencial i les lleves comparteixin botons.
-Enable if you want to retain road feel at the limit.: Activeu-ho si voleu conservar el tacte de la carretera al límit.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Activeu-ho si cal un toc breu d'escombrat abans que s'activi el mode seleccionat.
-Enable if your game expects a held input for turn signals.: Activeu-ho si el joc espera una pulsació mantinguda per als intermitents.
-Enable if your game expects a toggle input for turn signals.: Activeu-ho si el joc espera un commutador per als intermitents.
-Enable only the combinations you use frequently to avoid accidental triggers.: Activeu només les combinacions que useu sovint per evitar activacions accidentals.
-Enable or disable wheel button combinations for quick settings changes.: Activa o desactiva les combinacions de botons del volant per a ajustos ràpids.
-Flags for game telemetry; On for a static display; Off to disable.: Banderes per a telemetria del joc; Activat per a fix; Desactivat per apagar.
-Games usually provide their own centering spring; set this low.: Els jocs solen aportar la seva pròpia molla de centrat; deixeu-ho baix.
-General simulated rotational inertia added to all wheel movement.: Inèrcia rotacional simulada general afegida a tot el moviment del volant.
+Enable for cars without auto-blip if you heel-and-toe manually.: Activeu-ho en cotxes
+  sense cop de gas automàtic si feu punta-tacó manualment.
+Enable for games that have only a simple headlight on/off control.: Activeu-ho per
+  a jocs amb només control simple d'encesa/apagada de fars.
+Enable for games that only support a single headlight toggle.: Activeu-ho per a jocs
+  que només admeten un commutador de fars.
+Enable for games that only support a single wiper toggle.: Activeu-ho per a jocs que
+  només admeten un commutador d'eixugaparabrises.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Activeu-ho
+  per a més immersió si useu l'eixugaparabrises posterior com a ignició.
+Enable for powerful bases if the wheel oscillates when released.: Activeu-ho en bases
+  potents si el volant oscil·la en deixar-lo anar.
+Enable if the preset targets a car driven with a sequential shifter.: Activeu-ho si
+  la preselecció és per a un cotxe amb canvi seqüencial.
+Enable if the preset targets a car driven with an H-pattern shifter.: Activeu-ho si
+  la preselecció és per a un cotxe amb canvi en H.
+Enable if the preset targets a car driven with multifunction stalks.: Activeu-ho si
+  la preselecció és per a un cotxe amb palanques multifunció.
+Enable if the preset targets a car that uses the handbrake.: Activeu-ho si la preselecció
+  és per a un cotxe que usa fre de mà.
+Enable if you want the sequential module and paddles to share bindings.: Activeu-ho
+  si voleu que el canvi seqüencial i les lleves comparteixin botons.
+Enable if you want to retain road feel at the limit.: Activeu-ho si voleu conservar
+  el tacte de la carretera al límit.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Activeu-ho
+  si cal un toc breu d'escombrat abans que s'activi el mode seleccionat.
+Enable if your game expects a held input for turn signals.: Activeu-ho si el joc espera
+  una pulsació mantinguda per als intermitents.
+Enable if your game expects a toggle input for turn signals.: Activeu-ho si el joc
+  espera un commutador per als intermitents.
+Enable only the combinations you use frequently to avoid accidental triggers.: Activeu
+  només les combinacions que useu sovint per evitar activacions accidentals.
+Enable or disable wheel button combinations for quick settings changes.: Activa o
+  desactiva les combinacions de botons del volant per a ajustos ràpids.
+Flags for game telemetry; On for a static display; Off to disable.: Banderes per a
+  telemetria del joc; Activat per a fix; Desactivat per apagar.
+Games usually provide their own centering spring; set this low.: Els jocs solen aportar
+  la seva pròpia molla de centrat; deixeu-ho baix.
+General simulated rotational inertia added to all wheel movement.: Inèrcia rotacional
+  simulada general afegida a tot el moviment del volant.
 Handbrake range end (maximum value).: Final de l'abast del fre de mà (valor màxim).
 Handbrake range start (minimum value).: Inici de l'abast del fre de mà (valor mínim).
-Hold the turn signal button for as long as the signal should stay active.: Manteniu premut el botó d'intermitent mentre el senyal hagi d'estar actiu.
+Hold the turn signal button for as long as the signal should stay active.: Manteniu
+  premut el botó d'intermitent mentre el senyal hagi d'estar actiu.
 How long the throttle blip lasts.: Durada del cop de gas.
-Include H-pattern shifter settings in this preset.: Inclou la configuració del canvi en H en aquesta preselecció.
-Include base (wheelbase) settings in this preset.: Inclou la configuració de la base del volant en aquesta preselecció.
-Include dash LED colors in this preset.: Inclou els colors dels LED de la pantalla en aquesta preselecció.
-Include dash indicator settings in this preset.: Inclou la configuració d'indicadors de la pantalla en aquesta preselecció.
-Include handbrake settings in this preset.: Inclou la configuració del fre de mà en aquesta preselecció.
-Include multifunction stalk settings in this preset.: Inclou la configuració de les palanques multifunció en aquesta preselecció.
-Include pedal settings in this preset.: Inclou la configuració dels pedals en aquesta preselecció.
-Include sequential shifter settings in this preset.: Inclou la configuració del canvi seqüencial en aquesta preselecció.
-Include wheel LED colors in this preset.: Inclou els colors dels LED del volant en aquesta preselecció.
-Include wheel settings in this preset.: Inclou la configuració del volant en aquesta preselecció.
-Inertia applied by hands-off protection when you release the wheel.: Inèrcia aplicada per la protecció sense mans en deixar anar el volant.
-LED animation played on the RGB buttons when telemetry shows idle.: Animació LED als botons RGB quan la telemetria indica repòs.
-LED animation played on the RPM LEDs when telemetry shows idle.: Animació LED als LED de RPM quan la telemetria indica repòs.
-LED animation played when the wheel is idle.: Animació LED reproduïda quan el volant està en repòs.
-Low values add realism; high values can mask details.: Valors baixos afegeixen realisme; valors alts poden tapar detalls.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Fa que el canvi seqüencial usi els mateixos botons que les lleves del volant.
-Make turn signals toggle on/off with each press instead of being held.: Fa que els intermitents s'activin/desactivin en cada toc en lloc de mantenir premut.
-Middle for most users; Soft for quieter operation.: Mitjà per a la majoria; Suau per a un funcionament més silenciós.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuts d'inactivitat abans d'iniciar la il·luminació en repòs. 0 la desactiva.
-Off by default; enable only if you want per-preset wheel colors.: Desactivat per defecte; activeu-ho només si voleu colors de volant per preselecció.
-Off to disable idle lighting; Breathing for a subtle effect.: Desactivat per apagar; Respiració per a un efecte subtil.
-Off to disable; Color cycle for a rainbow effect.: Desactivat per apagar; Cicle de color per a un efecte arc de Sant Martí.
-Off to disable; Color cycle to match the RPM LEDs.: Desactivat per apagar; Cicle de color a joc amb els LED de RPM.
-Offset the first curve point to the left or right.: Desplaça el primer punt de la corba cap a l'esquerra o la dreta.
-On for a complete car-specific setup.: Activat per a una configuració completa específica del cotxe.
-On if the preset should restore dash LED behavior.: Activat si la preselecció ha de restaurar el comportament dels LED de pantalla.
-On if the preset should restore dash color settings.: Activat si la preselecció ha de restaurar els colors de la pantalla.
+Include H-pattern shifter settings in this preset.: Inclou la configuració del canvi
+  en H en aquesta preselecció.
+Include base (wheelbase) settings in this preset.: Inclou la configuració de la base
+  del volant en aquesta preselecció.
+Include dash LED colors in this preset.: Inclou els colors dels LED de la pantalla
+  en aquesta preselecció.
+Include dash indicator settings in this preset.: Inclou la configuració d'indicadors
+  de la pantalla en aquesta preselecció.
+Include handbrake settings in this preset.: Inclou la configuració del fre de mà en
+  aquesta preselecció.
+Include multifunction stalk settings in this preset.: Inclou la configuració de les
+  palanques multifunció en aquesta preselecció.
+Include pedal settings in this preset.: Inclou la configuració dels pedals en aquesta
+  preselecció.
+Include sequential shifter settings in this preset.: Inclou la configuració del canvi
+  seqüencial en aquesta preselecció.
+Include wheel LED colors in this preset.: Inclou els colors dels LED del volant en
+  aquesta preselecció.
+Include wheel settings in this preset.: Inclou la configuració del volant en aquesta
+  preselecció.
+Inertia applied by hands-off protection when you release the wheel.: Inèrcia aplicada
+  per la protecció sense mans en deixar anar el volant.
+LED animation played on the RGB buttons when telemetry shows idle.: Animació LED als
+  botons RGB quan la telemetria indica repòs.
+LED animation played on the RPM LEDs when telemetry shows idle.: Animació LED als
+  LED de RPM quan la telemetria indica repòs.
+LED animation played when the wheel is idle.: Animació LED reproduïda quan el volant
+  està en repòs.
+Low values add realism; high values can mask details.: Valors baixos afegeixen realisme;
+  valors alts poden tapar detalls.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Fa
+  que el canvi seqüencial usi els mateixos botons que les lleves del volant.
+Make turn signals toggle on/off with each press instead of being held.: Fa que els
+  intermitents s'activin/desactivin en cada toc en lloc de mantenir premut.
+Middle for most users; Soft for quieter operation.: Mitjà per a la majoria; Suau per
+  a un funcionament més silenciós.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Minuts
+  d'inactivitat abans d'iniciar la il·luminació en repòs. 0 la desactiva.
+Off by default; enable only if you want per-preset wheel colors.: Desactivat per defecte;
+  activeu-ho només si voleu colors de volant per preselecció.
+Off to disable idle lighting; Breathing for a subtle effect.: Desactivat per apagar;
+  Respiració per a un efecte subtil.
+Off to disable; Color cycle for a rainbow effect.: Desactivat per apagar; Cicle de
+  color per a un efecte arc de Sant Martí.
+Off to disable; Color cycle to match the RPM LEDs.: Desactivat per apagar; Cicle de
+  color a joc amb els LED de RPM.
+Offset the first curve point to the left or right.: Desplaça el primer punt de la
+  corba cap a l'esquerra o la dreta.
+On for a complete car-specific setup.: Activat per a una configuració completa específica
+  del cotxe.
+On if the preset should restore dash LED behavior.: Activat si la preselecció ha de
+  restaurar el comportament dels LED de pantalla.
+On if the preset should restore dash color settings.: Activat si la preselecció ha
+  de restaurar els colors de la pantalla.
 On if your base has the LED.: Activat si la vostra base disposa d'aquest LED.
-Percent is easier to transfer between cars; RPM is more precise.: Percentatge és més fàcil de transferir entre cotxes; RPM és més precís.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM per a RPM del joc; Desactivat per apagar; Activat per a visualització fixa.
-Select the RPM LED display layout on older wheels.: Seleccioneu la disposició dels LED de RPM en volants antics.
+Percent is easier to transfer between cars; RPM is more precise.: Percentatge és més
+  fàcil de transferir entre cotxes; RPM és més precís.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM per a RPM del
+  joc; Desactivat per apagar; Activat per a visualització fixa.
+Select the RPM LED display layout on older wheels.: Seleccioneu la disposició dels
+  LED de RPM en volants antics.
 Select the RPM LED display layout.: Seleccioneu la disposició dels LED de RPM.
-Select the hands-off protection algorithm.: Seleccioneu l'algorisme de protecció sense mans.
-Set according to your car's power band.: Ajusteu-ho segons la banda de potència del vostre cotxe.
-Set the left analog stick to behave as buttons or as a D-pad.: Configura el joystick esquerre com a botons o com a creueta.
-Set the rotary encoder to behave as buttons or as a knob.: Configura el codificador rotatiu com a botons o com a selector.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Configureu primer la relació al joc; 540–900 ° és habitual en cotxes de carrer.
-Skip positional headlight states and use only on/off.: Omet els estats de llum de posició i usa només encesa/apagada.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Dividit per controlar el punt de fricció; Combinat per a un sol embragatge analògic.
-Start around 50 % and adjust until downshifts are smooth.: Comenceu vora el 50 % i ajusteu fins que les reduccions siguin suaus.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria per a RPM del joc; Estàtic per a color fix; Desactivat per apagar.
-Throttle output level used for the auto blip.: Nivell d'accelerador usat per al cop de gas automàtic.
-Try both modes to see which matches your dash hardware.: Proveu tots dos modes per veure quin coincideix amb la vostra pantalla.
-Try both modes to see which matches your wheel hardware.: Proveu tots dos modes per veure quin coincideix amb el vostre volant.
-Try this alternative if the standard wiper compatibility does not work.: Proveu aquesta alternativa si la compatibilitat estàndard no funciona.
-Use only when the in-game wheel does not match your physical wheel.: Useu-ho només quan el volant del joc no coincideixi amb el físic.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Useu percentatge de RPM màximes o valors exactes per a volants antics.
-Use percentage of max RPM or exact RPM values for timing points.: Useu percentatge de RPM màximes o valors exactes per als punts de canvi.
-Use the rear wiper stalk input as an ignition/start button.: Usa l'entrada d'eixugaparabrises posterior com a botó d'ignició/arrencada.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Usa el moviment amunt/avall per a l'eixugaparabrises en lloc de botons individuals.
+Select the hands-off protection algorithm.: Seleccioneu l'algorisme de protecció sense
+  mans.
+Set according to your car's power band.: Ajusteu-ho segons la banda de potència del
+  vostre cotxe.
+Set the left analog stick to behave as buttons or as a D-pad.: Configura el joystick
+  esquerre com a botons o com a creueta.
+Set the rotary encoder to behave as buttons or as a knob.: Configura el codificador
+  rotatiu com a botons o com a selector.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Configureu
+  primer la relació al joc; 540–900 ° és habitual en cotxes de carrer.
+Skip positional headlight states and use only on/off.: Omet els estats de llum de
+  posició i usa només encesa/apagada.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Dividit
+  per controlar el punt de fricció; Combinat per a un sol embragatge analògic.
+Start around 50 % and adjust until downshifts are smooth.: Comenceu vora el 50 % i
+  ajusteu fins que les reduccions siguin suaus.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria
+  per a RPM del joc; Estàtic per a color fix; Desactivat per apagar.
+Throttle output level used for the auto blip.: Nivell d'accelerador usat per al cop
+  de gas automàtic.
+Try both modes to see which matches your dash hardware.: Proveu tots dos modes per
+  veure quin coincideix amb la vostra pantalla.
+Try both modes to see which matches your wheel hardware.: Proveu tots dos modes per
+  veure quin coincideix amb el vostre volant.
+Try this alternative if the standard wiper compatibility does not work.: Proveu aquesta
+  alternativa si la compatibilitat estàndard no funciona.
+Use only when the in-game wheel does not match your physical wheel.: Useu-ho només
+  quan el volant del joc no coincideixi amb el físic.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Useu
+  percentatge de RPM màximes o valors exactes per a volants antics.
+Use percentage of max RPM or exact RPM values for timing points.: Useu percentatge
+  de RPM màximes o valors exactes per als punts de canvi.
+Use the rear wiper stalk input as an ignition/start button.: Usa l'entrada d'eixugaparabrises
+  posterior com a botó d'ignició/arrencada.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Usa el moviment
+  amunt/avall per a l'eixugaparabrises en lloc de botons individuals.
 Key Combination Settings: Configuració de combinacions de tecles
 Include Devices: Inclou dispositius
 Limit = {limit}°: Límit = {limit}°
 Fully depress throttle once: Premeu l'accelerador fins al fons un cop
 Fully depress brake once: Premeu el fre fins al fons un cop
 Fully depress clutch once: Premeu l'embragatge fins al fons un cop
-Fully depress the pedal once, then press Calibrate.: Premeu el pedal fins al fons un cop i després premeu Calibrar.
-If you don't have ES wheel, please update it to the newest firmware: Si no teniu un volant ES, actualitzeu-lo al firmware més recent
+Fully depress the pedal once, then press Calibrate.: Premeu el pedal fins al fons
+  un cop i després premeu Calibrar.
+If you don't have ES wheel, please update it to the newest firmware: Si no teniu un
+  volant ES, actualitzeu-lo al firmware més recent
 These colors are not saved to the dash: Aquests colors no es desen a la pantalla
 More to come...: Aviat n'hi haurà més...
 Doesn't overwrite unavailable devices: No sobreescriu dispositius no disponibles
@@ -586,7 +773,8 @@ These colors are not saved to the wheel: Aquests colors no es desen al volant
 'Default: {name}': 'Per defecte: {name}'
 Rotary {n} mode: Mode del selector {n}
 Device disconnected...: Dispositiu desconnectat...
-'Device disconnected. Trying wheel id: {id}...': 'Dispositiu desconnectat. Provant l''ID de volant: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Dispositiu desconnectat. Provant
+  l''ID de volant: {id}...'
 Preset settings: Configuració de la preselecció
 Preset name: Nom de la preselecció
 Automatic activation: Activació automàtica
@@ -595,123 +783,210 @@ Apply when selected process is running: Aplica quan s'executi el procés selecci
 Process name: Nom del procés
 Select running process: Selecciona un procés en execució
 Default preset: Preselecció per defecte
-Activate if no other automatic preset applies: Activa si no s'aplica cap altra preselecció automàtica
+Activate if no other automatic preset applies: Activa si no s'aplica cap altra preselecció
+  automàtica
 Delete: Suprimeix
 Back: Enrere
 Process name filter: Filtre de nom de procés
 Process list: Llista de processos
 Enter at least three letters: Introduïu almenys tres lletres
-Map game force feedback strength to wheel base output strength at different input levels.: Associa la intensitat del FFB del joc amb la sortida de la base a diferents nivells.
-Reset all base settings to their default values.: Restableix tota la configuració de la base als valors per defecte.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Comenceu amb la preselecció Lineal; useu-ne d'altres només per a resposta no lineal.
-Use this if the wheel base behaves unexpectedly after tuning.: Useu-ho si la base es comporta de manera inesperada després dels ajustos.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Colors dels LED de RPM de la pantalla de baixes a altes revolucions.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Colors usats en la seqüència de prova de la pantalla. No es desen a la pantalla.
-Default colors for the telemetry flag LEDs on the dash.: Colors per defecte per als LED de banderes de telemetria a la pantalla.
+Map game force feedback strength to wheel base output strength at different input levels.: Associa
+  la intensitat del FFB del joc amb la sortida de la base a diferents nivells.
+Reset all base settings to their default values.: Restableix tota la configuració
+  de la base als valors per defecte.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Comenceu
+  amb la preselecció Lineal; useu-ne d'altres només per a resposta no lineal.
+Use this if the wheel base behaves unexpectedly after tuning.: Useu-ho si la base
+  es comporta de manera inesperada després dels ajustos.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Colors dels
+  LED de RPM de la pantalla de baixes a altes revolucions.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Colors
+  usats en la seqüència de prova de la pantalla. No es desen a la pantalla.
+Default colors for the telemetry flag LEDs on the dash.: Colors per defecte per als
+  LED de banderes de telemetria a la pantalla.
 Green (low), Red (mid), Magenta (high): Verd (baix), Vermell (mitjà), Magenta (alt)
-Only visible in RPM mode; tune per car and track.: Només visible en mode RPM; ajusteu per cotxe i circuit.
-RPM LED activation points as exact RPM values.: Punts d'activació dels LED de RPM com a valors exactes de RPM.
-RPM LED activation points as percentages of max RPM.: Punts d'activació dels LED de RPM com a percentatges de RPM màximes.
-Reset all dash indicator settings to their default values.: Restableix tota la configuració d'indicadors de pantalla als valors per defecte.
-Run a preview of the dash RPM and flag indicator patterns.: Executa una previsualització dels patrons de RPM i banderes de la pantalla.
-Set colors that match your preferred flag meanings.: Definiu colors que coincideixin amb el significat preferit de les banderes.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Useu colors diferenciats per a cada rang de RPM per llegir-los d'un cop d'ull.
-Use the Early/Normal/Late presets as a starting point.: Useu les preseleccions Aviat/Normal/Tard com a punt de partida.
-Use this if LED timing or colors become inconsistent.: Useu-ho si la temporització o els colors dels LED es tornen inconsistents.
-Use to verify LED placement and colors without launching a game.: Useu-ho per comprovar la posició i els colors dels LED sense obrir cap joc.
-Used only for the Test button preview.: Usat només per a la previsualització del botó Provar.
-No generic devices have been added to the detection fix list yet.: Encara no s'ha afegit cap dispositiu genèric a la llista de correcció de detecció.
-No suitable generic joysticks were found to add to the detection fix list.: No s'ha trobat cap joystick genèric adequat per afegir a la llista.
-Return to the list of configured generic devices.: Torna a la llista de dispositius genèrics configurats.
-Use after reviewing available joysticks to add to the detection fix list.: Useu-ho després de revisar els joysticks disponibles per afegir-los a la llista.
-Calibrate the H-pattern shifter gate positions.: Calibra les posicions de les marxes del canvi en H.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Seguiu la seqüència mostrada: R, 7a, R, Punt mort.'
-Reset the H-pattern auto-blip settings to their default values.: Restableix la configuració de cop de gas automàtic del canvi en H.
-Use this if throttle blip behavior becomes inconsistent.: Useu-ho si el comportament del cop de gas es torna inconsistent.
+Only visible in RPM mode; tune per car and track.: Només visible en mode RPM; ajusteu
+  per cotxe i circuit.
+RPM LED activation points as exact RPM values.: Punts d'activació dels LED de RPM
+  com a valors exactes de RPM.
+RPM LED activation points as percentages of max RPM.: Punts d'activació dels LED de
+  RPM com a percentatges de RPM màximes.
+Reset all dash indicator settings to their default values.: Restableix tota la configuració
+  d'indicadors de pantalla als valors per defecte.
+Run a preview of the dash RPM and flag indicator patterns.: Executa una previsualització
+  dels patrons de RPM i banderes de la pantalla.
+Set colors that match your preferred flag meanings.: Definiu colors que coincideixin
+  amb el significat preferit de les banderes.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Useu
+  colors diferenciats per a cada rang de RPM per llegir-los d'un cop d'ull.
+Use the Early/Normal/Late presets as a starting point.: Useu les preseleccions Aviat/Normal/Tard
+  com a punt de partida.
+Use this if LED timing or colors become inconsistent.: Useu-ho si la temporització
+  o els colors dels LED es tornen inconsistents.
+Use to verify LED placement and colors without launching a game.: Useu-ho per comprovar
+  la posició i els colors dels LED sense obrir cap joc.
+Used only for the Test button preview.: Usat només per a la previsualització del botó
+  Provar.
+No generic devices have been added to the detection fix list yet.: Encara no s'ha
+  afegit cap dispositiu genèric a la llista de correcció de detecció.
+No suitable generic joysticks were found to add to the detection fix list.: No s'ha
+  trobat cap joystick genèric adequat per afegir a la llista.
+Return to the list of configured generic devices.: Torna a la llista de dispositius
+  genèrics configurats.
+Use after reviewing available joysticks to add to the detection fix list.: Useu-ho
+  després de revisar els joysticks disponibles per afegir-los a la llista.
+Calibrate the H-pattern shifter gate positions.: Calibra les posicions de les marxes
+  del canvi en H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Seguiu la seqüència
+  mostrada: R, 7a, R, Punt mort.'
+Reset the H-pattern auto-blip settings to their default values.: Restableix la configuració
+  de cop de gas automàtic del canvi en H.
+Use this if throttle blip behavior becomes inconsistent.: Useu-ho si el comportament
+  del cop de gas es torna inconsistent.
 Calibrate the handbrake input range.: Calibra l'abast d'entrada del fre de mà.
-Handbrake response curve from raw input to game output.: Corba de resposta del fre de mà des de l'entrada bruta fins al joc.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineal per a resposta 1:1; useu altres preseleccions només per a un tacte específic.
-Pull the handbrake fully once when prompted.: Estireu el fre de mà fins al fons un cop quan us ho demani.
-Reset the handbrake settings to their default values.: Restableix la configuració del fre de mà als valors per defecte.
-Use this if the handbrake response feels wrong after tuning.: Useu-ho si la resposta del fre de mà sembla incorrecta després d'ajustar-la.
-Show information about the Boxflat application and version.: Mostra informació sobre l'aplicació Boxflat i la versió.
-Use to check the installed version and project links.: Useu-ho per comprovar la versió instal·lada i els enllaços del projecte.
-Apply workarounds so some games detect MOZA devices correctly.: Aplica solucions alternatives perquè alguns jocs detectin bé els dispositius MOZA.
-Automatically load the default preset when Boxflat starts.: Carrega automàticament la preselecció per defecte en iniciar Boxflat.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Desactiveu-ho amb Proton 10+ o Wine 10+; activeu-ho només si un joc no detecta el volant.
-Enable if you want Boxflat available without manually launching it.: Activeu-ho si voleu tenir qBoxflat disponible sense obrir-lo manualment.
-Enable if you want your default preset applied at startup.: Activeu-ho si voleu aplicar la preselecció per defecte a l'inici.
-Enable only when running on startup with background mode active.: Activeu-ho només en executar a l'inici amb el mode en segon pla actiu.
-Enable to keep presets and device handling active.: Activeu-ho per mantenir actives les preseleccions i la gestió de dispositius.
-Enter a number; click Read first to see the current value.: Introduïu un número; feu clic a Llegir primer per veure el valor actual.
-Expose brake calibration controls in the Pedals panel.: Mostra els controls de calibratge del fre al panell Pedals.
-Keep Boxflat running in the background after the window is closed.: Mantén l'aplicació en segon pla després de tancar la finestra.
-Only enable if you need to recalibrate brake limits; use with care.: Activeu-ho només si cal recalibrar els límits del fre; useu-ho amb cura.
-Read the current value, write a new value, or open the command database.: Llegeix el valor actual, escriu-ne un de nou o obre la base de dades d'ordres.
+Handbrake response curve from raw input to game output.: Corba de resposta del fre
+  de mà des de l'entrada bruta fins al joc.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineal
+  per a resposta 1:1; useu altres preseleccions només per a un tacte específic.
+Pull the handbrake fully once when prompted.: Estireu el fre de mà fins al fons un
+  cop quan us ho demani.
+Reset the handbrake settings to their default values.: Restableix la configuració
+  del fre de mà als valors per defecte.
+Use this if the handbrake response feels wrong after tuning.: Useu-ho si la resposta
+  del fre de mà sembla incorrecta després d'ajustar-la.
+Show information about the Boxflat application and version.: Mostra informació sobre
+  l'aplicació Boxflat i la versió.
+Use to check the installed version and project links.: Useu-ho per comprovar la versió
+  instal·lada i els enllaços del projecte.
+Apply workarounds so some games detect MOZA devices correctly.: Aplica solucions alternatives
+  perquè alguns jocs detectin bé els dispositius MOZA.
+Automatically load the default preset when Boxflat starts.: Carrega automàticament
+  la preselecció per defecte en iniciar Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Desactiveu-ho
+  amb Proton 10+ o Wine 10+; activeu-ho només si un joc no detecta el volant.
+Enable if you want Boxflat available without manually launching it.: Activeu-ho si
+  voleu tenir qBoxflat disponible sense obrir-lo manualment.
+Enable if you want your default preset applied at startup.: Activeu-ho si voleu aplicar
+  la preselecció per defecte a l'inici.
+Enable only when running on startup with background mode active.: Activeu-ho només
+  en executar a l'inici amb el mode en segon pla actiu.
+Enable to keep presets and device handling active.: Activeu-ho per mantenir actives
+  les preseleccions i la gestió de dispositius.
+Enter a number; click Read first to see the current value.: Introduïu un número; feu
+  clic a Llegir primer per veure el valor actual.
+Expose brake calibration controls in the Pedals panel.: Mostra els controls de calibratge
+  del fre al panell Pedals.
+Keep Boxflat running in the background after the window is closed.: Mantén l'aplicació
+  en segon pla després de tancar la finestra.
+Only enable if you need to recalibrate brake limits; use with care.: Activeu-ho només
+  si cal recalibrar els límits del fre; useu-ho amb cura.
+Read the current value, write a new value, or open the command database.: Llegeix
+  el valor actual, escriu-ne un de nou o obre la base de dades d'ordres.
 Serial command name to read or write.: Nom de l'ordre sèrie per llegir o escriure.
-Start Boxflat automatically when you log in.: Inicia l'aplicació automàticament en iniciar sessió.
-Start Boxflat without showing the main window.: Inicia l'aplicació sense mostrar la finestra principal.
-Use names from the serial command database.: Useu noms de la base de dades d'ordres sèrie.
+Start Boxflat automatically when you log in.: Inicia l'aplicació automàticament en
+  iniciar sessió.
+Start Boxflat without showing the main window.: Inicia l'aplicació sense mostrar la
+  finestra principal.
+Use names from the serial command database.: Useu noms de la base de dades d'ordres
+  sèrie.
 Use only if you know what the command does.: Useu-ho només si sabeu què fa l'ordre.
 Value to send with the write command.: Valor a enviar amb l'ordre d'escriptura.
-Use this if the pedal response feels wrong after tuning.: Useu-ho si la resposta del pedal sembla incorrecta després d'ajustar-la.
-Choose which device settings are included when saving or loading this preset.: Trieu quins ajustos de dispositius s'inclouen en desar o carregar aquesta preselecció.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importeu un fitxer de preselecció .yml o obriu la carpeta de preseleccions.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importeu un fitxer .yml compartit i premeu Carregar per aplicar-lo al maquinari Moza.
-Include only the devices you want the preset to control.: Inclou només els dispositius que voleu que controli aquesta preselecció.
-Make sure the desired devices are included before saving.: Assegureu-vos que els dispositius desitjats estan inclosos abans de desar.
+Use this if the pedal response feels wrong after tuning.: Useu-ho si la resposta del
+  pedal sembla incorrecta després d'ajustar-la.
+Choose which device settings are included when saving or loading this preset.: Trieu
+  quins ajustos de dispositius s'inclouen en desar o carregar aquesta preselecció.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Importeu
+  un fitxer de preselecció .yml o obriu la carpeta de preseleccions.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Importeu
+  un fitxer .yml compartit i premeu Carregar per aplicar-lo al maquinari Moza.
+Include only the devices you want the preset to control.: Inclou només els dispositius
+  que voleu que controli aquesta preselecció.
+Make sure the desired devices are included before saving.: Assegureu-vos que els dispositius
+  desitjats estan inclosos abans de desar.
 Name for the preset being saved.: Nom per a la preselecció que s'està desant.
-Save the current device settings as a preset with the given name.: Desa la configuració actual dels dispositius com a preselecció amb aquest nom.
-Use a descriptive name that identifies the car or game.: Useu un nom descriptiu que identifiqui el cotxe o el joc.
+Save the current device settings as a preset with the given name.: Desa la configuració
+  actual dels dispositius com a preselecció amb aquest nom.
+Use a descriptive name that identifies the car or game.: Useu un nom descriptiu que
+  identifiqui el cotxe o el joc.
 Color of the first sequential shifter LED.: Color del primer LED del canvi seqüencial.
 Color of the second sequential shifter LED.: Color del segon LED del canvi seqüencial.
-Reset the sequential shifter settings to their default values.: Restableix la configuració del canvi seqüencial als valors per defecte.
-Use this if shift direction or LED behavior becomes inconsistent.: Useu-ho si la direcció del canvi o els LED es tornen inconsistents.
-Reset all multifunction stalk compatibility settings to their default values.: Restableix tota la configuració de compatibilitat de les palanques multifunció.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Useu-ho si els intermitents, fars o eixugaparabrises es comporten de manera inesperada.
-Calibrate the analog clutch paddle range.: Calibra l'abast de les lleves analògiques d'embragatge.
+Reset the sequential shifter settings to their default values.: Restableix la configuració
+  del canvi seqüencial als valors per defecte.
+Use this if shift direction or LED behavior becomes inconsistent.: Useu-ho si la direcció
+  del canvi o els LED es tornen inconsistents.
+Reset all multifunction stalk compatibility settings to their default values.: Restableix
+  tota la configuració de compatibilitat de les palanques multifunció.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Useu-ho si els
+  intermitents, fars o eixugaparabrises es comporten de manera inesperada.
+Calibrate the analog clutch paddle range.: Calibra l'abast de les lleves analògiques
+  d'embragatge.
 Color of the idle LED effect on the wheel.: Color de l'efecte LED en repòs al volant.
 Colors of the RGB buttons on the wheel.: Colors dels botons RGB del volant.
-Colors of the RPM indicator LEDs from low to high engine speed.: Colors dels LED de RPM de baixes a altes revolucions.
-Colors of the additional TSW/Racing-style button cluster.: Colors del grup addicional de botons estil TSW/Racing.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Colors usats en la seqüència de prova de telemetria. No es desen al volant.
-Copy the current telemetry idle effect and interval to the button idle settings.: Copia l'efecte en repòs i l'interval de telemetria actuals als botons.
-Follow the on-screen instructions and fully depress both paddles.: Seguiu les instruccions en pantalla i premeu totes dues lleves fins al fons.
+Colors of the RPM indicator LEDs from low to high engine speed.: Colors dels LED de
+  RPM de baixes a altes revolucions.
+Colors of the additional TSW/Racing-style button cluster.: Colors del grup addicional
+  de botons estil TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Colors
+  usats en la seqüència de prova de telemetria. No es desen al volant.
+Copy the current telemetry idle effect and interval to the button idle settings.: Copia
+  l'efecte en repòs i l'interval de telemetria actuals als botons.
+Follow the on-screen instructions and fully depress both paddles.: Seguiu les instruccions
+  en pantalla i premeu totes dues lleves fins al fons.
 Green (low), Red (mid), Blue (high): Verd (baix), Vermell (mitjà), Blau (alt)
-Only visible on wheels that have the extra TSW buttons.: Només visible en volants que tenen els botons TSW addicionals.
-Reset all wheel settings to their default values.: Restableix tota la configuració del volant als valors per defecte.
-Run a preview of the RPM and button LED telemetry patterns.: Executa una previsualització dels patrons LED de RPM i botons.
-Set per-button colors to help identify controls in the dark.: Definiu colors per botó per identificar els controls a les fosques.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Useu-ho si els LED, les lleves o els botons es tornen inconsistents.
-Use this to keep button and RPM idle animations consistent.: Useu-ho per mantenir coherents les animacions en repòs de botons i RPM.
+Only visible on wheels that have the extra TSW buttons.: Només visible en volants
+  que tenen els botons TSW addicionals.
+Reset all wheel settings to their default values.: Restableix tota la configuració
+  del volant als valors per defecte.
+Run a preview of the RPM and button LED telemetry patterns.: Executa una previsualització
+  dels patrons LED de RPM i botons.
+Set per-button colors to help identify controls in the dark.: Definiu colors per botó
+  per identificar els controls a les fosques.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Useu-ho si els
+  LED, les lleves o els botons es tornen inconsistents.
+Use this to keep button and RPM idle animations consistent.: Useu-ho per mantenir
+  coherents les animacions en repòs de botons i RPM.
 White: Blanc
-White or any dim color to avoid distraction.: Blanc o qualsevol color tènue per evitar distraccions.
-Calibrate the analog clutch paddle range for older wheel firmware.: Calibra l'abast de les lleves d'embragatge per a firmware antic de volant.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Colors dels LED de RPM del volant antic de baixes a altes revolucions.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Colors usats en la prova d'indicadors del volant. No es desen al volant.
-Reset all old-wheel settings to their default values.: Restableix tota la configuració del volant antic als valors per defecte.
-Run a preview of the older wheel's RPM LED patterns.: Executa una previsualització dels patrons LED de RPM del volant antic.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Useu-ho si els LED, lleves o botons fallen en un volant antic.
+White or any dim color to avoid distraction.: Blanc o qualsevol color tènue per evitar
+  distraccions.
+Calibrate the analog clutch paddle range for older wheel firmware.: Calibra l'abast
+  de les lleves d'embragatge per a firmware antic de volant.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Colors
+  dels LED de RPM del volant antic de baixes a altes revolucions.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Colors
+  usats en la prova d'indicadors del volant. No es desen al volant.
+Reset all old-wheel settings to their default values.: Restableix tota la configuració
+  del volant antic als valors per defecte.
+Run a preview of the older wheel's RPM LED patterns.: Executa una previsualització
+  dels patrons LED de RPM del volant antic.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Useu-ho
+  si els LED, lleves o botons fallen en un volant antic.
 Language changed: Idioma canviat
-Restart qBoxflat now to apply the selected language?: Voleu reiniciar qBoxflat ara per aplicar l'idioma seleccionat?
-You can keep using qBoxflat and restart later.: Podeu continuar usant qBoxflat i reiniciar-lo més tard.
+Restart qBoxflat now to apply the selected language?: Voleu reiniciar qBoxflat ara
+  per aplicar l'idioma seleccionat?
+You can keep using qBoxflat and restart later.: Podeu continuar usant qBoxflat i reiniciar-lo
+  més tard.
 Restart now: Reinicia ara
 Later: Més tard
 Restart failed: No s'ha pogut reiniciar
-qBoxflat could not be restarted. Please start it again manually.: No s'ha pogut reiniciar qBoxflat. Torneu-lo a iniciar manualment.
+qBoxflat could not be restarted. Please start it again manually.: No s'ha pogut reiniciar
+  qBoxflat. Torneu-lo a iniciar manualment.
 Apply the selected language now?: Voleu aplicar l'idioma seleccionat ara?
 Apply now: Aplica ara
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +1021,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Adaptació Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

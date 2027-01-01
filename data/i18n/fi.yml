@@ -56,7 +56,6 @@ Preset loaded: Esiasetus ladattu
 Running in the background: Käynnissä taustalla
 You can disable this behavior in Other settings: Voit poistaa tämän käytöstä Muut-asetuksista
 Moza Racing software suite — Qt6/KDE edition: Moza Racing -ohjelmistopaketti — Qt6/KDE-versio
-'Qt/KDE port: {author}': 'Qt/KDE-sovitus: {author}'
 'Upstream Boxflat: {author}': 'Alkuperäinen Boxflat: {author}'
 'License: {license}': 'Lisenssi: {license}'
 Links: Linkit
@@ -142,18 +141,22 @@ Run in the background: Suorita taustalla
 Run on startup: Käynnistä kirjautuessa
 Start hidden: Käynnistä piilotettuna
 Language: Kieli
-Restart qBoxflat to apply language changes: Käynnistä qBoxflat uudelleen ottaaksesi kielen käyttöön
+Restart qBoxflat to apply language changes: Käynnistä qBoxflat uudelleen ottaaksesi
+  kielen käyttöön
 Automatic (system): Automaattinen (järjestelmä)
 Select the interface language.: Valitse käyttöliittymän kieli.
-Use Automatic to follow your system locale, or choose a specific language.: Automaattinen noudattaa järjestelmän kieltä, tai voit valita tietyn kielen.
+Use Automatic to follow your system locale, or choose a specific language.: Automaattinen
+  noudattaa järjestelmän kieltä, tai voit valita tietyn kielen.
 Tray icon: Ilmoitusalueen kuvake
-Match system theme or pick a specific icon: Noudata järjestelmän teemaa tai valitse kuvake
+Match system theme or pick a specific icon: Noudata järjestelmän teemaa tai valitse
+  kuvake
 Automatic (follow theme): Automaattinen (seuraa teemaa)
 Monochrome light: Yksivärinen vaalea
 Monochrome dark: Yksivärinen tumma
 Full color (app icon): Täysvärinen (sovelluskuvake)
 Select the system tray icon style.: Valitse ilmoitusalueen kuvakkeen tyyli.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Automaattinen mukautuu vaaleisiin ja tummiin paneeleihin, tai voit valita kiinteän kuvakkeen.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Automaattinen
+  mukautuu vaaleisiin ja tummiin paneeleihin, tai voit valita kiinteän kuvakkeen.
 Custom command: Mukautettu komento
 Command name: Komennon nimi
 Value: Arvo
@@ -181,8 +184,10 @@ Preset Name: Esiasetuksen nimi
 Preset files: Esiasetustiedostot
 Preset list: Esiasetusluettelo
 No presets saved yet: Esiasetuksia ei ole vielä tallennettu
-Import a .yml preset from disk or open the presets folder: Tuo .yml-esiasetus levyltä tai avaa esiasetuskansio
-Save your current settings above or import a .yml preset: Tallenna nykyiset asetukset yllä tai tuo .yml-esiasetus
+Import a .yml preset from disk or open the presets folder: Tuo .yml-esiasetus levyltä
+  tai avaa esiasetuskansio
+Save your current settings above or import a .yml preset: Tallenna nykyiset asetukset
+  yllä tai tuo .yml-esiasetus
 Indicator modes: Merkkivalotilat
 RPM settings: RPM-asetukset
 Timings: Ajoitukset
@@ -308,43 +313,56 @@ Throttle blip: Välikaasupulssi
 Timeout minutes: Aikakatkaisu (min)
 Unsupported in firmware: Ei tuettu laiteohjelmistossa
 Up/Down instead of discrete buttons: Ylös/Alas erillisten painikkeiden sijaan
-Use the same buttons as paddle shifters. Works with USB now!: Käytä samoja painikkeita kuin vaihdeläpät. Toimii nyt USB:llä!
+Use the same buttons as paddle shifters. Works with USB now!: Käytä samoja painikkeita
+  kuin vaihdeläpät. Toimii nyt USB:llä!
 Very loud over 20: Erittäin kova yli 20:ssä
 We are so in sync!: Täydellisesti synkronissa!
 Wheel indicator test: Ratin merkkivalotesti
 Wipers alternative: Vaihtoehtoiset pyyhkijät
-'"Improves" FFB by interpolating between values.': '"Parantaa" FFB:tä interpoloimalla arvojen välillä.'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = vain kulma-anturi; 100 % = vain kuormituskenno. Aseta 100 %, jos sinulla on kuormituskennosarja.
+'"Improves" FFB by interpolating between values.': '"Parantaa" FFB:tä interpoloimalla
+  arvojen välillä.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = vain kulma-anturi; 100 % = vain kuormituskenno. Aseta 100 %, jos sinulla on
+  kuormituskennosarja.
 0 – 30 min: 0 – 30 min
 10 for a centered curve.: 10 keskitetylle käyrälle.
 10 for daytime; lower in a dark room.: 10 päivänvaloon; laske pimeässä huoneessa.
 10 min: 10 min
-10 min, or 0 to keep idle lighting always off.: 10 min, tai 0 pitääksesi lepotilan valaistuksen aina pois päältä.
+10 min, or 0 to keep idle lighting always off.: 10 min, tai 0 pitääksesi lepotilan
+  valaistuksen aina pois päältä.
 100 % for a linear brake curve.: 100 % lineaariselle jarrukäyrälle.
 100 % for a linear clutch curve.: 100 % lineaariselle kytkinkäyrälle.
 100 % for a linear curve.: 100 % lineaariselle käyrälle.
 100 % for a linear throttle curve.: 100 % lineaariselle kaasukäyrälle.
 100 % for daytime; lower at night.: 100 % päivänvaloon; laske yöllä.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % useimmille; laske vain, jos ratti tuntuu liian raskaalta. Kokeile 95 %, jos FFB ei toimi.
-100 % if the game uses a centering spring; lower otherwise.: 100 %, jos peli käyttää keskitysjousta; muuten alempi.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms on tyypillinen; lyhyempi nopeille vaihteistoille.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS-rateille; valitse ratillesi suositeltu arvo.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % useimmille; laske vain, jos ratti tuntuu liian raskaalta. Kokeile 95 %, jos FFB
+  ei toimi.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, jos peli käyttää
+  keskitysjousta; muuten alempi.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 ms on tyypillinen; lyhyempi
+  nopeille vaihteistoille.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 KS/GS-rateille;
+  valitse ratillesi suositeltu arvo.
 120 kph is a safe starting point.: 120 km/h on turvallinen lähtökohta.
 15 for daytime; lower at night.: 15 päivänvaloon; laske yöllä.
 20 % for a linear brake curve.: 20 % lineaariselle jarrukäyrälle.
 20 % for a linear clutch curve.: 20 % lineaariselle kytkinkäyrälle.
 20 % for a linear curve.: 20 % lineaariselle käyrälle.
 20 % for a linear throttle curve.: 20 % lineaariselle kaasukäyrälle.
-20 or lower; the base speaker can be very loud above 20.: 20 tai vähemmän; rungon kaiutin voi olla erittäin kova yli 20:ssä.
+20 or lower; the base speaker can be very loud above 20.: 20 tai vähemmän; rungon
+  kaiutin voi olla erittäin kova yli 20:ssä.
 250 is a balanced starting point.: 250 on tasapainoinen lähtökohta.
-250 ms for a clear but not distracting blink.: 250 ms selkeään, mutta häiritsemättömään vilkuntaan.
+250 ms for a clear but not distracting blink.: 250 ms selkeään, mutta häiritsemättömään
+  vilkuntaan.
 2500 ms for a gentle effect.: 2500 ms pehmeään tehosteeseen.
 2500 ms for a gentle pulse.: 2500 ms pehmeään sykkeeseen.
 40 % for a linear brake curve.: 40 % lineaariselle jarrukäyrälle.
 40 % for a linear clutch curve.: 40 % lineaariselle kytkinkäyrälle.
 40 % for a linear curve.: 40 % lineaariselle käyrälle.
 40 % for a linear throttle curve.: 40 % lineaariselle kaasukäyrälle.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 on tasapainoinen; alempi pehmeämpään tuntumaan, korkeampi yksityiskohtiin.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 on tasapainoinen;
+  alempi pehmeämpään tuntumaan, korkeampi yksityiskohtiin.
 50 % is a balanced starting point.: 50 % on tasapainoinen lähtökohta.
 50 %; adjust to taste.: 50 %; säädä maun mukaan.
 50 %; increase for more tire scrub feel.: 50 %; nosta lisätäksesi renkaan luistotuntumaa.
@@ -358,45 +376,74 @@ Wipers alternative: Vaihtoehtoiset pyyhkijät
 80 % for a linear clutch curve.: 80 % lineaariselle kytkinkäyrälle.
 80 % for a linear curve.: 80 % lineaariselle käyrälle.
 80 % for a linear throttle curve.: 80 % lineaariselle kaasukäyrälle.
-Activation threshold when the handbrake is in Button mode.: Aktivointikynnys käsijarrun ollessa Painike-tilassa.
-Adjust the strength of each force feedback frequency band.: Säädä kunkin Force Feedback -taajuusalueen voimakkuutta.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Valitse esiasetus Tienpinnan herkkyys -liukusäätimellä ja hienosäädä yksittäisiä taajuusalueita.
-Adjust to match your car's clutch engagement point.: Säädä vastaamaan autosi kytkimen tartuntapistettä.
+Activation threshold when the handbrake is in Button mode.: Aktivointikynnys käsijarrun
+  ollessa Painike-tilassa.
+Adjust the strength of each force feedback frequency band.: Säädä kunkin Force Feedback
+  -taajuusalueen voimakkuutta.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Valitse
+  esiasetus Tienpinnan herkkyys -liukusäätimellä ja hienosäädä yksittäisiä taajuusalueita.
+Adjust to match your car's clutch engagement point.: Säädä vastaamaan autosi kytkimen
+  tartuntapistettä.
 All off: Kaikki pois
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Anna välikaasua automaattisesti alaspäin vaihtaessa H-kaaviovaihdekepillä.
-Axis for analog control; Button if your game only supports digital handbrake input.: Akseli analogiseen ohjaukseen; Painike, jos peli tukee vain digitaalista käsijarrua.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Anna välikaasua
+  automaattisesti alaspäin vaihtaessa H-kaaviovaihdekepillä.
+Axis for analog control; Button if your game only supports digital handbrake input.: Akseli
+  analogiseen ohjaukseen; Painike, jos peli tukee vain digitaalista käsijarrua.
 Bite point for the split clutch paddles.: Tartuntapiste jaetuille kytkinläpille.
-Blend between angle sensor and load cell for brake input.: Sekoitus kulma-anturin ja kuormituskennon välillä jarrusyötteessä.
-Blink interval for the RPM indicator in milliseconds.: RPM-merkkivalon vilkuntaväli millisekunneissa.
-Blink interval for the button idle LED effect.: Painikkeiden lepotilan LED-tehosteen vilkuntaväli.
+Blend between angle sensor and load cell for brake input.: Sekoitus kulma-anturin
+  ja kuormituskennon välillä jarrusyötteessä.
+Blink interval for the RPM indicator in milliseconds.: RPM-merkkivalon vilkuntaväli
+  millisekunneissa.
+Blink interval for the button idle LED effect.: Painikkeiden lepotilan LED-tehosteen
+  vilkuntaväli.
 Blink interval for the idle LED effect.: Lepotilan LED-tehosteen vilkuntaväli.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Vanhan ratin RPM-merkkivalon vilkuntaväli millisekunneissa.
-Blink interval for the telemetry idle LED effect.: Telemetrian lepotilan LED-tehosteen vilkuntaväli.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Vanhan ratin
+  RPM-merkkivalon vilkuntaväli millisekunneissa.
+Blink interval for the telemetry idle LED effect.: Telemetrian lepotilan LED-tehosteen
+  vilkuntaväli.
 Calibrate automatically using the Calibration button.: Kalibroi automaattisesti Kalibrointi-painikkeella.
 Choose by ear; preview with the Play button.: Valitse korvakuulolta; esikuuntele Toista-painikkeella.
 Choose how the RPM LEDs are controlled.: Valitse, miten RPM-LED-valoja ohjataan.
 Choose how the clutch paddles behave.: Valitse kytkinläppien toimintatapa.
-Choose how the dash RPM LEDs are controlled.: Valitse, miten näytön RPM-LED-valoja ohjataan.
-Choose how the dash flag LEDs are controlled.: Valitse, miten näytön lippu-LED-valoja ohjataan.
-Choose how the older wheel's RPM LEDs are controlled.: Valitse, miten vanhan ratin RPM-LED-valoja ohjataan.
-Choose whether the handbrake is read as an analog axis or a digital button.: Valitse, luetaanko käsijarru analogisena akselina vai digitaalisena painikkeena.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Maltillinen (50 °C) hiljaisempaan käyttöön; Tehokas (60 °C) jatkuvaan suorituskykyyn.
+Choose how the dash RPM LEDs are controlled.: Valitse, miten näytön RPM-LED-valoja
+  ohjataan.
+Choose how the dash flag LEDs are controlled.: Valitse, miten näytön lippu-LED-valoja
+  ohjataan.
+Choose how the older wheel's RPM LEDs are controlled.: Valitse, miten vanhan ratin
+  RPM-LED-valoja ohjataan.
+Choose whether the handbrake is read as an analog axis or a digital button.: Valitse,
+  luetaanko käsijarru analogisena akselina vai digitaalisena painikkeena.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Maltillinen
+  (50 °C) hiljaisempaan käyttöön; Tehokas (60 °C) jatkuvaan suorituskykyyn.
 Constant: Jatkuva
-Buttons for most sims; Knob if the game supports encoder input.: Painikkeet useimpiin simulaattoreihin; Kiertokytkin, jos peli tukee enkooderisyötettä.
-Cycle through headlight modes instead of using discrete buttons.: Selaa ajovalotiloja erillisten painikkeiden sijaan.
-Cycle through wiper modes instead of using discrete buttons.: Selaa pyyhkijätiloja erillisten painikkeiden sijaan.
-D-Pad for menu navigation; Buttons for extra inputs.: Ristiohjain valikoiden selaamiseen; Painikkeet lisätoiminnoille.
+Buttons for most sims; Knob if the game supports encoder input.: Painikkeet useimpiin
+  simulaattoreihin; Kiertokytkin, jos peli tukee enkooderisyötettä.
+Cycle through headlight modes instead of using discrete buttons.: Selaa ajovalotiloja
+  erillisten painikkeiden sijaan.
+Cycle through wiper modes instead of using discrete buttons.: Selaa pyyhkijätiloja
+  erillisten painikkeiden sijaan.
+D-Pad for menu navigation; Buttons for extra inputs.: Ristiohjain valikoiden selaamiseen;
+  Painikkeet lisätoiminnoille.
 Damping applied at high wheel speeds.: Suurilla ratin nopeuksilla käytettävä vaimennus.
 Damping effect generated by the wheel base.: Rattirungon tuottama vaimennustehoste.
 Disable if you do not use the MOZA mobile app.: Poista käytöstä, jos et käytä MOZA-mobiilisovellusta.
-Disable on Linux; only enable if FH5 fails to detect the base.: Poista käytöstä Linuxissa; ota käyttöön vain, jos FH5 ei tunnista runkoa.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Poista käytöstä Linuxissa; ota käyttöön vain, jos FH5 ei tunnista polkimia.
-Emulate a single quick wipe when a wiper mode is activated.: Emuloi yksi pikapyyhkäisy, kun pyyhkijätila aktivoidaan.
-Enable Bluetooth on the wheel base for the mobile app.: Ota Bluetooth käyttöön rattirungossa mobiilisovellusta varten.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Ota Forza Horizon 5 -yhteensopivuustila käyttöön polkimissa.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Ota Forza Horizon 5 -yhteensopivuustila käyttöön rattirungossa.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Ota Force Feedback -ulostulo käyttöön. (PÄÄLLÄ tarkoittaa, että FFB on aktiivinen.)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Ota Hands-Off-suojaus käyttöön vähentääksesi ratin hallitsemattomia liikkeitä irrottaessasi otteen.
+Disable on Linux; only enable if FH5 fails to detect the base.: Poista käytöstä Linuxissa;
+  ota käyttöön vain, jos FH5 ei tunnista runkoa.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Poista käytöstä
+  Linuxissa; ota käyttöön vain, jos FH5 ei tunnista polkimia.
+Emulate a single quick wipe when a wiper mode is activated.: Emuloi yksi pikapyyhkäisy,
+  kun pyyhkijätila aktivoidaan.
+Enable Bluetooth on the wheel base for the mobile app.: Ota Bluetooth käyttöön rattirungossa
+  mobiilisovellusta varten.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Ota Forza Horizon 5 -yhteensopivuustila
+  käyttöön polkimissa.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Ota Forza Horizon 5
+  -yhteensopivuustila käyttöön rattirungossa.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Ota
+  Force Feedback -ulostulo käyttöön. (PÄÄLLÄ tarkoittaa, että FFB on aktiivinen.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Ota
+  Hands-Off-suojaus käyttöön vähentääksesi ratin hallitsemattomia liikkeitä irrottaessasi
+  otteen.
 Enable the base status LED.: Ota rungon tila-LED käyttöön.
 Fan and thermal control strategy.: Tuulettimen ja lämmönhallinnan strategia.
 Friction effect generated by the wheel base.: Rattirungon tuottama kitkatehoste.
@@ -404,45 +451,66 @@ Gain for game-generated damper effects.: Pelin tuottamien vaimennustehosteiden v
 Gain for game-generated friction effects.: Pelin tuottamien kitkatehosteiden vahvistus.
 Gain for game-generated inertia effects.: Pelin tuottamien inertiatehosteiden vahvistus.
 Gain for game-generated spring effects.: Pelin tuottamien jousitehosteiden vahvistus.
-Global road texture and detail sensitivity.: Yleinen tienpinnan tekstuurin ja yksityiskohtien herkkyys.
-Keep game FFB active when the soft limit is engaged.: Pidä pelin FFB aktiivisena pehmeän rajoittimen ollessa käytössä.
+Global road texture and detail sensitivity.: Yleinen tienpinnan tekstuurin ja yksityiskohtien
+  herkkyys.
+Keep game FFB active when the soft limit is engaged.: Pidä pelin FFB aktiivisena pehmeän
+  rajoittimen ollessa käytössä.
 Maximum rotational speed of the wheel.: Ratin suurin pyörimisnopeus.
 Maximum torque output delivered by the wheel base.: Rattirungon tuottama enimmäisvääntömomentti.
-NEVER use it. It actually breaks FFB in a lot of games: ÄLÄ KOSKAAN käytä tätä. Se rikkoo FFB:n monissa peleissä
+NEVER use it. It actually breaks FFB in a lot of games: ÄLÄ KOSKAAN käytä tätä. Se
+  rikkoo FFB:n monissa peleissä
 Overall strength of game force feedback.: Pelin Force Feedbackin kokonaisvoimakkuus.
 Put the wheel base into standby mode.: Aseta rattirunko valmiustilaan.
 Reverse the direction of force feedback.: Käännä Force Feedbackin suunta.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Aseta ratin keskipiste. Käännä ratti suoraan ja paina Keskitä.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Aseta
+  ratin keskipiste. Käännä ratti suoraan ja paina Keskitä.
 Total rotation angle from lock to lock.: Kokonaiskääntökulma laidasta laitaan.
-Speed at which high-speed damping begins to apply.: Nopeus, josta alkaen suuren nopeuden vaimennus vaikuttaa.
-Spring effect pulling the wheel to center.: Jousitehoste, joka vetää rattia kohti keskikohtaa.
-Stiffness of the soft limit at the rotation boundary.: Pehmeän rajoittimen jäykkyys kääntökulman rajalla.
+Speed at which high-speed damping begins to apply.: Nopeus, josta alkaen suuren nopeuden
+  vaimennus vaikuttaa.
+Spring effect pulling the wheel to center.: Jousitehoste, joka vetää rattia kohti
+  keskikohtaa.
+Stiffness of the soft limit at the rotation boundary.: Pehmeän rajoittimen jäykkyys
+  kääntökulman rajalla.
 Strength of the soft limit effect.: Pehmeän rajoittimen tehosteen voimakkuus.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Kokeile ensin tilaa 1; vaihda tilaan 2, jos värähtely jatkuu.
-Use sparingly; too much damping makes the wheel feel muddy.: Käytä säästeliäästi; liiallinen vaimennus tekee ratista raskaan ja epätarkan.
-Leave at 0 % unless high-speed rotation feels unstable.: Jätä 0 %:iin, ellei nopea kääntö tunnu epävakaalta.
-Leave at 100 % unless you need to limit wheel spin.: Jätä 100 %:iin, ellei ratin pyörimisnopeutta tarvitse rajoittaa.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Kokeile ensin tilaa 1;
+  vaihda tilaan 2, jos värähtely jatkuu.
+Use sparingly; too much damping makes the wheel feel muddy.: Käytä säästeliäästi;
+  liiallinen vaimennus tekee ratista raskaan ja epätarkan.
+Leave at 0 % unless high-speed rotation feels unstable.: Jätä 0 %:iin, ellei nopea
+  kääntö tunnu epävakaalta.
+Leave at 100 % unless you need to limit wheel spin.: Jätä 100 %:iin, ellei ratin pyörimisnopeutta
+  tarvitse rajoittaa.
 Start at 100 %.: Aloita 100 %:sta.
-Start at 100 %; cut rumble by lowering this band.: Aloita 100 %:sta; vähennä jyrinää laskemalla tätä aluetta.
-Start at 100 %; raise slightly for more high-frequency detail.: Aloita 100 %:sta; nosta hieman saadaksesi lisää korkeataajuisia yksityiskohtia.
+Start at 100 %; cut rumble by lowering this band.: Aloita 100 %:sta; vähennä jyrinää
+  laskemalla tätä aluetta.
+Start at 100 %; raise slightly for more high-frequency detail.: Aloita 100 %:sta;
+  nosta hieman saadaksesi lisää korkeataajuisia yksityiskohtia.
 Start at 80 % and adjust per game.: Aloita 80 %:sta ja säädä pelikohtaisesti.
-Keep on unless debugging or using an E-Stop.: Pidä päällä, ellei kyseessä ole vianetsintä tai hätäpysäytys.
+Keep on unless debugging or using an E-Stop.: Pidä päällä, ellei kyseessä ole vianetsintä
+  tai hätäpysäytys.
 Keep off during normal use.: Pidä pois päältä normaalikäytössä.
-Off; enable only if a specific game inverts FFB.: Pois; ota käyttöön vain, jos jokin peli kääntää FFB:n.
-Off for normal operation; enable only if the pedal input is inverted.: Pois normaalikäytössä; ota käyttöön vain, jos polkimen syöte on käänteinen.
-Off for normal operation; enable only if the input is inverted.: Pois normaalikäytössä; ota käyttöön vain, jos syöte on käänteinen.
-Off for normal operation; enable only if upshift/downshift are swapped.: Pois normaalikäytössä; ota käyttöön vain, jos ylös- ja alaspäin vaihto ovat vaihtuneet.
+Off; enable only if a specific game inverts FFB.: Pois; ota käyttöön vain, jos jokin
+  peli kääntää FFB:n.
+Off for normal operation; enable only if the pedal input is inverted.: Pois normaalikäytössä;
+  ota käyttöön vain, jos polkimen syöte on käänteinen.
+Off for normal operation; enable only if the input is inverted.: Pois normaalikäytössä;
+  ota käyttöön vain, jos syöte on käänteinen.
+Off for normal operation; enable only if upshift/downshift are swapped.: Pois normaalikäytössä;
+  ota käyttöön vain, jos ylös- ja alaspäin vaihto ovat vaihtuneet.
 Reverse the brake pedal direction.: Käännä jarrupolkimen suunta.
 Reverse the clutch pedal direction.: Käännä kytkinpolkimen suunta.
 Reverse the throttle pedal direction.: Käännä kaasupolkimen suunta.
 Reverse the handbrake input direction.: Käännä käsijarrun syötteen suunta.
-Reverse the shift direction of the sequential shifter.: Käännä sekventiaalisen vaihdekepin vaihtosuunta.
+Reverse the shift direction of the sequential shifter.: Käännä sekventiaalisen vaihdekepin
+  vaihtosuunta.
 'On': Päällä
-Play a startup sound when the base powers on.: Toista käynnistysääni, kun runko kytketään päälle.
+Play a startup sound when the base powers on.: Toista käynnistysääni, kun runko kytketään
+  päälle.
 Play the selected startup music track now.: Toista valittu käynnistysääni nyt.
 Select the startup music track.: Valitse käynnistysääniraita.
 Startup music volume.: Käynnistysäänen voimakkuus.
-Use to preview the selected track and volume.: Käytä valitun raidan ja äänenvoimakkuuden esikuunteluun.
+Use to preview the selected track and volume.: Käytä valitun raidan ja äänenvoimakkuuden
+  esikuunteluun.
 Off if you prefer a silent startup.: Pois, jos haluat äänettömän käynnistyksen.
 FFB equalizer band at 10 Hz.: FFB-taajuuskorjaimen kaista 10 Hz:ssä.
 FFB equalizer band at 15 Hz.: FFB-taajuuskorjaimen kaista 15 Hz:ssä.
@@ -481,7 +549,8 @@ Brake pedal minimum raw value.: Jarrupolkimen pienin raaka-arvo.
 Brake pedal maximum raw value.: Jarrupolkimen suurin raaka-arvo.
 Clutch pedal minimum raw value.: Kytkinpolkimen pienin raaka-arvo.
 Clutch pedal maximum raw value.: Kytkinpolkimen suurin raaka-arvo.
-RPM at which the first (lowest) LED turns on.: Kierrosluku, jolla ensimmäinen (alin) LED syttyy.
+RPM at which the first (lowest) LED turns on.: Kierrosluku, jolla ensimmäinen (alin)
+  LED syttyy.
 RPM at which the second LED turns on.: Kierrosluku, jolla toinen LED syttyy.
 RPM at which the third LED turns on.: Kierrosluku, jolla kolmas LED syttyy.
 RPM at which the fourth LED turns on.: Kierrosluku, jolla neljäs LED syttyy.
@@ -490,95 +559,158 @@ RPM at which the sixth LED turns on.: Kierrosluku, jolla kuudes LED syttyy.
 RPM at which the seventh LED turns on.: Kierrosluku, jolla seitsemäs LED syttyy.
 RPM at which the eighth LED turns on.: Kierrosluku, jolla kahdeksas LED syttyy.
 RPM at which the ninth LED turns on.: Kierrosluku, jolla yhdeksäs LED syttyy.
-RPM at which the tenth (highest) LED turns on.: Kierrosluku, jolla kymmenes (ylin) LED syttyy.
+RPM at which the tenth (highest) LED turns on.: Kierrosluku, jolla kymmenes (ylin)
+  LED syttyy.
 Brightness of the RGB buttons.: RGB-painikkeiden kirkkaus.
 Brightness of the RPM LEDs.: RPM-LED-valojen kirkkaus.
 Brightness of the dash RPM LEDs.: Näytön RPM-LED-valojen kirkkaus.
 Brightness of the dash flag LEDs.: Näytön lippu-LED-valojen kirkkaus.
 Brightness of the older wheel's RPM LEDs.: Vanhan ratin RPM-LED-valojen kirkkaus.
-Brightness of the sequential shifter LEDs.: Sekventiaalisen vaihdekepin LED-valojen kirkkaus.
-Enable for cars without auto-blip if you heel-and-toe manually.: Ota käyttöön autoille ilman automaattista välikaasua.
-Enable for games that have only a simple headlight on/off control.: Ota käyttöön peleille, joissa on vain yksinkertainen ajovalojen päälle/pois-ohjaus.
-Enable for games that only support a single headlight toggle.: Ota käyttöön peleille, jotka tukevat vain yhtä ajovalojen vaihtopainiketta.
-Enable for games that only support a single wiper toggle.: Ota käyttöön peleille, jotka tukevat vain yhtä pyyhkijöiden vaihtopainiketta.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Ota käyttöön, jos takapyyhkijä halutaan yhdistää sytytykseen.
-Enable for powerful bases if the wheel oscillates when released.: Ota käyttöön tehokkailla rungoilla, jos ratti värähtelee irti päästettäessä.
-Enable if the preset targets a car driven with a sequential shifter.: Ota käyttöön, jos esiasetus on tarkoitettu sekventiaalisella vaihdekepillä ajettavalle autolle.
-Enable if the preset targets a car driven with an H-pattern shifter.: Ota käyttöön, jos esiasetus on tarkoitettu H-kaaviovaihdekepillä ajettavalle autolle.
-Enable if the preset targets a car driven with multifunction stalks.: Ota käyttöön, jos esiasetus on tarkoitettu monitoimiviiksiä käyttävälle autolle.
-Enable if the preset targets a car that uses the handbrake.: Ota käyttöön, jos esiasetus on tarkoitettu käsijarrua käyttävälle autolle.
-Enable if you want the sequential module and paddles to share bindings.: Ota käyttöön, jos haluat sekventiaalisen vaihdekepin ja vaihdeläppien jakavan samat painikkeet.
-Enable if you want to retain road feel at the limit.: Ota käyttöön, jos haluat säilyttää tietuntuman rajoittimella.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Ota käyttöön, jos auto vaatii lyhyen pyyhkäisysyötteen ennen valitun tilan aktivoitumista.
-Enable if your game expects a held input for turn signals.: Ota käyttöön, jos peli odottaa vilkun pitämistä pohjassa.
-Enable if your game expects a toggle input for turn signals.: Ota käyttöön, jos peli odottaa vilkun päälle/pois-painallusta.
-Enable only the combinations you use frequently to avoid accidental triggers.: Ota käyttöön vain usein käyttämäsi yhdistelmät vahinkopainallusten välttämiseksi.
-Enable or disable wheel button combinations for quick settings changes.: Ota ratin painikeyhdistelmät käyttöön tai pois pikamuutoksia varten.
-Flags for game telemetry; On for a static display; Off to disable.: Liput pelin telemetrialle; Päällä kiinteään näyttöön; Pois käytöstä.
-Games usually provide their own centering spring; set this low.: Pelit tarjoavat yleensä oman keskitysjousensa; aseta tämä matalaksi.
-General simulated rotational inertia added to all wheel movement.: Yleinen simuloitu pyörimisinertia kaikkeen ratin liikkeeseen.
+Brightness of the sequential shifter LEDs.: Sekventiaalisen vaihdekepin LED-valojen
+  kirkkaus.
+Enable for cars without auto-blip if you heel-and-toe manually.: Ota käyttöön autoille
+  ilman automaattista välikaasua.
+Enable for games that have only a simple headlight on/off control.: Ota käyttöön peleille,
+  joissa on vain yksinkertainen ajovalojen päälle/pois-ohjaus.
+Enable for games that only support a single headlight toggle.: Ota käyttöön peleille,
+  jotka tukevat vain yhtä ajovalojen vaihtopainiketta.
+Enable for games that only support a single wiper toggle.: Ota käyttöön peleille,
+  jotka tukevat vain yhtä pyyhkijöiden vaihtopainiketta.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Ota
+  käyttöön, jos takapyyhkijä halutaan yhdistää sytytykseen.
+Enable for powerful bases if the wheel oscillates when released.: Ota käyttöön tehokkailla
+  rungoilla, jos ratti värähtelee irti päästettäessä.
+Enable if the preset targets a car driven with a sequential shifter.: Ota käyttöön,
+  jos esiasetus on tarkoitettu sekventiaalisella vaihdekepillä ajettavalle autolle.
+Enable if the preset targets a car driven with an H-pattern shifter.: Ota käyttöön,
+  jos esiasetus on tarkoitettu H-kaaviovaihdekepillä ajettavalle autolle.
+Enable if the preset targets a car driven with multifunction stalks.: Ota käyttöön,
+  jos esiasetus on tarkoitettu monitoimiviiksiä käyttävälle autolle.
+Enable if the preset targets a car that uses the handbrake.: Ota käyttöön, jos esiasetus
+  on tarkoitettu käsijarrua käyttävälle autolle.
+Enable if you want the sequential module and paddles to share bindings.: Ota käyttöön,
+  jos haluat sekventiaalisen vaihdekepin ja vaihdeläppien jakavan samat painikkeet.
+Enable if you want to retain road feel at the limit.: Ota käyttöön, jos haluat säilyttää
+  tietuntuman rajoittimella.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Ota
+  käyttöön, jos auto vaatii lyhyen pyyhkäisysyötteen ennen valitun tilan aktivoitumista.
+Enable if your game expects a held input for turn signals.: Ota käyttöön, jos peli
+  odottaa vilkun pitämistä pohjassa.
+Enable if your game expects a toggle input for turn signals.: Ota käyttöön, jos peli
+  odottaa vilkun päälle/pois-painallusta.
+Enable only the combinations you use frequently to avoid accidental triggers.: Ota
+  käyttöön vain usein käyttämäsi yhdistelmät vahinkopainallusten välttämiseksi.
+Enable or disable wheel button combinations for quick settings changes.: Ota ratin
+  painikeyhdistelmät käyttöön tai pois pikamuutoksia varten.
+Flags for game telemetry; On for a static display; Off to disable.: Liput pelin telemetrialle;
+  Päällä kiinteään näyttöön; Pois käytöstä.
+Games usually provide their own centering spring; set this low.: Pelit tarjoavat yleensä
+  oman keskitysjousensa; aseta tämä matalaksi.
+General simulated rotational inertia added to all wheel movement.: Yleinen simuloitu
+  pyörimisinertia kaikkeen ratin liikkeeseen.
 Handbrake range end (maximum value).: Käsijarrun alueen loppu (enimmäisarvo).
 Handbrake range start (minimum value).: Käsijarrun alueen alku (vähimmäisarvo).
-Hold the turn signal button for as long as the signal should stay active.: Pidä vilkkupainiketta pohjassa niin kauan kuin vilkun halutaan olevan päällä.
+Hold the turn signal button for as long as the signal should stay active.: Pidä vilkkupainiketta
+  pohjassa niin kauan kuin vilkun halutaan olevan päällä.
 How long the throttle blip lasts.: Kuinka kauan välikaasupulssi kestää.
-Include H-pattern shifter settings in this preset.: Sisällytä H-kaaviovaihdekepin asetukset tähän esiasetukseen.
-Include base (wheelbase) settings in this preset.: Sisällytä rungon (rattirungon) asetukset tähän esiasetukseen.
+Include H-pattern shifter settings in this preset.: Sisällytä H-kaaviovaihdekepin
+  asetukset tähän esiasetukseen.
+Include base (wheelbase) settings in this preset.: Sisällytä rungon (rattirungon)
+  asetukset tähän esiasetukseen.
 Include dash LED colors in this preset.: Sisällytä näytön LED-värit tähän esiasetukseen.
-Include dash indicator settings in this preset.: Sisällytä näytön merkkivaloasetukset tähän esiasetukseen.
+Include dash indicator settings in this preset.: Sisällytä näytön merkkivaloasetukset
+  tähän esiasetukseen.
 Include handbrake settings in this preset.: Sisällytä käsijarrun asetukset tähän esiasetukseen.
-Include multifunction stalk settings in this preset.: Sisällytä monitoimiviiksien asetukset tähän esiasetukseen.
+Include multifunction stalk settings in this preset.: Sisällytä monitoimiviiksien
+  asetukset tähän esiasetukseen.
 Include pedal settings in this preset.: Sisällytä polkimien asetukset tähän esiasetukseen.
-Include sequential shifter settings in this preset.: Sisällytä sekventiaalisen vaihdekepin asetukset tähän esiasetukseen.
+Include sequential shifter settings in this preset.: Sisällytä sekventiaalisen vaihdekepin
+  asetukset tähän esiasetukseen.
 Include wheel LED colors in this preset.: Sisällytä ratin LED-värit tähän esiasetukseen.
 Include wheel settings in this preset.: Sisällytä ratin asetukset tähän esiasetukseen.
-Inertia applied by hands-off protection when you release the wheel.: Hands-Off-suojauksen käyttämä inertia irrottaessasi otteen ratista.
-LED animation played on the RGB buttons when telemetry shows idle.: RGB-painikkeiden LED-animaatio telemetrian ollessa lepotilassa.
-LED animation played on the RPM LEDs when telemetry shows idle.: RPM-LED-valojen animaatio telemetrian ollessa lepotilassa.
+Inertia applied by hands-off protection when you release the wheel.: Hands-Off-suojauksen
+  käyttämä inertia irrottaessasi otteen ratista.
+LED animation played on the RGB buttons when telemetry shows idle.: RGB-painikkeiden
+  LED-animaatio telemetrian ollessa lepotilassa.
+LED animation played on the RPM LEDs when telemetry shows idle.: RPM-LED-valojen animaatio
+  telemetrian ollessa lepotilassa.
 LED animation played when the wheel is idle.: Ratin lepotilassa toistettava LED-animaatio.
-Low values add realism; high values can mask details.: Pienet arvot lisäävät realismia; suuret arvot voivat peittää yksityiskohtia.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Saa sekventiaalisen vaihdekepin käyttämään samoja painikkeita kuin ratin vaihdeläpät.
-Make turn signals toggle on/off with each press instead of being held.: Saa vilkut kytkeytymään päälle/pois jokaisella painalluksella pohjassa pitämisen sijaan.
-Middle for most users; Soft for quieter operation.: Keskitaso useimmille; Pehmeä hiljaisempaan käyttöön.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Käyttämättömyysminuutit ennen lepotilavalaistuksen käynnistymistä. 0 poistaa aikakatkaisun.
-Off by default; enable only if you want per-preset wheel colors.: Pois oletuksena; ota käyttöön vain, jos haluat esiasetuskohtaiset ratin värit.
-Off to disable idle lighting; Breathing for a subtle effect.: Pois lepotilavalaistuksen estämiseksi; Hengitys hillitylle tehosteelle.
+Low values add realism; high values can mask details.: Pienet arvot lisäävät realismia;
+  suuret arvot voivat peittää yksityiskohtia.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Saa
+  sekventiaalisen vaihdekepin käyttämään samoja painikkeita kuin ratin vaihdeläpät.
+Make turn signals toggle on/off with each press instead of being held.: Saa vilkut
+  kytkeytymään päälle/pois jokaisella painalluksella pohjassa pitämisen sijaan.
+Middle for most users; Soft for quieter operation.: Keskitaso useimmille; Pehmeä hiljaisempaan
+  käyttöön.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Käyttämättömyysminuutit
+  ennen lepotilavalaistuksen käynnistymistä. 0 poistaa aikakatkaisun.
+Off by default; enable only if you want per-preset wheel colors.: Pois oletuksena;
+  ota käyttöön vain, jos haluat esiasetuskohtaiset ratin värit.
+Off to disable idle lighting; Breathing for a subtle effect.: Pois lepotilavalaistuksen
+  estämiseksi; Hengitys hillitylle tehosteelle.
 Off to disable; Color cycle for a rainbow effect.: Pois estämiseksi; Värisykli sateenkaaritehosteelle.
-Off to disable; Color cycle to match the RPM LEDs.: Pois estämiseksi; Värisykli RPM-LED-valojen mukaan.
-Offset the first curve point to the left or right.: Siirrä ensimmäistä käyräpistettä vasemmalle tai oikealle.
+Off to disable; Color cycle to match the RPM LEDs.: Pois estämiseksi; Värisykli RPM-LED-valojen
+  mukaan.
+Offset the first curve point to the left or right.: Siirrä ensimmäistä käyräpistettä
+  vasemmalle tai oikealle.
 On for a complete car-specific setup.: Päällä täydelliselle autokohtaiselle asetukselle.
-On if the preset should restore dash LED behavior.: Päällä, jos esiasetuksen tulee palauttaa näytön LED-toiminta.
-On if the preset should restore dash color settings.: Päällä, jos esiasetuksen tulee palauttaa näytön väriasetukset.
+On if the preset should restore dash LED behavior.: Päällä, jos esiasetuksen tulee
+  palauttaa näytön LED-toiminta.
+On if the preset should restore dash color settings.: Päällä, jos esiasetuksen tulee
+  palauttaa näytön väriasetukset.
 On if your base has the LED.: Päällä, jos rungossasi on tämä LED-valo.
-Percent is easier to transfer between cars; RPM is more precise.: Prosentti on helpompi siirtää autosta toiseen; RPM on tarkempi.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM pelin kierrosluvulle; Pois käytöstä; Päällä kiinteään näyttöön.
-Select the RPM LED display layout on older wheels.: Valitse RPM-LED-valojen näyttöasettelu vanhemmissa rateissa.
+Percent is easier to transfer between cars; RPM is more precise.: Prosentti on helpompi
+  siirtää autosta toiseen; RPM on tarkempi.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM pelin kierrosluvulle;
+  Pois käytöstä; Päällä kiinteään näyttöön.
+Select the RPM LED display layout on older wheels.: Valitse RPM-LED-valojen näyttöasettelu
+  vanhemmissa rateissa.
 Select the RPM LED display layout.: Valitse RPM-LED-valojen näyttöasettelu.
 Select the hands-off protection algorithm.: Valitse Hands-Off-suojauksen algoritmi.
 Set according to your car's power band.: Aseta autosi tehoalueen mukaan.
-Set the left analog stick to behave as buttons or as a D-pad.: Aseta vasen analogisauva toimimaan painikkeina tai ristiohjaimena.
-Set the rotary encoder to behave as buttons or as a knob.: Aseta kiertokytkin toimimaan painikkeina tai kiertosäätimenä.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Aseta ensin pelin ohjaussuhde; 540–900 ° on tyypillinen katuautoille.
-Skip positional headlight states and use only on/off.: Ohita ajovalojen asentotilat ja käytä vain päälle/pois-tilaa.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Jaettu erilliselle kytkin-/tartuntapistesäädölle; Yhdistetty yhdelle analogiselle kytkimelle.
-Start around 50 % and adjust until downshifts are smooth.: Aloita noin 50 %:sta ja säädä, kunnes alaspäin vaihdot ovat sulavia.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria pelin kierrosluvulle; Kiinteä tietylle värille; Pois käytöstä.
-Throttle output level used for the auto blip.: Automaattisessa välikaasussa käytettävä kaasutaso.
-Try both modes to see which matches your dash hardware.: Kokeile molempia tiloja nähdäksesi, kumpi vastaa näyttölaitteistoasi.
-Try both modes to see which matches your wheel hardware.: Kokeile molempia tiloja nähdäksesi, kumpi vastaa rattilaitteistoasi.
-Try this alternative if the standard wiper compatibility does not work.: Kokeile tätä vaihtoehtoa, jos tavallinen pyyhkijäyhteensopivuus ei toimi.
-Use only when the in-game wheel does not match your physical wheel.: Käytä vain, kun pelin ratti ei vastaa fyysistä rattiasi.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Käytä prosenttiosuutta maksimikierroksista tai tarkkoja RPM-arvoja vanhan ratin ajoituspisteissä.
-Use percentage of max RPM or exact RPM values for timing points.: Käytä prosenttiosuutta maksimikierroksista tai tarkkoja RPM-arvoja ajoituspisteissä.
-Use the rear wiper stalk input as an ignition/start button.: Käytä takapyyhkijän viiksikytkintä sytytys-/käynnistyspainikkeena.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Käytä ylös/alas-keinuliikettä pyyhkijöiden ohjaukseen erillisten painikkeiden sijaan.
+Set the left analog stick to behave as buttons or as a D-pad.: Aseta vasen analogisauva
+  toimimaan painikkeina tai ristiohjaimena.
+Set the rotary encoder to behave as buttons or as a knob.: Aseta kiertokytkin toimimaan
+  painikkeina tai kiertosäätimenä.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Aseta ensin
+  pelin ohjaussuhde; 540–900 ° on tyypillinen katuautoille.
+Skip positional headlight states and use only on/off.: Ohita ajovalojen asentotilat
+  ja käytä vain päälle/pois-tilaa.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Jaettu
+  erilliselle kytkin-/tartuntapistesäädölle; Yhdistetty yhdelle analogiselle kytkimelle.
+Start around 50 % and adjust until downshifts are smooth.: Aloita noin 50 %:sta ja
+  säädä, kunnes alaspäin vaihdot ovat sulavia.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Telemetria
+  pelin kierrosluvulle; Kiinteä tietylle värille; Pois käytöstä.
+Throttle output level used for the auto blip.: Automaattisessa välikaasussa käytettävä
+  kaasutaso.
+Try both modes to see which matches your dash hardware.: Kokeile molempia tiloja nähdäksesi,
+  kumpi vastaa näyttölaitteistoasi.
+Try both modes to see which matches your wheel hardware.: Kokeile molempia tiloja
+  nähdäksesi, kumpi vastaa rattilaitteistoasi.
+Try this alternative if the standard wiper compatibility does not work.: Kokeile tätä
+  vaihtoehtoa, jos tavallinen pyyhkijäyhteensopivuus ei toimi.
+Use only when the in-game wheel does not match your physical wheel.: Käytä vain, kun
+  pelin ratti ei vastaa fyysistä rattiasi.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Käytä
+  prosenttiosuutta maksimikierroksista tai tarkkoja RPM-arvoja vanhan ratin ajoituspisteissä.
+Use percentage of max RPM or exact RPM values for timing points.: Käytä prosenttiosuutta
+  maksimikierroksista tai tarkkoja RPM-arvoja ajoituspisteissä.
+Use the rear wiper stalk input as an ignition/start button.: Käytä takapyyhkijän viiksikytkintä
+  sytytys-/käynnistyspainikkeena.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Käytä ylös/alas-keinuliikettä
+  pyyhkijöiden ohjaukseen erillisten painikkeiden sijaan.
 Key Combination Settings: Näppäinyhdistelmäasetukset
 Include Devices: Sisällytä laitteet
 Limit = {limit}°: Raja = {limit}°
 Fully depress throttle once: Paina kaasu pohjaan kerran
 Fully depress brake once: Paina jarru pohjaan kerran
 Fully depress clutch once: Paina kytkin pohjaan kerran
-Fully depress the pedal once, then press Calibrate.: Paina poljin pohjaan kerran ja paina sitten Kalibroi.
-If you don't have ES wheel, please update it to the newest firmware: Jos sinulla ei ole ES-rattia, päivitä se uusimpaan laiteohjelmistoon
+Fully depress the pedal once, then press Calibrate.: Paina poljin pohjaan kerran ja
+  paina sitten Kalibroi.
+If you don't have ES wheel, please update it to the newest firmware: Jos sinulla ei
+  ole ES-rattia, päivitä se uusimpaan laiteohjelmistoon
 These colors are not saved to the dash: Näitä värejä ei tallenneta näyttöön
 More to come...: Lisää tulossa...
 Doesn't overwrite unavailable devices: Ei korvaa laitteita, jotka eivät ole saatavilla
@@ -586,7 +718,8 @@ These colors are not saved to the wheel: Näitä värejä ei tallenneta rattiin
 'Default: {name}': 'Oletus: {name}'
 Rotary {n} mode: Kiertokytkin {n} -tila
 Device disconnected...: Laite irrotettu...
-'Device disconnected. Trying wheel id: {id}...': 'Laite irrotettu. Kokeillaan ratin tunnusta: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Laite irrotettu. Kokeillaan ratin
+  tunnusta: {id}...'
 Preset settings: Esiasetuksen asetukset
 Preset name: Esiasetuksen nimi
 Automatic activation: Automaattinen aktivointi
@@ -595,123 +728,210 @@ Apply when selected process is running: Ota käyttöön, kun valittu prosessi on
 Process name: Prosessin nimi
 Select running process: Valitse käynnissä oleva prosessi
 Default preset: Oletusesiasetus
-Activate if no other automatic preset applies: Aktivoi, jos mikään muu automaattinen esiasetus ei täsmää
+Activate if no other automatic preset applies: Aktivoi, jos mikään muu automaattinen
+  esiasetus ei täsmää
 Delete: Poista
 Back: Takaisin
 Process name filter: Prosessinimen suodatin
 Process list: Prosessiluettelo
 Enter at least three letters: Kirjoita vähintään kolme kirjainta
-Map game force feedback strength to wheel base output strength at different input levels.: Yhdistää pelin Force Feedback -voimakkuuden rattirungon ulostulovoimakkuuteen eri syötetasoilla.
-Reset all base settings to their default values.: Palauta kaikki rungon asetukset oletusarvoihin.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Aloita Lineaarisella esiasetuksella; käytä muita vain, jos haluat epälineaarisen vasteen.
-Use this if the wheel base behaves unexpectedly after tuning.: Käytä tätä, jos rattirunko käyttäytyy odottamattomasti säätöjen jälkeen.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Näytön RPM-merkkivalojen värit matalista korkeisiin kierroslukuihin.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Näytön merkkivalotestin vilkuntajakson värit. Näitä ei tallenneta näyttöön.
-Default colors for the telemetry flag LEDs on the dash.: Näytön telemetrian lippu-LED-valojen oletusvärit.
-Green (low), Red (mid), Magenta (high): Vihreä (matala), Punainen (keski), Magenta (korkea)
-Only visible in RPM mode; tune per car and track.: Näkyvissä vain RPM-tilassa; säädä auto- ja ratakohtaisesti.
-RPM LED activation points as exact RPM values.: RPM-LED-valojen syttymispisteet tarkkoina kierroslukuina.
-RPM LED activation points as percentages of max RPM.: RPM-LED-valojen syttymispisteet prosentteina maksimikierrosluvusta.
-Reset all dash indicator settings to their default values.: Palauta kaikki näytön merkkivaloasetukset oletusarvoihin.
-Run a preview of the dash RPM and flag indicator patterns.: Käynnistä näytön RPM- ja lippuvalokuvioiden esikatselu.
-Set colors that match your preferred flag meanings.: Aseta värit, jotka vastaavat haluamiasi lippujen merkityksiä.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Käytä erottuvia värejä kullekin kierroslukualueelle helppoa lukemista varten.
-Use the Early/Normal/Late presets as a starting point.: Käytä Aikainen/Normaali/Myöhäinen-esiasetuksia lähtökohtana.
-Use this if LED timing or colors become inconsistent.: Käytä tätä, jos LED-ajoitus tai värit muuttuvat epäjohdonmukaisiksi.
-Use to verify LED placement and colors without launching a game.: Käytä LED-valojen sijainnin ja värien tarkistamiseen käynnistämättä peliä.
+Map game force feedback strength to wheel base output strength at different input levels.: Yhdistää
+  pelin Force Feedback -voimakkuuden rattirungon ulostulovoimakkuuteen eri syötetasoilla.
+Reset all base settings to their default values.: Palauta kaikki rungon asetukset
+  oletusarvoihin.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Aloita
+  Lineaarisella esiasetuksella; käytä muita vain, jos haluat epälineaarisen vasteen.
+Use this if the wheel base behaves unexpectedly after tuning.: Käytä tätä, jos rattirunko
+  käyttäytyy odottamattomasti säätöjen jälkeen.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Näytön RPM-merkkivalojen
+  värit matalista korkeisiin kierroslukuihin.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Näytön
+  merkkivalotestin vilkuntajakson värit. Näitä ei tallenneta näyttöön.
+Default colors for the telemetry flag LEDs on the dash.: Näytön telemetrian lippu-LED-valojen
+  oletusvärit.
+Green (low), Red (mid), Magenta (high): Vihreä (matala), Punainen (keski), Magenta
+  (korkea)
+Only visible in RPM mode; tune per car and track.: Näkyvissä vain RPM-tilassa; säädä
+  auto- ja ratakohtaisesti.
+RPM LED activation points as exact RPM values.: RPM-LED-valojen syttymispisteet tarkkoina
+  kierroslukuina.
+RPM LED activation points as percentages of max RPM.: RPM-LED-valojen syttymispisteet
+  prosentteina maksimikierrosluvusta.
+Reset all dash indicator settings to their default values.: Palauta kaikki näytön
+  merkkivaloasetukset oletusarvoihin.
+Run a preview of the dash RPM and flag indicator patterns.: Käynnistä näytön RPM-
+  ja lippuvalokuvioiden esikatselu.
+Set colors that match your preferred flag meanings.: Aseta värit, jotka vastaavat
+  haluamiasi lippujen merkityksiä.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Käytä
+  erottuvia värejä kullekin kierroslukualueelle helppoa lukemista varten.
+Use the Early/Normal/Late presets as a starting point.: Käytä Aikainen/Normaali/Myöhäinen-esiasetuksia
+  lähtökohtana.
+Use this if LED timing or colors become inconsistent.: Käytä tätä, jos LED-ajoitus
+  tai värit muuttuvat epäjohdonmukaisiksi.
+Use to verify LED placement and colors without launching a game.: Käytä LED-valojen
+  sijainnin ja värien tarkistamiseen käynnistämättä peliä.
 Used only for the Test button preview.: Käytetään vain Testaa-painikkeen esikatselussa.
-No generic devices have been added to the detection fix list yet.: Yleisiä laitteita ei ole vielä lisätty tunnistuskorjausluetteloon.
-No suitable generic joysticks were found to add to the detection fix list.: Tunnistuskorjausluetteloon sopivia yleisiä peliohjaimia ei löytynyt.
-Return to the list of configured generic devices.: Palaa määritettyjen yleisten laitteiden luetteloon.
-Use after reviewing available joysticks to add to the detection fix list.: Käytä tarkasteltuasi saatavilla olevia peliohjaimia lisätäksesi ne tunnistuskorjausluetteloon.
-Calibrate the H-pattern shifter gate positions.: Kalibroi H-kaaviovaihdekepin vaihdeporttien asennot.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Noudata rivillä näkyvää järjestystä: R, 7., R, Vapaa.'
-Reset the H-pattern auto-blip settings to their default values.: Palauta H-kaavion automaattisen välikaasun asetukset oletusarvoihin.
-Use this if throttle blip behavior becomes inconsistent.: Käytä tätä, jos välikaasun toiminta muuttuu epätasaiseksi.
+No generic devices have been added to the detection fix list yet.: Yleisiä laitteita
+  ei ole vielä lisätty tunnistuskorjausluetteloon.
+No suitable generic joysticks were found to add to the detection fix list.: Tunnistuskorjausluetteloon
+  sopivia yleisiä peliohjaimia ei löytynyt.
+Return to the list of configured generic devices.: Palaa määritettyjen yleisten laitteiden
+  luetteloon.
+Use after reviewing available joysticks to add to the detection fix list.: Käytä tarkasteltuasi
+  saatavilla olevia peliohjaimia lisätäksesi ne tunnistuskorjausluetteloon.
+Calibrate the H-pattern shifter gate positions.: Kalibroi H-kaaviovaihdekepin vaihdeporttien
+  asennot.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Noudata rivillä näkyvää
+  järjestystä: R, 7., R, Vapaa.'
+Reset the H-pattern auto-blip settings to their default values.: Palauta H-kaavion
+  automaattisen välikaasun asetukset oletusarvoihin.
+Use this if throttle blip behavior becomes inconsistent.: Käytä tätä, jos välikaasun
+  toiminta muuttuu epätasaiseksi.
 Calibrate the handbrake input range.: Kalibroi käsijarrun syötealue.
-Handbrake response curve from raw input to game output.: Käsijarrun vastekäyrä raakasyötteestä pelin ulostuloon.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineaarinen 1:1-vasteelle; käytä muita esiasetuksia vain tiettyyn tuntumaan.
+Handbrake response curve from raw input to game output.: Käsijarrun vastekäyrä raakasyötteestä
+  pelin ulostuloon.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Lineaarinen
+  1:1-vasteelle; käytä muita esiasetuksia vain tiettyyn tuntumaan.
 Pull the handbrake fully once when prompted.: Vedä käsijarru pohjaan kerran pyydettäessä.
-Reset the handbrake settings to their default values.: Palauta käsijarrun asetukset oletusarvoihin.
-Use this if the handbrake response feels wrong after tuning.: Käytä tätä, jos käsijarrun vaste tuntuu väärältä säätöjen jälkeen.
-Show information about the Boxflat application and version.: Näytä tietoja Boxflat-sovelluksesta ja versiosta.
-Use to check the installed version and project links.: Käytä asennetun version ja projektilinkkien tarkistamiseen.
-Apply workarounds so some games detect MOZA devices correctly.: Käytä korjauksia, jotta tietyt pelit tunnistavat MOZA-laitteet oikein.
-Automatically load the default preset when Boxflat starts.: Lataa oletusesiasetus automaattisesti Boxflatin käynnistyessä.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Poista käytöstä Proton 10+:lla tai Wine 10+:lla; ota käyttöön vain, jos peli ei silti tunnista rattia.
-Enable if you want Boxflat available without manually launching it.: Ota käyttöön, jos haluat Boxflatin olevan käytettävissä käynnistämättä sitä erikseen.
-Enable if you want your default preset applied at startup.: Ota käyttöön, jos haluat oletusesiasetuksen aktivoituvan käynnistyksessä.
-Enable only when running on startup with background mode active.: Ota käyttöön vain, kun käynnistys kirjautuessa ja taustatila ovat aktiivisia.
-Enable to keep presets and device handling active.: Ota käyttöön pitääksesi esiasetukset ja laitehallinnan aktiivisena.
-Enter a number; click Read first to see the current value.: Syötä numero; napsauta ensin Lue nähdäksesi nykyisen arvon.
-Expose brake calibration controls in the Pedals panel.: Näytä jarrun kalibrointisäätimet Polkimet-paneelissa.
-Keep Boxflat running in the background after the window is closed.: Pidä Boxflat käynnissä taustalla ikkunan sulkemisen jälkeen.
-Only enable if you need to recalibrate brake limits; use with care.: Ota käyttöön vain, jos jarrurajat täytyy kalibroida uudelleen; käytä varoen.
-Read the current value, write a new value, or open the command database.: Lue nykyinen arvo, kirjoita uusi arvo tai avaa komentotietokanta.
-Serial command name to read or write.: Luettavan tai kirjoitettavan sarjakomennon nimi.
-Start Boxflat automatically when you log in.: Käynnistä Boxflat automaattisesti kirjautuessasi sisään.
+Reset the handbrake settings to their default values.: Palauta käsijarrun asetukset
+  oletusarvoihin.
+Use this if the handbrake response feels wrong after tuning.: Käytä tätä, jos käsijarrun
+  vaste tuntuu väärältä säätöjen jälkeen.
+Show information about the Boxflat application and version.: Näytä tietoja Boxflat-sovelluksesta
+  ja versiosta.
+Use to check the installed version and project links.: Käytä asennetun version ja
+  projektilinkkien tarkistamiseen.
+Apply workarounds so some games detect MOZA devices correctly.: Käytä korjauksia,
+  jotta tietyt pelit tunnistavat MOZA-laitteet oikein.
+Automatically load the default preset when Boxflat starts.: Lataa oletusesiasetus
+  automaattisesti Boxflatin käynnistyessä.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Poista
+  käytöstä Proton 10+:lla tai Wine 10+:lla; ota käyttöön vain, jos peli ei silti tunnista
+  rattia.
+Enable if you want Boxflat available without manually launching it.: Ota käyttöön,
+  jos haluat Boxflatin olevan käytettävissä käynnistämättä sitä erikseen.
+Enable if you want your default preset applied at startup.: Ota käyttöön, jos haluat
+  oletusesiasetuksen aktivoituvan käynnistyksessä.
+Enable only when running on startup with background mode active.: Ota käyttöön vain,
+  kun käynnistys kirjautuessa ja taustatila ovat aktiivisia.
+Enable to keep presets and device handling active.: Ota käyttöön pitääksesi esiasetukset
+  ja laitehallinnan aktiivisena.
+Enter a number; click Read first to see the current value.: Syötä numero; napsauta
+  ensin Lue nähdäksesi nykyisen arvon.
+Expose brake calibration controls in the Pedals panel.: Näytä jarrun kalibrointisäätimet
+  Polkimet-paneelissa.
+Keep Boxflat running in the background after the window is closed.: Pidä Boxflat käynnissä
+  taustalla ikkunan sulkemisen jälkeen.
+Only enable if you need to recalibrate brake limits; use with care.: Ota käyttöön
+  vain, jos jarrurajat täytyy kalibroida uudelleen; käytä varoen.
+Read the current value, write a new value, or open the command database.: Lue nykyinen
+  arvo, kirjoita uusi arvo tai avaa komentotietokanta.
+Serial command name to read or write.: Luettavan tai kirjoitettavan sarjakomennon
+  nimi.
+Start Boxflat automatically when you log in.: Käynnistä Boxflat automaattisesti kirjautuessasi
+  sisään.
 Start Boxflat without showing the main window.: Käynnistä Boxflat näyttämättä pääikkunaa.
 Use names from the serial command database.: Käytä sarjakomentotietokannan nimiä.
 Use only if you know what the command does.: Käytä vain, jos tiedät mitä komento tekee.
 Value to send with the write command.: Kirjoituskomennon mukana lähetettävä arvo.
-Use this if the pedal response feels wrong after tuning.: Käytä tätä, jos polkimen vaste tuntuu väärältä säätöjen jälkeen.
-Choose which device settings are included when saving or loading this preset.: Valitse, mitkä laiteasetukset sisällytetään tätä esiasetusta tallennettaessa tai ladattaessa.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Tuo Boxflatin .yml-esiasetustiedosto mistä tahansa tietokoneeltasi tai avaa esiasetuskansio.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Tuo jaettu .yml-esiasetustiedosto ja napsauta sitten Lataa ottaaksesi sen käyttöön Moza-laitteistossasi.
-Include only the devices you want the preset to control.: Sisällytä vain laitteet, joita haluat esiasetuksen ohjaavan.
-Make sure the desired devices are included before saving.: Varmista ennen tallennusta, että halutut laitteet on sisällytetty.
+Use this if the pedal response feels wrong after tuning.: Käytä tätä, jos polkimen
+  vaste tuntuu väärältä säätöjen jälkeen.
+Choose which device settings are included when saving or loading this preset.: Valitse,
+  mitkä laiteasetukset sisällytetään tätä esiasetusta tallennettaessa tai ladattaessa.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Tuo
+  Boxflatin .yml-esiasetustiedosto mistä tahansa tietokoneeltasi tai avaa esiasetuskansio.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Tuo
+  jaettu .yml-esiasetustiedosto ja napsauta sitten Lataa ottaaksesi sen käyttöön Moza-laitteistossasi.
+Include only the devices you want the preset to control.: Sisällytä vain laitteet,
+  joita haluat esiasetuksen ohjaavan.
+Make sure the desired devices are included before saving.: Varmista ennen tallennusta,
+  että halutut laitteet on sisällytetty.
 Name for the preset being saved.: Tallennettavan esiasetuksen nimi.
-Save the current device settings as a preset with the given name.: Tallenna nykyiset laiteasetukset esiasetukseksi annetulla nimellä.
-Use a descriptive name that identifies the car or game.: Käytä kuvaavaa nimeä, josta tunnistaa auton tai pelin.
-Color of the first sequential shifter LED.: Sekventiaalisen vaihdekepin ensimmäisen LED-valon väri.
-Color of the second sequential shifter LED.: Sekventiaalisen vaihdekepin toisen LED-valon väri.
-Reset the sequential shifter settings to their default values.: Palauta sekventiaalisen vaihdekepin asetukset oletusarvoihin.
-Use this if shift direction or LED behavior becomes inconsistent.: Käytä tätä, jos vaihtosuunta tai LED-toiminta muuttuu epäjohdonmukaiseksi.
-Reset all multifunction stalk compatibility settings to their default values.: Palauta kaikki monitoimiviiksien yhteensopivuusasetukset oletusarvoihin.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Käytä tätä, jos vilkut, ajovalot tai pyyhkijät toimivat odottamattomasti.
+Save the current device settings as a preset with the given name.: Tallenna nykyiset
+  laiteasetukset esiasetukseksi annetulla nimellä.
+Use a descriptive name that identifies the car or game.: Käytä kuvaavaa nimeä, josta
+  tunnistaa auton tai pelin.
+Color of the first sequential shifter LED.: Sekventiaalisen vaihdekepin ensimmäisen
+  LED-valon väri.
+Color of the second sequential shifter LED.: Sekventiaalisen vaihdekepin toisen LED-valon
+  väri.
+Reset the sequential shifter settings to their default values.: Palauta sekventiaalisen
+  vaihdekepin asetukset oletusarvoihin.
+Use this if shift direction or LED behavior becomes inconsistent.: Käytä tätä, jos
+  vaihtosuunta tai LED-toiminta muuttuu epäjohdonmukaiseksi.
+Reset all multifunction stalk compatibility settings to their default values.: Palauta
+  kaikki monitoimiviiksien yhteensopivuusasetukset oletusarvoihin.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Käytä tätä,
+  jos vilkut, ajovalot tai pyyhkijät toimivat odottamattomasti.
 Calibrate the analog clutch paddle range.: Kalibroi analogisten kytkinläppien liikealue.
 Color of the idle LED effect on the wheel.: Ratin lepotilan LED-tehosteen väri.
 Colors of the RGB buttons on the wheel.: Ratin RGB-painikkeiden värit.
-Colors of the RPM indicator LEDs from low to high engine speed.: RPM-merkkivalojen värit matalista korkeisiin kierroslukuihin.
-Colors of the additional TSW/Racing-style button cluster.: Lisätyn TSW-/Racing-tyylisen painikeryhmän värit.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemetriatestin vilkuntajakson värit. Näitä ei tallenneta rattiin.
-Copy the current telemetry idle effect and interval to the button idle settings.: Kopioi nykyinen telemetrian lepotilatehoste ja -väli painikkeiden lepotila-asetuksiin.
-Follow the on-screen instructions and fully depress both paddles.: Noudata näytön ohjeita ja paina molemmat läpät pohjaan.
+Colors of the RPM indicator LEDs from low to high engine speed.: RPM-merkkivalojen
+  värit matalista korkeisiin kierroslukuihin.
+Colors of the additional TSW/Racing-style button cluster.: Lisätyn TSW-/Racing-tyylisen
+  painikeryhmän värit.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Telemetriatestin
+  vilkuntajakson värit. Näitä ei tallenneta rattiin.
+Copy the current telemetry idle effect and interval to the button idle settings.: Kopioi
+  nykyinen telemetrian lepotilatehoste ja -väli painikkeiden lepotila-asetuksiin.
+Follow the on-screen instructions and fully depress both paddles.: Noudata näytön
+  ohjeita ja paina molemmat läpät pohjaan.
 Green (low), Red (mid), Blue (high): Vihreä (matala), Punainen (keski), Sininen (korkea)
-Only visible on wheels that have the extra TSW buttons.: Näkyvissä vain rateissa, joissa on ylimääräiset TSW-painikkeet.
-Reset all wheel settings to their default values.: Palauta kaikki ratin asetukset oletusarvoihin.
-Run a preview of the RPM and button LED telemetry patterns.: Käynnistä RPM- ja painike-LED-valojen telemetriakuvioiden esikatselu.
-Set per-button colors to help identify controls in the dark.: Aseta painikekohtaiset värit helpottaaksesi säätimien tunnistamista pimeässä.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Käytä tätä, jos LEDien, läppien tai painikkeiden toiminta muuttuu epäjohdonmukaiseksi.
-Use this to keep button and RPM idle animations consistent.: Käytä tätä pitääksesi painikkeiden ja RPM:n lepotila-animaatiot yhtenäisinä.
+Only visible on wheels that have the extra TSW buttons.: Näkyvissä vain rateissa,
+  joissa on ylimääräiset TSW-painikkeet.
+Reset all wheel settings to their default values.: Palauta kaikki ratin asetukset
+  oletusarvoihin.
+Run a preview of the RPM and button LED telemetry patterns.: Käynnistä RPM- ja painike-LED-valojen
+  telemetriakuvioiden esikatselu.
+Set per-button colors to help identify controls in the dark.: Aseta painikekohtaiset
+  värit helpottaaksesi säätimien tunnistamista pimeässä.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Käytä tätä, jos
+  LEDien, läppien tai painikkeiden toiminta muuttuu epäjohdonmukaiseksi.
+Use this to keep button and RPM idle animations consistent.: Käytä tätä pitääksesi
+  painikkeiden ja RPM:n lepotila-animaatiot yhtenäisinä.
 White: Valkoinen
-White or any dim color to avoid distraction.: Valkoinen tai mikä tahansa hillitty väri häiriön välttämiseksi.
-Calibrate the analog clutch paddle range for older wheel firmware.: Kalibroi analogisten kytkinläppien liikealue vanhemmalle ratin laiteohjelmistolle.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Vanhan ratin RPM-merkkivalojen värit matalista korkeisiin kierroslukuihin.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Ratin merkkivalotestin vilkuntajakson värit. Näitä ei tallenneta rattiin.
-Reset all old-wheel settings to their default values.: Palauta kaikki vanhan ratin asetukset oletusarvoihin.
-Run a preview of the older wheel's RPM LED patterns.: Käynnistä vanhan ratin RPM-LED-kuvioiden esikatselu.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Käytä tätä, jos LEDien, läppien tai painikkeiden toiminta vanhassa ratissa muuttuu epäjohdonmukaiseksi.
+White or any dim color to avoid distraction.: Valkoinen tai mikä tahansa hillitty
+  väri häiriön välttämiseksi.
+Calibrate the analog clutch paddle range for older wheel firmware.: Kalibroi analogisten
+  kytkinläppien liikealue vanhemmalle ratin laiteohjelmistolle.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Vanhan
+  ratin RPM-merkkivalojen värit matalista korkeisiin kierroslukuihin.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Ratin
+  merkkivalotestin vilkuntajakson värit. Näitä ei tallenneta rattiin.
+Reset all old-wheel settings to their default values.: Palauta kaikki vanhan ratin
+  asetukset oletusarvoihin.
+Run a preview of the older wheel's RPM LED patterns.: Käynnistä vanhan ratin RPM-LED-kuvioiden
+  esikatselu.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Käytä
+  tätä, jos LEDien, läppien tai painikkeiden toiminta vanhassa ratissa muuttuu epäjohdonmukaiseksi.
 Language changed: Kieli vaihdettu
-Restart qBoxflat now to apply the selected language?: Käynnistetäänkö qBoxflat nyt uudelleen valitun kielen ottamiseksi käyttöön?
-You can keep using qBoxflat and restart later.: Voit jatkaa qBoxflatin käyttöä ja käynnistää sen uudelleen myöhemmin.
+Restart qBoxflat now to apply the selected language?: Käynnistetäänkö qBoxflat nyt
+  uudelleen valitun kielen ottamiseksi käyttöön?
+You can keep using qBoxflat and restart later.: Voit jatkaa qBoxflatin käyttöä ja
+  käynnistää sen uudelleen myöhemmin.
 Restart now: Käynnistä nyt
 Later: Myöhemmin
 Restart failed: Uudelleenkäynnistys epäonnistui
-qBoxflat could not be restarted. Please start it again manually.: qBoxflatia ei voitu käynnistää uudelleen. Käynnistä se uudelleen manuaalisesti.
+qBoxflat could not be restarted. Please start it again manually.: qBoxflatia ei voitu
+  käynnistää uudelleen. Käynnistä se uudelleen manuaalisesti.
 Apply the selected language now?: Otetaanko valittu kieli käyttöön nyt?
 Apply now: Ota käyttöön nyt
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +966,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Qt-sovitus: {author}'
+Community software for Moza Racing: Community software for Moza Racing

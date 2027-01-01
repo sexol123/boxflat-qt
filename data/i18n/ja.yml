@@ -56,7 +56,6 @@ Preset loaded: プリセットを読み込みました
 Running in the background: バックグラウンドで実行中
 You can disable this behavior in Other settings: この動作は「その他」の設定で無効にできます
 Moza Racing software suite — Qt6/KDE edition: Moza Racing ソフトウェアスイート — Qt6/KDE エディション
-'Qt/KDE port: {author}': 'Qt/KDE 移植: {author}'
 'Upstream Boxflat: {author}': 'オリジナル Boxflat: {author}'
 'License: {license}': 'ライセンス: {license}'
 Links: リンク
@@ -775,3 +774,5 @@ Clutch response curve from raw input to game output.: 生入力からゲーム�
   踏み始めは繊細な操作のために穏やかで、後半で急速に立ち上がります。'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': '放物線カーブ:
   踏み始めに強く素早い応答を示し、全開に向けて緩やかになります。'
+'Qt port: {author}': 'Qt 移植: {author}'
+Community software for Moza Racing: Community software for Moza Racing

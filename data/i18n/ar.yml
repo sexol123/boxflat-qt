@@ -54,9 +54,9 @@ Quit: خروج
 Preset loaded: تم تحميل الإعداد المسبق
 'Active preset: {preset}': 'الإعداد المسبق النشط: {preset}'
 Running in the background: يعمل في الخلفية
-You can disable this behavior in Other settings: يمكنك تعطيل هذا السلوك من إعدادات أخرى
+You can disable this behavior in Other settings: يمكنك تعطيل هذا السلوك من إعدادات
+  أخرى
 Moza Racing software suite — Qt6/KDE edition: حزمة برامج Moza Racing — إصدار Qt6/KDE
-'Qt/KDE port: {author}': 'تكييف Qt/KDE: {author}'
 'Upstream Boxflat: {author}': 'مشروع Boxflat الأصلي: {author}'
 'License: {license}': 'الترخيص: {license}'
 Links: الروابط
@@ -133,7 +133,8 @@ For the mobile app: لتطبيق الهاتف المحمول
 Base FH5 compatibility mode: وضع توافق القاعدة مع FH5
 Pedals FH5 compatibility mode: وضع توافق الدواسات مع FH5
 Please, disable this on Linux: يرجى تعطيل هذا على Linux
-Load default preset on application startup: تحميل الإعداد المسبق الافتراضي عند بدء التطبيق
+Load default preset on application startup: تحميل الإعداد المسبق الافتراضي عند بدء
+  التطبيق
 Enable Brake Calibration: تفعيل معايرة الفرامل
 Do it at your own risk: على مسؤوليتك الخاصة
 Enable Moza detection fixes: تفعيل إصلاحات اكتشاف Moza
@@ -145,7 +146,8 @@ Language: اللغة
 Restart qBoxflat to apply language changes: أعد تشغيل qBoxflat لتطبيق تغييرات اللغة
 Automatic (system): تلقائي (النظام)
 Select the interface language.: اختر لغة الواجهة.
-Use Automatic to follow your system locale, or choose a specific language.: استخدم التلقائي لمتابعة لغة النظام، أو اختر لغة محددة.
+Use Automatic to follow your system locale, or choose a specific language.: استخدم
+  التلقائي لمتابعة لغة النظام، أو اختر لغة محددة.
 Tray icon: أيقونة صينية النظام
 Match system theme or pick a specific icon: مطابقة سمة النظام أو اختيار أيقونة محددة
 Automatic (follow theme): تلقائي (تتبع السمة)
@@ -153,7 +155,8 @@ Monochrome light: أحادي اللون فاتح
 Monochrome dark: أحادي اللون داكن
 Full color (app icon): ملون بالكامل (أيقونة التطبيق)
 Select the system tray icon style.: اختر نمط أيقونة صينية النظام.
-Use Automatic to match light and dark panels, or pick a fixed icon.: استخدم التلقائي لمطابقة الألواح الفاتحة والداكنة، أو اختر أيقونة ثابتة.
+Use Automatic to match light and dark panels, or pick a fixed icon.: استخدم التلقائي
+  لمطابقة الألواح الفاتحة والداكنة، أو اختر أيقونة ثابتة.
 Custom command: أمر مخصص
 Command name: اسم الأمر
 Value: القيمة
@@ -181,8 +184,10 @@ Preset Name: اسم الإعداد المسبق
 Preset files: ملفات الإعدادات المسبقة
 Preset list: قائمة الإعدادات المسبقة
 No presets saved yet: لا توجد إعدادات مسبقة محفوظة بعد
-Import a .yml preset from disk or open the presets folder: استورد إعداداً مسبقاً .yml من القرص أو افتح مجلد الإعدادات
-Save your current settings above or import a .yml preset: احفظ إعداداتك الحالية أعلاه أو استورد ملف .yml
+Import a .yml preset from disk or open the presets folder: استورد إعداداً مسبقاً .yml
+  من القرص أو افتح مجلد الإعدادات
+Save your current settings above or import a .yml preset: احفظ إعداداتك الحالية أعلاه
+  أو استورد ملف .yml
 Indicator modes: أوضاع المؤشرات
 RPM settings: إعدادات RPM
 Timings: التوقيتات
@@ -258,7 +263,8 @@ Flag Default Colors: ألوان الأعلام الافتراضية
 Flags: الأعلام
 Flags Indicator: مؤشر الأعلام
 Follow instructions here: اتبع التعليمات هنا
-For games that only have on/off headlights: للألعاب التي تحتوي فقط على تشغيل/إيقاف المصابيح
+For games that only have on/off headlights: للألعاب التي تحتوي فقط على تشغيل/إيقاف
+  المصابيح
 Game FFB to Output FFB ratio: نسبة FFB اللعبة إلى FFB الخارج
 General mode: الوضع العام
 Hold button as long as signal is active: أبقِ الزر مضغوطاً طالما الإشارة نشطة
@@ -292,7 +298,8 @@ RPM Indicator Mode: وضع مؤشر RPM
 RPM Indicator Timing: توقيت مؤشر RPM
 RPM Mode: وضع RPM
 Rear wiper as ignition: الماسحة الخلفية كزر تشغيل
-Repaired non-monotonic handbrake response curve: تم إصلاح منحنى استجابة فرامل اليد غير الرتيب
+Repaired non-monotonic handbrake response curve: تم إصلاح منحنى استجابة فرامل اليد
+  غير الرتيب
 Rotary Encoder Mode: وضع المشفر الدوار
 S1 Color: لون S1
 S2 Color: لون S2
@@ -308,34 +315,43 @@ Throttle blip: دعسة وقود سريعة
 Timeout minutes: مهلة الانتظار (دقائق)
 Unsupported in firmware: غير مدعوم في البرنامج الثابت
 Up/Down instead of discrete buttons: أعلى/أسفل بدلاً من أزرار منفصلة
-Use the same buttons as paddle shifters. Works with USB now!: استخدم نفس أزرار عتلات التعشيق. يعمل عبر USB الآن!
+Use the same buttons as paddle shifters. Works with USB now!: استخدم نفس أزرار عتلات
+  التعشيق. يعمل عبر USB الآن!
 Very loud over 20: مرتفع جداً فوق 20
 We are so in sync!: متزامنان تماماً!
 Wheel indicator test: اختبار مؤشرات عجلة القيادة
 Wipers alternative: بديل ماسحات الزجاج
-'"Improves" FFB by interpolating between values.': '"يحسّن" FFB عبر الاستيفاء بين القيم.'
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0% = الزاوية فقط؛ 100% = خلية الحمل فقط. اضبطه على 100% إذا كان لديك طقم خلية حمل.
+'"Improves" FFB by interpolating between values.': '"يحسّن" FFB عبر الاستيفاء بين
+  القيم.'
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0%
+  = الزاوية فقط؛ 100% = خلية الحمل فقط. اضبطه على 100% إذا كان لديك طقم خلية حمل.
 0 – 30 min: 0 – 30 دقيقة
 10 for a centered curve.: 10 لمنحنى متمركز.
 10 for daytime; lower in a dark room.: 10 للنهار؛ خفّضه في الغرفة المظلمة.
 10 min: 10 دقائق
-10 min, or 0 to keep idle lighting always off.: 10 دقائق، أو 0 لإبقاء إضاءة الخمول مطفأة دائماً.
+10 min, or 0 to keep idle lighting always off.: 10 دقائق، أو 0 لإبقاء إضاءة الخمول
+  مطفأة دائماً.
 100 % for a linear brake curve.: 100% لمنحنى فرامل خطي.
 100 % for a linear clutch curve.: 100% لمنحنى قابض خطي.
 100 % for a linear curve.: 100% لمنحنى خطي.
 100 % for a linear throttle curve.: 100% لمنحنى وقود خطي.
 100 % for daytime; lower at night.: 100% للنهار؛ خفّضه ليلاً.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100% لمعظم المستخدمين؛ خفّضه فقط إذا كانت العجلة قوية جداً. جرّب 95% إذا لم يعمل FFB.
-100 % if the game uses a centering spring; lower otherwise.: 100% إذا كانت اللعبة تستخدم نابض التوسيط؛ أقل في الحالات الأخرى.
-100–300 ms is typical; shorter for fast gearboxes.: 100–300 مللي ثانية معتاد؛ أقصر لنواقل الحركة السريعة.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 لعجلات KS/GS؛ طابق العلامة المقترحة لعجلتك.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100%
+  لمعظم المستخدمين؛ خفّضه فقط إذا كانت العجلة قوية جداً. جرّب 95% إذا لم يعمل FFB.
+100 % if the game uses a centering spring; lower otherwise.: 100% إذا كانت اللعبة
+  تستخدم نابض التوسيط؛ أقل في الحالات الأخرى.
+100–300 ms is typical; shorter for fast gearboxes.: 100–300 مللي ثانية معتاد؛ أقصر
+  لنواقل الحركة السريعة.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 لعجلات KS/GS؛
+  طابق العلامة المقترحة لعجلتك.
 120 kph is a safe starting point.: 120 كم/س نقطة بداية آمنة.
 15 for daytime; lower at night.: 15 للنهار؛ خفّضه ليلاً.
 20 % for a linear brake curve.: 20% لمنحنى فرامل خطي.
 20 % for a linear clutch curve.: 20% لمنحنى قابض خطي.
 20 % for a linear curve.: 20% لمنحنى خطي.
 20 % for a linear throttle curve.: 20% لمنحنى وقود خطي.
-20 or lower; the base speaker can be very loud above 20.: 20 أو أقل؛ قد يكون مكبر صوت القاعدة صاخباً جداً فوق 20.
+20 or lower; the base speaker can be very loud above 20.: 20 أو أقل؛ قد يكون مكبر
+  صوت القاعدة صاخباً جداً فوق 20.
 250 is a balanced starting point.: 250 نقطة بداية متوازنة.
 250 ms for a clear but not distracting blink.: 250 مللي ثانية لوميض واضح وغير مشتت.
 2500 ms for a gentle effect.: 2500 مللي ثانية لتأثير لطيف.
@@ -344,7 +360,8 @@ Wipers alternative: بديل ماسحات الزجاج
 40 % for a linear clutch curve.: 40% لمنحنى قابض خطي.
 40 % for a linear curve.: 40% لمنحنى خطي.
 40 % for a linear throttle curve.: 40% لمنحنى وقود خطي.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 متوازن؛ أقل لإحساس أنعم، أعلى لتفاصيل أكثر.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 متوازن؛ أقل لإحساس
+  أنعم، أعلى لتفاصيل أكثر.
 50 % is a balanced starting point.: 50% نقطة بداية متوازنة.
 50 %; adjust to taste.: 50%؛ اضبطه حسب رغبتك.
 50 %; increase for more tire scrub feel.: 50%؛ زِده لإحساس أكبر باحتكاك الإطارات.
@@ -358,45 +375,73 @@ Wipers alternative: بديل ماسحات الزجاج
 80 % for a linear clutch curve.: 80% لمنحنى قابض خطي.
 80 % for a linear curve.: 80% لمنحنى خطي.
 80 % for a linear throttle curve.: 80% لمنحنى وقود خطي.
-Activation threshold when the handbrake is in Button mode.: عتبة التفعيل عندما تكون فرامل اليد في وضع الزر.
-Adjust the strength of each force feedback frequency band.: اضبط قوة كل نطاق ترددي لردود الفعل القوية (FFB).
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: استخدم شريط حساسية الطريق لتطبيق إعداد مسبق، ثم اضبط كل نطاق بدقة.
-Adjust to match your car's clutch engagement point.: اضبطه ليطابق نقطة تعشيق القابض في سيارتك.
+Activation threshold when the handbrake is in Button mode.: عتبة التفعيل عندما تكون
+  فرامل اليد في وضع الزر.
+Adjust the strength of each force feedback frequency band.: اضبط قوة كل نطاق ترددي
+  لردود الفعل القوية (FFB).
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: استخدم
+  شريط حساسية الطريق لتطبيق إعداد مسبق، ثم اضبط كل نطاق بدقة.
+Adjust to match your car's clutch engagement point.: اضبطه ليطابق نقطة تعشيق القابض
+  في سيارتك.
 All off: إطفاء الكل
-Automatically blip the throttle on downshifts with an H-pattern shifter.: دعسة وقود تلقائية عند خفض الترس باستخدام ناقل الحركة بنمط H.
-Axis for analog control; Button if your game only supports digital handbrake input.: محور للتحكم التناظري؛ زر إذا كانت لعبتك تدعم الإدخال الرقمي فقط لفرامل اليد.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: دعسة وقود
+  تلقائية عند خفض الترس باستخدام ناقل الحركة بنمط H.
+Axis for analog control; Button if your game only supports digital handbrake input.: محور
+  للتحكم التناظري؛ زر إذا كانت لعبتك تدعم الإدخال الرقمي فقط لفرامل اليد.
 Bite point for the split clutch paddles.: نقطة الالتقاط لعتلات القابض المنفصلة.
-Blend between angle sensor and load cell for brake input.: المزج بين مستشعر الزاوية وخلية الحمل لإدخال الفرامل.
-Blink interval for the RPM indicator in milliseconds.: فترة وميض مؤشر RPM بالمللي ثانية.
-Blink interval for the button idle LED effect.: فترة الوميض لتأثير LED للأزرار في وضع الخمول.
+Blend between angle sensor and load cell for brake input.: المزج بين مستشعر الزاوية
+  وخلية الحمل لإدخال الفرامل.
+Blink interval for the RPM indicator in milliseconds.: فترة وميض مؤشر RPM بالمللي
+  ثانية.
+Blink interval for the button idle LED effect.: فترة الوميض لتأثير LED للأزرار في
+  وضع الخمول.
 Blink interval for the idle LED effect.: فترة الوميض لتأثير LED في وضع الخمول.
-Blink interval for the older wheel's RPM indicator in milliseconds.: فترة وميض مؤشر RPM لعجلة القيادة القديمة بالمللي ثانية.
-Blink interval for the telemetry idle LED effect.: فترة الوميض لتأثير LED للقياس عن بُعد في وضع الخمول.
-Calibrate automatically using the Calibration button.: المعايرة تلقائياً باستخدام زر المعايرة.
+Blink interval for the older wheel's RPM indicator in milliseconds.: فترة وميض مؤشر
+  RPM لعجلة القيادة القديمة بالمللي ثانية.
+Blink interval for the telemetry idle LED effect.: فترة الوميض لتأثير LED للقياس عن
+  بُعد في وضع الخمول.
+Calibrate automatically using the Calibration button.: المعايرة تلقائياً باستخدام
+  زر المعايرة.
 Choose by ear; preview with the Play button.: اختر بالسماع؛ عاين باستخدام زر التشغيل.
 Choose how the RPM LEDs are controlled.: اختر طريقة التحكم بمصابيح RPM.
 Choose how the clutch paddles behave.: اختر سلوك عتلات القابض.
 Choose how the dash RPM LEDs are controlled.: اختر طريقة التحكم بمصابيح RPM للشاشة.
 Choose how the dash flag LEDs are controlled.: اختر طريقة التحكم بمصابيح الأعلام للشاشة.
-Choose how the older wheel's RPM LEDs are controlled.: اختر طريقة التحكم بمصابيح RPM لعجلة القيادة القديمة.
-Choose whether the handbrake is read as an analog axis or a digital button.: اختر ما إذا كانت فرامل اليد تُقرأ كمحور تناظري أو زر رقمي.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: محافظ (هدف 50 °C) لتشغيل أهدأ؛ متقدم (60 °C) لأداء مستدام.
+Choose how the older wheel's RPM LEDs are controlled.: اختر طريقة التحكم بمصابيح RPM
+  لعجلة القيادة القديمة.
+Choose whether the handbrake is read as an analog axis or a digital button.: اختر
+  ما إذا كانت فرامل اليد تُقرأ كمحور تناظري أو زر رقمي.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: محافظ
+  (هدف 50 °C) لتشغيل أهدأ؛ متقدم (60 °C) لأداء مستدام.
 Constant: ثابت
-Buttons for most sims; Knob if the game supports encoder input.: أزرار لمعظم المحاكيات؛ قرص دوار إذا كانت اللعبة تدعم إدخال المشفر.
-Cycle through headlight modes instead of using discrete buttons.: التنقل عبر أوضاع المصابيح الأمامية بدلاً من استخدام أزرار منفصلة.
-Cycle through wiper modes instead of using discrete buttons.: التنقل عبر أوضاع ماسحات الزجاج بدلاً من استخدام أزرار منفصلة.
-D-Pad for menu navigation; Buttons for extra inputs.: D-Pad للتنقل في القوائم؛ أزرار لإدخالات إضافية.
+Buttons for most sims; Knob if the game supports encoder input.: أزرار لمعظم المحاكيات؛
+  قرص دوار إذا كانت اللعبة تدعم إدخال المشفر.
+Cycle through headlight modes instead of using discrete buttons.: التنقل عبر أوضاع
+  المصابيح الأمامية بدلاً من استخدام أزرار منفصلة.
+Cycle through wiper modes instead of using discrete buttons.: التنقل عبر أوضاع ماسحات
+  الزجاج بدلاً من استخدام أزرار منفصلة.
+D-Pad for menu navigation; Buttons for extra inputs.: D-Pad للتنقل في القوائم؛ أزرار
+  لإدخالات إضافية.
 Damping applied at high wheel speeds.: التخميد المطبق عند سرعات الدوران العالية.
 Damping effect generated by the wheel base.: تأثير التخميد الناتج عن قاعدة العجلة.
-Disable if you do not use the MOZA mobile app.: عطّله إذا كنت لا تستخدم تطبيق MOZA للهاتف.
-Disable on Linux; only enable if FH5 fails to detect the base.: عطّله على Linux؛ فعّله فقط إذا فشلت FH5 في اكتشاف القاعدة.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: عطّله على Linux؛ فعّله فقط إذا فشلت FH5 في اكتشاف الدواسات.
-Emulate a single quick wipe when a wiper mode is activated.: محاكاة مسحة سريعة واحدة عند تفعيل وضع الماسحة.
-Enable Bluetooth on the wheel base for the mobile app.: تفعيل البلوتوث على قاعدة العجلة لتطبيق الهاتف.
-Enable Forza Horizon 5 compatibility mode on the pedals.: تفعيل وضع توافق Forza Horizon 5 على الدواسات.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: تفعيل وضع توافق Forza Horizon 5 على قاعدة العجلة.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'تفعيل خرج Force Feedback. (حالة المفتاح معكوسة داخلياً: تشغيل يعني أن FFB نشط.)'
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: تفعيل حماية ترك اليدين لتقليل حركة العجلة غير المرغوبة عند إفلاتها.
+Disable if you do not use the MOZA mobile app.: عطّله إذا كنت لا تستخدم تطبيق MOZA
+  للهاتف.
+Disable on Linux; only enable if FH5 fails to detect the base.: عطّله على Linux؛ فعّله
+  فقط إذا فشلت FH5 في اكتشاف القاعدة.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: عطّله على Linux؛
+  فعّله فقط إذا فشلت FH5 في اكتشاف الدواسات.
+Emulate a single quick wipe when a wiper mode is activated.: محاكاة مسحة سريعة واحدة
+  عند تفعيل وضع الماسحة.
+Enable Bluetooth on the wheel base for the mobile app.: تفعيل البلوتوث على قاعدة العجلة
+  لتطبيق الهاتف.
+Enable Forza Horizon 5 compatibility mode on the pedals.: تفعيل وضع توافق Forza Horizon
+  5 على الدواسات.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: تفعيل وضع توافق Forza
+  Horizon 5 على قاعدة العجلة.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': 'تفعيل
+  خرج Force Feedback. (حالة المفتاح معكوسة داخلياً: تشغيل يعني أن FFB نشط.)'
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: تفعيل
+  حماية ترك اليدين لتقليل حركة العجلة غير المرغوبة عند إفلاتها.
 Enable the base status LED.: تفعيل مصباح حالة القاعدة.
 Fan and thermal control strategy.: استراتيجية المروحة والتحكم الحراري.
 Friction effect generated by the wheel base.: تأثير الاحتكاك الناتج عن قاعدة العجلة.
@@ -405,44 +450,64 @@ Gain for game-generated friction effects.: كسب تأثيرات الاحتكا�
 Gain for game-generated inertia effects.: كسب تأثيرات القصور الذاتي الناتجة عن اللعبة.
 Gain for game-generated spring effects.: كسب تأثيرات النابض الناتجة عن اللعبة.
 Global road texture and detail sensitivity.: الحساسية العامة لتفاصيل وملمس الطريق.
-Keep game FFB active when the soft limit is engaged.: إبقاء FFB اللعبة نشطاً عند تفعيل الحد الناعم.
+Keep game FFB active when the soft limit is engaged.: إبقاء FFB اللعبة نشطاً عند تفعيل
+  الحد الناعم.
 Maximum rotational speed of the wheel.: أقصى سرعة دوران لعجلة القيادة.
 Maximum torque output delivered by the wheel base.: أقصى خرج عزم تقدمه قاعدة العجلة.
-NEVER use it. It actually breaks FFB in a lot of games: لا تستخدمه أبداً. إنه يعطّل FFB فعلياً في الكثير من الألعاب
+NEVER use it. It actually breaks FFB in a lot of games: لا تستخدمه أبداً. إنه يعطّل
+  FFB فعلياً في الكثير من الألعاب
 Overall strength of game force feedback.: القوة الإجمالية لـ Force Feedback من اللعبة.
 Put the wheel base into standby mode.: وضع قاعدة العجلة في وضع الاستعداد.
 Reverse the direction of force feedback.: عكس اتجاه Force Feedback.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: تعيين نقطة مركز العجلة. أدر العجلة إلى المركز المطلوب ثم اضغط توسيط.
-Total rotation angle from lock to lock.: زاوية الدوران الكلية من أقصى اليسار إلى أقصى اليمين.
-Speed at which high-speed damping begins to apply.: السرعة التي يبدأ عندها تطبيق التخميد عالي السرعة.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: تعيين
+  نقطة مركز العجلة. أدر العجلة إلى المركز المطلوب ثم اضغط توسيط.
+Total rotation angle from lock to lock.: زاوية الدوران الكلية من أقصى اليسار إلى أقصى
+  اليمين.
+Speed at which high-speed damping begins to apply.: السرعة التي يبدأ عندها تطبيق التخميد
+  عالي السرعة.
 Spring effect pulling the wheel to center.: تأثير نابض يسحب العجلة نحو المنتصف.
-Stiffness of the soft limit at the rotation boundary.: صلابة الحد الناعم عند حدود الدوران.
+Stiffness of the soft limit at the rotation boundary.: صلابة الحد الناعم عند حدود
+  الدوران.
 Strength of the soft limit effect.: قوة تأثير الحد الناعم.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: جرّب الوضع 1 أولاً؛ انتقل إلى الوضع 2 إذا استمرت الاهتزازات.
-Use sparingly; too much damping makes the wheel feel muddy.: استخدمه باعتدال؛ التخميد الزائد يجعل العجلة ثقيلة الإحساس.
-Leave at 0 % unless high-speed rotation feels unstable.: اتركه عند 0% ما لم يبدُ الدوران السريع غير مستقر.
-Leave at 100 % unless you need to limit wheel spin.: اتركه عند 100% ما لم تحتج إلى تقييد سرعة دوران العجلة.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: جرّب الوضع 1 أولاً؛ انتقل
+  إلى الوضع 2 إذا استمرت الاهتزازات.
+Use sparingly; too much damping makes the wheel feel muddy.: استخدمه باعتدال؛ التخميد
+  الزائد يجعل العجلة ثقيلة الإحساس.
+Leave at 0 % unless high-speed rotation feels unstable.: اتركه عند 0% ما لم يبدُ الدوران
+  السريع غير مستقر.
+Leave at 100 % unless you need to limit wheel spin.: اتركه عند 100% ما لم تحتج إلى
+  تقييد سرعة دوران العجلة.
 Start at 100 %.: ابدأ عند 100%.
-Start at 100 %; cut rumble by lowering this band.: ابدأ عند 100%؛ خفّف الاهتزاز بخفض هذا النطاق.
-Start at 100 %; raise slightly for more high-frequency detail.: ابدأ عند 100%؛ ارفعه قليلاً لمزيد من التفاصيل عالية التردد.
+Start at 100 %; cut rumble by lowering this band.: ابدأ عند 100%؛ خفّف الاهتزاز بخفض
+  هذا النطاق.
+Start at 100 %; raise slightly for more high-frequency detail.: ابدأ عند 100%؛ ارفعه
+  قليلاً لمزيد من التفاصيل عالية التردد.
 Start at 80 % and adjust per game.: ابدأ عند 80% واضبطه حسب كل لعبة.
-Keep on unless debugging or using an E-Stop.: أبقه مفعلاً ما لم تكن تصحح الأخطاء أو تستخدم E-Stop.
+Keep on unless debugging or using an E-Stop.: أبقه مفعلاً ما لم تكن تصحح الأخطاء أو
+  تستخدم E-Stop.
 Keep off during normal use.: أبقه معطلاً أثناء الاستخدام العادي.
-Off; enable only if a specific game inverts FFB.: إيقاف؛ فعّله فقط إذا كانت لعبة معينة تعكس FFB.
-Off for normal operation; enable only if the pedal input is inverted.: إيقاف للتشغيل العادي؛ فعّله فقط إذا كان إدخال الدواسة معكوساً.
-Off for normal operation; enable only if the input is inverted.: إيقاف للتشغيل العادي؛ فعّله فقط إذا كان الإدخال معكوساً.
-Off for normal operation; enable only if upshift/downshift are swapped.: إيقاف للتشغيل العادي؛ فعّله فقط إذا كان رفع/خفض الترس معكوسين.
+Off; enable only if a specific game inverts FFB.: إيقاف؛ فعّله فقط إذا كانت لعبة معينة
+  تعكس FFB.
+Off for normal operation; enable only if the pedal input is inverted.: إيقاف للتشغيل
+  العادي؛ فعّله فقط إذا كان إدخال الدواسة معكوساً.
+Off for normal operation; enable only if the input is inverted.: إيقاف للتشغيل العادي؛
+  فعّله فقط إذا كان الإدخال معكوساً.
+Off for normal operation; enable only if upshift/downshift are swapped.: إيقاف للتشغيل
+  العادي؛ فعّله فقط إذا كان رفع/خفض الترس معكوسين.
 Reverse the brake pedal direction.: عكس اتجاه دواسة الفرامل.
 Reverse the clutch pedal direction.: عكس اتجاه دواسة القابض.
 Reverse the throttle pedal direction.: عكس اتجاه دواسة الوقود.
 Reverse the handbrake input direction.: عكس اتجاه إدخال فرامل اليد.
-Reverse the shift direction of the sequential shifter.: عكس اتجاه التعشيق لناقل الحركة التتابعي.
+Reverse the shift direction of the sequential shifter.: عكس اتجاه التعشيق لناقل الحركة
+  التتابعي.
 'On': تشغيل
 Play a startup sound when the base powers on.: تشغيل صوت بدء التشغيل عند تشغيل القاعدة.
-Play the selected startup music track now.: تشغيل مقطوعة موسيقى بدء التشغيل المحددة الآن.
+Play the selected startup music track now.: تشغيل مقطوعة موسيقى بدء التشغيل المحددة
+  الآن.
 Select the startup music track.: اختر مقطوعة موسيقى بدء التشغيل.
 Startup music volume.: مستوى صوت موسيقى بدء التشغيل.
-Use to preview the selected track and volume.: يُستخدم لمعاينة المقطوعة ومستوى الصوت المحددين.
+Use to preview the selected track and volume.: يُستخدم لمعاينة المقطوعة ومستوى الصوت
+  المحددين.
 Off if you prefer a silent startup.: إيقاف إذا كنت تفضل تشغيلاً صامتاً.
 FFB equalizer band at 10 Hz.: نطاق معادل FFB عند 10 هرتز.
 FFB equalizer band at 15 Hz.: نطاق معادل FFB عند 15 هرتز.
@@ -470,18 +535,24 @@ Clutch curve output at 40 % raw input.: خرج منحنى القابض عند 40
 Clutch curve output at 60 % raw input.: خرج منحنى القابض عند 60% من الإدخال الخام.
 Clutch curve output at 80 % raw input.: خرج منحنى القابض عند 80% من الإدخال الخام.
 Clutch curve output at 100 % raw input.: خرج منحنى القابض عند 100% من الإدخال الخام.
-Handbrake curve output at 20 % raw input.: خرج منحنى فرامل اليد عند 20% من الإدخال الخام.
-Handbrake curve output at 40 % raw input.: خرج منحنى فرامل اليد عند 40% من الإدخال الخام.
-Handbrake curve output at 60 % raw input.: خرج منحنى فرامل اليد عند 60% من الإدخال الخام.
-Handbrake curve output at 80 % raw input.: خرج منحنى فرامل اليد عند 80% من الإدخال الخام.
-Handbrake curve output at 100 % raw input.: خرج منحنى فرامل اليد عند 100% من الإدخال الخام.
+Handbrake curve output at 20 % raw input.: خرج منحنى فرامل اليد عند 20% من الإدخال
+  الخام.
+Handbrake curve output at 40 % raw input.: خرج منحنى فرامل اليد عند 40% من الإدخال
+  الخام.
+Handbrake curve output at 60 % raw input.: خرج منحنى فرامل اليد عند 60% من الإدخال
+  الخام.
+Handbrake curve output at 80 % raw input.: خرج منحنى فرامل اليد عند 80% من الإدخال
+  الخام.
+Handbrake curve output at 100 % raw input.: خرج منحنى فرامل اليد عند 100% من الإدخال
+  الخام.
 Throttle pedal minimum raw value.: أدنى قيمة خام لدواسة الوقود.
 Throttle pedal maximum raw value.: أقصى قيمة خام لدواسة الوقود.
 Brake pedal minimum raw value.: أدنى قيمة خام لدواسة الفرامل.
 Brake pedal maximum raw value.: أقصى قيمة خام لدواسة الفرامل.
 Clutch pedal minimum raw value.: أدنى قيمة خام لدواسة القابض.
 Clutch pedal maximum raw value.: أقصى قيمة خام لدواسة القابض.
-RPM at which the first (lowest) LED turns on.: قيمة RPM التي يضيء عندها مصباح LED الأول (الأدنى).
+RPM at which the first (lowest) LED turns on.: قيمة RPM التي يضيء عندها مصباح LED
+  الأول (الأدنى).
 RPM at which the second LED turns on.: قيمة RPM التي يضيء عندها مصباح LED الثاني.
 RPM at which the third LED turns on.: قيمة RPM التي يضيء عندها مصباح LED الثالث.
 RPM at which the fourth LED turns on.: قيمة RPM التي يضيء عندها مصباح LED الرابع.
@@ -490,95 +561,161 @@ RPM at which the sixth LED turns on.: قيمة RPM التي يضيء عندها 
 RPM at which the seventh LED turns on.: قيمة RPM التي يضيء عندها مصباح LED السابع.
 RPM at which the eighth LED turns on.: قيمة RPM التي يضيء عندها مصباح LED الثامن.
 RPM at which the ninth LED turns on.: قيمة RPM التي يضيء عندها مصباح LED التاسع.
-RPM at which the tenth (highest) LED turns on.: قيمة RPM التي يضيء عندها مصباح LED العاشر (الأعلى).
+RPM at which the tenth (highest) LED turns on.: قيمة RPM التي يضيء عندها مصباح LED
+  العاشر (الأعلى).
 Brightness of the RGB buttons.: سطوع أزرار RGB.
 Brightness of the RPM LEDs.: سطوع مصابيح RPM.
 Brightness of the dash RPM LEDs.: سطوع مصابيح RPM للشاشة.
 Brightness of the dash flag LEDs.: سطوع مصابيح الأعلام للشاشة.
 Brightness of the older wheel's RPM LEDs.: سطوع مصابيح RPM لعجلة القيادة القديمة.
 Brightness of the sequential shifter LEDs.: سطوع مصابيح ناقل الحركة التتابعي.
-Enable for cars without auto-blip if you heel-and-toe manually.: فعّله للسيارات دون دعسة تلقائية إذا كنت تطبق الكعب وأصابع القدم يدوياً.
-Enable for games that have only a simple headlight on/off control.: فعّله للألعاب التي تملك تحكماً بسيطاً بتشغيل/إيقاف المصابيح فقط.
-Enable for games that only support a single headlight toggle.: فعّله للألعاب التي تدعم تبديلاً واحداً فقط للمصابيح.
-Enable for games that only support a single wiper toggle.: فعّله للألعاب التي تدعم تبديلاً واحداً فقط للماسحات.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: فعّله لمزيد من الواقعية إذا كان إعدادك يربط إدخال الماسحة الخلفية بالتشغيل.
-Enable for powerful bases if the wheel oscillates when released.: فعّله للقواعد القوية إذا كانت العجلة تهتز عند إفلاتها.
-Enable if the preset targets a car driven with a sequential shifter.: فعّله إذا كان الإعداد المسبق مخصصاً لسيارة بناقل حركة تتابعي.
-Enable if the preset targets a car driven with an H-pattern shifter.: فعّله إذا كان الإعداد المسبق مخصصاً لسيارة بناقل حركة بنمط H.
-Enable if the preset targets a car driven with multifunction stalks.: فعّله إذا كان الإعداد المسبق مخصصاً لسيارة بأذرع تحكم متعددة الوظائف.
-Enable if the preset targets a car that uses the handbrake.: فعّله إذا كان الإعداد المسبق مخصصاً لسيارة تستخدم فرامل اليد.
-Enable if you want the sequential module and paddles to share bindings.: فعّله إذا أردت أن يتشارك الناقل التتابعي والعتلات نفس التعيينات.
-Enable if you want to retain road feel at the limit.: فعّله إذا أردت الاحتفاظ بإحساس الطريق عند الحد الأقصى.
-Enable if your car requires a brief wipe input before the selected mode takes over.: فعّله إذا كانت سيارتك تتطلب إشارة مسح وجيزة قبل تفعيل الوضع المحدد.
-Enable if your game expects a held input for turn signals.: فعّله إذا كانت لعبتك تتوقع ضغطاً مستمراً لإشارات الانعطاف.
-Enable if your game expects a toggle input for turn signals.: فعّله إذا كانت لعبتك تتوقع ضغطة تبديل لإشارات الانعطاف.
-Enable only the combinations you use frequently to avoid accidental triggers.: فعّل فقط الاختصارات التي تستخدمها كثيراً لتجنب التفعيل العرضي.
-Enable or disable wheel button combinations for quick settings changes.: تفعيل أو تعطيل اختصارات أزرار العجلة لتغيير الإعدادات بسرعة.
-Flags for game telemetry; On for a static display; Off to disable.: الأعلام لقياس اللعبة عن بُعد؛ تشغيل لعرض ثابت؛ إيقاف للتعطيل.
-Games usually provide their own centering spring; set this low.: توفر الألعاب عادةً نابض التوسيط الخاص بها؛ اضبطه منخفضاً.
-General simulated rotational inertia added to all wheel movement.: قصور دوراني محاكى عام يُضاف إلى جميع حركات العجلة.
+Enable for cars without auto-blip if you heel-and-toe manually.: فعّله للسيارات دون
+  دعسة تلقائية إذا كنت تطبق الكعب وأصابع القدم يدوياً.
+Enable for games that have only a simple headlight on/off control.: فعّله للألعاب
+  التي تملك تحكماً بسيطاً بتشغيل/إيقاف المصابيح فقط.
+Enable for games that only support a single headlight toggle.: فعّله للألعاب التي
+  تدعم تبديلاً واحداً فقط للمصابيح.
+Enable for games that only support a single wiper toggle.: فعّله للألعاب التي تدعم
+  تبديلاً واحداً فقط للماسحات.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: فعّله
+  لمزيد من الواقعية إذا كان إعدادك يربط إدخال الماسحة الخلفية بالتشغيل.
+Enable for powerful bases if the wheel oscillates when released.: فعّله للقواعد القوية
+  إذا كانت العجلة تهتز عند إفلاتها.
+Enable if the preset targets a car driven with a sequential shifter.: فعّله إذا كان
+  الإعداد المسبق مخصصاً لسيارة بناقل حركة تتابعي.
+Enable if the preset targets a car driven with an H-pattern shifter.: فعّله إذا كان
+  الإعداد المسبق مخصصاً لسيارة بناقل حركة بنمط H.
+Enable if the preset targets a car driven with multifunction stalks.: فعّله إذا كان
+  الإعداد المسبق مخصصاً لسيارة بأذرع تحكم متعددة الوظائف.
+Enable if the preset targets a car that uses the handbrake.: فعّله إذا كان الإعداد
+  المسبق مخصصاً لسيارة تستخدم فرامل اليد.
+Enable if you want the sequential module and paddles to share bindings.: فعّله إذا
+  أردت أن يتشارك الناقل التتابعي والعتلات نفس التعيينات.
+Enable if you want to retain road feel at the limit.: فعّله إذا أردت الاحتفاظ بإحساس
+  الطريق عند الحد الأقصى.
+Enable if your car requires a brief wipe input before the selected mode takes over.: فعّله
+  إذا كانت سيارتك تتطلب إشارة مسح وجيزة قبل تفعيل الوضع المحدد.
+Enable if your game expects a held input for turn signals.: فعّله إذا كانت لعبتك تتوقع
+  ضغطاً مستمراً لإشارات الانعطاف.
+Enable if your game expects a toggle input for turn signals.: فعّله إذا كانت لعبتك
+  تتوقع ضغطة تبديل لإشارات الانعطاف.
+Enable only the combinations you use frequently to avoid accidental triggers.: فعّل
+  فقط الاختصارات التي تستخدمها كثيراً لتجنب التفعيل العرضي.
+Enable or disable wheel button combinations for quick settings changes.: تفعيل أو
+  تعطيل اختصارات أزرار العجلة لتغيير الإعدادات بسرعة.
+Flags for game telemetry; On for a static display; Off to disable.: الأعلام لقياس
+  اللعبة عن بُعد؛ تشغيل لعرض ثابت؛ إيقاف للتعطيل.
+Games usually provide their own centering spring; set this low.: توفر الألعاب عادةً
+  نابض التوسيط الخاص بها؛ اضبطه منخفضاً.
+General simulated rotational inertia added to all wheel movement.: قصور دوراني محاكى
+  عام يُضاف إلى جميع حركات العجلة.
 Handbrake range end (maximum value).: نهاية نطاق فرامل اليد (أقصى قيمة).
 Handbrake range start (minimum value).: بداية نطاق فرامل اليد (أدنى قيمة).
-Hold the turn signal button for as long as the signal should stay active.: أبقِ زر إشارة الانعطاف مضغوطاً طوال المدة المطلوب بقاء الإشارة نشطة خلالها.
+Hold the turn signal button for as long as the signal should stay active.: أبقِ زر
+  إشارة الانعطاف مضغوطاً طوال المدة المطلوب بقاء الإشارة نشطة خلالها.
 How long the throttle blip lasts.: مدة استمرار دعسة الوقود السريعة.
-Include H-pattern shifter settings in this preset.: تضمين إعدادات ناقل الحركة بنمط H في هذا الإعداد المسبق.
-Include base (wheelbase) settings in this preset.: تضمين إعدادات القاعدة في هذا الإعداد المسبق.
-Include dash LED colors in this preset.: تضمين ألوان مصابيح الشاشة في هذا الإعداد المسبق.
-Include dash indicator settings in this preset.: تضمين إعدادات مؤشرات الشاشة في هذا الإعداد المسبق.
-Include handbrake settings in this preset.: تضمين إعدادات فرامل اليد في هذا الإعداد المسبق.
-Include multifunction stalk settings in this preset.: تضمين إعدادات أذرع التحكم متعددة الوظائف في هذا الإعداد المسبق.
+Include H-pattern shifter settings in this preset.: تضمين إعدادات ناقل الحركة بنمط
+  H في هذا الإعداد المسبق.
+Include base (wheelbase) settings in this preset.: تضمين إعدادات القاعدة في هذا الإعداد
+  المسبق.
+Include dash LED colors in this preset.: تضمين ألوان مصابيح الشاشة في هذا الإعداد
+  المسبق.
+Include dash indicator settings in this preset.: تضمين إعدادات مؤشرات الشاشة في هذا
+  الإعداد المسبق.
+Include handbrake settings in this preset.: تضمين إعدادات فرامل اليد في هذا الإعداد
+  المسبق.
+Include multifunction stalk settings in this preset.: تضمين إعدادات أذرع التحكم متعددة
+  الوظائف في هذا الإعداد المسبق.
 Include pedal settings in this preset.: تضمين إعدادات الدواسات في هذا الإعداد المسبق.
-Include sequential shifter settings in this preset.: تضمين إعدادات ناقل الحركة التتابعي في هذا الإعداد المسبق.
-Include wheel LED colors in this preset.: تضمين ألوان مصابيح عجلة القيادة في هذا الإعداد المسبق.
-Include wheel settings in this preset.: تضمين إعدادات عجلة القيادة في هذا الإعداد المسبق.
-Inertia applied by hands-off protection when you release the wheel.: القصور الذاتي المطبق بواسطة حماية ترك اليدين عند إفلات العجلة.
-LED animation played on the RGB buttons when telemetry shows idle.: حركة مصابيح LED على أزرار RGB عندما يُظهر القياس عن بُعد حالة الخمول.
-LED animation played on the RPM LEDs when telemetry shows idle.: حركة مصابيح LED على مصابيح RPM عندما يُظهر القياس عن بُعد حالة الخمول.
+Include sequential shifter settings in this preset.: تضمين إعدادات ناقل الحركة التتابعي
+  في هذا الإعداد المسبق.
+Include wheel LED colors in this preset.: تضمين ألوان مصابيح عجلة القيادة في هذا الإعداد
+  المسبق.
+Include wheel settings in this preset.: تضمين إعدادات عجلة القيادة في هذا الإعداد
+  المسبق.
+Inertia applied by hands-off protection when you release the wheel.: القصور الذاتي
+  المطبق بواسطة حماية ترك اليدين عند إفلات العجلة.
+LED animation played on the RGB buttons when telemetry shows idle.: حركة مصابيح LED
+  على أزرار RGB عندما يُظهر القياس عن بُعد حالة الخمول.
+LED animation played on the RPM LEDs when telemetry shows idle.: حركة مصابيح LED على
+  مصابيح RPM عندما يُظهر القياس عن بُعد حالة الخمول.
 LED animation played when the wheel is idle.: حركة مصابيح LED عند خمول عجلة القيادة.
-Low values add realism; high values can mask details.: القيم المنخفضة تضيف واقعية؛ القيم العالية قد تطمس التفاصيل.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: جعل ناقل الحركة التتابعي يستخدم نفس إدخالات أزرار عتلات التعشيق.
-Make turn signals toggle on/off with each press instead of being held.: جعل إشارات الانعطاف تتبدل تشغيل/إيقاف مع كل ضغطة بدلاً من إبقاء الضغط.
-Middle for most users; Soft for quieter operation.: متوسط لمعظم المستخدمين؛ ناعم لتشغيل أهدأ.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: دقائق عدم النشاط قبل بدء إضاءة الخمول. 0 يعطل المهلة.
-Off by default; enable only if you want per-preset wheel colors.: معطل افتراضياً؛ فعّله فقط إذا أردت ألوان عجلة لكل إعداد مسبق.
-Off to disable idle lighting; Breathing for a subtle effect.: إيقاف لتعطيل إضاءة الخمول؛ نبض لتأثير لطيف.
-Off to disable; Color cycle for a rainbow effect.: إيقاف للتعطيل؛ دورة الألوان لتأثير قوس قزح.
-Off to disable; Color cycle to match the RPM LEDs.: إيقاف للتعطيل؛ دورة الألوان لمطابقة مصابيح RPM.
-Offset the first curve point to the left or right.: إزاحة نقطة المنحنى الأولى إلى اليسار أو اليمين.
+Low values add realism; high values can mask details.: القيم المنخفضة تضيف واقعية؛
+  القيم العالية قد تطمس التفاصيل.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: جعل
+  ناقل الحركة التتابعي يستخدم نفس إدخالات أزرار عتلات التعشيق.
+Make turn signals toggle on/off with each press instead of being held.: جعل إشارات
+  الانعطاف تتبدل تشغيل/إيقاف مع كل ضغطة بدلاً من إبقاء الضغط.
+Middle for most users; Soft for quieter operation.: متوسط لمعظم المستخدمين؛ ناعم لتشغيل
+  أهدأ.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: دقائق
+  عدم النشاط قبل بدء إضاءة الخمول. 0 يعطل المهلة.
+Off by default; enable only if you want per-preset wheel colors.: معطل افتراضياً؛
+  فعّله فقط إذا أردت ألوان عجلة لكل إعداد مسبق.
+Off to disable idle lighting; Breathing for a subtle effect.: إيقاف لتعطيل إضاءة الخمول؛
+  نبض لتأثير لطيف.
+Off to disable; Color cycle for a rainbow effect.: إيقاف للتعطيل؛ دورة الألوان لتأثير
+  قوس قزح.
+Off to disable; Color cycle to match the RPM LEDs.: إيقاف للتعطيل؛ دورة الألوان لمطابقة
+  مصابيح RPM.
+Offset the first curve point to the left or right.: إزاحة نقطة المنحنى الأولى إلى
+  اليسار أو اليمين.
 On for a complete car-specific setup.: تشغيل لإعداد كامل مخصص للسيارة.
-On if the preset should restore dash LED behavior.: تشغيل إذا كان الإعداد المسبق سيستعيد سلوك مصابيح الشاشة.
-On if the preset should restore dash color settings.: تشغيل إذا كان الإعداد المسبق سيستعيد إعدادات ألوان الشاشة.
+On if the preset should restore dash LED behavior.: تشغيل إذا كان الإعداد المسبق سيستعيد
+  سلوك مصابيح الشاشة.
+On if the preset should restore dash color settings.: تشغيل إذا كان الإعداد المسبق
+  سيستعيد إعدادات ألوان الشاشة.
 On if your base has the LED.: تشغيل إذا كانت قاعدتك تحتوي على المصباح.
-Percent is easier to transfer between cars; RPM is more precise.: النسبة المئوية أسهل للنقل بين السيارات؛ RPM أكثر دقة.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM لدورات المحرك من اللعبة؛ إيقاف للتعطيل؛ تشغيل لعرض ثابت.
-Select the RPM LED display layout on older wheels.: اختر تخطيط عرض مصابيح RPM على عجلات القيادة القديمة.
+Percent is easier to transfer between cars; RPM is more precise.: النسبة المئوية أسهل
+  للنقل بين السيارات؛ RPM أكثر دقة.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM لدورات المحرك
+  من اللعبة؛ إيقاف للتعطيل؛ تشغيل لعرض ثابت.
+Select the RPM LED display layout on older wheels.: اختر تخطيط عرض مصابيح RPM على
+  عجلات القيادة القديمة.
 Select the RPM LED display layout.: اختر تخطيط عرض مصابيح RPM.
 Select the hands-off protection algorithm.: اختر خوارزمية حماية ترك اليدين.
 Set according to your car's power band.: اضبطه وفقاً لنطاق قوة سيارتك.
-Set the left analog stick to behave as buttons or as a D-pad.: اضبط العصا التناظرية اليسرى لتعمل كأزرار أو كـ D-Pad.
-Set the rotary encoder to behave as buttons or as a knob.: اضبط المشفر الدوار ليعمل كأزرار أو كقرص دوار.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: اضبطه عبر نسبة التوجيه داخل اللعبة أولاً؛ 540–900 ° معتاد لسيارات الطرق.
-Skip positional headlight states and use only on/off.: تخطي حالات المصابيح الموضعية واستخدام التشغيل/الإيقاف فقط.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: منفصل للتحكم المستقل بالقابض ونقطة الالتقاط؛ مدمج لقابض تناظري واحد.
-Start around 50 % and adjust until downshifts are smooth.: ابدأ حول 50% واضبطه حتى يصبح خفض التروس سلساً.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: القياس عن بُعد لـ RPM من اللعبة؛ ثابت للون ثابت؛ إيقاف للتعطيل.
+Set the left analog stick to behave as buttons or as a D-pad.: اضبط العصا التناظرية
+  اليسرى لتعمل كأزرار أو كـ D-Pad.
+Set the rotary encoder to behave as buttons or as a knob.: اضبط المشفر الدوار ليعمل
+  كأزرار أو كقرص دوار.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: اضبطه عبر
+  نسبة التوجيه داخل اللعبة أولاً؛ 540–900 ° معتاد لسيارات الطرق.
+Skip positional headlight states and use only on/off.: تخطي حالات المصابيح الموضعية
+  واستخدام التشغيل/الإيقاف فقط.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: منفصل
+  للتحكم المستقل بالقابض ونقطة الالتقاط؛ مدمج لقابض تناظري واحد.
+Start around 50 % and adjust until downshifts are smooth.: ابدأ حول 50% واضبطه حتى
+  يصبح خفض التروس سلساً.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: القياس عن
+  بُعد لـ RPM من اللعبة؛ ثابت للون ثابت؛ إيقاف للتعطيل.
 Throttle output level used for the auto blip.: مستوى خرج الوقود المستخدم للدعسة التلقائية.
-Try both modes to see which matches your dash hardware.: جرّب كلا الوضعين لمعرفة أيهما يطابق عتاد شاشتك.
-Try both modes to see which matches your wheel hardware.: جرّب كلا الوضعين لمعرفة أيهما يطابق عتاد عجلة قيادتك.
-Try this alternative if the standard wiper compatibility does not work.: جرّب هذا البديل إذا لم يعمل توافق الماسحات القياسي.
-Use only when the in-game wheel does not match your physical wheel.: استخدمه فقط عندما لا تطابق العجلة داخل اللعبة عجلتك الحقيقية.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: استخدم نسبة مئوية من أقصى RPM أو قيم RPM دقيقة لنقاط توقيت العجلة القديمة.
-Use percentage of max RPM or exact RPM values for timing points.: استخدم نسبة مئوية من أقصى RPM أو قيم RPM دقيقة لنقاط التوقيت.
-Use the rear wiper stalk input as an ignition/start button.: استخدم إدخال ذراع الماسحة الخلفية كزر تشغيل المحرك.
-Use up/down rocker motion for wiper control instead of discrete buttons.: استخدم حركة التأرجح أعلى/أسفل للتحكم بالماسحات بدلاً من أزرار منفصلة.
+Try both modes to see which matches your dash hardware.: جرّب كلا الوضعين لمعرفة أيهما
+  يطابق عتاد شاشتك.
+Try both modes to see which matches your wheel hardware.: جرّب كلا الوضعين لمعرفة
+  أيهما يطابق عتاد عجلة قيادتك.
+Try this alternative if the standard wiper compatibility does not work.: جرّب هذا
+  البديل إذا لم يعمل توافق الماسحات القياسي.
+Use only when the in-game wheel does not match your physical wheel.: استخدمه فقط عندما
+  لا تطابق العجلة داخل اللعبة عجلتك الحقيقية.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: استخدم
+  نسبة مئوية من أقصى RPM أو قيم RPM دقيقة لنقاط توقيت العجلة القديمة.
+Use percentage of max RPM or exact RPM values for timing points.: استخدم نسبة مئوية
+  من أقصى RPM أو قيم RPM دقيقة لنقاط التوقيت.
+Use the rear wiper stalk input as an ignition/start button.: استخدم إدخال ذراع الماسحة
+  الخلفية كزر تشغيل المحرك.
+Use up/down rocker motion for wiper control instead of discrete buttons.: استخدم حركة
+  التأرجح أعلى/أسفل للتحكم بالماسحات بدلاً من أزرار منفصلة.
 Key Combination Settings: إعدادات اختصارات الأزرار
 Include Devices: تضمين الأجهزة
 Limit = {limit}°: الحد = {limit}°
 Fully depress throttle once: اضغط دواسة الوقود بالكامل مرة واحدة
 Fully depress brake once: اضغط دواسة الفرامل بالكامل مرة واحدة
 Fully depress clutch once: اضغط دواسة القابض بالكامل مرة واحدة
-Fully depress the pedal once, then press Calibrate.: اضغط الدواسة بالكامل مرة واحدة، ثم اضغط معايرة.
-If you don't have ES wheel, please update it to the newest firmware: إذا لم تكن تملك عجلة ES، فيرجى التحديث إلى أحدث برنامج ثابت
+Fully depress the pedal once, then press Calibrate.: اضغط الدواسة بالكامل مرة واحدة،
+  ثم اضغط معايرة.
+If you don't have ES wheel, please update it to the newest firmware: إذا لم تكن تملك
+  عجلة ES، فيرجى التحديث إلى أحدث برنامج ثابت
 These colors are not saved to the dash: لا يتم حفظ هذه الألوان في الشاشة
 More to come...: المزيد قريباً...
 Doesn't overwrite unavailable devices: لا يستبدل إعدادات الأجهزة غير المتوفرة
@@ -586,7 +723,8 @@ These colors are not saved to the wheel: لا يتم حفظ هذه الألوا�
 'Default: {name}': 'الافتراضي: {name}'
 Rotary {n} mode: وضع القرص الدوار {n}
 Device disconnected...: تم فصل الجهاز...
-'Device disconnected. Trying wheel id: {id}...': 'تم فصل الجهاز. جارٍ تجربة معرف العجلة: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'تم فصل الجهاز. جارٍ تجربة معرف العجلة:
+  {id}...'
 Preset settings: إعدادات الإعداد المسبق
 Preset name: اسم الإعداد المسبق
 Automatic activation: التفعيل التلقائي
@@ -595,123 +733,204 @@ Apply when selected process is running: التطبيق عند تشغيل الع�
 Process name: اسم العملية
 Select running process: اختر عملية قيد التشغيل
 Default preset: الإعداد المسبق الافتراضي
-Activate if no other automatic preset applies: التفعيل إذا لم ينطبق أي إعداد مسبق تلقائي آخر
+Activate if no other automatic preset applies: التفعيل إذا لم ينطبق أي إعداد مسبق
+  تلقائي آخر
 Delete: حذف
 Back: رجوع
 Process name filter: مرشح اسم العملية
 Process list: قائمة العمليات
 Enter at least three letters: أدخل ثلاثة أحرف على الأقل
-Map game force feedback strength to wheel base output strength at different input levels.: ربط قوة FFB اللعبة بقوة خرج القاعدة عند مستويات إدخال مختلفة.
-Reset all base settings to their default values.: إعادة تعيين جميع إعدادات القاعدة إلى قيمها الافتراضية.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: ابدأ بالإعداد الخطي؛ استخدم الإعدادات الأخرى فقط إذا أردت استجابة غير خطية محددة.
-Use this if the wheel base behaves unexpectedly after tuning.: استخدم هذا إذا تصرفت القاعدة بشكل غير متوقع بعد الضبط.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: ألوان مصابيح مؤشر RPM للشاشة من سرعة المحرك المنخفضة إلى العالية.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: الألوان المستخدمة أثناء تسلسل وميض اختبار مؤشرات الشاشة. لا تُحفظ في الشاشة.
-Default colors for the telemetry flag LEDs on the dash.: الألوان الافتراضية لمصابيح أعلام القياس عن بُعد على الشاشة.
+Map game force feedback strength to wheel base output strength at different input levels.: ربط
+  قوة FFB اللعبة بقوة خرج القاعدة عند مستويات إدخال مختلفة.
+Reset all base settings to their default values.: إعادة تعيين جميع إعدادات القاعدة
+  إلى قيمها الافتراضية.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: ابدأ
+  بالإعداد الخطي؛ استخدم الإعدادات الأخرى فقط إذا أردت استجابة غير خطية محددة.
+Use this if the wheel base behaves unexpectedly after tuning.: استخدم هذا إذا تصرفت
+  القاعدة بشكل غير متوقع بعد الضبط.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: ألوان مصابيح
+  مؤشر RPM للشاشة من سرعة المحرك المنخفضة إلى العالية.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: الألوان
+  المستخدمة أثناء تسلسل وميض اختبار مؤشرات الشاشة. لا تُحفظ في الشاشة.
+Default colors for the telemetry flag LEDs on the dash.: الألوان الافتراضية لمصابيح
+  أعلام القياس عن بُعد على الشاشة.
 Green (low), Red (mid), Magenta (high): أخضر (منخفض)، أحمر (متوسط)، أرجواني (عالي)
-Only visible in RPM mode; tune per car and track.: مرئي فقط في وضع RPM؛ اضبطه حسب السيارة والحلبة.
+Only visible in RPM mode; tune per car and track.: مرئي فقط في وضع RPM؛ اضبطه حسب
+  السيارة والحلبة.
 RPM LED activation points as exact RPM values.: نقاط تفعيل مصابيح RPM كقيم RPM دقيقة.
-RPM LED activation points as percentages of max RPM.: نقاط تفعيل مصابيح RPM كنسب مئوية من أقصى RPM.
-Reset all dash indicator settings to their default values.: إعادة تعيين جميع إعدادات مؤشرات الشاشة إلى قيمها الافتراضية.
-Run a preview of the dash RPM and flag indicator patterns.: تشغيل معاينة لأنماط مؤشرات RPM والأعلام للشاشة.
-Set colors that match your preferred flag meanings.: عيّن ألواناً تطابق معاني الأعلام المفضلة لديك.
-Use distinct colors for each RPM range so they are easy to read at a glance.: استخدم ألواناً مميزة لكل نطاق RPM لتسهيل القراءة بنظرة سريعة.
-Use the Early/Normal/Late presets as a starting point.: استخدم الإعدادات المسبقة مبكر/عادي/متأخر كنقطة انطلاق.
-Use this if LED timing or colors become inconsistent.: استخدم هذا إذا أصبح توقيت المصابيح أو ألوانها غير متناسق.
-Use to verify LED placement and colors without launching a game.: يُستخدم للتحقق من مواضع المصابيح وألوانها دون تشغيل لعبة.
+RPM LED activation points as percentages of max RPM.: نقاط تفعيل مصابيح RPM كنسب مئوية
+  من أقصى RPM.
+Reset all dash indicator settings to their default values.: إعادة تعيين جميع إعدادات
+  مؤشرات الشاشة إلى قيمها الافتراضية.
+Run a preview of the dash RPM and flag indicator patterns.: تشغيل معاينة لأنماط مؤشرات
+  RPM والأعلام للشاشة.
+Set colors that match your preferred flag meanings.: عيّن ألواناً تطابق معاني الأعلام
+  المفضلة لديك.
+Use distinct colors for each RPM range so they are easy to read at a glance.: استخدم
+  ألواناً مميزة لكل نطاق RPM لتسهيل القراءة بنظرة سريعة.
+Use the Early/Normal/Late presets as a starting point.: استخدم الإعدادات المسبقة مبكر/عادي/متأخر
+  كنقطة انطلاق.
+Use this if LED timing or colors become inconsistent.: استخدم هذا إذا أصبح توقيت المصابيح
+  أو ألوانها غير متناسق.
+Use to verify LED placement and colors without launching a game.: يُستخدم للتحقق من
+  مواضع المصابيح وألوانها دون تشغيل لعبة.
 Used only for the Test button preview.: يُستخدم فقط لمعاينة زر الاختبار.
-No generic devices have been added to the detection fix list yet.: لم تتم إضافة أي أجهزة عامة إلى قائمة إصلاح الاكتشاف بعد.
-No suitable generic joysticks were found to add to the detection fix list.: لم يتم العثور على أذرع تحكم عامة مناسبة لإضافتها إلى قائمة إصلاح الاكتشاف.
-Return to the list of configured generic devices.: العودة إلى قائمة الأجهزة العامة المهيأة.
-Use after reviewing available joysticks to add to the detection fix list.: استخدمه بعد مراجعة أذرع التحكم المتاحة لإضافتها إلى قائمة إصلاح الاكتشاف.
-Calibrate the H-pattern shifter gate positions.: معايرة مواضع بوابات ناقل الحركة بنمط H.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'اتبع التسلسل الموضح في الصف: R، السابع، R، المحايد.'
-Reset the H-pattern auto-blip settings to their default values.: إعادة تعيين إعدادات الدعسة التلقائية لناقل الحركة بنمط H إلى قيمها الافتراضية.
-Use this if throttle blip behavior becomes inconsistent.: استخدم هذا إذا أصبح سلوك دعسة الوقود السريعة غير متناسق.
+No generic devices have been added to the detection fix list yet.: لم تتم إضافة أي
+  أجهزة عامة إلى قائمة إصلاح الاكتشاف بعد.
+No suitable generic joysticks were found to add to the detection fix list.: لم يتم
+  العثور على أذرع تحكم عامة مناسبة لإضافتها إلى قائمة إصلاح الاكتشاف.
+Return to the list of configured generic devices.: العودة إلى قائمة الأجهزة العامة
+  المهيأة.
+Use after reviewing available joysticks to add to the detection fix list.: استخدمه
+  بعد مراجعة أذرع التحكم المتاحة لإضافتها إلى قائمة إصلاح الاكتشاف.
+Calibrate the H-pattern shifter gate positions.: معايرة مواضع بوابات ناقل الحركة بنمط
+  H.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'اتبع التسلسل الموضح
+  في الصف: R، السابع، R، المحايد.'
+Reset the H-pattern auto-blip settings to their default values.: إعادة تعيين إعدادات
+  الدعسة التلقائية لناقل الحركة بنمط H إلى قيمها الافتراضية.
+Use this if throttle blip behavior becomes inconsistent.: استخدم هذا إذا أصبح سلوك
+  دعسة الوقود السريعة غير متناسق.
 Calibrate the handbrake input range.: معايرة نطاق إدخال فرامل اليد.
-Handbrake response curve from raw input to game output.: منحنى استجابة فرامل اليد من الإدخال الخام إلى خرج اللعبة.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: خطي لاستجابة 1:1؛ استخدم الإعدادات الأخرى فقط إذا احتجت لإحساس محدد.
-Pull the handbrake fully once when prompted.: اسحب فرامل اليد بالكامل مرة واحدة عند المطالبة.
-Reset the handbrake settings to their default values.: إعادة تعيين إعدادات فرامل اليد إلى قيمها الافتراضية.
-Use this if the handbrake response feels wrong after tuning.: استخدم هذا إذا بدا استجابة فرامل اليد غير صحيحة بعد الضبط.
-Show information about the Boxflat application and version.: إظهار معلومات حول تطبيق Boxflat وإصداره.
-Use to check the installed version and project links.: يُستخدم للتحقق من الإصدار المثبت وروابط المشروع.
-Apply workarounds so some games detect MOZA devices correctly.: تطبيق حلول بديلة لتتعرف بعض الألعاب على أجهزة MOZA بشكل صحيح.
-Automatically load the default preset when Boxflat starts.: تحميل الإعداد المسبق الافتراضي تلقائياً عند بدء Boxflat.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: عطّله مع Proton 10+ أو Wine 10+؛ فعّله فقط إذا استمرت اللعبة في الفشل باكتشاف العجلة.
-Enable if you want Boxflat available without manually launching it.: فعّله إذا أردت أن يكون Boxflat متاحاً دون تشغيله يدوياً.
-Enable if you want your default preset applied at startup.: فعّله إذا أردت تطبيق إعدادك المسبق الافتراضي عند البدء.
-Enable only when running on startup with background mode active.: فعّله فقط عند التشغيل مع بدء النظام مع تفعيل وضع الخلفية.
-Enable to keep presets and device handling active.: فعّله لإبقاء الإعدادات المسبقة وإدارة الأجهزة نشطة.
-Enter a number; click Read first to see the current value.: أدخل رقماً؛ انقر على قراءة أولاً لرؤية القيمة الحالية.
-Expose brake calibration controls in the Pedals panel.: إظهار عناصر تحكم معايرة الفرامل في لوحة الدواسات.
-Keep Boxflat running in the background after the window is closed.: إبقاء Boxflat قيد التشغيل في الخلفية بعد إغلاق النافذة.
-Only enable if you need to recalibrate brake limits; use with care.: فعّله فقط إذا احتجت لإعادة معايرة حدود الفرامل؛ استخدمه بحذر.
-Read the current value, write a new value, or open the command database.: قراءة القيمة الحالية أو كتابة قيمة جديدة أو فتح قاعدة بيانات الأوامر.
+Handbrake response curve from raw input to game output.: منحنى استجابة فرامل اليد
+  من الإدخال الخام إلى خرج اللعبة.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: خطي
+  لاستجابة 1:1؛ استخدم الإعدادات الأخرى فقط إذا احتجت لإحساس محدد.
+Pull the handbrake fully once when prompted.: اسحب فرامل اليد بالكامل مرة واحدة عند
+  المطالبة.
+Reset the handbrake settings to their default values.: إعادة تعيين إعدادات فرامل اليد
+  إلى قيمها الافتراضية.
+Use this if the handbrake response feels wrong after tuning.: استخدم هذا إذا بدا استجابة
+  فرامل اليد غير صحيحة بعد الضبط.
+Show information about the Boxflat application and version.: إظهار معلومات حول تطبيق
+  Boxflat وإصداره.
+Use to check the installed version and project links.: يُستخدم للتحقق من الإصدار المثبت
+  وروابط المشروع.
+Apply workarounds so some games detect MOZA devices correctly.: تطبيق حلول بديلة لتتعرف
+  بعض الألعاب على أجهزة MOZA بشكل صحيح.
+Automatically load the default preset when Boxflat starts.: تحميل الإعداد المسبق الافتراضي
+  تلقائياً عند بدء Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: عطّله
+  مع Proton 10+ أو Wine 10+؛ فعّله فقط إذا استمرت اللعبة في الفشل باكتشاف العجلة.
+Enable if you want Boxflat available without manually launching it.: فعّله إذا أردت
+  أن يكون Boxflat متاحاً دون تشغيله يدوياً.
+Enable if you want your default preset applied at startup.: فعّله إذا أردت تطبيق إعدادك
+  المسبق الافتراضي عند البدء.
+Enable only when running on startup with background mode active.: فعّله فقط عند التشغيل
+  مع بدء النظام مع تفعيل وضع الخلفية.
+Enable to keep presets and device handling active.: فعّله لإبقاء الإعدادات المسبقة
+  وإدارة الأجهزة نشطة.
+Enter a number; click Read first to see the current value.: أدخل رقماً؛ انقر على قراءة
+  أولاً لرؤية القيمة الحالية.
+Expose brake calibration controls in the Pedals panel.: إظهار عناصر تحكم معايرة الفرامل
+  في لوحة الدواسات.
+Keep Boxflat running in the background after the window is closed.: إبقاء Boxflat
+  قيد التشغيل في الخلفية بعد إغلاق النافذة.
+Only enable if you need to recalibrate brake limits; use with care.: فعّله فقط إذا
+  احتجت لإعادة معايرة حدود الفرامل؛ استخدمه بحذر.
+Read the current value, write a new value, or open the command database.: قراءة القيمة
+  الحالية أو كتابة قيمة جديدة أو فتح قاعدة بيانات الأوامر.
 Serial command name to read or write.: اسم الأمر التسلسلي للقراءة أو الكتابة.
 Start Boxflat automatically when you log in.: تشغيل Boxflat تلقائياً عند تسجيل الدخول.
 Start Boxflat without showing the main window.: تشغيل Boxflat دون إظهار النافذة الرئيسية.
-Use names from the serial command database.: استخدم الأسماء من قاعدة بيانات الأوامر التسلسلية.
+Use names from the serial command database.: استخدم الأسماء من قاعدة بيانات الأوامر
+  التسلسلية.
 Use only if you know what the command does.: استخدمه فقط إذا كنت تعرف ما يفعله الأمر.
 Value to send with the write command.: القيمة المراد إرسالها مع أمر الكتابة.
-Use this if the pedal response feels wrong after tuning.: استخدم هذا إذا بدت استجابة الدواسة غير صحيحة بعد الضبط.
-Choose which device settings are included when saving or loading this preset.: اختر إعدادات الأجهزة المضمنة عند حفظ هذا الإعداد المسبق أو تحميله.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: استورد ملف إعداد مسبق .yml لـ Boxflat من أي مكان على حاسوبك أو افتح مجلد الإعدادات المسبقة.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: استورد ملف إعداد مسبق .yml مشتركاً ثم انقر على تحميل لتطبيقه على عتاد Moza الخاص بك.
-Include only the devices you want the preset to control.: ضمّن فقط الأجهزة التي تريد أن يتحكم بها الإعداد المسبق.
-Make sure the desired devices are included before saving.: تأكد من تضمين الأجهزة المطلوبة قبل الحفظ.
+Use this if the pedal response feels wrong after tuning.: استخدم هذا إذا بدت استجابة
+  الدواسة غير صحيحة بعد الضبط.
+Choose which device settings are included when saving or loading this preset.: اختر
+  إعدادات الأجهزة المضمنة عند حفظ هذا الإعداد المسبق أو تحميله.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: استورد
+  ملف إعداد مسبق .yml لـ Boxflat من أي مكان على حاسوبك أو افتح مجلد الإعدادات المسبقة.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: استورد
+  ملف إعداد مسبق .yml مشتركاً ثم انقر على تحميل لتطبيقه على عتاد Moza الخاص بك.
+Include only the devices you want the preset to control.: ضمّن فقط الأجهزة التي تريد
+  أن يتحكم بها الإعداد المسبق.
+Make sure the desired devices are included before saving.: تأكد من تضمين الأجهزة المطلوبة
+  قبل الحفظ.
 Name for the preset being saved.: اسم الإعداد المسبق الجاري حفظه.
-Save the current device settings as a preset with the given name.: حفظ إعدادات الأجهزة الحالية كإعداد مسبق بالاسم المحدد.
-Use a descriptive name that identifies the car or game.: استخدم اسماً وصفياً يحدد السيارة أو اللعبة.
+Save the current device settings as a preset with the given name.: حفظ إعدادات الأجهزة
+  الحالية كإعداد مسبق بالاسم المحدد.
+Use a descriptive name that identifies the car or game.: استخدم اسماً وصفياً يحدد
+  السيارة أو اللعبة.
 Color of the first sequential shifter LED.: لون مصباح LED الأول لناقل الحركة التتابعي.
 Color of the second sequential shifter LED.: لون مصباح LED الثاني لناقل الحركة التتابعي.
-Reset the sequential shifter settings to their default values.: إعادة تعيين إعدادات ناقل الحركة التتابعي إلى قيمها الافتراضية.
-Use this if shift direction or LED behavior becomes inconsistent.: استخدم هذا إذا أصبح اتجاه التعشيق أو سلوك المصابيح غير متناسق.
-Reset all multifunction stalk compatibility settings to their default values.: إعادة تعيين جميع إعدادات توافق أذرع التحكم متعددة الوظائف إلى قيمها الافتراضية.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: استخدم هذا إذا تصرفت إشارات الانعطاف أو المصابيح أو الماسحات بشكل غير متوقع.
+Reset the sequential shifter settings to their default values.: إعادة تعيين إعدادات
+  ناقل الحركة التتابعي إلى قيمها الافتراضية.
+Use this if shift direction or LED behavior becomes inconsistent.: استخدم هذا إذا
+  أصبح اتجاه التعشيق أو سلوك المصابيح غير متناسق.
+Reset all multifunction stalk compatibility settings to their default values.: إعادة
+  تعيين جميع إعدادات توافق أذرع التحكم متعددة الوظائف إلى قيمها الافتراضية.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: استخدم هذا إذا
+  تصرفت إشارات الانعطاف أو المصابيح أو الماسحات بشكل غير متوقع.
 Calibrate the analog clutch paddle range.: معايرة نطاق عتلات القابض التناظرية.
 Color of the idle LED effect on the wheel.: لون تأثير LED الخمول على عجلة القيادة.
 Colors of the RGB buttons on the wheel.: ألوان أزرار RGB على عجلة القيادة.
-Colors of the RPM indicator LEDs from low to high engine speed.: ألوان مصابيح مؤشر RPM من سرعة المحرك المنخفضة إلى العالية.
-Colors of the additional TSW/Racing-style button cluster.: ألوان مجموعة أزرار TSW/Racing الإضافية.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: الألوان المستخدمة أثناء تسلسل وميض اختبار القياس عن بُعد. لا تُحفظ في العجلة.
-Copy the current telemetry idle effect and interval to the button idle settings.: نسخ تأثير وفترة خمول القياس عن بُعد الحاليين إلى إعدادات خمول الأزرار.
-Follow the on-screen instructions and fully depress both paddles.: اتبع التعليمات على الشاشة واضغط كلتا العتلتين بالكامل.
+Colors of the RPM indicator LEDs from low to high engine speed.: ألوان مصابيح مؤشر
+  RPM من سرعة المحرك المنخفضة إلى العالية.
+Colors of the additional TSW/Racing-style button cluster.: ألوان مجموعة أزرار TSW/Racing
+  الإضافية.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: الألوان
+  المستخدمة أثناء تسلسل وميض اختبار القياس عن بُعد. لا تُحفظ في العجلة.
+Copy the current telemetry idle effect and interval to the button idle settings.: نسخ
+  تأثير وفترة خمول القياس عن بُعد الحاليين إلى إعدادات خمول الأزرار.
+Follow the on-screen instructions and fully depress both paddles.: اتبع التعليمات
+  على الشاشة واضغط كلتا العتلتين بالكامل.
 Green (low), Red (mid), Blue (high): أخضر (منخفض)، أحمر (متوسط)، أزرق (عالي)
-Only visible on wheels that have the extra TSW buttons.: مرئي فقط على عجلات القيادة التي تحتوي على أزرار TSW الإضافية.
-Reset all wheel settings to their default values.: إعادة تعيين جميع إعدادات عجلة القيادة إلى قيمها الافتراضية.
-Run a preview of the RPM and button LED telemetry patterns.: تشغيل معاينة لأنماط مصابيح RPM والأزرار للقياس عن بُعد.
-Set per-button colors to help identify controls in the dark.: تعيين ألوان لكل زر للمساعدة في تمييز عناصر التحكم في الظلام.
-Use this if LED, paddle, or button behavior becomes inconsistent.: استخدم هذا إذا أصبح سلوك المصابيح أو العتلات أو الأزرار غير متناسق.
-Use this to keep button and RPM idle animations consistent.: استخدم هذا للحفاظ على تناسق حركات خمول الأزرار وRPM.
+Only visible on wheels that have the extra TSW buttons.: مرئي فقط على عجلات القيادة
+  التي تحتوي على أزرار TSW الإضافية.
+Reset all wheel settings to their default values.: إعادة تعيين جميع إعدادات عجلة القيادة
+  إلى قيمها الافتراضية.
+Run a preview of the RPM and button LED telemetry patterns.: تشغيل معاينة لأنماط مصابيح
+  RPM والأزرار للقياس عن بُعد.
+Set per-button colors to help identify controls in the dark.: تعيين ألوان لكل زر للمساعدة
+  في تمييز عناصر التحكم في الظلام.
+Use this if LED, paddle, or button behavior becomes inconsistent.: استخدم هذا إذا
+  أصبح سلوك المصابيح أو العتلات أو الأزرار غير متناسق.
+Use this to keep button and RPM idle animations consistent.: استخدم هذا للحفاظ على
+  تناسق حركات خمول الأزرار وRPM.
 White: أبيض
 White or any dim color to avoid distraction.: أبيض أو أي لون خافت لتجنب التشتت.
-Calibrate the analog clutch paddle range for older wheel firmware.: معايرة نطاق عتلات القابض التناظرية للبرنامج الثابت الأقدم للعجلة.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: ألوان مصابيح مؤشر RPM لعجلة القيادة القديمة من سرعة المحرك المنخفضة إلى العالية.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: الألوان المستخدمة أثناء تسلسل وميض اختبار مؤشرات العجلة. لا تُحفظ في العجلة.
-Reset all old-wheel settings to their default values.: إعادة تعيين جميع إعدادات العجلة القديمة إلى قيمها الافتراضية.
-Run a preview of the older wheel's RPM LED patterns.: تشغيل معاينة لأنماط مصابيح RPM للعجلة القديمة.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: استخدم هذا إذا أصبح سلوك المصابيح أو العتلات أو الأزرار غير متناسق على عجلة قديمة.
+Calibrate the analog clutch paddle range for older wheel firmware.: معايرة نطاق عتلات
+  القابض التناظرية للبرنامج الثابت الأقدم للعجلة.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: ألوان
+  مصابيح مؤشر RPM لعجلة القيادة القديمة من سرعة المحرك المنخفضة إلى العالية.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: الألوان
+  المستخدمة أثناء تسلسل وميض اختبار مؤشرات العجلة. لا تُحفظ في العجلة.
+Reset all old-wheel settings to their default values.: إعادة تعيين جميع إعدادات العجلة
+  القديمة إلى قيمها الافتراضية.
+Run a preview of the older wheel's RPM LED patterns.: تشغيل معاينة لأنماط مصابيح RPM
+  للعجلة القديمة.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: استخدم
+  هذا إذا أصبح سلوك المصابيح أو العتلات أو الأزرار غير متناسق على عجلة قديمة.
 Language changed: تم تغيير اللغة
-Restart qBoxflat now to apply the selected language?: هل تريد إعادة تشغيل qBoxflat الآن لتطبيق اللغة المحددة؟
-You can keep using qBoxflat and restart later.: يمكنك متابعة استخدام qBoxflat وإعادة التشغيل لاحقاً.
+Restart qBoxflat now to apply the selected language?: هل تريد إعادة تشغيل qBoxflat
+  الآن لتطبيق اللغة المحددة؟
+You can keep using qBoxflat and restart later.: يمكنك متابعة استخدام qBoxflat وإعادة
+  التشغيل لاحقاً.
 Restart now: إعادة التشغيل الآن
 Later: لاحقاً
 Restart failed: فشلت إعادة التشغيل
-qBoxflat could not be restarted. Please start it again manually.: تعذرت إعادة تشغيل qBoxflat. يرجى تشغيله مجدداً يدوياً.
+qBoxflat could not be restarted. Please start it again manually.: تعذرت إعادة تشغيل
+  qBoxflat. يرجى تشغيله مجدداً يدوياً.
 Apply the selected language now?: هل تريد تطبيق اللغة المحددة الآن؟
 Apply now: تطبيق الآن
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +965,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'تكييف Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

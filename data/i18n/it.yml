@@ -58,7 +58,6 @@ You can disable this behavior in Other settings: Puoi disabilitare questo compor
   in Altro
 Moza Racing software suite — Qt6/KDE edition: Suite software Moza Racing — edizione
   Qt6/KDE
-'Qt/KDE port: {author}': 'Porting Qt/KDE: {author}'
 'Upstream Boxflat: {author}': 'Boxflat originale: {author}'
 'License: {license}': 'Licenza: {license}'
 Links: Collegamenti
@@ -967,3 +966,5 @@ Clutch response curve from raw input to game output.: Curva di risposta della fr
   risposta dolce all''inizio per un controllo fine, poi più rapida.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolica:
   risposta forte e immediata all''inizio della corsa che si attenua a fondo corsa.'
+'Qt port: {author}': 'Porting Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

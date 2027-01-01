@@ -54,9 +54,10 @@ Quit: Чыгу
 Preset loaded: Пресет йөкләнде
 'Active preset: {preset}': 'Актив пресет: {preset}'
 Running in the background: Фон режимында эшли
-You can disable this behavior in Other settings: Моны «Башка» көйләүләрендә сүндерергә мөмкин
-Moza Racing software suite — Qt6/KDE edition: Moza Racing программа пакеты — Qt6/KDE редакциясе
-'Qt/KDE port: {author}': 'Qt/KDE порты: {author}'
+You can disable this behavior in Other settings: Моны «Башка» көйләүләрендә сүндерергә
+  мөмкин
+Moza Racing software suite — Qt6/KDE edition: Moza Racing программа пакеты — Qt6/KDE
+  редакциясе
 'Upstream Boxflat: {author}': 'Оригиналь Boxflat: {author}'
 'License: {license}': 'Лицензия: {license}'
 Links: Сылтамалар
@@ -142,18 +143,22 @@ Run in the background: Фон режимында эшләтү
 Run on startup: Система кабынганда эшләтү
 Start hidden: Яшерен башлап җибәрү
 Language: Тел
-Restart qBoxflat to apply language changes: Тел үзгәрешләрен куллану өчен qBoxflat-ны яңадан башлап җибәрегез
+Restart qBoxflat to apply language changes: Тел үзгәрешләрен куллану өчен qBoxflat-ны
+  яңадан башлап җибәрегез
 Automatic (system): Автоматик (система)
 Select the interface language.: Интерфейс телен сайлагыз.
-Use Automatic to follow your system locale, or choose a specific language.: Система телен куллану өчен «Автоматик»ны сайлагыз яки төгәл телне күрсәтегез.
+Use Automatic to follow your system locale, or choose a specific language.: Система
+  телен куллану өчен «Автоматик»ны сайлагыз яки төгәл телне күрсәтегез.
 Tray icon: Трей тамгасы
-Match system theme or pick a specific icon: Система темасына туры китерү яки аерым тамга сайлау
+Match system theme or pick a specific icon: Система темасына туры китерү яки аерым
+  тамга сайлау
 Automatic (follow theme): Автоматик (тема буенча)
 Monochrome light: Монохром якты
 Monochrome dark: Монохром караңгы
 Full color (app icon): Төсле (кушымта тамгасы)
 Select the system tray icon style.: Система трее тамгасы стилен сайлагыз.
-Use Automatic to match light and dark panels, or pick a fixed icon.: Якты һәм караңгы панельләргә туры китерү өчен «Автоматик»ны кулланыгыз яки даими тамга сайлагыз.
+Use Automatic to match light and dark panels, or pick a fixed icon.: Якты һәм караңгы
+  панельләргә туры китерү өчен «Автоматик»ны кулланыгыз яки даими тамга сайлагыз.
 Custom command: Махсус команда
 Command name: Команда исеме
 Value: Кыйммәт
@@ -181,8 +186,10 @@ Preset Name: Пресет исеме
 Preset files: Пресет файллары
 Preset list: Пресетлар исемлеге
 No presets saved yet: Әлегә сакланган пресетлар юк
-Import a .yml preset from disk or open the presets folder: Дисктан .yml пресетын импортлагыз яки пресетлар папкасын ачыгыз
-Save your current settings above or import a .yml preset: Хәзерге көйләүләрне өстәрәк саклагыз яки .yml пресетын импортлагыз
+Import a .yml preset from disk or open the presets folder: Дисктан .yml пресетын импортлагыз
+  яки пресетлар папкасын ачыгыз
+Save your current settings above or import a .yml preset: Хәзерге көйләүләрне өстәрәк
+  саклагыз яки .yml пресетын импортлагыз
 Indicator modes: Индикатор режимнары
 RPM settings: RPM көйләүләре
 Timings: Тайминглар
@@ -258,7 +265,8 @@ Flag Default Colors: Флагларның төп төсләре
 Flags: Флаглар
 Flags Indicator: Флаглар индикаторы
 Follow instructions here: Мондагы күрсәтмәләрне үтәгез
-For games that only have on/off headlights: Фаралары бары тик кабызу/сүндерү белән генә эшләгән уеннар өчен
+For games that only have on/off headlights: Фаралары бары тик кабызу/сүндерү белән
+  генә эшләгән уеннар өчен
 Game FFB to Output FFB ratio: Уен FFB-сының чыгыш FFB-сына нисбәте
 General mode: Гомуми режим
 Hold button as long as signal is active: Сигнал актив булганда төймәне тотып торыгыз
@@ -292,7 +300,8 @@ RPM Indicator Mode: RPM индикаторы режимы
 RPM Indicator Timing: RPM индикаторы таймингы
 RPM Mode: RPM режимы
 Rear wiper as ignition: Арткы чистарткыч кабызу (зажигание) буларак
-Repaired non-monotonic handbrake response curve: Монотон булмаган кул тормозы кәкресе төзәтелде
+Repaired non-monotonic handbrake response curve: Монотон булмаган кул тормозы кәкресе
+  төзәтелде
 Rotary Encoder Mode: Әйләнмә энкодер режимы
 S1 Color: S1 төсе
 S2 Color: S2 төсе
@@ -308,43 +317,55 @@ Throttle blip: Кыска газ өстәү
 Timeout minutes: Көтү вакыты (минутлар)
 Unsupported in firmware: Прошивкада хупланмый
 Up/Down instead of discrete buttons: Аерым төймәләр урынына Өскә/Аска
-Use the same buttons as paddle shifters. Works with USB now!: Күчергеч яфраклар белән бер үк төймәләрне кулланыгыз. Хәзер USB аша да эшли!
+Use the same buttons as paddle shifters. Works with USB now!: Күчергеч яфраклар белән
+  бер үк төймәләрне кулланыгыз. Хәзер USB аша да эшли!
 Very loud over 20: 20-дән югары бик каты
 We are so in sync!: Без тулысынча синхрон!
 Wheel indicator test: Руль индикаторы тесты
 Wipers alternative: Альтернатив пыяла чистарткыч
-'"Improves" FFB by interpolating between values.': Кыйммәтләр арасында интерполяция ясап FFB-ны «яхшырта».
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = почмак датчигы гына; 100 % = тензодатчик кына. Load-cell җыелмасы булса, 100 % куегыз.
+'"Improves" FFB by interpolating between values.': Кыйммәтләр арасында интерполяция
+  ясап FFB-ны «яхшырта».
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = почмак датчигы гына; 100 % = тензодатчик кына. Load-cell җыелмасы булса, 100
+  % куегыз.
 0 – 30 min: 0 – 30 мин
 10 for a centered curve.: Үзәкләштерелгән кәкре өчен 10.
 10 for daytime; lower in a dark room.: Көндез өчен 10; караңгы бүлмәдә киметегез.
 10 min: 10 мин
-10 min, or 0 to keep idle lighting always off.: 10 мин, яки буш йөреш яктырткычын гел сүндереп тоту өчен 0.
+10 min, or 0 to keep idle lighting always off.: 10 мин, яки буш йөреш яктырткычын
+  гел сүндереп тоту өчен 0.
 100 % for a linear brake curve.: Сызыклы тормоз кәкресе өчен 100 %.
 100 % for a linear clutch curve.: Сызыклы сцепление кәкресе өчен 100 %.
 100 % for a linear curve.: Сызыклы кәкре өчен 100 %.
 100 % for a linear throttle curve.: Сызыклы газ кәкресе өчен 100 %.
 100 % for daytime; lower at night.: Көндез өчен 100 %; төнлә киметегез.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Күпчелек өчен 100 %; руль бик авыр тоелса гына киметегез. FFB эшләмәсә, 95 % сынап карагыз.
-100 % if the game uses a centering spring; lower otherwise.: Уен үзәкләштерү пружинасын кулланса 100 %; югыйсә кимрәк куегыз.
-100–300 ms is typical; shorter for fast gearboxes.: Гадәттә 100–300 мс; тиз тартмалар өчен кыскарак.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS рульләре өчен 1100; үз рулегез өчен тәкъдим ителгән кыйммәтне сайлагыз.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: Күпчелек
+  өчен 100 %; руль бик авыр тоелса гына киметегез. FFB эшләмәсә, 95 % сынап карагыз.
+100 % if the game uses a centering spring; lower otherwise.: Уен үзәкләштерү пружинасын
+  кулланса 100 %; югыйсә кимрәк куегыз.
+100–300 ms is typical; shorter for fast gearboxes.: Гадәттә 100–300 мс; тиз тартмалар
+  өчен кыскарак.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: KS/GS рульләре өчен
+  1100; үз рулегез өчен тәкъдим ителгән кыйммәтне сайлагыз.
 120 kph is a safe starting point.: 120 км/сәг — куркынычсыз башлангыч нокта.
 15 for daytime; lower at night.: Көндез өчен 15; төнлә киметегез.
 20 % for a linear brake curve.: Сызыклы тормоз кәкресе өчен 20 %.
 20 % for a linear clutch curve.: Сызыклы сцепление кәкресе өчен 20 %.
 20 % for a linear curve.: Сызыклы кәкре өчен 20 %.
 20 % for a linear throttle curve.: Сызыклы газ кәкресе өчен 20 %.
-20 or lower; the base speaker can be very loud above 20.: 20 яки кимрәк; 20-дән югары база динамигы бик каты булырга мөмкин.
+20 or lower; the base speaker can be very loud above 20.: 20 яки кимрәк; 20-дән югары
+  база динамигы бик каты булырга мөмкин.
 250 is a balanced starting point.: 250 — тигезләнгән башлангыч нокта.
-250 ms for a clear but not distracting blink.: Ачык, ләкин игътибарны читкә юнәлтмәүче җемелдәү өчен 250 мс.
+250 ms for a clear but not distracting blink.: Ачык, ләкин игътибарны читкә юнәлтмәүче
+  җемелдәү өчен 250 мс.
 2500 ms for a gentle effect.: Йомшак эффект өчен 2500 мс.
 2500 ms for a gentle pulse.: Йомшак пульс өчен 2500 мс.
 40 % for a linear brake curve.: Сызыклы тормоз кәкресе өчен 40 %.
 40 % for a linear clutch curve.: Сызыклы сцепление кәкресе өчен 40 %.
 40 % for a linear curve.: Сызыклы кәкре өчен 40 %.
 40 % for a linear throttle curve.: Сызыклы газ кәкресе өчен 40 %.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 — тигезләнгән; йомшаграк тою өчен киметегез, детальлерәк өчен арттырыгыз.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 — тигезләнгән;
+  йомшаграк тою өчен киметегез, детальлерәк өчен арттырыгыз.
 50 % is a balanced starting point.: 50 % — тигезләнгән башлангыч нокта.
 50 %; adjust to taste.: 50 %; зәвыгыгызга карап көйләгез.
 50 %; increase for more tire scrub feel.: 50 %; шиннар ышкылуын ныграк тою өчен арттырыгыз.
@@ -358,45 +379,79 @@ Wipers alternative: Альтернатив пыяла чистарткыч
 80 % for a linear clutch curve.: Сызыклы сцепление кәкресе өчен 80 %.
 80 % for a linear curve.: Сызыклы кәкре өчен 80 %.
 80 % for a linear throttle curve.: Сызыклы газ кәкресе өчен 80 %.
-Activation threshold when the handbrake is in Button mode.: Кул тормозы Төймә режимында булганда эшләп китү бусагасы.
-Adjust the strength of each force feedback frequency band.: Һәр кире элемтә ешлык полосасының көчен көйләгез.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Пресет куллану өчен Юл сизгерлеге шудыргычын кулланыгыз, аннары аерым полосаларны төгәл көйләгез.
-Adjust to match your car's clutch engagement point.: Автомобилегезнең сцепление тоташу ноктасына туры китереп көйләгез.
+Activation threshold when the handbrake is in Button mode.: Кул тормозы Төймә режимында
+  булганда эшләп китү бусагасы.
+Adjust the strength of each force feedback frequency band.: Һәр кире элемтә ешлык
+  полосасының көчен көйләгез.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Пресет
+  куллану өчен Юл сизгерлеге шудыргычын кулланыгыз, аннары аерым полосаларны төгәл
+  көйләгез.
+Adjust to match your car's clutch engagement point.: Автомобилегезнең сцепление тоташу
+  ноктасына туры китереп көйләгез.
 All off: Барысы да сүндерелгән
-Automatically blip the throttle on downshifts with an H-pattern shifter.: H-тартма белән түбәнгә күчергәндә автоматик рәвештә кыска газ өстәү.
-Axis for analog control; Button if your game only supports digital handbrake input.: Аналог идарә өчен Күчәр; уеныгыз санлы кертүне генә хупласа — Төймә.
-Bite point for the split clutch paddles.: Бүленгән сцепление яфраклары өчен тоташу ноктасы.
-Blend between angle sensor and load cell for brake input.: Тормоз сигналы өчен почмак датчигы белән тензодатчик арасындагы нисбәт.
-Blink interval for the RPM indicator in milliseconds.: RPM индикаторының җемелдәү интервалы (миллисекундларда).
-Blink interval for the button idle LED effect.: Төймәләрнең буш йөреш LED эффекты җемелдәү интервалы.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: H-тартма
+  белән түбәнгә күчергәндә автоматик рәвештә кыска газ өстәү.
+Axis for analog control; Button if your game only supports digital handbrake input.: Аналог
+  идарә өчен Күчәр; уеныгыз санлы кертүне генә хупласа — Төймә.
+Bite point for the split clutch paddles.: Бүленгән сцепление яфраклары өчен тоташу
+  ноктасы.
+Blend between angle sensor and load cell for brake input.: Тормоз сигналы өчен почмак
+  датчигы белән тензодатчик арасындагы нисбәт.
+Blink interval for the RPM indicator in milliseconds.: RPM индикаторының җемелдәү
+  интервалы (миллисекундларда).
+Blink interval for the button idle LED effect.: Төймәләрнең буш йөреш LED эффекты
+  җемелдәү интервалы.
 Blink interval for the idle LED effect.: Буш йөреш LED эффектының җемелдәү интервалы.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Иске рульнең RPM индикаторы җемелдәү интервалы (миллисекундларда).
-Blink interval for the telemetry idle LED effect.: Телеметрия буш йөреш LED эффектының җемелдәү интервалы.
-Calibrate automatically using the Calibration button.: Калибрлау төймәсе ярдәмендә автоматик рәвештә калибрлагыз.
-Choose by ear; preview with the Play button.: Ишетеп сайлагыз; Уйнату төймәсе белән тыңлап карагыз.
+Blink interval for the older wheel's RPM indicator in milliseconds.: Иске рульнең
+  RPM индикаторы җемелдәү интервалы (миллисекундларда).
+Blink interval for the telemetry idle LED effect.: Телеметрия буш йөреш LED эффектының
+  җемелдәү интервалы.
+Calibrate automatically using the Calibration button.: Калибрлау төймәсе ярдәмендә
+  автоматик рәвештә калибрлагыз.
+Choose by ear; preview with the Play button.: Ишетеп сайлагыз; Уйнату төймәсе белән
+  тыңлап карагыз.
 Choose how the RPM LEDs are controlled.: RPM светодиодлары ничек идарә ителүен сайлагыз.
 Choose how the clutch paddles behave.: Сцепление яфракларының эш тәртибен сайлагыз.
-Choose how the dash RPM LEDs are controlled.: Дисплейдагы RPM светодиодлары ничек идарә ителүен сайлагыз.
-Choose how the dash flag LEDs are controlled.: Дисплейдагы флаг светодиодлары ничек идарә ителүен сайлагыз.
-Choose how the older wheel's RPM LEDs are controlled.: Иске рульнең RPM светодиодлары ничек идарә ителүен сайлагыз.
-Choose whether the handbrake is read as an analog axis or a digital button.: Кул тормозы аналог күчәр яки санлы төймә буларак укылуын сайлагыз.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Тынычрак эш өчен Консерватив (50 °C); тотрыклы югары куәт өчен Радикаль (60 °C).
+Choose how the dash RPM LEDs are controlled.: Дисплейдагы RPM светодиодлары ничек
+  идарә ителүен сайлагыз.
+Choose how the dash flag LEDs are controlled.: Дисплейдагы флаг светодиодлары ничек
+  идарә ителүен сайлагыз.
+Choose how the older wheel's RPM LEDs are controlled.: Иске рульнең RPM светодиодлары
+  ничек идарә ителүен сайлагыз.
+Choose whether the handbrake is read as an analog axis or a digital button.: Кул тормозы
+  аналог күчәр яки санлы төймә буларак укылуын сайлагыз.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Тынычрак
+  эш өчен Консерватив (50 °C); тотрыклы югары куәт өчен Радикаль (60 °C).
 Constant: Даими
-Buttons for most sims; Knob if the game supports encoder input.: Күпчелек симуляторлар өчен Төймәләр; уен энкодерны хупласа — Боргыч.
-Cycle through headlight modes instead of using discrete buttons.: Аерым төймәләр урынына фара режимнарын чиратлап күчерү.
-Cycle through wiper modes instead of using discrete buttons.: Аерым төймәләр урынына чистарткыч режимнарын чиратлап күчерү.
-D-Pad for menu navigation; Buttons for extra inputs.: Менюда йөрү өчен D-Pad; өстәмә командалар өчен Төймәләр.
+Buttons for most sims; Knob if the game supports encoder input.: Күпчелек симуляторлар
+  өчен Төймәләр; уен энкодерны хупласа — Боргыч.
+Cycle through headlight modes instead of using discrete buttons.: Аерым төймәләр урынына
+  фара режимнарын чиратлап күчерү.
+Cycle through wiper modes instead of using discrete buttons.: Аерым төймәләр урынына
+  чистарткыч режимнарын чиратлап күчерү.
+D-Pad for menu navigation; Buttons for extra inputs.: Менюда йөрү өчен D-Pad; өстәмә
+  командалар өчен Төймәләр.
 Damping applied at high wheel speeds.: Югары руль тизлегендә кулланыла торган демпферлау.
-Damping effect generated by the wheel base.: Руль базасы тудыра торган демпферлау эффекты.
-Disable if you do not use the MOZA mobile app.: MOZA мобиль кушымтасын кулланмасагыз, сүндерегез.
-Disable on Linux; only enable if FH5 fails to detect the base.: Linux-та сүндерегез; FH5 базаны танымаса гына кабызыгыз.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux-та сүндерегез; FH5 педальләрне танымаса гына кабызыгыз.
-Emulate a single quick wipe when a wiper mode is activated.: Чистарткыч режимы кабынганда бер тапкыр тиз сөртүне эмуляцияләү.
-Enable Bluetooth on the wheel base for the mobile app.: Мобиль кушымта өчен руль базасында Bluetooth-ны кабызу.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Педальләрдә Forza Horizon 5 ярашу режимын кабызу.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Руль базасында Forza Horizon 5 ярашу режимын кабызу.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Кире элемтә (FFB) чыгышын кабызу. (КАБЫЗЫЛГАН — FFB актив дигән сүз.)
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Рульне ычкындырганда кирәкмәгән хәрәкәтләрне киметү өчен саклауны кабызу.
+Damping effect generated by the wheel base.: Руль базасы тудыра торган демпферлау
+  эффекты.
+Disable if you do not use the MOZA mobile app.: MOZA мобиль кушымтасын кулланмасагыз,
+  сүндерегез.
+Disable on Linux; only enable if FH5 fails to detect the base.: Linux-та сүндерегез;
+  FH5 базаны танымаса гына кабызыгыз.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Linux-та сүндерегез;
+  FH5 педальләрне танымаса гына кабызыгыз.
+Emulate a single quick wipe when a wiper mode is activated.: Чистарткыч режимы кабынганда
+  бер тапкыр тиз сөртүне эмуляцияләү.
+Enable Bluetooth on the wheel base for the mobile app.: Мобиль кушымта өчен руль базасында
+  Bluetooth-ны кабызу.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Педальләрдә Forza Horizon
+  5 ярашу режимын кабызу.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Руль базасында Forza
+  Horizon 5 ярашу режимын кабызу.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Кире
+  элемтә (FFB) чыгышын кабызу. (КАБЫЗЫЛГАН — FFB актив дигән сүз.)
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Рульне
+  ычкындырганда кирәкмәгән хәрәкәтләрне киметү өчен саклауны кабызу.
 Enable the base status LED.: Базаның статус светодиодын кабызу.
 Fan and thermal control strategy.: Вентилятор һәм җылылык контроле стратегиясе.
 Friction effect generated by the wheel base.: Руль базасы тудыра торган ышкылу эффекты.
@@ -404,45 +459,66 @@ Gain for game-generated damper effects.: Уен тудырган демпфер 
 Gain for game-generated friction effects.: Уен тудырган ышкылу эффектлары көче.
 Gain for game-generated inertia effects.: Уен тудырган инерция эффектлары көче.
 Gain for game-generated spring effects.: Уен тудырган пружина эффектлары көче.
-Global road texture and detail sensitivity.: Юл өслеге текстурасына һәм детальләренә гомуми сизгерлек.
-Keep game FFB active when the soft limit is engaged.: Йомшак чикләү эшләгәндә уен FFB-сын актив килеш калдыру.
+Global road texture and detail sensitivity.: Юл өслеге текстурасына һәм детальләренә
+  гомуми сизгерлек.
+Keep game FFB active when the soft limit is engaged.: Йомшак чикләү эшләгәндә уен
+  FFB-сын актив килеш калдыру.
 Maximum rotational speed of the wheel.: Рульнең максималь әйләнү тизлеге.
-Maximum torque output delivered by the wheel base.: Руль базасы бирә торган максималь әйләндерү моменты.
-NEVER use it. It actually breaks FFB in a lot of games: БЕРКАЙЧАН ДА кулланмагыз. Бу күп уеннарда FFB-ны боза
+Maximum torque output delivered by the wheel base.: Руль базасы бирә торган максималь
+  әйләндерү моменты.
+NEVER use it. It actually breaks FFB in a lot of games: БЕРКАЙЧАН ДА кулланмагыз.
+  Бу күп уеннарда FFB-ны боза
 Overall strength of game force feedback.: Уендагы кире элемтәнең (FFB) гомуми көче.
 Put the wheel base into standby mode.: Руль базасын көтү режимына күчерү.
 Reverse the direction of force feedback.: Кире элемтә (FFB) юнәлешен кирегә бору.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Руль үзәген билгеләү: рульне туры куеп, Үзәкләштерүгә басыгыз.'
-Total rotation angle from lock to lock.: Бер чиктән икенче чиккә кадәр тулы борылыш почмагы.
-Speed at which high-speed damping begins to apply.: Югары тизлектә демпферлау эшли башлый торган тизлек.
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: 'Руль
+  үзәген билгеләү: рульне туры куеп, Үзәкләштерүгә басыгыз.'
+Total rotation angle from lock to lock.: Бер чиктән икенче чиккә кадәр тулы борылыш
+  почмагы.
+Speed at which high-speed damping begins to apply.: Югары тизлектә демпферлау эшли
+  башлый торган тизлек.
 Spring effect pulling the wheel to center.: Рульне үзәккә тартучы пружина эффекты.
-Stiffness of the soft limit at the rotation boundary.: Борылыш чигендәге йомшак чикләүнең катылыгы.
+Stiffness of the soft limit at the rotation boundary.: Борылыш чигендәге йомшак чикләүнең
+  катылыгы.
 Strength of the soft limit effect.: Йомшак чикләү эффектының көче.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Башта Режим 1-не сынагыз; чайкалу дәвам итсә, Режим 2-гә күчегез.
-Use sparingly; too much damping makes the wheel feel muddy.: Сак кулланыгыз; артык демпферлау рульне тонык һәм авыр итә.
-Leave at 0 % unless high-speed rotation feels unstable.: Югары тизлектә тотрыксызлык тоелмаса, 0 % калдырыгыз.
-Leave at 100 % unless you need to limit wheel spin.: Руль әйләнүен чикләргә кирәк булмаса, 100 % калдырыгыз.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Башта Режим 1-не сынагыз;
+  чайкалу дәвам итсә, Режим 2-гә күчегез.
+Use sparingly; too much damping makes the wheel feel muddy.: Сак кулланыгыз; артык
+  демпферлау рульне тонык һәм авыр итә.
+Leave at 0 % unless high-speed rotation feels unstable.: Югары тизлектә тотрыксызлык
+  тоелмаса, 0 % калдырыгыз.
+Leave at 100 % unless you need to limit wheel spin.: Руль әйләнүен чикләргә кирәк
+  булмаса, 100 % калдырыгыз.
 Start at 100 %.: 100 %-тан башлагыз.
-Start at 100 %; cut rumble by lowering this band.: 100 %-тан башлагыз; гөрелдәүне киметү өчен бу полосаны төшерегез.
-Start at 100 %; raise slightly for more high-frequency detail.: 100 %-тан башлагыз; югары ешлыклы детальләр өчен бераз күтәрегез.
+Start at 100 %; cut rumble by lowering this band.: 100 %-тан башлагыз; гөрелдәүне
+  киметү өчен бу полосаны төшерегез.
+Start at 100 %; raise slightly for more high-frequency detail.: 100 %-тан башлагыз;
+  югары ешлыклы детальләр өчен бераз күтәрегез.
 Start at 80 % and adjust per game.: 80 %-тан башлагыз һәм һәр уенга карап көйләгез.
-Keep on unless debugging or using an E-Stop.: Төзәтү эшләре яки E-Stop кулланмасагыз, кабызылган килеш калдырыгыз.
+Keep on unless debugging or using an E-Stop.: Төзәтү эшләре яки E-Stop кулланмасагыз,
+  кабызылган килеш калдырыгыз.
 Keep off during normal use.: Гадәти эш вакытында сүндерелгән килеш калдырыгыз.
-Off; enable only if a specific game inverts FFB.: Сүндерелгән; бары тик аерым уен FFB-ны кирегә борса гына кабызыгыз.
-Off for normal operation; enable only if the pedal input is inverted.: Гадәти эштә сүндерелгән; педаль сигналы кирегә борылган булса гына кабызыгыз.
-Off for normal operation; enable only if the input is inverted.: Гадәти эштә сүндерелгән; сигнал кирегә борылган булса гына кабызыгыз.
-Off for normal operation; enable only if upshift/downshift are swapped.: Гадәти эштә сүндерелгән; өскә/аска күчерү буталган булса гына кабызыгыз.
+Off; enable only if a specific game inverts FFB.: Сүндерелгән; бары тик аерым уен
+  FFB-ны кирегә борса гына кабызыгыз.
+Off for normal operation; enable only if the pedal input is inverted.: Гадәти эштә
+  сүндерелгән; педаль сигналы кирегә борылган булса гына кабызыгыз.
+Off for normal operation; enable only if the input is inverted.: Гадәти эштә сүндерелгән;
+  сигнал кирегә борылган булса гына кабызыгыз.
+Off for normal operation; enable only if upshift/downshift are swapped.: Гадәти эштә
+  сүндерелгән; өскә/аска күчерү буталган булса гына кабызыгыз.
 Reverse the brake pedal direction.: Тормоз педале юнәлешен кирегә бору.
 Reverse the clutch pedal direction.: Сцепление педале юнәлешен кирегә бору.
 Reverse the throttle pedal direction.: Газ педале юнәлешен кирегә бору.
 Reverse the handbrake input direction.: Кул тормозы сигналы юнәлешен кирегә бору.
-Reverse the shift direction of the sequential shifter.: Секвенталь тартманың күчерү юнәлешен кирегә бору.
+Reverse the shift direction of the sequential shifter.: Секвенталь тартманың күчерү
+  юнәлешен кирегә бору.
 'On': Кабызылган
 Play a startup sound when the base powers on.: База кабынганда башлангыч тавыш уйнату.
 Play the selected startup music track now.: Сайланган башлангыч музыканы хәзер уйнату.
 Select the startup music track.: Башлангыч музыка трегын сайлау.
 Startup music volume.: Башлангыч музыка тавышы көче.
-Use to preview the selected track and volume.: Сайланган трекны һәм тавыш көчен тикшерү өчен кулланыгыз.
+Use to preview the selected track and volume.: Сайланган трекны һәм тавыш көчен тикшерү
+  өчен кулланыгыз.
 Off if you prefer a silent startup.: Тавышсыз кабынуны өстен күрсәгез, сүндерегез.
 FFB equalizer band at 10 Hz.: 10 Гц ешлыгындагы FFB эквалайзер полосасы.
 FFB equalizer band at 15 Hz.: 15 Гц ешлыгындагы FFB эквалайзер полосасы.
@@ -459,29 +535,42 @@ Brake curve output at 20 % raw input.: Керү сигналы 20 % булган
 Brake curve output at 40 % raw input.: Керү сигналы 40 % булганда тормоз кәкресе чыгышы.
 Brake curve output at 60 % raw input.: Керү сигналы 60 % булганда тормоз кәкресе чыгышы.
 Brake curve output at 80 % raw input.: Керү сигналы 80 % булганда тормоз кәкресе чыгышы.
-Brake curve output at 100 % raw input.: Керү сигналы 100 % булганда тормоз кәкресе чыгышы.
+Brake curve output at 100 % raw input.: Керү сигналы 100 % булганда тормоз кәкресе
+  чыгышы.
 Throttle curve output at 20 % raw input.: Керү сигналы 20 % булганда газ кәкресе чыгышы.
 Throttle curve output at 40 % raw input.: Керү сигналы 40 % булганда газ кәкресе чыгышы.
 Throttle curve output at 60 % raw input.: Керү сигналы 60 % булганда газ кәкресе чыгышы.
 Throttle curve output at 80 % raw input.: Керү сигналы 80 % булганда газ кәкресе чыгышы.
-Throttle curve output at 100 % raw input.: Керү сигналы 100 % булганда газ кәкресе чыгышы.
-Clutch curve output at 20 % raw input.: Керү сигналы 20 % булганда сцепление кәкресе чыгышы.
-Clutch curve output at 40 % raw input.: Керү сигналы 40 % булганда сцепление кәкресе чыгышы.
-Clutch curve output at 60 % raw input.: Керү сигналы 60 % булганда сцепление кәкресе чыгышы.
-Clutch curve output at 80 % raw input.: Керү сигналы 80 % булганда сцепление кәкресе чыгышы.
-Clutch curve output at 100 % raw input.: Керү сигналы 100 % булганда сцепление кәкресе чыгышы.
-Handbrake curve output at 20 % raw input.: Керү сигналы 20 % булганда кул тормозы кәкресе чыгышы.
-Handbrake curve output at 40 % raw input.: Керү сигналы 40 % булганда кул тормозы кәкресе чыгышы.
-Handbrake curve output at 60 % raw input.: Керү сигналы 60 % булганда кул тормозы кәкресе чыгышы.
-Handbrake curve output at 80 % raw input.: Керү сигналы 80 % булганда кул тормозы кәкресе чыгышы.
-Handbrake curve output at 100 % raw input.: Керү сигналы 100 % булганда кул тормозы кәкресе чыгышы.
+Throttle curve output at 100 % raw input.: Керү сигналы 100 % булганда газ кәкресе
+  чыгышы.
+Clutch curve output at 20 % raw input.: Керү сигналы 20 % булганда сцепление кәкресе
+  чыгышы.
+Clutch curve output at 40 % raw input.: Керү сигналы 40 % булганда сцепление кәкресе
+  чыгышы.
+Clutch curve output at 60 % raw input.: Керү сигналы 60 % булганда сцепление кәкресе
+  чыгышы.
+Clutch curve output at 80 % raw input.: Керү сигналы 80 % булганда сцепление кәкресе
+  чыгышы.
+Clutch curve output at 100 % raw input.: Керү сигналы 100 % булганда сцепление кәкресе
+  чыгышы.
+Handbrake curve output at 20 % raw input.: Керү сигналы 20 % булганда кул тормозы
+  кәкресе чыгышы.
+Handbrake curve output at 40 % raw input.: Керү сигналы 40 % булганда кул тормозы
+  кәкресе чыгышы.
+Handbrake curve output at 60 % raw input.: Керү сигналы 60 % булганда кул тормозы
+  кәкресе чыгышы.
+Handbrake curve output at 80 % raw input.: Керү сигналы 80 % булганда кул тормозы
+  кәкресе чыгышы.
+Handbrake curve output at 100 % raw input.: Керү сигналы 100 % булганда кул тормозы
+  кәкресе чыгышы.
 Throttle pedal minimum raw value.: Газ педаленең чимал минималь кыйммәте.
 Throttle pedal maximum raw value.: Газ педаленең чимал максималь кыйммәте.
 Brake pedal minimum raw value.: Тормоз педаленең чимал минималь кыйммәте.
 Brake pedal maximum raw value.: Тормоз педаленең чимал максималь кыйммәте.
 Clutch pedal minimum raw value.: Сцепление педаленең чимал минималь кыйммәте.
 Clutch pedal maximum raw value.: Сцепление педаленең чимал максималь кыйммәте.
-RPM at which the first (lowest) LED turns on.: Беренче (иң түбән) светодиод кабына торган RPM.
+RPM at which the first (lowest) LED turns on.: Беренче (иң түбән) светодиод кабына
+  торган RPM.
 RPM at which the second LED turns on.: Икенче светодиод кабына торган RPM.
 RPM at which the third LED turns on.: Өченче светодиод кабына торган RPM.
 RPM at which the fourth LED turns on.: Дүртенче светодиод кабына торган RPM.
@@ -490,103 +579,168 @@ RPM at which the sixth LED turns on.: Алтынчы светодиод кабы
 RPM at which the seventh LED turns on.: Җиденче светодиод кабына торган RPM.
 RPM at which the eighth LED turns on.: Сигезенче светодиод кабына торган RPM.
 RPM at which the ninth LED turns on.: Тугызынчы светодиод кабына торган RPM.
-RPM at which the tenth (highest) LED turns on.: Унынчы (иң югары) светодиод кабына торган RPM.
+RPM at which the tenth (highest) LED turns on.: Унынчы (иң югары) светодиод кабына
+  торган RPM.
 Brightness of the RGB buttons.: RGB төймәләрнең яктылыгы.
 Brightness of the RPM LEDs.: RPM светодиодларының яктылыгы.
 Brightness of the dash RPM LEDs.: Дисплей RPM светодиодларының яктылыгы.
 Brightness of the dash flag LEDs.: Дисплей флаг светодиодларының яктылыгы.
 Brightness of the older wheel's RPM LEDs.: Иске руль RPM светодиодларының яктылыгы.
 Brightness of the sequential shifter LEDs.: Секвенталь тартма светодиодларының яктылыгы.
-Enable for cars without auto-blip if you heel-and-toe manually.: Автоматик газ өстәүсез машиналарда кулдан эшләсәгез кабызыгыз.
-Enable for games that have only a simple headlight on/off control.: Фаралары гади кабызу/сүндерү белән генә эшләгән уеннар өчен кабызыгыз.
-Enable for games that only support a single headlight toggle.: Фараларны бары бер төймә белән генә күчерүче уеннар өчен кабызыгыз.
-Enable for games that only support a single wiper toggle.: Чистарткычны бары бер төймә белән генә күчерүче уеннар өчен кабызыгыз.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Арткы чистарткычны кабызу (зажигание) өчен куллансагыз кабызыгыз.
-Enable for powerful bases if the wheel oscillates when released.: Көчле базаларда рульне ычкындырганда чайкалса кабызыгыз.
-Enable if the preset targets a car driven with a sequential shifter.: Пресет секвенталь тартмалы машина өчен булса кабызыгыз.
-Enable if the preset targets a car driven with an H-pattern shifter.: Пресет H-тартмалы машина өчен булса кабызыгыз.
-Enable if the preset targets a car driven with multifunction stalks.: Пресет руль асты переключательле машина өчен булса кабызыгыз.
-Enable if the preset targets a car that uses the handbrake.: Пресет кул тормозлы машина өчен булса кабызыгыз.
-Enable if you want the sequential module and paddles to share bindings.: Секвенталь модуль һәм яфраклар уртак төймәләр куллансын өчен кабызыгыз.
-Enable if you want to retain road feel at the limit.: Чикләү ноктасында юл тоемын саклап калу өчен кабызыгыз.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Режим эшли башлаганчы кыска сөртү кирәк булса кабызыгыз.
-Enable if your game expects a held input for turn signals.: Уеныгыз борылыш утлары өчен төймәне тотып торуны таләп итсә кабызыгыз.
-Enable if your game expects a toggle input for turn signals.: Уеныгыз борылыш утлары өчен басып күчерүне таләп итсә кабызыгыз.
-Enable only the combinations you use frequently to avoid accidental triggers.: Ялгыш басылмасын өчен еш кулланыла торган комбинацияләрне генә кабызыгыз.
-Enable or disable wheel button combinations for quick settings changes.: Тиз көйләү өчен руль төймәләре комбинацияләрен кабызу яки сүндерү.
-Flags for game telemetry; On for a static display; Off to disable.: Уен телеметриясе өчен Флаглар; статик күрсәтү өчен Кабызылган; сүндерү өчен Сүндерелгән.
-Games usually provide their own centering spring; set this low.: Уеннар гадәттә үз үзәкләштерү пружинасын бирә; моны түбәнрәк куегыз.
-General simulated rotational inertia added to all wheel movement.: Барлык руль хәрәкәтләренә өстәлә торган гомуми симуляцияләнгән әйләнү инерциясе.
+Enable for cars without auto-blip if you heel-and-toe manually.: Автоматик газ өстәүсез
+  машиналарда кулдан эшләсәгез кабызыгыз.
+Enable for games that have only a simple headlight on/off control.: Фаралары гади
+  кабызу/сүндерү белән генә эшләгән уеннар өчен кабызыгыз.
+Enable for games that only support a single headlight toggle.: Фараларны бары бер
+  төймә белән генә күчерүче уеннар өчен кабызыгыз.
+Enable for games that only support a single wiper toggle.: Чистарткычны бары бер төймә
+  белән генә күчерүче уеннар өчен кабызыгыз.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Арткы
+  чистарткычны кабызу (зажигание) өчен куллансагыз кабызыгыз.
+Enable for powerful bases if the wheel oscillates when released.: Көчле базаларда
+  рульне ычкындырганда чайкалса кабызыгыз.
+Enable if the preset targets a car driven with a sequential shifter.: Пресет секвенталь
+  тартмалы машина өчен булса кабызыгыз.
+Enable if the preset targets a car driven with an H-pattern shifter.: Пресет H-тартмалы
+  машина өчен булса кабызыгыз.
+Enable if the preset targets a car driven with multifunction stalks.: Пресет руль
+  асты переключательле машина өчен булса кабызыгыз.
+Enable if the preset targets a car that uses the handbrake.: Пресет кул тормозлы машина
+  өчен булса кабызыгыз.
+Enable if you want the sequential module and paddles to share bindings.: Секвенталь
+  модуль һәм яфраклар уртак төймәләр куллансын өчен кабызыгыз.
+Enable if you want to retain road feel at the limit.: Чикләү ноктасында юл тоемын
+  саклап калу өчен кабызыгыз.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Режим
+  эшли башлаганчы кыска сөртү кирәк булса кабызыгыз.
+Enable if your game expects a held input for turn signals.: Уеныгыз борылыш утлары
+  өчен төймәне тотып торуны таләп итсә кабызыгыз.
+Enable if your game expects a toggle input for turn signals.: Уеныгыз борылыш утлары
+  өчен басып күчерүне таләп итсә кабызыгыз.
+Enable only the combinations you use frequently to avoid accidental triggers.: Ялгыш
+  басылмасын өчен еш кулланыла торган комбинацияләрне генә кабызыгыз.
+Enable or disable wheel button combinations for quick settings changes.: Тиз көйләү
+  өчен руль төймәләре комбинацияләрен кабызу яки сүндерү.
+Flags for game telemetry; On for a static display; Off to disable.: Уен телеметриясе
+  өчен Флаглар; статик күрсәтү өчен Кабызылган; сүндерү өчен Сүндерелгән.
+Games usually provide their own centering spring; set this low.: Уеннар гадәттә үз
+  үзәкләштерү пружинасын бирә; моны түбәнрәк куегыз.
+General simulated rotational inertia added to all wheel movement.: Барлык руль хәрәкәтләренә
+  өстәлә торган гомуми симуляцияләнгән әйләнү инерциясе.
 Handbrake range end (maximum value).: Кул тормозы диапазоны ахыры (максималь кыйммәт).
 Handbrake range start (minimum value).: Кул тормозы диапазоны башы (минималь кыйммәт).
-Hold the turn signal button for as long as the signal should stay active.: Борылыш уты янып торырга тиешле вакыт дәвамында төймәне тотып торыгыз.
+Hold the turn signal button for as long as the signal should stay active.: Борылыш
+  уты янып торырга тиешле вакыт дәвамында төймәне тотып торыгыз.
 How long the throttle blip lasts.: Кыска газ өстәүнең дәвамлылыгы.
-Include H-pattern shifter settings in this preset.: Бу пресетка H-тартма көйләүләрен кертү.
+Include H-pattern shifter settings in this preset.: Бу пресетка H-тартма көйләүләрен
+  кертү.
 Include base (wheelbase) settings in this preset.: Бу пресетка база көйләүләрен кертү.
 Include dash LED colors in this preset.: Бу пресетка дисплей LED төсләрен кертү.
-Include dash indicator settings in this preset.: Бу пресетка дисплей индикаторы көйләүләрен кертү.
+Include dash indicator settings in this preset.: Бу пресетка дисплей индикаторы көйләүләрен
+  кертү.
 Include handbrake settings in this preset.: Бу пресетка кул тормозы көйләүләрен кертү.
-Include multifunction stalk settings in this preset.: Бу пресетка руль асты переключатель көйләүләрен кертү.
+Include multifunction stalk settings in this preset.: Бу пресетка руль асты переключатель
+  көйләүләрен кертү.
 Include pedal settings in this preset.: Бу пресетка педаль көйләүләрен кертү.
-Include sequential shifter settings in this preset.: Бу пресетка секвенталь тартма көйләүләрен кертү.
+Include sequential shifter settings in this preset.: Бу пресетка секвенталь тартма
+  көйләүләрен кертү.
 Include wheel LED colors in this preset.: Бу пресетка руль LED төсләрен кертү.
 Include wheel settings in this preset.: Бу пресетка руль көйләүләрен кертү.
-Inertia applied by hands-off protection when you release the wheel.: Рульне ычкындырганда саклау механизмы куллана торган инерция.
-LED animation played on the RGB buttons when telemetry shows idle.: Телеметрия буш йөреш күрсәткәндә RGB төймәләрдәге LED анимация.
-LED animation played on the RPM LEDs when telemetry shows idle.: Телеметрия буш йөреш күрсәткәндә RPM светодиодларындагы LED анимация.
-LED animation played when the wheel is idle.: Руль буш торганда уйнала торган LED анимация.
-Low values add realism; high values can mask details.: Түбән кыйммәтләр реализм өсти; югарылары детальләрне капларга мөмкин.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Секвенталь тартма руль яфраклары белән бер үк төймә сигналларын куллансын.
-Make turn signals toggle on/off with each press instead of being held.: Тотып тору урынына борылыш утларын һәр басу белән кабызырга/сүндерергә.
-Middle for most users; Soft for quieter operation.: Күпчелек өчен Уртача; тынычрак эш өчен Йомшак.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Буш йөреш яктырткычы кабынганчы хәрәкәтсез тору минутлары. 0 таймерны сүндерә.
-Off by default; enable only if you want per-preset wheel colors.: Килешү буенча сүндерелгән; һәр пресет өчен аерым руль төсләре кирәк булса гына кабызыгыз.
-Off to disable idle lighting; Breathing for a subtle effect.: Яктырткычны сүндерү өчен Сүндерелгән; йомшак эффект өчен Сулыш алу.
-Off to disable; Color cycle for a rainbow effect.: Сүндерү өчен Сүндерелгән; салават күпере эффекты өчен Төсләр циклы.
-Off to disable; Color cycle to match the RPM LEDs.: Сүндерү өчен Сүндерелгән; RPM светодиодларына туры китерү өчен Төсләр циклы.
-Offset the first curve point to the left or right.: Беренче кәкре ноктасын сулга яки уңга күчерү.
+Inertia applied by hands-off protection when you release the wheel.: Рульне ычкындырганда
+  саклау механизмы куллана торган инерция.
+LED animation played on the RGB buttons when telemetry shows idle.: Телеметрия буш
+  йөреш күрсәткәндә RGB төймәләрдәге LED анимация.
+LED animation played on the RPM LEDs when telemetry shows idle.: Телеметрия буш йөреш
+  күрсәткәндә RPM светодиодларындагы LED анимация.
+LED animation played when the wheel is idle.: Руль буш торганда уйнала торган LED
+  анимация.
+Low values add realism; high values can mask details.: Түбән кыйммәтләр реализм өсти;
+  югарылары детальләрне капларга мөмкин.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Секвенталь
+  тартма руль яфраклары белән бер үк төймә сигналларын куллансын.
+Make turn signals toggle on/off with each press instead of being held.: Тотып тору
+  урынына борылыш утларын һәр басу белән кабызырга/сүндерергә.
+Middle for most users; Soft for quieter operation.: Күпчелек өчен Уртача; тынычрак
+  эш өчен Йомшак.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Буш йөреш
+  яктырткычы кабынганчы хәрәкәтсез тору минутлары. 0 таймерны сүндерә.
+Off by default; enable only if you want per-preset wheel colors.: Килешү буенча сүндерелгән;
+  һәр пресет өчен аерым руль төсләре кирәк булса гына кабызыгыз.
+Off to disable idle lighting; Breathing for a subtle effect.: Яктырткычны сүндерү
+  өчен Сүндерелгән; йомшак эффект өчен Сулыш алу.
+Off to disable; Color cycle for a rainbow effect.: Сүндерү өчен Сүндерелгән; салават
+  күпере эффекты өчен Төсләр циклы.
+Off to disable; Color cycle to match the RPM LEDs.: Сүндерү өчен Сүндерелгән; RPM
+  светодиодларына туры китерү өчен Төсләр циклы.
+Offset the first curve point to the left or right.: Беренче кәкре ноктасын сулга яки
+  уңга күчерү.
 On for a complete car-specific setup.: Тулы машинага махсус көйләү өчен Кабызылган.
-On if the preset should restore dash LED behavior.: Пресет дисплей LED эшен торгызырга тиеш булса — Кабызылган.
-On if the preset should restore dash color settings.: Пресет дисплей төсләрен торгызырга тиеш булса — Кабызылган.
+On if the preset should restore dash LED behavior.: Пресет дисплей LED эшен торгызырга
+  тиеш булса — Кабызылган.
+On if the preset should restore dash color settings.: Пресет дисплей төсләрен торгызырга
+  тиеш булса — Кабызылган.
 On if your base has the LED.: Базагызда бу светодиод булса — Кабызылган.
-Percent is easier to transfer between cars; RPM is more precise.: Процентны машиналар арасында күчерү җиңелрәк; RPM төгәлрәк.
-RPM for game-driven RPM; Off to disable; On for a static display.: Уен әйләнеше өчен RPM; сүндерү өчен Сүндерелгән; статик өчен Кабызылган.
-Select the RPM LED display layout on older wheels.: Иске рульләрдә RPM светодиодларын күрсәтү схемасын сайлагыз.
+Percent is easier to transfer between cars; RPM is more precise.: Процентны машиналар
+  арасында күчерү җиңелрәк; RPM төгәлрәк.
+RPM for game-driven RPM; Off to disable; On for a static display.: Уен әйләнеше өчен
+  RPM; сүндерү өчен Сүндерелгән; статик өчен Кабызылган.
+Select the RPM LED display layout on older wheels.: Иске рульләрдә RPM светодиодларын
+  күрсәтү схемасын сайлагыз.
 Select the RPM LED display layout.: RPM светодиодларын күрсәтү схемасын сайлагыз.
 Select the hands-off protection algorithm.: Кулны ычкындырудан саклау алгоритмын сайлагыз.
 Set according to your car's power band.: Автомобилегезнең куәт диапазонына карап куегыз.
-Set the left analog stick to behave as buttons or as a D-pad.: Сул аналог стикны төймәләр яки D-pad буларак көйләгез.
-Set the rotary encoder to behave as buttons or as a knob.: Әйләнмә энкодерны төймәләр яки боргыч буларак көйләгез.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Башта уен эчендә руль нисбәтен куегыз; юл машиналары өчен гадәттә 540–900 °.
-Skip positional headlight states and use only on/off.: Позицион фара режимнарын төшереп калдырып, кабызу/сүндерүне генә куллану.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Бәйсез тоташу ноктасы өчен Бүленгән; бердәм аналог сцепление өчен Берләштерелгән.
-Start around 50 % and adjust until downshifts are smooth.: Якынча 50 %-тан башлагыз һәм түбәнгә күчерү шома булганчы көйләгез.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Уен өчен Телеметрия; бер төс өчен Статик; сүндерү өчен Сүндерелгән.
-Throttle output level used for the auto blip.: Автоматик газ өстәү өчен кулланыла торган газ дәрәҗәсе.
-Try both modes to see which matches your dash hardware.: Дисплей җиһазыгызга кайсы туры килүен белү өчен ике режимны да сынап карагыз.
-Try both modes to see which matches your wheel hardware.: Руль җиһазыгызга кайсы туры килүен белү өчен ике режимны да сынап карагыз.
-Try this alternative if the standard wiper compatibility does not work.: Стандарт чистарткыч ярашу режимы эшләмәсә, бу альтернативаны сынап карагыз.
-Use only when the in-game wheel does not match your physical wheel.: Уендагы руль физик рульгә туры килмәгәндә генә кулланыгыз.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Иске руль тайминг нокталары өчен макс. RPM процентын яки төгәл RPM кыйммәтләрен кулланыгыз.
-Use percentage of max RPM or exact RPM values for timing points.: Тайминг нокталары өчен макс. RPM процентын яки төгәл RPM кыйммәтләрен кулланыгыз.
-Use the rear wiper stalk input as an ignition/start button.: Арткы чистарткыч сигналын кабызу/старт төймәсе буларак куллану.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Аерым төймәләр урынына чистарткыч белән өскә/аска хәрәкәт белән идарә итү.
+Set the left analog stick to behave as buttons or as a D-pad.: Сул аналог стикны төймәләр
+  яки D-pad буларак көйләгез.
+Set the rotary encoder to behave as buttons or as a knob.: Әйләнмә энкодерны төймәләр
+  яки боргыч буларак көйләгез.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Башта уен
+  эчендә руль нисбәтен куегыз; юл машиналары өчен гадәттә 540–900 °.
+Skip positional headlight states and use only on/off.: Позицион фара режимнарын төшереп
+  калдырып, кабызу/сүндерүне генә куллану.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Бәйсез
+  тоташу ноктасы өчен Бүленгән; бердәм аналог сцепление өчен Берләштерелгән.
+Start around 50 % and adjust until downshifts are smooth.: Якынча 50 %-тан башлагыз
+  һәм түбәнгә күчерү шома булганчы көйләгез.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Уен өчен
+  Телеметрия; бер төс өчен Статик; сүндерү өчен Сүндерелгән.
+Throttle output level used for the auto blip.: Автоматик газ өстәү өчен кулланыла
+  торган газ дәрәҗәсе.
+Try both modes to see which matches your dash hardware.: Дисплей җиһазыгызга кайсы
+  туры килүен белү өчен ике режимны да сынап карагыз.
+Try both modes to see which matches your wheel hardware.: Руль җиһазыгызга кайсы туры
+  килүен белү өчен ике режимны да сынап карагыз.
+Try this alternative if the standard wiper compatibility does not work.: Стандарт
+  чистарткыч ярашу режимы эшләмәсә, бу альтернативаны сынап карагыз.
+Use only when the in-game wheel does not match your physical wheel.: Уендагы руль
+  физик рульгә туры килмәгәндә генә кулланыгыз.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Иске
+  руль тайминг нокталары өчен макс. RPM процентын яки төгәл RPM кыйммәтләрен кулланыгыз.
+Use percentage of max RPM or exact RPM values for timing points.: Тайминг нокталары
+  өчен макс. RPM процентын яки төгәл RPM кыйммәтләрен кулланыгыз.
+Use the rear wiper stalk input as an ignition/start button.: Арткы чистарткыч сигналын
+  кабызу/старт төймәсе буларак куллану.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Аерым төймәләр
+  урынына чистарткыч белән өскә/аска хәрәкәт белән идарә итү.
 Key Combination Settings: Төймә комбинацияләре көйләүләре
 Include Devices: Җайланмаларны кертү
 Limit = {limit}°: Чик = {limit}°
 Fully depress throttle once: Газ педален бер тапкыр тулысынча басыгыз
 Fully depress brake once: Тормоз педален бер тапкыр тулысынча басыгыз
 Fully depress clutch once: Сцепление педален бер тапкыр тулысынча басыгыз
-Fully depress the pedal once, then press Calibrate.: Педальны бер тапкыр тулысынча басыгыз, аннары Калибрларга басыгыз.
-If you don't have ES wheel, please update it to the newest firmware: ES рулегез булмаса, зинһар, иң яңа прошивкага кадәр яңартыгыз
+Fully depress the pedal once, then press Calibrate.: Педальны бер тапкыр тулысынча
+  басыгыз, аннары Калибрларга басыгыз.
+If you don't have ES wheel, please update it to the newest firmware: ES рулегез булмаса,
+  зинһар, иң яңа прошивкага кадәр яңартыгыз
 These colors are not saved to the dash: Бу төсләр дисплейга сакланмый
 More to come...: Дәвамы булачак...
-Doesn't overwrite unavailable devices: Кулланып булмый торган җайланмаларны яңадан язмый
+Doesn't overwrite unavailable devices: Кулланып булмый торган җайланмаларны яңадан
+  язмый
 These colors are not saved to the wheel: Бу төсләр рульгә сакланмый
 'Default: {name}': 'Килешү буенча: {name}'
 Rotary {n} mode: Энкодер {n} режимы
 Device disconnected...: Җайланма өзелде...
-'Device disconnected. Trying wheel id: {id}...': 'Җайланма өзелде. Руль ID-сын сынау: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Җайланма өзелде. Руль ID-сын сынау:
+  {id}...'
 Preset settings: Пресет көйләүләре
 Preset name: Пресет исеме
 Automatic activation: Автоматик активлаштыру
@@ -595,123 +749,213 @@ Apply when selected process is running: Сайланган процесс эшл
 Process name: Процесс исеме
 Select running process: Эшләүче процессны сайлау
 Default preset: Төп пресет
-Activate if no other automatic preset applies: Башка автоматик пресет кулланылмаса активлаштыру
+Activate if no other automatic preset applies: Башка автоматик пресет кулланылмаса
+  активлаштыру
 Delete: Бетерү
 Back: Кире
 Process name filter: Процесс исеме фильтры
 Process list: Процесслар исемлеге
 Enter at least three letters: Кимендә өч хәреф кертегез
-Map game force feedback strength to wheel base output strength at different input levels.: Төрле керү дәрәҗәләрендә уен FFB көчен база чыгыш көченә бәйли.
-Reset all base settings to their default values.: Барлык база көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Сызыклы пресеттан башлагыз; махсус сызыклы булмаган реакция кирәк булса гына башкаларын кулланыгыз.
-Use this if the wheel base behaves unexpectedly after tuning.: Көйләгәннән соң руль базасы көтелмәгәнчә эшләсә кулланыгыз.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Түбәннән югары әйләнешкә кадәр дисплей RPM индикаторы светодиодлары төсләре.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Дисплей индикаторы тесты вакытында кулланыла торган төсләр. Дисплейга сакланмый.
-Default colors for the telemetry flag LEDs on the dash.: Дисплейдагы телеметрия флаг светодиодларының төп төсләре.
+Map game force feedback strength to wheel base output strength at different input levels.: Төрле
+  керү дәрәҗәләрендә уен FFB көчен база чыгыш көченә бәйли.
+Reset all base settings to their default values.: Барлык база көйләүләрен килешү буенча
+  кыйммәтләргә кайтару.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Сызыклы
+  пресеттан башлагыз; махсус сызыклы булмаган реакция кирәк булса гына башкаларын
+  кулланыгыз.
+Use this if the wheel base behaves unexpectedly after tuning.: Көйләгәннән соң руль
+  базасы көтелмәгәнчә эшләсә кулланыгыз.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Түбәннән югары
+  әйләнешкә кадәр дисплей RPM индикаторы светодиодлары төсләре.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Дисплей
+  индикаторы тесты вакытында кулланыла торган төсләр. Дисплейга сакланмый.
+Default colors for the telemetry flag LEDs on the dash.: Дисплейдагы телеметрия флаг
+  светодиодларының төп төсләре.
 Green (low), Red (mid), Magenta (high): Яшел (түбән), Кызыл (урта), Пурпур (югары)
-Only visible in RPM mode; tune per car and track.: RPM режимында гына күренә; һәр машина һәм трасса өчен аерым көйләгез.
-RPM LED activation points as exact RPM values.: RPM светодиодлары кабыну нокталары төгәл RPM кыйммәтләрендә.
-RPM LED activation points as percentages of max RPM.: RPM светодиодлары кабыну нокталары максималь RPM процентында.
-Reset all dash indicator settings to their default values.: Барлык дисплей индикаторы көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Run a preview of the dash RPM and flag indicator patterns.: Дисплей RPM һәм флаг индикаторлары үрнәкләрен алдан карауны эшләтү.
-Set colors that match your preferred flag meanings.: Үзегез теләгән флаг мәгънәләренә туры килгән төсләрне куегыз.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Бер карашта уку җиңел булсын өчен һәр RPM диапазонына аерым төсләр кулланыгыз.
-Use the Early/Normal/Late presets as a starting point.: Башлангыч нокта буларак Иртә/Нормаль/Соң пресетларын кулланыгыз.
-Use this if LED timing or colors become inconsistent.: LED таймингы яки төсләр бутала башласа кулланыгыз.
-Use to verify LED placement and colors without launching a game.: Уенны эшләтмичә LED урнашуын һәм төсләрен тикшерү өчен кулланыгыз.
-Used only for the Test button preview.: Бары тик Тест төймәсе белән алдан карау өчен генә кулланыла.
-No generic devices have been added to the detection fix list yet.: Тануны төзәтү исемлегенә әлегә бер гомуми җайланма да өстәлмәгән.
-No suitable generic joysticks were found to add to the detection fix list.: Тануны төзәтү исемлегенә өстәү өчен туры килерлек гомуми джойстиклар табылмады.
-Return to the list of configured generic devices.: Көйләнгән гомуми җайланмалар исемлегенә кире кайту.
-Use after reviewing available joysticks to add to the detection fix list.: Булган джойстикларны караганнан соң тануны төзәтү исемлегенә өстәү өчен кулланыгыз.
+Only visible in RPM mode; tune per car and track.: RPM режимында гына күренә; һәр
+  машина һәм трасса өчен аерым көйләгез.
+RPM LED activation points as exact RPM values.: RPM светодиодлары кабыну нокталары
+  төгәл RPM кыйммәтләрендә.
+RPM LED activation points as percentages of max RPM.: RPM светодиодлары кабыну нокталары
+  максималь RPM процентында.
+Reset all dash indicator settings to their default values.: Барлык дисплей индикаторы
+  көйләүләрен килешү буенча кыйммәтләргә кайтару.
+Run a preview of the dash RPM and flag indicator patterns.: Дисплей RPM һәм флаг индикаторлары
+  үрнәкләрен алдан карауны эшләтү.
+Set colors that match your preferred flag meanings.: Үзегез теләгән флаг мәгънәләренә
+  туры килгән төсләрне куегыз.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Бер
+  карашта уку җиңел булсын өчен һәр RPM диапазонына аерым төсләр кулланыгыз.
+Use the Early/Normal/Late presets as a starting point.: Башлангыч нокта буларак Иртә/Нормаль/Соң
+  пресетларын кулланыгыз.
+Use this if LED timing or colors become inconsistent.: LED таймингы яки төсләр бутала
+  башласа кулланыгыз.
+Use to verify LED placement and colors without launching a game.: Уенны эшләтмичә
+  LED урнашуын һәм төсләрен тикшерү өчен кулланыгыз.
+Used only for the Test button preview.: Бары тик Тест төймәсе белән алдан карау өчен
+  генә кулланыла.
+No generic devices have been added to the detection fix list yet.: Тануны төзәтү исемлегенә
+  әлегә бер гомуми җайланма да өстәлмәгән.
+No suitable generic joysticks were found to add to the detection fix list.: Тануны
+  төзәтү исемлегенә өстәү өчен туры килерлек гомуми джойстиклар табылмады.
+Return to the list of configured generic devices.: Көйләнгән гомуми җайланмалар исемлегенә
+  кире кайту.
+Use after reviewing available joysticks to add to the detection fix list.: Булган
+  джойстикларны караганнан соң тануны төзәтү исемлегенә өстәү өчен кулланыгыз.
 Calibrate the H-pattern shifter gate positions.: H-тартма пазлары торышын калибрлау.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Юлда күрсәтелгән тәртипне үтәгез: R, 7нче, R, Нейтраль.'
-Reset the H-pattern auto-blip settings to their default values.: H-тартманың автоматик газ өстәү көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Use this if throttle blip behavior becomes inconsistent.: Кыска газ өстәү тотрыксыз эшли башласа кулланыгыз.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Юлда күрсәтелгән тәртипне
+  үтәгез: R, 7нче, R, Нейтраль.'
+Reset the H-pattern auto-blip settings to their default values.: H-тартманың автоматик
+  газ өстәү көйләүләрен килешү буенча кыйммәтләргә кайтару.
+Use this if throttle blip behavior becomes inconsistent.: Кыска газ өстәү тотрыксыз
+  эшли башласа кулланыгыз.
 Calibrate the handbrake input range.: Кул тормозы керү диапазонын калибрлау.
-Handbrake response curve from raw input to game output.: Чимал сигналдан уен чыгышына кадәр кул тормозы реакция кәкресе.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1 реакция өчен Сызыклы; махсус тоем кирәк булса гына башка пресетларны кулланыгыз.
-Pull the handbrake fully once when prompted.: Соралганда кул тормозын бер тапкыр тулысынча тартыгыз.
-Reset the handbrake settings to their default values.: Кул тормозы көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Use this if the handbrake response feels wrong after tuning.: Көйләгәннән соң кул тормозы дөрес эшләмәсә кулланыгыз.
-Show information about the Boxflat application and version.: Boxflat кушымтасы һәм версиясе турында мәгълүмат күрсәтү.
-Use to check the installed version and project links.: Урнаштырылган версияне һәм проект сылтамаларын тикшерү өчен кулланыгыз.
-Apply workarounds so some games detect MOZA devices correctly.: Кайбер уеннар MOZA җайланмаларын дөрес танысын өчен төзәтмәләр куллану.
-Automatically load the default preset when Boxflat starts.: Boxflat башланганда төп пресетны автоматик йөкләү.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton 10+ яки Wine 10+ белән сүндерегез; уен рульне танымаса гына кабызыгыз.
-Enable if you want Boxflat available without manually launching it.: Кулдан эшләтмичә дә Boxflat әзер торсын дисәгез кабызыгыз.
-Enable if you want your default preset applied at startup.: Башланганда төп пресетыгыз кулланылсын дисәгез кабызыгыз.
-Enable only when running on startup with background mode active.: Фон режимы актив булып система белән башланганда гына кабызыгыз.
-Enable to keep presets and device handling active.: Пресетларны һәм җайланмалар белән идарәне актив тоту өчен кабызыгыз.
-Enter a number; click Read first to see the current value.: Сан кертегез; хәзерге кыйммәтне күрү өчен башта Укуга басыгыз.
-Expose brake calibration controls in the Pedals panel.: Педальләр панелендә тормоз калибрлау элементларын күрсәтү.
-Keep Boxflat running in the background after the window is closed.: Тәрәзә ябылганнан соң да Boxflat-ны фон режимында эшләтүне дәвам итү.
-Only enable if you need to recalibrate brake limits; use with care.: Тормоз чикләрен яңадан калибрларга кирәк булса гына кабызыгыз; сак кулланыгыз.
-Read the current value, write a new value, or open the command database.: Хәзерге кыйммәтне укыгыз, яңасын языгыз яки командалар базасын ачыгыз.
+Handbrake response curve from raw input to game output.: Чимал сигналдан уен чыгышына
+  кадәр кул тормозы реакция кәкресе.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: 1:1
+  реакция өчен Сызыклы; махсус тоем кирәк булса гына башка пресетларны кулланыгыз.
+Pull the handbrake fully once when prompted.: Соралганда кул тормозын бер тапкыр тулысынча
+  тартыгыз.
+Reset the handbrake settings to their default values.: Кул тормозы көйләүләрен килешү
+  буенча кыйммәтләргә кайтару.
+Use this if the handbrake response feels wrong after tuning.: Көйләгәннән соң кул
+  тормозы дөрес эшләмәсә кулланыгыз.
+Show information about the Boxflat application and version.: Boxflat кушымтасы һәм
+  версиясе турында мәгълүмат күрсәтү.
+Use to check the installed version and project links.: Урнаштырылган версияне һәм
+  проект сылтамаларын тикшерү өчен кулланыгыз.
+Apply workarounds so some games detect MOZA devices correctly.: Кайбер уеннар MOZA
+  җайланмаларын дөрес танысын өчен төзәтмәләр куллану.
+Automatically load the default preset when Boxflat starts.: Boxflat башланганда төп
+  пресетны автоматик йөкләү.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Proton
+  10+ яки Wine 10+ белән сүндерегез; уен рульне танымаса гына кабызыгыз.
+Enable if you want Boxflat available without manually launching it.: Кулдан эшләтмичә
+  дә Boxflat әзер торсын дисәгез кабызыгыз.
+Enable if you want your default preset applied at startup.: Башланганда төп пресетыгыз
+  кулланылсын дисәгез кабызыгыз.
+Enable only when running on startup with background mode active.: Фон режимы актив
+  булып система белән башланганда гына кабызыгыз.
+Enable to keep presets and device handling active.: Пресетларны һәм җайланмалар белән
+  идарәне актив тоту өчен кабызыгыз.
+Enter a number; click Read first to see the current value.: Сан кертегез; хәзерге
+  кыйммәтне күрү өчен башта Укуга басыгыз.
+Expose brake calibration controls in the Pedals panel.: Педальләр панелендә тормоз
+  калибрлау элементларын күрсәтү.
+Keep Boxflat running in the background after the window is closed.: Тәрәзә ябылганнан
+  соң да Boxflat-ны фон режимында эшләтүне дәвам итү.
+Only enable if you need to recalibrate brake limits; use with care.: Тормоз чикләрен
+  яңадан калибрларга кирәк булса гына кабызыгыз; сак кулланыгыз.
+Read the current value, write a new value, or open the command database.: Хәзерге
+  кыйммәтне укыгыз, яңасын языгыз яки командалар базасын ачыгыз.
 Serial command name to read or write.: Уку яки язу өчен эзлекле команда исеме.
-Start Boxflat automatically when you log in.: Системага кергәндә Boxflat-ны автоматик рәвештә башлап җибәрү.
-Start Boxflat without showing the main window.: Төп тәрәзәне күрсәтмичә генә Boxflat-ны башлап җибәрү.
-Use names from the serial command database.: Эзлекле командалар базасындагы исемнәрне кулланыгыз.
-Use only if you know what the command does.: Команданың нәрсә эшләгәнен белсәгез генә кулланыгыз.
+Start Boxflat automatically when you log in.: Системага кергәндә Boxflat-ны автоматик
+  рәвештә башлап җибәрү.
+Start Boxflat without showing the main window.: Төп тәрәзәне күрсәтмичә генә Boxflat-ны
+  башлап җибәрү.
+Use names from the serial command database.: Эзлекле командалар базасындагы исемнәрне
+  кулланыгыз.
+Use only if you know what the command does.: Команданың нәрсә эшләгәнен белсәгез генә
+  кулланыгыз.
 Value to send with the write command.: Язу командасы белән җибәрелә торган кыйммәт.
-Use this if the pedal response feels wrong after tuning.: Көйләгәннән соң педаль реакциясе дөрес тоелмаса кулланыгыз.
-Choose which device settings are included when saving or loading this preset.: Бу пресетны саклаганда яки йөкләгәндә кайсы җайланма көйләүләре кертелүен сайлагыз.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Компьютерыгызның теләсә кайсы урыныннан Boxflat .yml пресетын импортлагыз яки пресетлар папкасын ачыгыз.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Уртак .yml пресет файлын импортлагыз һәм Moza җиһазыгызга куллану өчен Йөкләүгә басыгыз.
-Include only the devices you want the preset to control.: Пресет идарә итәргә тиешле җайланмаларны гына кертегез.
-Make sure the desired devices are included before saving.: Саклар алдыннан кирәкле җайланмалар кертелгәнлеген тикшерегез.
+Use this if the pedal response feels wrong after tuning.: Көйләгәннән соң педаль реакциясе
+  дөрес тоелмаса кулланыгыз.
+Choose which device settings are included when saving or loading this preset.: Бу
+  пресетны саклаганда яки йөкләгәндә кайсы җайланма көйләүләре кертелүен сайлагыз.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Компьютерыгызның
+  теләсә кайсы урыныннан Boxflat .yml пресетын импортлагыз яки пресетлар папкасын
+  ачыгыз.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Уртак
+  .yml пресет файлын импортлагыз һәм Moza җиһазыгызга куллану өчен Йөкләүгә басыгыз.
+Include only the devices you want the preset to control.: Пресет идарә итәргә тиешле
+  җайланмаларны гына кертегез.
+Make sure the desired devices are included before saving.: Саклар алдыннан кирәкле
+  җайланмалар кертелгәнлеген тикшерегез.
 Name for the preset being saved.: Саклана торган пресет өчен исем.
-Save the current device settings as a preset with the given name.: Хәзерге җайланма көйләүләрен бирелгән исем белән пресет итеп саклау.
-Use a descriptive name that identifies the car or game.: Машинаны яки уенны аңлата торган ачык исем кулланыгыз.
-Color of the first sequential shifter LED.: Секвенталь тартманың беренче светодиоды төсе.
-Color of the second sequential shifter LED.: Секвенталь тартманың икенче светодиоды төсе.
-Reset the sequential shifter settings to their default values.: Секвенталь тартма көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Use this if shift direction or LED behavior becomes inconsistent.: Күчерү юнәлеше яки LED эше тотрыксыз булса кулланыгыз.
-Reset all multifunction stalk compatibility settings to their default values.: Руль асты переключательләренең барлык ярашу көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Борылыш утлары, фаралар яки чистарткычлар көтелмәгәнчә эшләсә кулланыгыз.
+Save the current device settings as a preset with the given name.: Хәзерге җайланма
+  көйләүләрен бирелгән исем белән пресет итеп саклау.
+Use a descriptive name that identifies the car or game.: Машинаны яки уенны аңлата
+  торган ачык исем кулланыгыз.
+Color of the first sequential shifter LED.: Секвенталь тартманың беренче светодиоды
+  төсе.
+Color of the second sequential shifter LED.: Секвенталь тартманың икенче светодиоды
+  төсе.
+Reset the sequential shifter settings to their default values.: Секвенталь тартма
+  көйләүләрен килешү буенча кыйммәтләргә кайтару.
+Use this if shift direction or LED behavior becomes inconsistent.: Күчерү юнәлеше
+  яки LED эше тотрыксыз булса кулланыгыз.
+Reset all multifunction stalk compatibility settings to their default values.: Руль
+  асты переключательләренең барлык ярашу көйләүләрен килешү буенча кыйммәтләргә кайтару.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Борылыш утлары,
+  фаралар яки чистарткычлар көтелмәгәнчә эшләсә кулланыгыз.
 Calibrate the analog clutch paddle range.: Аналог сцепление яфраклары диапазонын калибрлау.
 Color of the idle LED effect on the wheel.: Рульдәге буш йөреш LED эффекты төсе.
 Colors of the RGB buttons on the wheel.: Рульдәге RGB төймәләр төсләре.
-Colors of the RPM indicator LEDs from low to high engine speed.: Түбәннән югары әйләнешкә кадәр RPM индикаторы светодиодлары төсләре.
-Colors of the additional TSW/Racing-style button cluster.: Өстәмә TSW/Racing стилендәге төймәләр блогы төсләре.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Телеметрия тесты вакытында кулланыла торган төсләр. Рульгә сакланмый.
-Copy the current telemetry idle effect and interval to the button idle settings.: Хәзерге телеметрия буш йөреш эффектын һәм интервалын төймәләр көйләвенә күчерү.
-Follow the on-screen instructions and fully depress both paddles.: Экрандагы күрсәтмәләрне үтәгез һәм ике яфракны да тулысынча басыгыз.
+Colors of the RPM indicator LEDs from low to high engine speed.: Түбәннән югары әйләнешкә
+  кадәр RPM индикаторы светодиодлары төсләре.
+Colors of the additional TSW/Racing-style button cluster.: Өстәмә TSW/Racing стилендәге
+  төймәләр блогы төсләре.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Телеметрия
+  тесты вакытында кулланыла торган төсләр. Рульгә сакланмый.
+Copy the current telemetry idle effect and interval to the button idle settings.: Хәзерге
+  телеметрия буш йөреш эффектын һәм интервалын төймәләр көйләвенә күчерү.
+Follow the on-screen instructions and fully depress both paddles.: Экрандагы күрсәтмәләрне
+  үтәгез һәм ике яфракны да тулысынча басыгыз.
 Green (low), Red (mid), Blue (high): Яшел (түбән), Кызыл (урта), Зәңгәр (югары)
-Only visible on wheels that have the extra TSW buttons.: Өстәмә TSW төймәләре булган рульләрдә генә күренә.
-Reset all wheel settings to their default values.: Барлык руль көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Run a preview of the RPM and button LED telemetry patterns.: RPM һәм төймә LED телеметрия үрнәкләрен алдан карауны эшләтү.
-Set per-button colors to help identify controls in the dark.: Караңгыда төймәләрне тиз тану өчен һәр төймәгә аерым төс куегыз.
-Use this if LED, paddle, or button behavior becomes inconsistent.: LED, яфраклар яки төймәләр тотрыксыз эшли башласа кулланыгыз.
-Use this to keep button and RPM idle animations consistent.: Төймә һәм RPM буш йөреш анимацияләрен бердәм тоту өчен кулланыгыз.
+Only visible on wheels that have the extra TSW buttons.: Өстәмә TSW төймәләре булган
+  рульләрдә генә күренә.
+Reset all wheel settings to their default values.: Барлык руль көйләүләрен килешү
+  буенча кыйммәтләргә кайтару.
+Run a preview of the RPM and button LED telemetry patterns.: RPM һәм төймә LED телеметрия
+  үрнәкләрен алдан карауны эшләтү.
+Set per-button colors to help identify controls in the dark.: Караңгыда төймәләрне
+  тиз тану өчен һәр төймәгә аерым төс куегыз.
+Use this if LED, paddle, or button behavior becomes inconsistent.: LED, яфраклар яки
+  төймәләр тотрыксыз эшли башласа кулланыгыз.
+Use this to keep button and RPM idle animations consistent.: Төймә һәм RPM буш йөреш
+  анимацияләрен бердәм тоту өчен кулланыгыз.
 White: Ак
-White or any dim color to avoid distraction.: Игътибарны читкә юнәлтмәс өчен ак яки тонык төс.
-Calibrate the analog clutch paddle range for older wheel firmware.: Иске руль прошивкасы өчен аналог сцепление яфраклары диапазонын калибрлау.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Иске рульнең түбәннән югары әйләнешкә кадәр RPM индикаторы светодиодлары төсләре.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Руль индикаторы тесты вакытында кулланыла торган төсләр. Рульгә сакланмый.
-Reset all old-wheel settings to their default values.: Иске рульнең барлык көйләүләрен килешү буенча кыйммәтләргә кайтару.
-Run a preview of the older wheel's RPM LED patterns.: Иске рульнең RPM LED үрнәкләрен алдан карауны эшләтү.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Иске рульдә LED, яфраклар яки төймәләр тотрыксыз эшли башласа кулланыгыз.
+White or any dim color to avoid distraction.: Игътибарны читкә юнәлтмәс өчен ак яки
+  тонык төс.
+Calibrate the analog clutch paddle range for older wheel firmware.: Иске руль прошивкасы
+  өчен аналог сцепление яфраклары диапазонын калибрлау.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Иске
+  рульнең түбәннән югары әйләнешкә кадәр RPM индикаторы светодиодлары төсләре.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Руль
+  индикаторы тесты вакытында кулланыла торган төсләр. Рульгә сакланмый.
+Reset all old-wheel settings to their default values.: Иске рульнең барлык көйләүләрен
+  килешү буенча кыйммәтләргә кайтару.
+Run a preview of the older wheel's RPM LED patterns.: Иске рульнең RPM LED үрнәкләрен
+  алдан карауны эшләтү.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Иске
+  рульдә LED, яфраклар яки төймәләр тотрыксыз эшли башласа кулланыгыз.
 Language changed: Тел үзгәртелде
-Restart qBoxflat now to apply the selected language?: Сайланган телне куллану өчен qBoxflat-ны хәзер яңадан башлап җибәрергәме?
-You can keep using qBoxflat and restart later.: Сез qBoxflat-ны куллануны дәвам итә һәм соңрак яңадан башлап җибәрә аласыз.
+Restart qBoxflat now to apply the selected language?: Сайланган телне куллану өчен
+  qBoxflat-ны хәзер яңадан башлап җибәрергәме?
+You can keep using qBoxflat and restart later.: Сез qBoxflat-ны куллануны дәвам итә
+  һәм соңрак яңадан башлап җибәрә аласыз.
 Restart now: Хәзер яңадан башлап җибәрү
 Later: Соңрак
 Restart failed: Яңадан башлап җибәреп булмады
-qBoxflat could not be restarted. Please start it again manually.: qBoxflat-ны яңадан башлап җибәреп булмады. Зинһар, аны кулдан кабат эшләтегез.
+qBoxflat could not be restarted. Please start it again manually.: qBoxflat-ны яңадан
+  башлап җибәреп булмады. Зинһар, аны кулдан кабат эшләтегез.
 Apply the selected language now?: Сайланган телне хәзер кулланыргамы?
 Apply now: Хәзер куллану
-"Filter by Base": "Filter by Base"
-"Show presets for a specific wheelbase": "Show presets for a specific wheelbase"
-"Filter by Game": "Filter by Game"
-"Show presets for a specific game": "Show presets for a specific game"
-"Filter the preset list by wheel base or device family.": "Filter the preset list by wheel base or device family."
-"Select your wheel base to hide unrelated presets.": "Select your wheel base to hide unrelated presets."
-"Filter the preset list by game or simulator.": "Filter the preset list by game or simulator."
-"Select a game to quickly find matching presets.": "Select a game to quickly find matching presets."
-"All": "All"
-"Load or configure the '{name}' preset.": "Load or configure the '{name}' preset."
-"Load applies settings immediately; Settings changes the preset metadata.": "Load applies settings immediately; Settings changes the preset metadata."
+Filter by Base: Filter by Base
+Show presets for a specific wheelbase: Show presets for a specific wheelbase
+Filter by Game: Filter by Game
+Show presets for a specific game: Show presets for a specific game
+Filter the preset list by wheel base or device family.: Filter the preset list by
+  wheel base or device family.
+Select your wheel base to hide unrelated presets.: Select your wheel base to hide
+  unrelated presets.
+Filter the preset list by game or simulator.: Filter the preset list by game or simulator.
+Select a game to quickly find matching presets.: Select a game to quickly find matching
+  presets.
+All: All
+Load or configure the '{name}' preset.: Load or configure the '{name}' preset.
+Load applies settings immediately; Settings changes the preset metadata.: Load applies
+  settings immediately; Settings changes the preset metadata.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +990,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Qt порты: {author}'
+Community software for Moza Racing: Community software for Moza Racing

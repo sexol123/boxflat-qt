@@ -55,8 +55,8 @@ Preset loaded: Прэсет загружаны
 'Active preset: {preset}': 'Актыўны прэсет: {preset}'
 Running in the background: Працуе ў фонавым рэжыме
 You can disable this behavior in Other settings: Гэта можна адключыць у раздзеле «Іншае»
-Moza Racing software suite — Qt6/KDE edition: Пакет праграм Moza Racing — выданне Qt6/KDE
-'Qt/KDE port: {author}': 'Порт Qt/KDE: {author}'
+Moza Racing software suite — Qt6/KDE edition: Пакет праграм Moza Racing — выданне
+  Qt6/KDE
 'Upstream Boxflat: {author}': 'Арыгінальны Boxflat: {author}'
 'License: {license}': 'Ліцэнзія: {license}'
 Links: Спасылкі
@@ -142,18 +142,22 @@ Run in the background: Працаваць у фоне
 Run on startup: Запускаць пры ўваходзе ў сістэму
 Start hidden: Запускаць згорнутым
 Language: Мова
-Restart qBoxflat to apply language changes: Перазапусціце qBoxflat, каб прымяніць змены мовы
+Restart qBoxflat to apply language changes: Перазапусціце qBoxflat, каб прымяніць
+  змены мовы
 Automatic (system): Аўтаматычна (сістэмная)
 Select the interface language.: Выберыце мову інтэрфейсу.
-Use Automatic to follow your system locale, or choose a specific language.: Выкарыстоўвайце «Аўтаматычна» для сістэмнай мовы або выберыце пэўную мову.
+Use Automatic to follow your system locale, or choose a specific language.: Выкарыстоўвайце
+  «Аўтаматычна» для сістэмнай мовы або выберыце пэўную мову.
 Tray icon: Значок у трэі
-Match system theme or pick a specific icon: Падладжваць пад тэму сістэмы або выбраць пэўны значок
+Match system theme or pick a specific icon: Падладжваць пад тэму сістэмы або выбраць
+  пэўны значок
 Automatic (follow theme): Аўтаматычна (па тэме)
 Monochrome light: Манахромны светлы
 Monochrome dark: Манахромны цёмны
 Full color (app icon): Поўнакаляровы (значок праграмы)
 Select the system tray icon style.: Выберыце стыль значка ў сістэмным трэі.
-Use Automatic to match light and dark panels, or pick a fixed icon.: «Аўтаматычна» падладжваецца пад светлыя і цёмныя панэлі, або выберыце фіксаваны значок.
+Use Automatic to match light and dark panels, or pick a fixed icon.: «Аўтаматычна»
+  падладжваецца пад светлыя і цёмныя панэлі, або выберыце фіксаваны значок.
 Custom command: Карыстальніцкая каманда
 Command name: Назва каманды
 Value: Значэнне
@@ -181,8 +185,10 @@ Preset Name: Назва прэсета
 Preset files: Файлы прэсетаў
 Preset list: Спіс прэсетаў
 No presets saved yet: Пакуль няма захаваных прэсетаў
-Import a .yml preset from disk or open the presets folder: Імпартуйце прэсет .yml з дыска або адкрыйце папку прэсетаў
-Save your current settings above or import a .yml preset: Захавайце бягучыя налады вышэй або імпартуйце прэсет .yml
+Import a .yml preset from disk or open the presets folder: Імпартуйце прэсет .yml
+  з дыска або адкрыйце папку прэсетаў
+Save your current settings above or import a .yml preset: Захавайце бягучыя налады
+  вышэй або імпартуйце прэсет .yml
 Indicator modes: Рэжымы індыкатараў
 RPM settings: Налады RPM
 Timings: Таймінгі
@@ -249,7 +255,8 @@ Dash indicator test: Тэст індыкатараў дысплэя
 Default = 100%: Па змаўчанні = 100%
 Default = 50%: Па змаўчанні = 50%
 Devices with detection fix: Прылады з выпраўленнем выяўлення
-Does nothing if your base doesn't have it: Нічога не робіць, калі ваша база гэтага не падтрымлівае
+Does nothing if your base doesn't have it: Нічога не робіць, калі ваша база гэтага
+  не падтрымлівае
 Dual Clutch Paddles Mode: Рэжым падвойных пялёсткаў счаплення
 Easy rev match: Лёгкая перагазоўка
 FFB Curve: Крывая FFB
@@ -258,7 +265,8 @@ Flag Default Colors: Колеры сцягоў па змаўчанні
 Flags: Сцягі
 Flags Indicator: Індыкатар сцягоў
 Follow instructions here: Выконвайце інструкцыі тут
-For games that only have on/off headlights: Для гульняў толькі з уключэннем/выключэннем фар
+For games that only have on/off headlights: Для гульняў толькі з уключэннем/выключэннем
+  фар
 Game FFB to Output FFB ratio: Суадносіны FFB гульні да выхаднога FFB
 General mode: Агульны рэжым
 Hold button as long as signal is active: Утрымліваць кнопку, пакуль актыўны сігнал
@@ -292,7 +300,8 @@ RPM Indicator Mode: Рэжым індыкатара RPM
 RPM Indicator Timing: Таймінг індыкатара RPM
 RPM Mode: Рэжым RPM
 Rear wiper as ignition: Задні шклоачышчальнік як запальванне
-Repaired non-monotonic handbrake response curve: Выпраўлена неманатонная крывая ручнога тормазу
+Repaired non-monotonic handbrake response curve: Выпраўлена неманатонная крывая ручнога
+  тормазу
 Rotary Encoder Mode: Рэжым энкадэра
 S1 Color: Колер S1
 S2 Color: Колер S2
@@ -308,46 +317,60 @@ Throttle blip: Перагазоўка
 Timeout minutes: Таймаўт (хвіліны)
 Unsupported in firmware: Не падтрымліваецца ў прашыўцы
 Up/Down instead of discrete buttons: Уверх/Уніз замест асобных кнопак
-Use the same buttons as paddle shifters. Works with USB now!: Тыя ж кнопкі, што і ў падрулевых пялёсткаў. Цяпер працуе па USB!
+Use the same buttons as paddle shifters. Works with USB now!: Тыя ж кнопкі, што і
+  ў падрулевых пялёсткаў. Цяпер працуе па USB!
 Very loud over 20: Вельмі гучна вышэй за 20
 We are so in sync!: Поўная сінхранізацыя!
 Wheel indicator test: Тэст індыкатараў руля
 Wipers alternative: Альтэрнатыва шклоачышчальнікаў
-'"Improves" FFB by interpolating between values.': «Паляпшае» FFB шляхам інтэрпаляцыі паміж значэннямі.
-0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0 % = толькі вугал; 100 % = толькі тэнзадатчык. Усталюйце 100 %, калі маеце камплект з тэнзадатчыкам.
+'"Improves" FFB by interpolating between values.': «Паляпшае» FFB шляхам інтэрпаляцыі
+  паміж значэннямі.
+0 % = angle only; 100 % = load cell only. Set to 100 % if you have a load cell kit.: 0
+  % = толькі вугал; 100 % = толькі тэнзадатчык. Усталюйце 100 %, калі маеце камплект
+  з тэнзадатчыкам.
 0 – 30 min: 0 – 30 хв
 10 for a centered curve.: 10 для цэнтраванай крывой.
 10 for daytime; lower in a dark room.: 10 для дзённага часу; зменшыце ў цёмным пакоі.
 10 min: 10 хв
-10 min, or 0 to keep idle lighting always off.: 10 хв, або 0, каб падсветка прастою заўсёды была выключана.
+10 min, or 0 to keep idle lighting always off.: 10 хв, або 0, каб падсветка прастою
+  заўсёды была выключана.
 100 % for a linear brake curve.: 100 % для лінейнай крывой тормазу.
 100 % for a linear clutch curve.: 100 % для лінейнай крывой счаплення.
 100 % for a linear curve.: 100 % для лінейнай крывой.
 100 % for a linear throttle curve.: 100 % для лінейнай крывой газу.
 100 % for daytime; lower at night.: 100 % для дзённага часу; зменшыце ўначы.
-100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100 % для большасці карыстальнікаў; зніжайце, толькі калі руль занадта тугі. Паспрабуйце 95 %, калі FFB не працуе.
-100 % if the game uses a centering spring; lower otherwise.: 100 %, калі гульня выкарыстоўвае спружыну цэнтравання; інакш ніжэй.
-100–300 ms is typical; shorter for fast gearboxes.: Звычайна 100–300 мс; менш для хуткіх КПП.
-1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 для рулёў KS/GS; выберыце адзнаку для вашага руля.
+100 % for most users; lower only if the wheel feels too strong. Try 95 % if FFB is not working for you.: 100
+  % для большасці карыстальнікаў; зніжайце, толькі калі руль занадта тугі. Паспрабуйце
+  95 %, калі FFB не працуе.
+100 % if the game uses a centering spring; lower otherwise.: 100 %, калі гульня выкарыстоўвае
+  спружыну цэнтравання; інакш ніжэй.
+100–300 ms is typical; shorter for fast gearboxes.: Звычайна 100–300 мс; менш для
+  хуткіх КПП.
+1100 for KS/GS wheels; match the suggested mark for your wheel.: 1100 для рулёў KS/GS;
+  выберыце адзнаку для вашага руля.
 120 kph is a safe starting point.: 120 км/г — бяспечная адпраўная кропка.
 15 for daytime; lower at night.: 15 для дзённага часу; зменшыце ўначы.
 20 % for a linear brake curve.: 20 % для лінейнай крывой тормазу.
 20 % for a linear clutch curve.: 20 % для лінейнай крывой счаплення.
 20 % for a linear curve.: 20 % для лінейнай крывой.
 20 % for a linear throttle curve.: 20 % для лінейнай крывой газу.
-20 or lower; the base speaker can be very loud above 20.: 20 або ніжэй; дынамік базы можа быць вельмі гучным вышэй за 20.
+20 or lower; the base speaker can be very loud above 20.: 20 або ніжэй; дынамік базы
+  можа быць вельмі гучным вышэй за 20.
 250 is a balanced starting point.: 250 — збалансаваная адпраўная кропка.
-250 ms for a clear but not distracting blink.: 250 мс для выразнага, але не раздражняльнага міргання.
+250 ms for a clear but not distracting blink.: 250 мс для выразнага, але не раздражняльнага
+  міргання.
 2500 ms for a gentle effect.: 2500 мс для мяккага эфекту.
 2500 ms for a gentle pulse.: 2500 мс для плаўнай пульсацыі.
 40 % for a linear brake curve.: 40 % для лінейнай крывой тормазу.
 40 % for a linear clutch curve.: 40 % для лінейнай крывой счаплення.
 40 % for a linear curve.: 40 % для лінейнай крывой.
 40 % for a linear throttle curve.: 40 % для лінейнай крывой газу.
-5 is balanced; lower for smoother feel, higher for more detail.: 5 — збалансавана; ніжэй для больш плаўнага адчування, вышэй для большай дэталізацыі.
+5 is balanced; lower for smoother feel, higher for more detail.: 5 — збалансавана;
+  ніжэй для больш плаўнага адчування, вышэй для большай дэталізацыі.
 50 % is a balanced starting point.: 50 % — збалансаваная адпраўная кропка.
 50 %; adjust to taste.: 50 %; наладзьце па гусце.
-50 %; increase for more tire scrub feel.: 50 %; павялічце для лепшага адчування слізгацення шын.
+50 %; increase for more tire scrub feel.: 50 %; павялічце для лепшага адчування слізгацення
+  шын.
 50 %; reduce if effects feel exaggerated.: 50 %; паменшыце, калі эфекты здаюцца залішнімі.
 6 provides a clear but not harsh limit.: 6 забяспечвае выразны, але не рэзкі ўпор.
 60 % for a linear brake curve.: 60 % для лінейнай крывой тормазу.
@@ -358,91 +381,146 @@ Wipers alternative: Альтэрнатыва шклоачышчальнікаў
 80 % for a linear clutch curve.: 80 % для лінейнай крывой счаплення.
 80 % for a linear curve.: 80 % для лінейнай крывой.
 80 % for a linear throttle curve.: 80 % для лінейнай крывой газу.
-Activation threshold when the handbrake is in Button mode.: Парог спрацоўвання, калі ручны тормаз у рэжыме кнопкі.
-Adjust the strength of each force feedback frequency band.: Наладзьце сілу кожнага частотнага дыяпазону зваротнай сувязі.
-Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Выкарыстоўвайце паўзунок адчувальнасці да дарогі для прэсета, затым дакладна наладзьце дыяпазоны.
-Adjust to match your car's clutch engagement point.: Наладзьце пад кропку схоплівання счаплення вашага аўтамабіля.
+Activation threshold when the handbrake is in Button mode.: Парог спрацоўвання, калі
+  ручны тормаз у рэжыме кнопкі.
+Adjust the strength of each force feedback frequency band.: Наладзьце сілу кожнага
+  частотнага дыяпазону зваротнай сувязі.
+Use the Road Sensitivity slider to apply a preset, then fine-tune individual bands.: Выкарыстоўвайце
+  паўзунок адчувальнасці да дарогі для прэсета, затым дакладна наладзьце дыяпазоны.
+Adjust to match your car's clutch engagement point.: Наладзьце пад кропку схоплівання
+  счаплення вашага аўтамабіля.
 All off: Усе выключаны
-Automatically blip the throttle on downshifts with an H-pattern shifter.: Аўтаматычна дадаваць газу пры паніжэнні перадач H-падобным шыфтарам.
-Axis for analog control; Button if your game only supports digital handbrake input.: Вось для аналагавага кіравання; Кнопка, калі гульня падтрымлівае толькі лічбавы ўваход.
-Bite point for the split clutch paddles.: Кропка схоплівання для падзеленых пялёсткаў счаплення.
-Blend between angle sensor and load cell for brake input.: Змешванне сігналу датчыка вугла і тэнзадатчыка для тормазу.
-Blink interval for the RPM indicator in milliseconds.: Інтэрвал міргання індыкатара RPM у мілісекундах.
-Blink interval for the button idle LED effect.: Інтэрвал міргання для эфекту прастою святлодыёдаў кнопак.
+Automatically blip the throttle on downshifts with an H-pattern shifter.: Аўтаматычна
+  дадаваць газу пры паніжэнні перадач H-падобным шыфтарам.
+Axis for analog control; Button if your game only supports digital handbrake input.: Вось
+  для аналагавага кіравання; Кнопка, калі гульня падтрымлівае толькі лічбавы ўваход.
+Bite point for the split clutch paddles.: Кропка схоплівання для падзеленых пялёсткаў
+  счаплення.
+Blend between angle sensor and load cell for brake input.: Змешванне сігналу датчыка
+  вугла і тэнзадатчыка для тормазу.
+Blink interval for the RPM indicator in milliseconds.: Інтэрвал міргання індыкатара
+  RPM у мілісекундах.
+Blink interval for the button idle LED effect.: Інтэрвал міргання для эфекту прастою
+  святлодыёдаў кнопак.
 Blink interval for the idle LED effect.: Інтэрвал міргання для эфекту прастою святлодыёдаў.
-Blink interval for the older wheel's RPM indicator in milliseconds.: Інтэрвал міргання індыкатара RPM старога руля ў мілісекундах.
-Blink interval for the telemetry idle LED effect.: Інтэрвал міргання для эфекту прастою тэлеметрыі.
-Calibrate automatically using the Calibration button.: Аўтаматычна адкалібраваць кнопкай «Каліброўка».
-Choose by ear; preview with the Play button.: Выбірайце на слых; праслухайце кнопкай «Прайграць».
+Blink interval for the older wheel's RPM indicator in milliseconds.: Інтэрвал міргання
+  індыкатара RPM старога руля ў мілісекундах.
+Blink interval for the telemetry idle LED effect.: Інтэрвал міргання для эфекту прастою
+  тэлеметрыі.
+Calibrate automatically using the Calibration button.: Аўтаматычна адкалібраваць кнопкай
+  «Каліброўка».
+Choose by ear; preview with the Play button.: Выбірайце на слых; праслухайце кнопкай
+  «Прайграць».
 Choose how the RPM LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі RPM.
 Choose how the clutch paddles behave.: Выберыце паводзіны пялёсткаў счаплення.
-Choose how the dash RPM LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі RPM на дысплэі.
-Choose how the dash flag LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі сцягоў на дысплэі.
-Choose how the older wheel's RPM LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі RPM старога руля.
-Choose whether the handbrake is read as an analog axis or a digital button.: Выберыце, ці працуе ручны тормаз як аналагавая вось або лічбавая кнопка.
-Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Кансерватыўная (50 °C) для цішэйшай працы; Радыкальная (60 °C) для стабільнай магутнасці.
+Choose how the dash RPM LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі
+  RPM на дысплэі.
+Choose how the dash flag LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі
+  сцягоў на дысплэі.
+Choose how the older wheel's RPM LEDs are controlled.: Выберыце спосаб кіравання святлодыёдамі
+  RPM старога руля.
+Choose whether the handbrake is read as an analog axis or a digital button.: Выберыце,
+  ці працуе ручны тормаз як аналагавая вось або лічбавая кнопка.
+Conservative (50 °C target) for quieter operation; Radical (60 °C) for sustained performance.: Кансерватыўная
+  (50 °C) для цішэйшай працы; Радыкальная (60 °C) для стабільнай магутнасці.
 Constant: Пастаянны
-Buttons for most sims; Knob if the game supports encoder input.: Кнопкі для большасці сімулятараў; Рэгулятар, калі гульня падтрымлівае энкадэры.
-Cycle through headlight modes instead of using discrete buttons.: Перабіраць рэжымы фар па крузе замест асобных кнопак.
-Cycle through wiper modes instead of using discrete buttons.: Перабіраць рэжымы шклоачышчальнікаў па крузе замест асобных кнопак.
-D-Pad for menu navigation; Buttons for extra inputs.: Крыжавіна для навігацыі па меню; Кнопкі для дадатковых каманд.
-Damping applied at high wheel speeds.: Дэмпфіраванне, якое прымяняецца на высокай хуткасці кручэння руля.
-Damping effect generated by the wheel base.: Эфект дэмпфіравання, які ствараецца колавай базай.
-Disable if you do not use the MOZA mobile app.: Адключыце, калі не карыстаецеся мабільнай праграмай MOZA.
-Disable on Linux; only enable if FH5 fails to detect the base.: Адключыце ў Linux; уключайце, толькі калі FH5 не выяўляе базу.
-Disable on Linux; only enable if FH5 fails to detect the pedals.: Адключыце ў Linux; уключайце, толькі калі FH5 не выяўляе педалі.
-Emulate a single quick wipe when a wiper mode is activated.: Эмуляваць адзін хуткі ўзмах пры актывацыі рэжыму шклоачышчальнікаў.
-Enable Bluetooth on the wheel base for the mobile app.: Уключыць Bluetooth на колавай базе для мабільнай праграмы.
-Enable Forza Horizon 5 compatibility mode on the pedals.: Уключыць рэжым сумяшчальнасці з Forza Horizon 5 на педалях.
-Enable Forza Horizon 5 compatibility mode on the wheel base.: Уключыць рэжым сумяшчальнасці з Forza Horizon 5 на базе.
-'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Уключыць вывад зваротнай сувязі (УКЛ азначае, што FFB актыўны).
-Enable hands-off protection to reduce unwanted wheel movement when you let go.: Уключыць абарону ад адпускання рук, каб паменшыць некантраляваныя ваганні руля.
+Buttons for most sims; Knob if the game supports encoder input.: Кнопкі для большасці
+  сімулятараў; Рэгулятар, калі гульня падтрымлівае энкадэры.
+Cycle through headlight modes instead of using discrete buttons.: Перабіраць рэжымы
+  фар па крузе замест асобных кнопак.
+Cycle through wiper modes instead of using discrete buttons.: Перабіраць рэжымы шклоачышчальнікаў
+  па крузе замест асобных кнопак.
+D-Pad for menu navigation; Buttons for extra inputs.: Крыжавіна для навігацыі па меню;
+  Кнопкі для дадатковых каманд.
+Damping applied at high wheel speeds.: Дэмпфіраванне, якое прымяняецца на высокай
+  хуткасці кручэння руля.
+Damping effect generated by the wheel base.: Эфект дэмпфіравання, які ствараецца колавай
+  базай.
+Disable if you do not use the MOZA mobile app.: Адключыце, калі не карыстаецеся мабільнай
+  праграмай MOZA.
+Disable on Linux; only enable if FH5 fails to detect the base.: Адключыце ў Linux;
+  уключайце, толькі калі FH5 не выяўляе базу.
+Disable on Linux; only enable if FH5 fails to detect the pedals.: Адключыце ў Linux;
+  уключайце, толькі калі FH5 не выяўляе педалі.
+Emulate a single quick wipe when a wiper mode is activated.: Эмуляваць адзін хуткі
+  ўзмах пры актывацыі рэжыму шклоачышчальнікаў.
+Enable Bluetooth on the wheel base for the mobile app.: Уключыць Bluetooth на колавай
+  базе для мабільнай праграмы.
+Enable Forza Horizon 5 compatibility mode on the pedals.: Уключыць рэжым сумяшчальнасці
+  з Forza Horizon 5 на педалях.
+Enable Forza Horizon 5 compatibility mode on the wheel base.: Уключыць рэжым сумяшчальнасці
+  з Forza Horizon 5 на базе.
+'Enable force feedback output. (The switch state is reversed internally: ON means FFB is active.)': Уключыць
+  вывад зваротнай сувязі (УКЛ азначае, што FFB актыўны).
+Enable hands-off protection to reduce unwanted wheel movement when you let go.: Уключыць
+  абарону ад адпускання рук, каб паменшыць некантраляваныя ваганні руля.
 Enable the base status LED.: Уключыць святлодыёд стану колавай базы.
 Fan and thermal control strategy.: Стратэгія кіравання вентылятарам і тэмпературай.
-Friction effect generated by the wheel base.: Эфект трэння, які ствараецца колавай базай.
+Friction effect generated by the wheel base.: Эфект трэння, які ствараецца колавай
+  базай.
 Gain for game-generated damper effects.: Узмацненне для эфектаў дэмпфіравання з гульні.
 Gain for game-generated friction effects.: Узмацненне для эфектаў трэння з гульні.
 Gain for game-generated inertia effects.: Узмацненне для эфектаў інерцыі з гульні.
 Gain for game-generated spring effects.: Узмацненне для эфектаў спружыны з гульні.
-Global road texture and detail sensitivity.: Агульная адчувальнасць да тэкстуры і дэталяў дарогі.
-Keep game FFB active when the soft limit is engaged.: Захоўваць FFB гульні актыўным пры спрацоўванні мяккага абмежавальніка.
+Global road texture and detail sensitivity.: Агульная адчувальнасць да тэкстуры і
+  дэталяў дарогі.
+Keep game FFB active when the soft limit is engaged.: Захоўваць FFB гульні актыўным
+  пры спрацоўванні мяккага абмежавальніка.
 Maximum rotational speed of the wheel.: Максімальная хуткасць кручэння руля.
-Maximum torque output delivered by the wheel base.: Максімальны круцільны момант, які выдае колавая база.
-NEVER use it. It actually breaks FFB in a lot of games: НІКОЛІ не выкарыстоўвайце гэта. Ламае FFB у многіх гульнях
+Maximum torque output delivered by the wheel base.: Максімальны круцільны момант,
+  які выдае колавая база.
+NEVER use it. It actually breaks FFB in a lot of games: НІКОЛІ не выкарыстоўвайце
+  гэта. Ламае FFB у многіх гульнях
 Overall strength of game force feedback.: Агульная сіла зваротнай сувязі з гульні.
 Put the wheel base into standby mode.: Перавесці колавую базу ў рэжым чакання.
 Reverse the direction of force feedback.: Змяніць кірунак зваротнай сувязі на процілеглы.
-Set the wheel center point. Turn the wheel to the desired center, then press Center.: Задаць цэнтральную кропку руля. Выставіце руль роўна і націсніце «Цэнтраваць».
+Set the wheel center point. Turn the wheel to the desired center, then press Center.: Задаць
+  цэнтральную кропку руля. Выставіце руль роўна і націсніце «Цэнтраваць».
 Total rotation angle from lock to lock.: Поўны вугал павароту ад упора да ўпора.
-Speed at which high-speed damping begins to apply.: Хуткасць, з якой пачынае дзейнічаць дэмпфіраванне на высокай хуткасці.
+Speed at which high-speed damping begins to apply.: Хуткасць, з якой пачынае дзейнічаць
+  дэмпфіраванне на высокай хуткасці.
 Spring effect pulling the wheel to center.: Эфект спружыны, які вяртае руль да цэнтра.
-Stiffness of the soft limit at the rotation boundary.: Жорсткасць мяккага абмежавальніка на мяжы павароту.
+Stiffness of the soft limit at the rotation boundary.: Жорсткасць мяккага абмежавальніка
+  на мяжы павароту.
 Strength of the soft limit effect.: Сіла эфекту мяккага абмежавальніка.
-Try Mode 1 first; switch to Mode 2 if oscillations persist.: Спачатку паспрабуйце Рэжым 1; пераключыцеся на Рэжым 2, калі ваганні застаюцца.
-Use sparingly; too much damping makes the wheel feel muddy.: Выкарыстоўвайце ўмерана; залішняе дэмпфіраванне робіць руль млявым.
-Leave at 0 % unless high-speed rotation feels unstable.: Пакіньце 0 %, калі кручэнне на высокай хуткасці не адчуваецца нестабільным.
-Leave at 100 % unless you need to limit wheel spin.: Пакіньце 100 %, калі не трэба абмяжоўваць хуткасць руля.
+Try Mode 1 first; switch to Mode 2 if oscillations persist.: Спачатку паспрабуйце
+  Рэжым 1; пераключыцеся на Рэжым 2, калі ваганні застаюцца.
+Use sparingly; too much damping makes the wheel feel muddy.: Выкарыстоўвайце ўмерана;
+  залішняе дэмпфіраванне робіць руль млявым.
+Leave at 0 % unless high-speed rotation feels unstable.: Пакіньце 0 %, калі кручэнне
+  на высокай хуткасці не адчуваецца нестабільным.
+Leave at 100 % unless you need to limit wheel spin.: Пакіньце 100 %, калі не трэба
+  абмяжоўваць хуткасць руля.
 Start at 100 %.: Пачніце са 100 %.
-Start at 100 %; cut rumble by lowering this band.: Пачніце са 100 %; знізьце гэты дыяпазон, каб прыбраць гул.
-Start at 100 %; raise slightly for more high-frequency detail.: Пачніце са 100 %; злёгку падніміце для большай дэталізацыі высокіх частот.
+Start at 100 %; cut rumble by lowering this band.: Пачніце са 100 %; знізьце гэты
+  дыяпазон, каб прыбраць гул.
+Start at 100 %; raise slightly for more high-frequency detail.: Пачніце са 100 %;
+  злёгку падніміце для большай дэталізацыі высокіх частот.
 Start at 80 % and adjust per game.: Пачніце з 80 % і наладзьце пад кожную гульню.
-Keep on unless debugging or using an E-Stop.: Трымайце ўключаным, акрамя адладкі або выкарыстання аварыйнага прыпынку.
+Keep on unless debugging or using an E-Stop.: Трымайце ўключаным, акрамя адладкі або
+  выкарыстання аварыйнага прыпынку.
 Keep off during normal use.: Трымайце выключаным пры звычайнай яздзе.
-Off; enable only if a specific game inverts FFB.: Выкл; уключайце, толькі калі гульня інвертуе FFB.
-Off for normal operation; enable only if the pedal input is inverted.: Выкл для звычайнай працы; уключайце, толькі калі сігнал педалі інвертаваны.
-Off for normal operation; enable only if the input is inverted.: Выкл для звычайнай працы; уключайце, толькі калі ўваход інвертаваны.
-Off for normal operation; enable only if upshift/downshift are swapped.: Выкл для звычайнай працы; уключайце, толькі калі павышэнне і паніжэнне пераблытаны.
+Off; enable only if a specific game inverts FFB.: Выкл; уключайце, толькі калі гульня
+  інвертуе FFB.
+Off for normal operation; enable only if the pedal input is inverted.: Выкл для звычайнай
+  працы; уключайце, толькі калі сігнал педалі інвертаваны.
+Off for normal operation; enable only if the input is inverted.: Выкл для звычайнай
+  працы; уключайце, толькі калі ўваход інвертаваны.
+Off for normal operation; enable only if upshift/downshift are swapped.: Выкл для
+  звычайнай працы; уключайце, толькі калі павышэнне і паніжэнне пераблытаны.
 Reverse the brake pedal direction.: Змяніць кірунак педалі тормазу.
 Reverse the clutch pedal direction.: Змяніць кірунак педалі счаплення.
 Reverse the throttle pedal direction.: Змяніць кірунак педалі газу.
 Reverse the handbrake input direction.: Змяніць кірунак уваходу ручнога тормазу.
-Reverse the shift direction of the sequential shifter.: Змяніць кірунак пераключэння секвентальнага шыфтара.
+Reverse the shift direction of the sequential shifter.: Змяніць кірунак пераключэння
+  секвентальнага шыфтара.
 'On': Укл
 Play a startup sound when the base powers on.: Прайграваць гук пры ўключэнні базы.
 Play the selected startup music track now.: Прайграць выбраную музыку запуску зараз.
 Select the startup music track.: Выберыце мелодыю запуску.
 Startup music volume.: Гучнасць музыкі пры запуску.
-Use to preview the selected track and volume.: Для праслухоўвання выбранай мелодыі і гучнасці.
+Use to preview the selected track and volume.: Для праслухоўвання выбранай мелодыі
+  і гучнасці.
 Off if you prefer a silent startup.: Выкл, калі аддаяце перавагу бясшумнаму запуску.
 FFB equalizer band at 10 Hz.: Паласа эквалайзера FFB на 10 Гц.
 FFB equalizer band at 15 Hz.: Паласа эквалайзера FFB на 15 Гц.
@@ -450,11 +528,16 @@ FFB equalizer band at 25 Hz.: Паласа эквалайзера FFB на 25 Г
 FFB equalizer band at 40 Hz.: Паласа эквалайзера FFB на 40 Гц.
 FFB equalizer band at 60 Hz.: Паласа эквалайзера FFB на 60 Гц.
 FFB equalizer band at 100 Hz.: Паласа эквалайзера FFB на 100 Гц.
-FFB curve output at 20 % game FFB input.: Выхад крывой FFB пры 20 % уваходнага FFB гульні.
-FFB curve output at 40 % game FFB input.: Выхад крывой FFB пры 40 % уваходнага FFB гульні.
-FFB curve output at 60 % game FFB input.: Выхад крывой FFB пры 60 % уваходнага FFB гульні.
-FFB curve output at 80 % game FFB input.: Выхад крывой FFB пры 80 % уваходнага FFB гульні.
-FFB curve output at 100 % game FFB input.: Выхад крывой FFB пры 100 % уваходнага FFB гульні.
+FFB curve output at 20 % game FFB input.: Выхад крывой FFB пры 20 % уваходнага FFB
+  гульні.
+FFB curve output at 40 % game FFB input.: Выхад крывой FFB пры 40 % уваходнага FFB
+  гульні.
+FFB curve output at 60 % game FFB input.: Выхад крывой FFB пры 60 % уваходнага FFB
+  гульні.
+FFB curve output at 80 % game FFB input.: Выхад крывой FFB пры 80 % уваходнага FFB
+  гульні.
+FFB curve output at 100 % game FFB input.: Выхад крывой FFB пры 100 % уваходнага FFB
+  гульні.
 Brake curve output at 20 % raw input.: Выхад крывой тормазу пры 20 % сырога ўваходу.
 Brake curve output at 40 % raw input.: Выхад крывой тормазу пры 40 % сырога ўваходу.
 Brake curve output at 60 % raw input.: Выхад крывой тормазу пры 60 % сырога ўваходу.
@@ -470,18 +553,24 @@ Clutch curve output at 40 % raw input.: Выхад крывой счапленн
 Clutch curve output at 60 % raw input.: Выхад крывой счаплення пры 60 % сырога ўваходу.
 Clutch curve output at 80 % raw input.: Выхад крывой счаплення пры 80 % сырога ўваходу.
 Clutch curve output at 100 % raw input.: Выхад крывой счаплення пры 100 % сырога ўваходу.
-Handbrake curve output at 20 % raw input.: Выхад крывой ручнога тормазу пры 20 % сырога ўваходу.
-Handbrake curve output at 40 % raw input.: Выхад крывой ручнога тормазу пры 40 % сырога ўваходу.
-Handbrake curve output at 60 % raw input.: Выхад крывой ручнога тормазу пры 60 % сырога ўваходу.
-Handbrake curve output at 80 % raw input.: Выхад крывой ручнога тормазу пры 80 % сырога ўваходу.
-Handbrake curve output at 100 % raw input.: Выхад крывой ручнога тормазу пры 100 % сырога ўваходу.
+Handbrake curve output at 20 % raw input.: Выхад крывой ручнога тормазу пры 20 % сырога
+  ўваходу.
+Handbrake curve output at 40 % raw input.: Выхад крывой ручнога тормазу пры 40 % сырога
+  ўваходу.
+Handbrake curve output at 60 % raw input.: Выхад крывой ручнога тормазу пры 60 % сырога
+  ўваходу.
+Handbrake curve output at 80 % raw input.: Выхад крывой ручнога тормазу пры 80 % сырога
+  ўваходу.
+Handbrake curve output at 100 % raw input.: Выхад крывой ручнога тормазу пры 100 %
+  сырога ўваходу.
 Throttle pedal minimum raw value.: Мінімальнае сырое значэнне педалі газу.
 Throttle pedal maximum raw value.: Максімальнае сырое значэнне педалі газу.
 Brake pedal minimum raw value.: Мінімальнае сырое значэнне педалі тормазу.
 Brake pedal maximum raw value.: Максімальнае сырое значэнне педалі тормазу.
 Clutch pedal minimum raw value.: Мінімальнае сырое значэнне педалі счаплення.
 Clutch pedal maximum raw value.: Максімальнае сырое значэнне педалі счаплення.
-RPM at which the first (lowest) LED turns on.: Абароты, пры якіх загараецца першы (ніжні) святлодыёд.
+RPM at which the first (lowest) LED turns on.: Абароты, пры якіх загараецца першы
+  (ніжні) святлодыёд.
 RPM at which the second LED turns on.: Абароты, пры якіх загараецца другі святлодыёд.
 RPM at which the third LED turns on.: Абароты, пры якіх загараецца трэці святлодыёд.
 RPM at which the fourth LED turns on.: Абароты, пры якіх загараецца чацвёрты святлодыёд.
@@ -490,95 +579,164 @@ RPM at which the sixth LED turns on.: Абароты, пры якіх загар
 RPM at which the seventh LED turns on.: Абароты, пры якіх загараецца сёмы святлодыёд.
 RPM at which the eighth LED turns on.: Абароты, пры якіх загараецца восьмы святлодыёд.
 RPM at which the ninth LED turns on.: Абароты, пры якіх загараецца дзявяты святлодыёд.
-RPM at which the tenth (highest) LED turns on.: Абароты, пры якіх загараецца дзясяты (верхні) святлодыёд.
+RPM at which the tenth (highest) LED turns on.: Абароты, пры якіх загараецца дзясяты
+  (верхні) святлодыёд.
 Brightness of the RGB buttons.: Яркасць RGB-кнопак.
 Brightness of the RPM LEDs.: Яркасць святлодыёдаў RPM.
 Brightness of the dash RPM LEDs.: Яркасць святлодыёдаў RPM на дысплэі.
 Brightness of the dash flag LEDs.: Яркасць святлодыёдаў сцягоў на дысплэі.
 Brightness of the older wheel's RPM LEDs.: Яркасць святлодыёдаў RPM старога руля.
 Brightness of the sequential shifter LEDs.: Яркасць святлодыёдаў секвентальнага шыфтара.
-Enable for cars without auto-blip if you heel-and-toe manually.: Уключыце для аўто без аўтаперагазоўкі, калі не выкарыстоўваеце пятку-насок уручную.
-Enable for games that have only a simple headlight on/off control.: Уключыце для гульняў толькі з простым уключэннем/выключэннем фар.
-Enable for games that only support a single headlight toggle.: Уключыце для гульняў, якія падтрымліваюць толькі адзін пераключальнік фар.
-Enable for games that only support a single wiper toggle.: Уключыце для гульняў, якія падтрымліваюць толькі адзін пераключальнік шклоачышчальнікаў.
-Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Уключыце для рэалізму, калі задні шклоачышчальнік выкарыстоўваецца як запальванне.
-Enable for powerful bases if the wheel oscillates when released.: Уключыце для магутных баз, калі руль пачынае вагацца пры адпусканні.
-Enable if the preset targets a car driven with a sequential shifter.: Уключыце, калі прэсет прызначаны для аўто з секвентальным шыфтарам.
-Enable if the preset targets a car driven with an H-pattern shifter.: Уключыце, калі прэсет прызначаны для аўто з H-падобным шыфтарам.
-Enable if the preset targets a car driven with multifunction stalks.: Уключыце, калі прэсет прызначаны для аўто з падрулевымі пераключальнікамі.
-Enable if the preset targets a car that uses the handbrake.: Уключыце, калі прэсет прызначаны для аўто з ручным тормазам.
-Enable if you want the sequential module and paddles to share bindings.: Уключыце, каб секвентальны модуль і пялёсткі выкарыстоўвалі адны і тыя ж кнопкі.
-Enable if you want to retain road feel at the limit.: Уключыце, каб захоўваць адчуванне дарогі на абмежавальніку.
-Enable if your car requires a brief wipe input before the selected mode takes over.: Уключыце, калі аўто патрабуе кароткага ўзмаху перад зменай рэжыму.
-Enable if your game expects a held input for turn signals.: Уключыце, калі гульня чакае ўтрымання кнопкі для паваротнікаў.
-Enable if your game expects a toggle input for turn signals.: Уключыце, калі гульня чакае пераключэння па націску для паваротнікаў.
-Enable only the combinations you use frequently to avoid accidental triggers.: Уключайце толькі частыя камбінацыі, каб пазбегнуць выпадковых націсканняў.
-Enable or disable wheel button combinations for quick settings changes.: Уключыце або адключыце камбінацыі кнопак руля для хуткай змены налад.
-Flags for game telemetry; On for a static display; Off to disable.: Сцягі для тэлеметрыі гульні; Укл для статычнага адлюстравання; Выкл для адключэння.
-Games usually provide their own centering spring; set this low.: Гульні звычайна маюць уласную спружыну цэнтравання; стаўце нізкае значэнне.
-General simulated rotational inertia added to all wheel movement.: Агульная сімуляваная інерцыя кручэння для ўсіх рухаў руля.
-Handbrake range end (maximum value).: Канец дыяпазону ручнога тормазу (максімальнае значэнне).
-Handbrake range start (minimum value).: Пачатак дыяпазону ручнога тормазу (мінімальнае значэнне).
-Hold the turn signal button for as long as the signal should stay active.: Утрымлівайце кнопку паваротніка, пакуль сігнал павінен быць актыўным.
+Enable for cars without auto-blip if you heel-and-toe manually.: Уключыце для аўто
+  без аўтаперагазоўкі, калі не выкарыстоўваеце пятку-насок уручную.
+Enable for games that have only a simple headlight on/off control.: Уключыце для гульняў
+  толькі з простым уключэннем/выключэннем фар.
+Enable for games that only support a single headlight toggle.: Уключыце для гульняў,
+  якія падтрымліваюць толькі адзін пераключальнік фар.
+Enable for games that only support a single wiper toggle.: Уключыце для гульняў, якія
+  падтрымліваюць толькі адзін пераключальнік шклоачышчальнікаў.
+Enable for immersion if your wheel/stalk setup maps a rear wiper input to ignition.: Уключыце
+  для рэалізму, калі задні шклоачышчальнік выкарыстоўваецца як запальванне.
+Enable for powerful bases if the wheel oscillates when released.: Уключыце для магутных
+  баз, калі руль пачынае вагацца пры адпусканні.
+Enable if the preset targets a car driven with a sequential shifter.: Уключыце, калі
+  прэсет прызначаны для аўто з секвентальным шыфтарам.
+Enable if the preset targets a car driven with an H-pattern shifter.: Уключыце, калі
+  прэсет прызначаны для аўто з H-падобным шыфтарам.
+Enable if the preset targets a car driven with multifunction stalks.: Уключыце, калі
+  прэсет прызначаны для аўто з падрулевымі пераключальнікамі.
+Enable if the preset targets a car that uses the handbrake.: Уключыце, калі прэсет
+  прызначаны для аўто з ручным тормазам.
+Enable if you want the sequential module and paddles to share bindings.: Уключыце,
+  каб секвентальны модуль і пялёсткі выкарыстоўвалі адны і тыя ж кнопкі.
+Enable if you want to retain road feel at the limit.: Уключыце, каб захоўваць адчуванне
+  дарогі на абмежавальніку.
+Enable if your car requires a brief wipe input before the selected mode takes over.: Уключыце,
+  калі аўто патрабуе кароткага ўзмаху перад зменай рэжыму.
+Enable if your game expects a held input for turn signals.: Уключыце, калі гульня
+  чакае ўтрымання кнопкі для паваротнікаў.
+Enable if your game expects a toggle input for turn signals.: Уключыце, калі гульня
+  чакае пераключэння па націску для паваротнікаў.
+Enable only the combinations you use frequently to avoid accidental triggers.: Уключайце
+  толькі частыя камбінацыі, каб пазбегнуць выпадковых націсканняў.
+Enable or disable wheel button combinations for quick settings changes.: Уключыце
+  або адключыце камбінацыі кнопак руля для хуткай змены налад.
+Flags for game telemetry; On for a static display; Off to disable.: Сцягі для тэлеметрыі
+  гульні; Укл для статычнага адлюстравання; Выкл для адключэння.
+Games usually provide their own centering spring; set this low.: Гульні звычайна маюць
+  уласную спружыну цэнтравання; стаўце нізкае значэнне.
+General simulated rotational inertia added to all wheel movement.: Агульная сімуляваная
+  інерцыя кручэння для ўсіх рухаў руля.
+Handbrake range end (maximum value).: Канец дыяпазону ручнога тормазу (максімальнае
+  значэнне).
+Handbrake range start (minimum value).: Пачатак дыяпазону ручнога тормазу (мінімальнае
+  значэнне).
+Hold the turn signal button for as long as the signal should stay active.: Утрымлівайце
+  кнопку паваротніка, пакуль сігнал павінен быць актыўным.
 How long the throttle blip lasts.: Працягласць перадгазоўкі.
-Include H-pattern shifter settings in this preset.: Уключыць налады H-падобнага шыфтара ў гэты прэсет.
-Include base (wheelbase) settings in this preset.: Уключыць налады колавай базы ў гэты прэсет.
-Include dash LED colors in this preset.: Уключыць колеры святлодыёдаў дысплэя ў гэты прэсет.
-Include dash indicator settings in this preset.: Уключыць налады індыкатараў дысплэя ў гэты прэсет.
-Include handbrake settings in this preset.: Уключыць налады ручнога тормазу ў гэты прэсет.
-Include multifunction stalk settings in this preset.: Уключыць налады падрулевых пераключальнікаў у гэты прэсет.
+Include H-pattern shifter settings in this preset.: Уключыць налады H-падобнага шыфтара
+  ў гэты прэсет.
+Include base (wheelbase) settings in this preset.: Уключыць налады колавай базы ў
+  гэты прэсет.
+Include dash LED colors in this preset.: Уключыць колеры святлодыёдаў дысплэя ў гэты
+  прэсет.
+Include dash indicator settings in this preset.: Уключыць налады індыкатараў дысплэя
+  ў гэты прэсет.
+Include handbrake settings in this preset.: Уключыць налады ручнога тормазу ў гэты
+  прэсет.
+Include multifunction stalk settings in this preset.: Уключыць налады падрулевых пераключальнікаў
+  у гэты прэсет.
 Include pedal settings in this preset.: Уключыць налады педаляў у гэты прэсет.
-Include sequential shifter settings in this preset.: Уключыць налады секвентальнага шыфтара ў гэты прэсет.
-Include wheel LED colors in this preset.: Уключыць колеры святлодыёдаў руля ў гэты прэсет.
+Include sequential shifter settings in this preset.: Уключыць налады секвентальнага
+  шыфтара ў гэты прэсет.
+Include wheel LED colors in this preset.: Уключыць колеры святлодыёдаў руля ў гэты
+  прэсет.
 Include wheel settings in this preset.: Уключыць налады руля ў гэты прэсет.
-Inertia applied by hands-off protection when you release the wheel.: Інерцыя абароны ад адпускання рук пры адпусканні руля.
-LED animation played on the RGB buttons when telemetry shows idle.: Анімацыя святлодыёдаў RGB-кнопак у рэжыме прастою.
-LED animation played on the RPM LEDs when telemetry shows idle.: Анімацыя святлодыёдаў RPM у рэжыме прастою.
+Inertia applied by hands-off protection when you release the wheel.: Інерцыя абароны
+  ад адпускання рук пры адпусканні руля.
+LED animation played on the RGB buttons when telemetry shows idle.: Анімацыя святлодыёдаў
+  RGB-кнопак у рэжыме прастою.
+LED animation played on the RPM LEDs when telemetry shows idle.: Анімацыя святлодыёдаў
+  RPM у рэжыме прастою.
 LED animation played when the wheel is idle.: Анімацыя святлодыёдаў пры прастоі руля.
-Low values add realism; high values can mask details.: Нізкія значэнні дадаюць рэалізму; высокія могуць хаваць дэталі.
-Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Зрабіць так, каб секвентальны шыфтар выкарыстоўваў тыя ж кнопкі, што і пялёсткі руля.
-Make turn signals toggle on/off with each press instead of being held.: Пераключаць паваротнікі адным націскам замест утрымання кнопкі.
-Middle for most users; Soft for quieter operation.: Сярэдне для большасці карыстальнікаў; Мякка для цішэйшай працы.
-Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Хвіліны бяздзейнасці да запуску падсветкі прастою. 0 адключае таймаўт.
-Off by default; enable only if you want per-preset wheel colors.: Па змаўчанні выключана; уключайце толькі для захавання колераў руля ў прэсеце.
-Off to disable idle lighting; Breathing for a subtle effect.: Выкл для адключэння; Дыханне для плаўнага эфекту.
-Off to disable; Color cycle for a rainbow effect.: Выкл для адключэння; Цыкл колераў для эфекту вясёлкі.
-Off to disable; Color cycle to match the RPM LEDs.: Выкл для адключэння; Цыкл колераў у тон святлодыёдам RPM.
-Offset the first curve point to the left or right.: Зрушыць першую кропку крывой улева або ўправа.
+Low values add realism; high values can mask details.: Нізкія значэнні дадаюць рэалізму;
+  высокія могуць хаваць дэталі.
+Make the sequential shifter use the same button inputs as the wheel paddle shifters.: Зрабіць
+  так, каб секвентальны шыфтар выкарыстоўваў тыя ж кнопкі, што і пялёсткі руля.
+Make turn signals toggle on/off with each press instead of being held.: Пераключаць
+  паваротнікі адным націскам замест утрымання кнопкі.
+Middle for most users; Soft for quieter operation.: Сярэдне для большасці карыстальнікаў;
+  Мякка для цішэйшай працы.
+Minutes of inactivity before idle lighting starts. 0 disables the timeout.: Хвіліны
+  бяздзейнасці да запуску падсветкі прастою. 0 адключае таймаўт.
+Off by default; enable only if you want per-preset wheel colors.: Па змаўчанні выключана;
+  уключайце толькі для захавання колераў руля ў прэсеце.
+Off to disable idle lighting; Breathing for a subtle effect.: Выкл для адключэння;
+  Дыханне для плаўнага эфекту.
+Off to disable; Color cycle for a rainbow effect.: Выкл для адключэння; Цыкл колераў
+  для эфекту вясёлкі.
+Off to disable; Color cycle to match the RPM LEDs.: Выкл для адключэння; Цыкл колераў
+  у тон святлодыёдам RPM.
+Offset the first curve point to the left or right.: Зрушыць першую кропку крывой улева
+  або ўправа.
 On for a complete car-specific setup.: Укл для поўнай налады пад канкрэтны аўтамабіль.
-On if the preset should restore dash LED behavior.: Укл, калі прэсет павінен аднаўляць паводзіны святлодыёдаў дысплэя.
-On if the preset should restore dash color settings.: Укл, калі прэсет павінен аднаўляць колеры дысплэя.
+On if the preset should restore dash LED behavior.: Укл, калі прэсет павінен аднаўляць
+  паводзіны святлодыёдаў дысплэя.
+On if the preset should restore dash color settings.: Укл, калі прэсет павінен аднаўляць
+  колеры дысплэя.
 On if your base has the LED.: Укл, калі на вашай базе ёсць гэты святлодыёд.
-Percent is easier to transfer between cars; RPM is more precise.: Працэнты прасцей пераносіць паміж аўто; RPM дакладнейшы.
-RPM for game-driven RPM; Off to disable; On for a static display.: RPM для гульнявой тэлеметрыі; Выкл для адключэння; Укл для статычнага свечання.
-Select the RPM LED display layout on older wheels.: Выберыце схему адлюстравання святлодыёдаў RPM на старых рулях.
+Percent is easier to transfer between cars; RPM is more precise.: Працэнты прасцей
+  пераносіць паміж аўто; RPM дакладнейшы.
+RPM for game-driven RPM; Off to disable; On for a static display.: RPM для гульнявой
+  тэлеметрыі; Выкл для адключэння; Укл для статычнага свечання.
+Select the RPM LED display layout on older wheels.: Выберыце схему адлюстравання святлодыёдаў
+  RPM на старых рулях.
 Select the RPM LED display layout.: Выберыце схему адлюстравання святлодыёдаў RPM.
-Select the hands-off protection algorithm.: Выберыце алгарытм абароны ад адпускання рук.
-Set according to your car's power band.: Усталюйце ў адпаведнасці з працоўным дыяпазонам абаротаў аўто.
-Set the left analog stick to behave as buttons or as a D-pad.: Наладзьце левы аналагавы стык як кнопкі або як крыжавіну.
-Set the rotary encoder to behave as buttons or as a knob.: Наладзьце энкадэр як кнопкі або як рэгулятар.
-Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Спачатку наладзьце ў гульні; 540–900 ° тыпова для дарожных аўто.
-Skip positional headlight states and use only on/off.: Прапускаць пазіцыйныя рэжымы фар і выкарыстоўваць толькі ўкл/выкл.
-Split for independent clutch/bite-point control; Combined for a single analog clutch.: Падзелены для кропкі схоплівання; Камбінаваны для аднаго аналагавага счаплення.
-Start around 50 % and adjust until downshifts are smooth.: Пачніце з ~50 % і наладзьце для плаўнага паніжэння перадач.
-Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Тэлеметрыя для абаротаў з гульні; Статычны для фіксаванага колеру; Выкл для адключэння.
+Select the hands-off protection algorithm.: Выберыце алгарытм абароны ад адпускання
+  рук.
+Set according to your car's power band.: Усталюйце ў адпаведнасці з працоўным дыяпазонам
+  абаротаў аўто.
+Set the left analog stick to behave as buttons or as a D-pad.: Наладзьце левы аналагавы
+  стык як кнопкі або як крыжавіну.
+Set the rotary encoder to behave as buttons or as a knob.: Наладзьце энкадэр як кнопкі
+  або як рэгулятар.
+Set via in-game steering ratio first; 540–900 ° is typical for road cars.: Спачатку
+  наладзьце ў гульні; 540–900 ° тыпова для дарожных аўто.
+Skip positional headlight states and use only on/off.: Прапускаць пазіцыйныя рэжымы
+  фар і выкарыстоўваць толькі ўкл/выкл.
+Split for independent clutch/bite-point control; Combined for a single analog clutch.: Падзелены
+  для кропкі схоплівання; Камбінаваны для аднаго аналагавага счаплення.
+Start around 50 % and adjust until downshifts are smooth.: Пачніце з ~50 % і наладзьце
+  для плаўнага паніжэння перадач.
+Telemetry for game-driven RPM; Static for a fixed color; Off to disable.: Тэлеметрыя
+  для абаротаў з гульні; Статычны для фіксаванага колеру; Выкл для адключэння.
 Throttle output level used for the auto blip.: Узровень газу для аўтаматычнай перагазоўкі.
-Try both modes to see which matches your dash hardware.: Паспрабуйце абодва рэжымы, каб выбраць падыходны для вашага дысплэя.
-Try both modes to see which matches your wheel hardware.: Паспрабуйце абодва рэжымы, каб выбраць падыходны для вашага руля.
-Try this alternative if the standard wiper compatibility does not work.: Паспрабуйце гэтую альтэрнатыву, калі стандартны рэжым шклоачышчальнікаў не працуе.
-Use only when the in-game wheel does not match your physical wheel.: Выкарыстоўвайце, толькі калі руль у гульні не супадае з фізічным рулём.
-Use percentage of max RPM or exact RPM values for older wheel timing points.: Выкарыстоўвайце працэнт ад макс. абаротаў або дакладныя значэнні RPM для старых рулёў.
-Use percentage of max RPM or exact RPM values for timing points.: Выкарыстоўвайце працэнт ад макс. абаротаў або дакладныя значэнні RPM.
-Use the rear wiper stalk input as an ignition/start button.: Выкарыстоўваць уваход задняга шклоачышчальніка як кнопку запальвання/старту.
-Use up/down rocker motion for wiper control instead of discrete buttons.: Выкарыстоўваць рух уверх/уніз для шклоачышчальнікаў замест асобных кнопак.
+Try both modes to see which matches your dash hardware.: Паспрабуйце абодва рэжымы,
+  каб выбраць падыходны для вашага дысплэя.
+Try both modes to see which matches your wheel hardware.: Паспрабуйце абодва рэжымы,
+  каб выбраць падыходны для вашага руля.
+Try this alternative if the standard wiper compatibility does not work.: Паспрабуйце
+  гэтую альтэрнатыву, калі стандартны рэжым шклоачышчальнікаў не працуе.
+Use only when the in-game wheel does not match your physical wheel.: Выкарыстоўвайце,
+  толькі калі руль у гульні не супадае з фізічным рулём.
+Use percentage of max RPM or exact RPM values for older wheel timing points.: Выкарыстоўвайце
+  працэнт ад макс. абаротаў або дакладныя значэнні RPM для старых рулёў.
+Use percentage of max RPM or exact RPM values for timing points.: Выкарыстоўвайце
+  працэнт ад макс. абаротаў або дакладныя значэнні RPM.
+Use the rear wiper stalk input as an ignition/start button.: Выкарыстоўваць уваход
+  задняга шклоачышчальніка як кнопку запальвання/старту.
+Use up/down rocker motion for wiper control instead of discrete buttons.: Выкарыстоўваць
+  рух уверх/уніз для шклоачышчальнікаў замест асобных кнопак.
 Key Combination Settings: Налады камбінацый клавіш
 Include Devices: Уключыць прылады
 Limit = {limit}°: Ліміт = {limit}°
 Fully depress throttle once: Націсніце педаль газу да ўпора адзін раз
 Fully depress brake once: Націсніце педаль тормазу да ўпора адзін раз
 Fully depress clutch once: Націсніце педаль счаплення да ўпора адзін раз
-Fully depress the pedal once, then press Calibrate.: Націсніце педаль да ўпора адзін раз, затым націсніце «Калібраваць».
-If you don't have ES wheel, please update it to the newest firmware: Калі ў вас не руль ES, абнавіце яго да апошняй прашыўкі
+Fully depress the pedal once, then press Calibrate.: Націсніце педаль да ўпора адзін
+  раз, затым націсніце «Калібраваць».
+If you don't have ES wheel, please update it to the newest firmware: Калі ў вас не
+  руль ES, абнавіце яго да апошняй прашыўкі
 These colors are not saved to the dash: Гэтыя колеры не захоўваюцца ў дысплэй
 More to come...: Хутка будзе больш...
 Doesn't overwrite unavailable devices: Не перазапісвае недаступныя прылады
@@ -586,7 +744,8 @@ These colors are not saved to the wheel: Гэтыя колеры не захоў
 'Default: {name}': 'Па змаўчанні: {name}'
 Rotary {n} mode: Рэжым рэгулятара {n}
 Device disconnected...: Прылада адключана...
-'Device disconnected. Trying wheel id: {id}...': 'Прылада адключана. Спроба ID руля: {id}...'
+'Device disconnected. Trying wheel id: {id}...': 'Прылада адключана. Спроба ID руля:
+  {id}...'
 Preset settings: Налады прэсета
 Preset name: Назва прэсета
 Automatic activation: Аўтаматычная актывацыя
@@ -595,123 +754,215 @@ Apply when selected process is running: Прымяняць, калі запуш�
 Process name: Назва працэсу
 Select running process: Выбраць запушчаны працэс
 Default preset: Прэсет па змаўчанні
-Activate if no other automatic preset applies: Актываваць, калі не падыходзіць іншы аўтаматычны прэсет
+Activate if no other automatic preset applies: Актываваць, калі не падыходзіць іншы
+  аўтаматычны прэсет
 Delete: Выдаліць
 Back: Назад
 Process name filter: Фільтр назвы працэсу
 Process list: Спіс працэсаў
 Enter at least three letters: Увядзіце мінімум тры літары
-Map game force feedback strength to wheel base output strength at different input levels.: Суадносіць сілу FFB гульні з выхадной сілай базы на розных узроўнях уваходу.
-Reset all base settings to their default values.: Скінуць усе налады базы да значэнняў па змаўчанні.
-Start with the Linear preset; use other presets only if you want a specific non-linear response.: Пачніце з лінейнага прэсета; выбірайце іншыя толькі для нелінейнага водгуку.
-Use this if the wheel base behaves unexpectedly after tuning.: Выкарыстоўвайце, калі база паводзіць сябе нечакана пасля наладкі.
-Colors of the dash RPM indicator LEDs from low to high engine speed.: Колеры святлодыёдаў RPM дысплэя ад нізкіх да высокіх абаротаў.
-Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Колеры для тэставай паслядоўнасці дысплэя. Не захоўваюцца ў прыладу.
-Default colors for the telemetry flag LEDs on the dash.: Колеры па змаўчанні для святлодыёдаў сцягоў тэлеметрыі на дысплэі.
-Green (low), Red (mid), Magenta (high): Зялёны (нізкія), Чырвоны (сярэднія), Пурпурны (высокія)
-Only visible in RPM mode; tune per car and track.: Бачна толькі ў рэжыме RPM; наладжвайце пад аўто і трасу.
-RPM LED activation points as exact RPM values.: Кропкі ўключэння святлодыёдаў RPM у дакладных значэннях абаротаў.
-RPM LED activation points as percentages of max RPM.: Кропкі ўключэння святлодыёдаў RPM у працэнтах ад макс. абаротаў.
-Reset all dash indicator settings to their default values.: Скінуць усе налады індыкатараў дысплэя да значэнняў па змаўчанні.
-Run a preview of the dash RPM and flag indicator patterns.: Запусціць папярэдні прагляд узораў RPM і сцягоў дысплэя.
-Set colors that match your preferred flag meanings.: Усталюйце колеры, якія адпавядаюць вашым перавагам для сцягоў.
-Use distinct colors for each RPM range so they are easy to read at a glance.: Выкарыстоўвайце розныя колеры для дыяпазонаў RPM для хуткага счытвання.
-Use the Early/Normal/Late presets as a starting point.: Выкарыстоўвайце прэсеты Рана/Нармальна/Позна як адпраўную кропку.
-Use this if LED timing or colors become inconsistent.: Выкарыстоўвайце, калі таймінг або колеры святлодыёдаў збіліся.
-Use to verify LED placement and colors without launching a game.: Для праверкі размяшчэння і колераў святлодыёдаў без запуску гульні.
-Used only for the Test button preview.: Выкарыстоўваецца толькі для праверкі кнопкай «Тэст».
-No generic devices have been added to the detection fix list yet.: У спіс выпраўлення выяўлення пакуль не дададзена агульных прылад.
-No suitable generic joysticks were found to add to the detection fix list.: Не знойдзена падыходных джойсцікаў для дадання ў спіс выпраўлення выяўлення.
-Return to the list of configured generic devices.: Вярнуцца да спіса наладжаных агульных прылад.
-Use after reviewing available joysticks to add to the detection fix list.: Выкарыстоўвайце пасля выбару даступных джойсцікаў для дадання ў спіс выпраўлення.
-Calibrate the H-pattern shifter gate positions.: Адкалібраваць пазіцыі кулісы H-падобнага шыфтара.
-'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Выконвайце паслядоўнасць у радку: R, 7-я, R, Нейтраль.'
-Reset the H-pattern auto-blip settings to their default values.: Скінуць налады аўтаперагазоўкі H-падобнага шыфтара па змаўчанні.
-Use this if throttle blip behavior becomes inconsistent.: Выкарыстоўвайце, калі перагазоўка працуе нестабільна.
+Map game force feedback strength to wheel base output strength at different input levels.: Суадносіць
+  сілу FFB гульні з выхадной сілай базы на розных узроўнях уваходу.
+Reset all base settings to their default values.: Скінуць усе налады базы да значэнняў
+  па змаўчанні.
+Start with the Linear preset; use other presets only if you want a specific non-linear response.: Пачніце
+  з лінейнага прэсета; выбірайце іншыя толькі для нелінейнага водгуку.
+Use this if the wheel base behaves unexpectedly after tuning.: Выкарыстоўвайце, калі
+  база паводзіць сябе нечакана пасля наладкі.
+Colors of the dash RPM indicator LEDs from low to high engine speed.: Колеры святлодыёдаў
+  RPM дысплэя ад нізкіх да высокіх абаротаў.
+Colors used during the dash indicator test blink sequence. These are not saved to the dash.: Колеры
+  для тэставай паслядоўнасці дысплэя. Не захоўваюцца ў прыладу.
+Default colors for the telemetry flag LEDs on the dash.: Колеры па змаўчанні для святлодыёдаў
+  сцягоў тэлеметрыі на дысплэі.
+Green (low), Red (mid), Magenta (high): Зялёны (нізкія), Чырвоны (сярэднія), Пурпурны
+  (высокія)
+Only visible in RPM mode; tune per car and track.: Бачна толькі ў рэжыме RPM; наладжвайце
+  пад аўто і трасу.
+RPM LED activation points as exact RPM values.: Кропкі ўключэння святлодыёдаў RPM
+  у дакладных значэннях абаротаў.
+RPM LED activation points as percentages of max RPM.: Кропкі ўключэння святлодыёдаў
+  RPM у працэнтах ад макс. абаротаў.
+Reset all dash indicator settings to their default values.: Скінуць усе налады індыкатараў
+  дысплэя да значэнняў па змаўчанні.
+Run a preview of the dash RPM and flag indicator patterns.: Запусціць папярэдні прагляд
+  узораў RPM і сцягоў дысплэя.
+Set colors that match your preferred flag meanings.: Усталюйце колеры, якія адпавядаюць
+  вашым перавагам для сцягоў.
+Use distinct colors for each RPM range so they are easy to read at a glance.: Выкарыстоўвайце
+  розныя колеры для дыяпазонаў RPM для хуткага счытвання.
+Use the Early/Normal/Late presets as a starting point.: Выкарыстоўвайце прэсеты Рана/Нармальна/Позна
+  як адпраўную кропку.
+Use this if LED timing or colors become inconsistent.: Выкарыстоўвайце, калі таймінг
+  або колеры святлодыёдаў збіліся.
+Use to verify LED placement and colors without launching a game.: Для праверкі размяшчэння
+  і колераў святлодыёдаў без запуску гульні.
+Used only for the Test button preview.: Выкарыстоўваецца толькі для праверкі кнопкай
+  «Тэст».
+No generic devices have been added to the detection fix list yet.: У спіс выпраўлення
+  выяўлення пакуль не дададзена агульных прылад.
+No suitable generic joysticks were found to add to the detection fix list.: Не знойдзена
+  падыходных джойсцікаў для дадання ў спіс выпраўлення выяўлення.
+Return to the list of configured generic devices.: Вярнуцца да спіса наладжаных агульных
+  прылад.
+Use after reviewing available joysticks to add to the detection fix list.: Выкарыстоўвайце
+  пасля выбару даступных джойсцікаў для дадання ў спіс выпраўлення.
+Calibrate the H-pattern shifter gate positions.: Адкалібраваць пазіцыі кулісы H-падобнага
+  шыфтара.
+'Follow the sequence shown on the row: R, 7th, R, Neutral.': 'Выконвайце паслядоўнасць
+  у радку: R, 7-я, R, Нейтраль.'
+Reset the H-pattern auto-blip settings to their default values.: Скінуць налады аўтаперагазоўкі
+  H-падобнага шыфтара па змаўчанні.
+Use this if throttle blip behavior becomes inconsistent.: Выкарыстоўвайце, калі перагазоўка
+  працуе нестабільна.
 Calibrate the handbrake input range.: Адкалібраваць дыяпазон уваходу ручнога тормазу.
-Handbrake response curve from raw input to game output.: Крывая водгуку ручнога тормазу ад сырога сігналу да выхаду ў гульню.
-Linear for a 1:1 response; use other presets only if you need a specific feel.: Лінейная для водгуку 1:1; выбірайце іншыя толькі для асаблівага адчування.
-Pull the handbrake fully once when prompted.: Пацягніце ручны тормаз да ўпора адзін раз па запыце.
-Reset the handbrake settings to their default values.: Скінуць налады ручнога тормазу да значэнняў па змаўчанні.
-Use this if the handbrake response feels wrong after tuning.: Выкарыстоўвайце, калі ручны тормаз пасля наладкі адчуваецца няправільна.
-Show information about the Boxflat application and version.: Паказаць інфармацыю пра праграму Boxflat і яе версію.
-Use to check the installed version and project links.: Для праверкі ўсталяванай версіі і спасылак праекта.
-Apply workarounds so some games detect MOZA devices correctly.: Прымяніць выпраўленні, каб гульні карэктна выяўлялі прылады MOZA.
-Automatically load the default preset when Boxflat starts.: Аўтаматычна загружаць прэсет па змаўчанні пры запуску Boxflat.
-Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Адключыце з Proton 10+/Wine 10+; уключайце, толькі калі гульня ўсё роўна не бачыць руль.
-Enable if you want Boxflat available without manually launching it.: Уключыце, каб Boxflat быў даступны без ручнога запуску.
-Enable if you want your default preset applied at startup.: Уключыце, калі хочаце прымяняць прэсет па змаўчанні пры запуску.
-Enable only when running on startup with background mode active.: Уключайце толькі пры аўтазапуску з актыўным фонавым рэжымам.
-Enable to keep presets and device handling active.: Уключыце для падтрымання актыўнасці прэсетаў і апрацоўкі прылад.
-Enter a number; click Read first to see the current value.: Увядзіце лік; спачатку націсніце «Прачытаць», каб убачыць бягучае значэнне.
-Expose brake calibration controls in the Pedals panel.: Паказаць элементы каліброўкі тормазу на панэлі «Педалі».
-Keep Boxflat running in the background after the window is closed.: Пакідаць праграму працаваць у фоне пасля закрыцця акна.
-Only enable if you need to recalibrate brake limits; use with care.: Уключайце толькі пры неабходнасці перакалібраваць межы тормазу; будзьце асцярожныя.
-Read the current value, write a new value, or open the command database.: Прачытаць бягучае значэнне, запісаць новае або адкрыць базу каманд.
+Handbrake response curve from raw input to game output.: Крывая водгуку ручнога тормазу
+  ад сырога сігналу да выхаду ў гульню.
+Linear for a 1:1 response; use other presets only if you need a specific feel.: Лінейная
+  для водгуку 1:1; выбірайце іншыя толькі для асаблівага адчування.
+Pull the handbrake fully once when prompted.: Пацягніце ручны тормаз да ўпора адзін
+  раз па запыце.
+Reset the handbrake settings to their default values.: Скінуць налады ручнога тормазу
+  да значэнняў па змаўчанні.
+Use this if the handbrake response feels wrong after tuning.: Выкарыстоўвайце, калі
+  ручны тормаз пасля наладкі адчуваецца няправільна.
+Show information about the Boxflat application and version.: Паказаць інфармацыю пра
+  праграму Boxflat і яе версію.
+Use to check the installed version and project links.: Для праверкі ўсталяванай версіі
+  і спасылак праекта.
+Apply workarounds so some games detect MOZA devices correctly.: Прымяніць выпраўленні,
+  каб гульні карэктна выяўлялі прылады MOZA.
+Automatically load the default preset when Boxflat starts.: Аўтаматычна загружаць
+  прэсет па змаўчанні пры запуску Boxflat.
+Disable with Proton 10+ or Wine 10+; enable only if a game still fails to detect the wheel.: Адключыце
+  з Proton 10+/Wine 10+; уключайце, толькі калі гульня ўсё роўна не бачыць руль.
+Enable if you want Boxflat available without manually launching it.: Уключыце, каб
+  Boxflat быў даступны без ручнога запуску.
+Enable if you want your default preset applied at startup.: Уключыце, калі хочаце
+  прымяняць прэсет па змаўчанні пры запуску.
+Enable only when running on startup with background mode active.: Уключайце толькі
+  пры аўтазапуску з актыўным фонавым рэжымам.
+Enable to keep presets and device handling active.: Уключыце для падтрымання актыўнасці
+  прэсетаў і апрацоўкі прылад.
+Enter a number; click Read first to see the current value.: Увядзіце лік; спачатку
+  націсніце «Прачытаць», каб убачыць бягучае значэнне.
+Expose brake calibration controls in the Pedals panel.: Паказаць элементы каліброўкі
+  тормазу на панэлі «Педалі».
+Keep Boxflat running in the background after the window is closed.: Пакідаць праграму
+  працаваць у фоне пасля закрыцця акна.
+Only enable if you need to recalibrate brake limits; use with care.: Уключайце толькі
+  пры неабходнасці перакалібраваць межы тормазу; будзьце асцярожныя.
+Read the current value, write a new value, or open the command database.: Прачытаць
+  бягучае значэнне, запісаць новае або адкрыць базу каманд.
 Serial command name to read or write.: Назва паслядоўнай каманды для чытання або запісу.
-Start Boxflat automatically when you log in.: Аўтаматычна запускаць праграму пры ўваходзе ў сістэму.
-Start Boxflat without showing the main window.: Запускаць праграму без паказу галоўнага акна.
-Use names from the serial command database.: Выкарыстоўвайце назвы з базы паслядоўных каманд.
-Use only if you know what the command does.: Выкарыстоўвайце, толькі калі ведаеце, што робіць каманда.
+Start Boxflat automatically when you log in.: Аўтаматычна запускаць праграму пры ўваходзе
+  ў сістэму.
+Start Boxflat without showing the main window.: Запускаць праграму без паказу галоўнага
+  акна.
+Use names from the serial command database.: Выкарыстоўвайце назвы з базы паслядоўных
+  каманд.
+Use only if you know what the command does.: Выкарыстоўвайце, толькі калі ведаеце,
+  што робіць каманда.
 Value to send with the write command.: Значэнне для адпраўкі з камандай запісу.
-Use this if the pedal response feels wrong after tuning.: Выкарыстоўвайце, калі педалі пасля наладкі адчуваюцца няправільна.
-Choose which device settings are included when saving or loading this preset.: Выберыце, якія налады прылад уключаць пры захаванні або загрузцы прэсета.
-Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Імпартуйце файл прэсета .yml з камп'ютара або адкрыйце папку прэсетаў.
-Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Імпартуйце агульны файл .yml і націсніце «Загрузіць» для прымянення.
-Include only the devices you want the preset to control.: Уключыце толькі тыя прылады, якімі павінен кіраваць прэсет.
-Make sure the desired devices are included before saving.: Перад захаваннем пераканайцеся, што патрэбныя прылады ўключаны.
+Use this if the pedal response feels wrong after tuning.: Выкарыстоўвайце, калі педалі
+  пасля наладкі адчуваюцца няправільна.
+Choose which device settings are included when saving or loading this preset.: Выберыце,
+  якія налады прылад уключаць пры захаванні або загрузцы прэсета.
+Import a Boxflat .yml preset file from anywhere on your computer or open the presets folder.: Імпартуйце
+  файл прэсета .yml з камп'ютара або адкрыйце папку прэсетаў.
+Import a shared .yml preset file and then click Load to apply it to your Moza hardware.: Імпартуйце
+  агульны файл .yml і націсніце «Загрузіць» для прымянення.
+Include only the devices you want the preset to control.: Уключыце толькі тыя прылады,
+  якімі павінен кіраваць прэсет.
+Make sure the desired devices are included before saving.: Перад захаваннем пераканайцеся,
+  што патрэбныя прылады ўключаны.
 Name for the preset being saved.: Назва для прэсета, які захоўваецца.
-Save the current device settings as a preset with the given name.: Захаваць бягучыя налады прылад як прэсет з указанай назвай.
-Use a descriptive name that identifies the car or game.: Выкарыстоўвайце зразумелую назву з пазначэннем аўто або гульні.
-Color of the first sequential shifter LED.: Колер першага святлодыёда секвентальнага шыфтара.
-Color of the second sequential shifter LED.: Колер другога святлодыёда секвентальнага шыфтара.
-Reset the sequential shifter settings to their default values.: Скінуць налады секвентальнага шыфтара па змаўчанні.
-Use this if shift direction or LED behavior becomes inconsistent.: Выкарыстоўвайце, калі кірунак пераключэння або святлодыёды працуюць няправільна.
-Reset all multifunction stalk compatibility settings to their default values.: Скінуць усе налады сумяшчальнасці падрулевых пераключальнікаў па змаўчанні.
-Use this if turn signals, headlights, or wipers behave unexpectedly.: Выкарыстоўвайце, калі паваротнікі, фары або шклоачышчальнікі паводзяць сябе нечакана.
-Calibrate the analog clutch paddle range.: Адкалібраваць дыяпазон аналагавых пялёсткаў счаплення.
+Save the current device settings as a preset with the given name.: Захаваць бягучыя
+  налады прылад як прэсет з указанай назвай.
+Use a descriptive name that identifies the car or game.: Выкарыстоўвайце зразумелую
+  назву з пазначэннем аўто або гульні.
+Color of the first sequential shifter LED.: Колер першага святлодыёда секвентальнага
+  шыфтара.
+Color of the second sequential shifter LED.: Колер другога святлодыёда секвентальнага
+  шыфтара.
+Reset the sequential shifter settings to their default values.: Скінуць налады секвентальнага
+  шыфтара па змаўчанні.
+Use this if shift direction or LED behavior becomes inconsistent.: Выкарыстоўвайце,
+  калі кірунак пераключэння або святлодыёды працуюць няправільна.
+Reset all multifunction stalk compatibility settings to their default values.: Скінуць
+  усе налады сумяшчальнасці падрулевых пераключальнікаў па змаўчанні.
+Use this if turn signals, headlights, or wipers behave unexpectedly.: Выкарыстоўвайце,
+  калі паваротнікі, фары або шклоачышчальнікі паводзяць сябе нечакана.
+Calibrate the analog clutch paddle range.: Адкалібраваць дыяпазон аналагавых пялёсткаў
+  счаплення.
 Color of the idle LED effect on the wheel.: Колер эфекту прастою святлодыёдаў на рулі.
 Colors of the RGB buttons on the wheel.: Колеры RGB-кнопак на рулі.
-Colors of the RPM indicator LEDs from low to high engine speed.: Колеры святлодыёдаў індыкатара RPM ад нізкіх да высокіх абаротаў.
-Colors of the additional TSW/Racing-style button cluster.: Колеры дадатковага блока кнопак TSW/Racing.
-Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Колеры для тэставай паслядоўнасці тэлеметрыі. Не захоўваюцца ў руль.
-Copy the current telemetry idle effect and interval to the button idle settings.: Скапіраваць бягучы эфект і інтэрвал прастою тэлеметрыі ў налады кнопак.
-Follow the on-screen instructions and fully depress both paddles.: Выконвайце інструкцыі на экране і поўнасцю націсніце абодва пялёсткі.
+Colors of the RPM indicator LEDs from low to high engine speed.: Колеры святлодыёдаў
+  індыкатара RPM ад нізкіх да высокіх абаротаў.
+Colors of the additional TSW/Racing-style button cluster.: Колеры дадатковага блока
+  кнопак TSW/Racing.
+Colors used during the telemetry test blink sequence. These are not saved to the wheel.: Колеры
+  для тэставай паслядоўнасці тэлеметрыі. Не захоўваюцца ў руль.
+Copy the current telemetry idle effect and interval to the button idle settings.: Скапіраваць
+  бягучы эфект і інтэрвал прастою тэлеметрыі ў налады кнопак.
+Follow the on-screen instructions and fully depress both paddles.: Выконвайце інструкцыі
+  на экране і поўнасцю націсніце абодва пялёсткі.
 Green (low), Red (mid), Blue (high): Зялёны (нізкія), Чырвоны (сярэднія), Сіні (высокія)
-Only visible on wheels that have the extra TSW buttons.: Бачна толькі на рулях з дадатковымі кнопкамі TSW.
-Reset all wheel settings to their default values.: Скінуць усе налады руля да значэнняў па змаўчанні.
-Run a preview of the RPM and button LED telemetry patterns.: Запусціць папярэдні прагляд узораў тэлеметрыі RPM і кнопак.
-Set per-button colors to help identify controls in the dark.: Задайце колеры для асобных кнопак для лепшай бачнасці ў цемры.
-Use this if LED, paddle, or button behavior becomes inconsistent.: Выкарыстоўвайце, калі святлодыёды, пялёсткі або кнопкі працуюць няправільна.
-Use this to keep button and RPM idle animations consistent.: Выкарыстоўвайце для адзінай анімацыі прастою кнопак і RPM.
+Only visible on wheels that have the extra TSW buttons.: Бачна толькі на рулях з дадатковымі
+  кнопкамі TSW.
+Reset all wheel settings to their default values.: Скінуць усе налады руля да значэнняў
+  па змаўчанні.
+Run a preview of the RPM and button LED telemetry patterns.: Запусціць папярэдні прагляд
+  узораў тэлеметрыі RPM і кнопак.
+Set per-button colors to help identify controls in the dark.: Задайце колеры для асобных
+  кнопак для лепшай бачнасці ў цемры.
+Use this if LED, paddle, or button behavior becomes inconsistent.: Выкарыстоўвайце,
+  калі святлодыёды, пялёсткі або кнопкі працуюць няправільна.
+Use this to keep button and RPM idle animations consistent.: Выкарыстоўвайце для адзінай
+  анімацыі прастою кнопак і RPM.
 White: Белы
-White or any dim color to avoid distraction.: Белы або любы прыглушаны колер, каб не адцягваць увагу.
-Calibrate the analog clutch paddle range for older wheel firmware.: Адкалібраваць дыяпазон пялёсткаў счаплення для старой прашыўкі руля.
-Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Колеры святлодыёдаў RPM старога руля ад нізкіх да высокіх абаротаў.
-Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Колеры для тэставай паслядоўнасці індыкатара руля. Не захоўваюцца ў руль.
-Reset all old-wheel settings to their default values.: Скінуць усе налады старога руля да значэнняў па змаўчанні.
-Run a preview of the older wheel's RPM LED patterns.: Запусціць папярэдні прагляд узораў святлодыёдаў RPM старога руля.
-Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Выкарыстоўвайце, калі святлодыёды, пялёсткі або кнопкі на старым рулі працуюць са збоямі.
+White or any dim color to avoid distraction.: Белы або любы прыглушаны колер, каб
+  не адцягваць увагу.
+Calibrate the analog clutch paddle range for older wheel firmware.: Адкалібраваць
+  дыяпазон пялёсткаў счаплення для старой прашыўкі руля.
+Colors of the older wheel's RPM indicator LEDs from low to high engine speed.: Колеры
+  святлодыёдаў RPM старога руля ад нізкіх да высокіх абаротаў.
+Colors used during the wheel indicator test blink sequence. These are not saved to the wheel.: Колеры
+  для тэставай паслядоўнасці індыкатара руля. Не захоўваюцца ў руль.
+Reset all old-wheel settings to their default values.: Скінуць усе налады старога
+  руля да значэнняў па змаўчанні.
+Run a preview of the older wheel's RPM LED patterns.: Запусціць папярэдні прагляд
+  узораў святлодыёдаў RPM старога руля.
+Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Выкарыстоўвайце,
+  калі святлодыёды, пялёсткі або кнопкі на старым рулі працуюць са збоямі.
 Language changed: Мова зменена
-Restart qBoxflat now to apply the selected language?: Перазапусціць qBoxflat зараз, каб прымяніць выбраную мову?
-You can keep using qBoxflat and restart later.: Вы можаце працягваць працу ў qBoxflat і перазапусціць пазней.
+Restart qBoxflat now to apply the selected language?: Перазапусціць qBoxflat зараз,
+  каб прымяніць выбраную мову?
+You can keep using qBoxflat and restart later.: Вы можаце працягваць працу ў qBoxflat
+  і перазапусціць пазней.
 Restart now: Перазапусціць зараз
 Later: Пазней
 Restart failed: Памылка перазапуску
-qBoxflat could not be restarted. Please start it again manually.: Не ўдалося перазапусціць qBoxflat. Калі ласка, запусціце яго ўручную.
+qBoxflat could not be restarted. Please start it again manually.: Не ўдалося перазапусціць
+  qBoxflat. Калі ласка, запусціце яго ўручную.
 Apply the selected language now?: Прымяніць выбраную мову зараз?
 Apply now: Прымяніць зараз
-"Filter by Base": "Фільтр па базе"
-"Show presets for a specific wheelbase": "Паказаць прэсеты для канкрэтнай базы"
-"Filter by Game": "Фільтр па гульні"
-"Show presets for a specific game": "Паказаць прэсеты для канкрэтнай гульні"
-"Filter the preset list by wheel base or device family.": "Адфільтраваць спіс прэсетаў па рулявой базе або сямействе прылад."
-"Select your wheel base to hide unrelated presets.": "Выберыце сваю рулявую базу, каб схаваць непадыходныя прэсеты."
-"Filter the preset list by game or simulator.": "Адфільтраваць спіс прэсетаў па гульні або сімулятары."
-"Select a game to quickly find matching presets.": "Выберыце гульню, каб хутка знайсці падыходныя прэсеты."
-"All": "Усе"
-"Load or configure the '{name}' preset.": "Загрузіць або наладзіць прэсет «{name}»."
-"Load applies settings immediately; Settings changes the preset metadata.": "«Загрузіць» адразу прымяняе налады; «Налады» змяняе метаданыя прэсета."
+Filter by Base: Фільтр па базе
+Show presets for a specific wheelbase: Паказаць прэсеты для канкрэтнай базы
+Filter by Game: Фільтр па гульні
+Show presets for a specific game: Паказаць прэсеты для канкрэтнай гульні
+Filter the preset list by wheel base or device family.: Адфільтраваць спіс прэсетаў
+  па рулявой базе або сямействе прылад.
+Select your wheel base to hide unrelated presets.: Выберыце сваю рулявую базу, каб
+  схаваць непадыходныя прэсеты.
+Filter the preset list by game or simulator.: Адфільтраваць спіс прэсетаў па гульні
+  або сімулятары.
+Select a game to quickly find matching presets.: Выберыце гульню, каб хутка знайсці
+  падыходныя прэсеты.
+All: Усе
+Load or configure the '{name}' preset.: Загрузіць або наладзіць прэсет «{name}».
+Load applies settings immediately; Settings changes the preset metadata.: «Загрузіць»
+  адразу прымяняе налады; «Налады» змяняе метаданыя прэсета.
 Updates: Updates
 Check for updates: Check for updates
 Check: Check
@@ -746,3 +997,5 @@ Clutch response curve from raw input to game output.: Clutch response curve from
   gentle response at the beginning for fine control, ramping up rapidly later.'
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
   strong, immediate response early in the travel that tapers off toward full press.'
+'Qt port: {author}': 'Порт Qt: {author}'
+Community software for Moza Racing: Community software for Moza Racing

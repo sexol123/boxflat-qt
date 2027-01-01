@@ -57,7 +57,6 @@ Running in the background: Ejecutándose en segundo plano
 You can disable this behavior in Other settings: Puedes desactivar esto en Otros
 Moza Racing software suite — Qt6/KDE edition: Suite de software Moza Racing — edición
   Qt6/KDE
-'Qt/KDE port: {author}': 'Adaptación Qt/KDE: {author}'
 'Upstream Boxflat: {author}': 'Boxflat original: {author}'
 'License: {license}': 'Licencia: {license}'
 Links: Enlaces
@@ -974,3 +973,5 @@ Clutch response curve from raw input to game output.: Curva de respuesta del emb
 'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabólica:
   respuesta fuerte e inmediata al inicio del recorrido que se suaviza al presionar
   a fondo.'
+'Qt port: {author}': 'Adaptación Qt: {author}'
+Community software for Moza Racing: Software comunitario para Moza Racing

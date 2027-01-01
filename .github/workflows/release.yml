@@ -173,16 +173,17 @@ jobs:
             echo "Skipping Snap Store upload: SNAPCRAFT_STORE_CREDENTIALS secret is not set."
           fi
 
-      - name: Publish APT repository to GitHub Pages
+      - name: Publish APT, RPM, and Arch repositories to GitHub Pages
         env:
           RPM_SIGNING_KEY: ${{ secrets.RPM_SIGNING_KEY }}
           RPM_SIGNING_KEY_ID: ${{ secrets.RPM_SIGNING_KEY_ID }}
         run: |
           if [ -z "$RPM_SIGNING_KEY" ] || [ -z "$RPM_SIGNING_KEY_ID" ]; then
-            echo "Skipping APT repo publish: RPM_SIGNING_KEY or RPM_SIGNING_KEY_ID is not set."
+            echo "Skipping GitHub Pages repo publish: RPM_SIGNING_KEY or RPM_SIGNING_KEY_ID is not set."
             exit 0
           fi
-          export GNUPGHOME="$RUNNER_TEMP/apt-gnupg"
+          sudo apt-get install -y createrepo-c
+          export GNUPGHOME="$RUNNER_TEMP/pages-gnupg"
           mkdir -m 700 -p "$GNUPGHOME"
           printf 'no-tty\npinentry-mode loopback\nbatch\n' > "$GNUPGHOME/gpg.conf"
           printf 'allow-loopback-pinentry\n' > "$GNUPGHOME/gpg-agent.conf"
@@ -194,6 +195,7 @@ jobs:
           else
             git worktree add --orphan -b gh-pages "$GH_PAGES_DIR"
           fi
+
           for deb in dist/qboxflat_*.deb; do
             python3 tools/build_apt_repo.py \
               --deb "$deb" \
@@ -201,11 +203,67 @@ jobs:
               --gpg-key-id "$RPM_SIGNING_KEY_ID" \
               --site-root "$GH_PAGES_DIR"
           done
+
+          for rpm_pkg in dist/rpm-fedora/*.rpm; do
+            python3 tools/build_rpm_repo.py \
+              --rpm "$rpm_pkg" \
+              --distro fedora \
+              --output-dir "$GH_PAGES_DIR/rpm/fedora" \
+              --gpg-key-id "$RPM_SIGNING_KEY_ID"
+          done
+
+          for rpm_pkg in dist/rpm-opensuse/*.rpm; do
+            python3 tools/build_rpm_repo.py \
+              --rpm "$rpm_pkg" \
+              --distro opensuse \
+              --output-dir "$GH_PAGES_DIR/rpm/opensuse" \
+              --gpg-key-id "$RPM_SIGNING_KEY_ID"
+          done
+
+          ARCH_PKG_OUT="$RUNNER_TEMP/arch-pkg"
+          mkdir -p "$ARCH_PKG_OUT" "$GH_PAGES_DIR/arch/x86_64"
+          docker run --rm \
+            -v "$PWD:/src:ro" \
+            -v "$ARCH_PKG_OUT:/out" \
+            -e "PKGVER=${GITHUB_REF_NAME#v}" \
+            archlinux:latest bash -ec '
+              pacman -Syu --noconfirm --needed base-devel git
+              useradd -m builder
+              su - builder -c "
+                set -e
+                mkdir -p /tmp/aur
+                cp /src/PKGBUILD /tmp/aur/PKGBUILD
+                sed -i \"s|pkgname=qboxflat-git|pkgname=qboxflat|\" /tmp/aur/PKGBUILD
+                sed -i \"s|pkgver=.*|pkgver=${PKGVER}|\" /tmp/aur/PKGBUILD
+                sed -i \"s|https://github.com/sexol123/qBoxflat.git#branch=main|file:///src|\" /tmp/aur/PKGBUILD
+                sed -i \"/pkgver()/,$ d\" /tmp/aur/PKGBUILD
+                cd /tmp/aur
+                makepkg --noconfirm --syncdeps
+                cp qboxflat-*.pkg.tar.zst /out/
+              "
+            '
+          docker run --rm \
+            -v "$PWD:/src:ro" \
+            -v "$ARCH_PKG_OUT:/pkg:ro" \
+            -v "$GH_PAGES_DIR/arch/x86_64:/repo" \
+            -v "$GNUPGHOME:/gnupg" \
+            -e "GNUPGHOME=/gnupg" \
+            -e "GPG_KEY_ID=$RPM_SIGNING_KEY_ID" \
+            archlinux:latest bash -ec '
+              pacman -Syu --noconfirm --needed python gnupg
+              for pkg in /pkg/qboxflat-*.pkg.tar.zst; do
+                python3 /src/tools/build_arch_repo.py \
+                  --pkg "$pkg" \
+                  --output-dir /repo \
+                  --gpg-key-id "$GPG_KEY_ID"
+              done
+            '
+
           git -C "$GH_PAGES_DIR" config user.name "github-actions[bot]"
           git -C "$GH_PAGES_DIR" config user.email "github-actions[bot]@users.noreply.github.com"
           git -C "$GH_PAGES_DIR" add -A
           if ! git -C "$GH_PAGES_DIR" diff --cached --quiet; then
-            git -C "$GH_PAGES_DIR" commit -m "apt: publish qboxflat ${GITHUB_REF_NAME#v}"
+            git -C "$GH_PAGES_DIR" commit -m "repos: publish qboxflat ${GITHUB_REF_NAME#v}"
             git -C "$GH_PAGES_DIR" push origin gh-pages
           fi
           git worktree remove --force "$GH_PAGES_DIR" || true

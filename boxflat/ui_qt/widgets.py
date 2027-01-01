@@ -2490,11 +2490,13 @@ class BoxflatPresetDialog(QDialog, EventDispatcher):
 
         raw_name = self._name_row.get_text().strip().replace("/", "-").replace("\\", "-").strip(".")
         current_name = raw_name or self._initial_name
+        saved_name = self._preset_name
         if self._initial_name != current_name:
             self._preset_handler.copy_preset(current_name)
             self._dispatch("delete", self._preset_name)
+            saved_name = current_name
 
-        self._dispatch("save", self._preset_name)
+        self._dispatch("save", saved_name)
 
     def _notify_delete(self, *_rest: Any) -> None:
         self.close()

@@ -89,7 +89,19 @@ APT installs the required Qt and Python packages and sets up the launcher, deskt
 
 ### Fedora and openSUSE RPM
 
-Release assets include RPM packages built and smoke-tested on Fedora and openSUSE Tumbleweed. Install the downloaded package with your distro's package manager, for example:
+Add the signed RPM repository for automatic updates via DNF, Zypper, and Discover:
+
+```bash
+# Fedora
+sudo dnf config-manager addrepo --from-repofile=https://sexol123.github.io/qBoxflat/rpm/fedora/qboxflat.repo
+sudo dnf install qboxflat
+
+# openSUSE Tumbleweed
+sudo zypper addrepo https://sexol123.github.io/qBoxflat/rpm/opensuse/qboxflat.repo
+sudo zypper refresh && sudo zypper install qboxflat
+```
+
+Or download `.rpm` packages manually from [GitHub Releases](https://github.com/sexol123/qBoxflat/releases):
 
 ```bash
 sudo dnf install ./qboxflat-*.rpm
@@ -99,13 +111,18 @@ sudo zypper install ./qboxflat-*.rpm
 
 The release RPMs are signed; import the attached `RPM-GPG-KEY-QBOXFLAT` key before installing (`sudo rpm --import RPM-GPG-KEY-QBOXFLAT`). Unsigned CI test RPMs can be installed with `--nogpgcheck` (`dnf`) or `--no-gpg-checks` (`zypper`).
 
-### Arch Linux / AUR
+### Arch Linux
 
-The `qboxflat-git` AUR `PKGBUILD` is included in this repository and is tested in an Arch Linux container in CI. Once the package is published to AUR, install it with an AUR helper such as:
+Install from the self-hosted `pacman` repository (signed with the project GPG key):
 
 ```bash
-yay -S qboxflat-git
+curl -fsSL https://sexol123.github.io/qBoxflat/arch/x86_64/RPM-GPG-KEY-QBOXFLAT | sudo pacman-key --add -
+sudo pacman-key --lsign-key 9FB5C0098171A6C5
+printf '\n[qboxflat]\nSigLevel = Required DatabaseOptional\nServer = https://sexol123.github.io/qBoxflat/arch/$arch\n' | sudo tee -a /etc/pacman.conf >/dev/null
+sudo pacman -Syu qboxflat
 ```
+
+A `qboxflat-git` `PKGBUILD` is also included in this repository (and smoke-tested in an Arch Linux container in CI) for building directly with `makepkg -si`.
 
 ### Snap
 

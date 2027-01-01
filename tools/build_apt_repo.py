@@ -19,18 +19,30 @@ LANDING_HTML = """<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>qBoxflat APT Repository</title>
+  <title>qBoxflat Package Repositories</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+    body { font-family: system-ui, sans-serif; max-width: 780px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
     pre { background: #1e1e2e; color: #cdd6f4; padding: 1rem; border-radius: 8px; overflow-x: auto; }
   </style>
 </head>
 <body>
-  <h1>qBoxflat APT Repository</h1>
-  <p>Official Debian / Ubuntu / PikaOS repository for <a href="https://github.com/sexol123/qBoxflat">qBoxflat</a>.</p>
-  <pre>curl -fsSL https://sexol123.github.io/qBoxflat/apt/qboxflat-archive-keyring.gpg | sudo tee /usr/share/keyrings/qboxflat-archive-keyring.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/qboxflat-archive-keyring.gpg] https://sexol123.github.io/qBoxflat/apt stable main" | sudo tee /etc/apt/sources.list.d/qboxflat.list >/dev/null
-sudo apt update && sudo apt install qboxflat</pre>
+  <h1>qBoxflat Package Repositories</h1>
+  <p>Official Linux repositories for <a href="https://github.com/sexol123/qBoxflat">qBoxflat</a>.</p>
+  <h2>Debian / Ubuntu / PikaOS (APT)</h2>
+  <pre>curl -fsSL https://sexol123.github.io/qBoxflat/apt/qboxflat-archive-keyring.gpg | sudo tee /usr/share/keyrings/qboxflat-archive-keyring.gpg &gt;/dev/null
+echo "deb [signed-by=/usr/share/keyrings/qboxflat-archive-keyring.gpg] https://sexol123.github.io/qBoxflat/apt stable main" | sudo tee /etc/apt/sources.list.d/qboxflat.list &gt;/dev/null
+sudo apt update &amp;&amp; sudo apt install qboxflat</pre>
+  <h2>Fedora (DNF)</h2>
+  <pre>sudo dnf config-manager addrepo --from-repofile=https://sexol123.github.io/qBoxflat/rpm/fedora/qboxflat.repo
+sudo dnf install qboxflat</pre>
+  <h2>openSUSE Tumbleweed (Zypper)</h2>
+  <pre>sudo zypper addrepo https://sexol123.github.io/qBoxflat/rpm/opensuse/qboxflat.repo
+sudo zypper refresh &amp;&amp; sudo zypper install qboxflat</pre>
+  <h2>Arch Linux (pacman)</h2>
+  <pre>curl -fsSL https://sexol123.github.io/qBoxflat/arch/x86_64/RPM-GPG-KEY-QBOXFLAT | sudo pacman-key --add -
+sudo pacman-key --lsign-key 9FB5C0098171A6C5
+printf '\n[qboxflat]\nSigLevel = Required DatabaseOptional\nServer = https://sexol123.github.io/qBoxflat/arch/$arch\n' | sudo tee -a /etc/pacman.conf &gt;/dev/null
+sudo pacman -Syu qboxflat</pre>
 </body>
 </html>
 """

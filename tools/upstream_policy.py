@@ -216,6 +216,18 @@ FILE_POLICY: tuple[PolicyEntry, ...] = (
         ("tests/test_apt_repo.py",),
     ),
     PolicyEntry(
+        "tools/build_rpm_repo.py",
+        CATEGORY_FORK_OWNED,
+        "Generates and GPG-signs the static GitHub Pages RPM repositories (Fedora and openSUSE) for qBoxflat.",
+        ("tests/test_repo_builders.py",),
+    ),
+    PolicyEntry(
+        "tools/build_arch_repo.py",
+        CATEGORY_FORK_OWNED,
+        "Generates and GPG-signs the static GitHub Pages Arch Linux pacman repository for qBoxflat.",
+        ("tests/test_repo_builders.py",),
+    ),
+    PolicyEntry(
         "tools/build_rpm.py",
         CATEGORY_FORK_OWNED,
         "Builds a Qt-only noarch RPM and derives Requires from the host RPM owners of installed Python modules.",

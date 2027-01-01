@@ -5,7 +5,7 @@ APP_NAME = "qBoxflat"
 QT_APP_ID = "io.github.sexol123.qBoxflat"
 UPSTREAM_APP_ID = "io.github.lawstorant.boxflat"
 LEGACY_QT_APP_ID = "io.github.sexol123.boxflat-qt"
-FORK_VERSION = "0.3.0"
+FORK_VERSION = "0.3.1"
 # Backwards-compatible alias used by older integrations.
 QT_PORT_VERSION = FORK_VERSION
 APP_LICENSE = "GPL-3.0-only"

@@ -910,27 +910,34 @@ Run a preview of the older wheel's RPM LED patterns.: Ejecutar vista previa de L
   RPM del volante antiguo.
 Use this if LED, paddle, or button behavior becomes inconsistent on an older wheel.: Úsalo
   si LED, levas o botones fallan en el volante antiguo.
-
-"Language changed": "Idioma cambiado"
-"Restart qBoxflat now to apply the selected language?": "¿Reiniciar qBoxflat ahora para aplicar el idioma seleccionado?"
-"You can keep using qBoxflat and restart later.": "Puedes seguir usando qBoxflat y reiniciarlo más tarde."
-"Restart now": "Reiniciar ahora"
-"Later": "Más tarde"
-"Restart failed": "Error al reiniciar"
-"qBoxflat could not be restarted. Please start it again manually.": "No se pudo reiniciar qBoxflat. Inícialo de nuevo manualmente."
-"Apply the selected language now?": "¿Aplicar ahora el idioma seleccionado?"
-"Apply now": "Aplicar ahora"
-"Filter by Base": "Filtrar por base"
-"Show presets for a specific wheelbase": "Mostrar preajustes para una base específica"
-"Filter by Game": "Filtrar por juego"
-"Show presets for a specific game": "Mostrar preajustes para un juego específico"
-"Filter the preset list by wheel base or device family.": "Filtrar la lista de preajustes por base de volante o familia de dispositivos."
-"Select your wheel base to hide unrelated presets.": "Selecciona tu base de volante para ocultar preajustes no relacionados."
-"Filter the preset list by game or simulator.": "Filtrar la lista de preajustes por juego o simulador."
-"Select a game to quickly find matching presets.": "Selecciona un juego para encontrar rápidamente los preajustes adecuados."
-"All": "Todos"
-"Load or configure the '{name}' preset.": "Cargar o configurar el preajuste «{name}»."
-"Load applies settings immediately; Settings changes the preset metadata.": "Cargar aplica los ajustes inmediatamente; Ajustes cambia los metadatos del preajuste."
+Language changed: Idioma cambiado
+Restart qBoxflat now to apply the selected language?: ¿Reiniciar qBoxflat ahora para
+  aplicar el idioma seleccionado?
+You can keep using qBoxflat and restart later.: Puedes seguir usando qBoxflat y reiniciarlo
+  más tarde.
+Restart now: Reiniciar ahora
+Later: Más tarde
+Restart failed: Error al reiniciar
+qBoxflat could not be restarted. Please start it again manually.: No se pudo reiniciar
+  qBoxflat. Inícialo de nuevo manualmente.
+Apply the selected language now?: ¿Aplicar ahora el idioma seleccionado?
+Apply now: Aplicar ahora
+Filter by Base: Filtrar por base
+Show presets for a specific wheelbase: Mostrar preajustes para una base específica
+Filter by Game: Filtrar por juego
+Show presets for a specific game: Mostrar preajustes para un juego específico
+Filter the preset list by wheel base or device family.: Filtrar la lista de preajustes
+  por base de volante o familia de dispositivos.
+Select your wheel base to hide unrelated presets.: Selecciona tu base de volante para
+  ocultar preajustes no relacionados.
+Filter the preset list by game or simulator.: Filtrar la lista de preajustes por juego
+  o simulador.
+Select a game to quickly find matching presets.: Selecciona un juego para encontrar
+  rápidamente los preajustes adecuados.
+All: Todos
+Load or configure the '{name}' preset.: Cargar o configurar el preajuste «{name}».
+Load applies settings immediately; Settings changes the preset metadata.: Cargar aplica
+  los ajustes inmediatamente; Ajustes cambia los metadatos del preajuste.
 Updates: Actualizaciones
 Check for updates: Buscar actualizaciones
 Check: Comprobar
@@ -945,23 +952,25 @@ Updates are managed by Snap Store (snap refresh qboxflat): Las actualizaciones s
   gestionan mediante Snap Store (snap refresh qboxflat)
 Updates are managed by Flatpak (flatpak update {app_id}): Las actualizaciones se gestionan
   mediante Flatpak (flatpak update {app_id})
-Throttle Curve: Throttle Curve
-Brake Curve: Brake Curve
-Clutch Curve: Clutch Curve
-Throttle Range: Throttle Range
-Brake Range: Brake Range
-Clutch Range: Clutch Range
-Throttle response curve from raw input to game output.: Throttle response curve from
-  raw input to game output.
-Brake response curve from raw input to game output.: Brake response curve from raw
-  input to game output.
-Clutch response curve from raw input to game output.: Clutch response curve from raw
-  input to game output.
-'Linear (1:1): output matches physical pedal or lever travel directly.': 'Linear (1:1):
-  output matches physical pedal or lever travel directly.'
-'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'S
-  Curve: softer sensitivity near the start and end, sharper response in the middle.'
-'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Exponential:
-  gentle response at the beginning for fine control, ramping up rapidly later.'
-'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolic:
-  strong, immediate response early in the travel that tapers off toward full press.'
+Throttle Curve: Curva del acelerador
+Brake Curve: Curva del freno
+Clutch Curve: Curva del embrague
+Throttle Range: Rango del acelerador
+Brake Range: Rango del freno
+Clutch Range: Rango del embrague
+Throttle response curve from raw input to game output.: Curva de respuesta del acelerador
+  desde la entrada sin procesar hasta la salida del juego.
+Brake response curve from raw input to game output.: Curva de respuesta del freno
+  desde la entrada sin procesar hasta la salida del juego.
+Clutch response curve from raw input to game output.: Curva de respuesta del embrague
+  desde la entrada sin procesar hasta la salida del juego.
+'Linear (1:1): output matches physical pedal or lever travel directly.': 'Lineal (1:1):
+  la salida coincide directamente con el recorrido físico del pedal o palanca.'
+'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'Curva
+  en S: sensibilidad más suave al principio y al final, respuesta más aguda en el
+  medio.'
+'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Exponencial:
+  respuesta suave al principio para un control preciso, aumentando rápidamente después.'
+'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabólica:
+  respuesta fuerte e inmediata al inicio del recorrido que se suaviza al presionar
+  a fondo.'

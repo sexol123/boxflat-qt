@@ -11,9 +11,10 @@ See [GitHub Releases](https://github.com/sexol123/qBoxflat/releases) for the cur
 ## Features
 
 - **Native KDE Plasma 6 / Breeze UI:** Builds on system Qt6 Widgets (`QPalette`, Breeze `QStyle`, `QIcon.fromTheme`) and automatically follows Breeze Light, Breeze Dark, and custom KDE colour schemes and accent colours.
-- **Native tray and Wayland integration:** Uses `QSystemTrayIcon` (KDE StatusNotifierItem) and the `io.github.sexol123.qBoxflat` desktop identity for proper Wayland taskbar icons, notifications, and a right-click preset switcher.
+- **Native tray and Wayland integration:** Uses `QSystemTrayIcon` (KDE StatusNotifierItem) and the `io.github.sexol123.qBoxflat` desktop identity for proper Wayland taskbar icons, notifications, and a right-click preset switcher that follows active Base/Game filters.
 - **Full Moza hardware support:** All 14 upstream panels are included — Home, Base, Dash, Wheel, Wheel Old, Pedals, H-Pattern Shifter, Sequential Shifter, Handbrake, Multifunction Stalks, Universal Hub, Presets, Generic Devices, and Other settings.
-- **Presets:** Bundled `Default`, `Moza R3 - ETS2`, and 30+ Moza R3/R5/R9/R12/R16/R21 game presets (including ETS2/ATS 2026), Base and Game filters in the preset list, automatic per-game preset switching, and preset import from `.yml`/`.yaml` files.
+- **Presets:** Bundled `Default`, `Moza R3 - ETS2`, and 30+ Moza R3/R5/R9/R12/R16/R21 game presets (including ETS2/ATS 2026), Base and Game filters in the preset list, persistent last-selected preset across restarts, unique one-preset-per-game automatic switching, and preset import from `.yml`/`.yaml` files.
+- **Manual update check:** Native builds include an on-demand **Check for updates** button in the About tab (Snap and Flatpak builds stay sandboxed without network access and point to their store updaters).
 - **Qt-only installation:** The installer and Flatpak bundle ship only the Qt/KDE frontend, with no upstream UI toolkit dependencies installed or required.
 - **Existing settings are preserved:** The native configuration path remains `~/.config/boxflat`, so existing settings and user presets carry over without migration.
 - **Conflict-safe coexistence:** qBoxflat checks for running classic upstream Boxflat processes, its `io.github.lawstorant.boxflat` D-Bus name, and conflicting autostart entries. Native installs offer one-click cleanup; inside Flatpak it only warns, since host cleanup is disabled there.

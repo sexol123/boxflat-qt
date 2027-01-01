@@ -1,6 +1,6 @@
 name: qboxflat
 base: core24
-version: '0.3.1'
+version: '0.3.2'
 summary: Qt6/KDE application for Moza sim racing devices
 description: |
   qBoxflat configures Moza Racing hardware with a native Qt 6 and KDE interface.

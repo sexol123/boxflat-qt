@@ -879,9 +879,15 @@ class MyApp:
 
         if self._active_preset is None:
             presets_panel = self._panels.get("Presets")
-            default_name = getattr(presets_panel, "_default_preset", None)
-            if default_name and default_name in names:
-                self._active_preset = default_name
+            candidate = getattr(presets_panel, "_active_preset_name", None)
+            if not candidate:
+                candidate = str(self._settings.read_setting("last-preset") or "").removesuffix(".yml")
+            if candidate and candidate in names:
+                self._active_preset = candidate
+            else:
+                default_name = getattr(presets_panel, "_default_preset", None)
+                if default_name and default_name in names:
+                    self._active_preset = default_name
         elif self._active_preset not in names:
             self._active_preset = None
 

@@ -926,6 +926,14 @@ class BoxflatComboRow(BoxflatRow):
             self._combo.setCurrentIndex(int(value))
 
 
+_CURVE_PRESET_TOOLTIPS: dict[str, str] = {
+    "Linear": "Linear (1:1): output matches physical pedal or lever travel directly.",
+    "S Curve": "S Curve: softer sensitivity near the start and end, sharper response in the middle.",
+    "Exponential": "Exponential: gentle response at the beginning for fine control, ramping up rapidly later.",
+    "Parabolic": "Parabolic: strong, immediate response early in the travel that tapers off toward full press.",
+}
+
+
 class BoxflatToggleButtonRow(BoxflatRow):
     def __init__(self, title: str, subtitle: str = "") -> None:
         super().__init__(title, subtitle)
@@ -941,13 +949,21 @@ class BoxflatToggleButtonRow(BoxflatRow):
 
     def add_buttons(self, *labels: str) -> None:
         for label in labels:
-            button = QtCompatButton(tr(str(label)), self._buttons_container)
+            raw_label = str(label)
+            button = QtCompatButton(tr(raw_label), self._buttons_container)
             button.setObjectName("BoxflatToggleSegment")
             button.setCheckable(True)
+            tooltip_key = _CURVE_PRESET_TOOLTIPS.get(raw_label)
+            if tooltip_key:
+                button.setToolTip(tr(tooltip_key))
             self._box_layout.addWidget(button)
             self._button_group.addButton(button, len(self._buttons))
             self._buttons.append(button)
             button.toggled.connect(lambda checked, btn=button: self._on_button_toggled(btn, checked))
+
+    def set_button_tooltip(self, index: int, text: str) -> None:
+        if 0 <= index < len(self._buttons):
+            self._buttons[index].setToolTip(tr(str(text)) if text else "")
 
     def _on_button_toggled(self, button: QtCompatButton, checked: bool) -> None:
         if checked:
@@ -1843,7 +1859,7 @@ class BoxflatPreferencesGroup(QWidget, SimpleEventDispatcher):
             bar_layout.setContentsMargins(0, 0, 0, 0)
             bar_layout.setSpacing(8)
 
-            input_lbl = QLabel("Input", bar_wrap)
+            input_lbl = QLabel(tr("Input"), bar_wrap)
             input_lbl.setObjectName("BoxflatSubtitle")
 
             bar = _AxisLevelBar(bar_wrap)
@@ -2490,11 +2506,13 @@ class BoxflatPresetDialog(QDialog, EventDispatcher):
 
         raw_name = self._name_row.get_text().strip().replace("/", "-").replace("\\", "-").strip(".")
         current_name = raw_name or self._initial_name
+        saved_name = self._preset_name
         if self._initial_name != current_name:
             self._preset_handler.copy_preset(current_name)
             self._dispatch("delete", self._preset_name)
+            saved_name = current_name
 
-        self._dispatch("save", self._preset_name)
+        self._dispatch("save", saved_name)
 
     def _notify_delete(self, *_rest: Any) -> None:
         self.close()

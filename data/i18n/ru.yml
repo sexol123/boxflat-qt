@@ -66,6 +66,18 @@ Upstream Boxflat: Оригинальный Boxflat
 FFB Driver (universal-pidff): Драйвер FFB (universal-pidff)
 udev rules guide: Руководство по правилам udev
 Request a feature: Предложить функцию
+Updates: Обновления
+Check for updates: Проверить обновления
+Check: Проверить
+Download: Скачать
+Releases: Релизы
+Checking for updates...: Проверка обновлений...
+'Current version: v{version}': 'Текущая версия: v{version}'
+'Update available: v{version}': 'Доступно обновление: v{version}'
+'You are using the latest version (v{version})': 'У вас установлена последняя версия (v{version})'
+'Could not check for updates: {error}': 'Не удалось проверить обновления: {error}'
+Updates are managed by Snap Store (snap refresh qboxflat): Обновления управляются через Snap Store (snap refresh qboxflat)
+'Updates are managed by Flatpak (flatpak update {app_id})': 'Обновления управляются через Flatpak (flatpak update {app_id})'
 Range: Диапазон
 Default: По умолчанию
 Recommended: Рекомендуется
@@ -929,3 +941,24 @@ Use this if LED, paddle, or button behavior becomes inconsistent on an older whe
 "All": "Все"
 "Load or configure the '{name}' preset.": "Загрузить или настроить пресет «{name}»."
 "Load applies settings immediately; Settings changes the preset metadata.": "«Загрузить» сразу применяет настройки; «Настройки» изменяет метаданные пресета."
+Throttle Curve: Кривая газа
+Brake Curve: Кривая тормоза
+Clutch Curve: Кривая сцепления
+Throttle Range: Диапазон газа
+Brake Range: Диапазон тормоза
+Clutch Range: Диапазон сцепления
+Throttle response curve from raw input to game output.: Кривая отклика педали газа
+  от физического хода до сигнала в игре.
+Brake response curve from raw input to game output.: Кривая отклика педали тормоза
+  от физического хода до сигнала в игре.
+Clutch response curve from raw input to game output.: Кривая отклика педали сцепления
+  от физического хода до сигнала в игре.
+'Linear (1:1): output matches physical pedal or lever travel directly.': 'Линейная
+  (1:1): выходной сигнал точно соответствует физическому ходу педали или рычага.'
+'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'S-кривая:
+  более плавная чувствительность в начале и конце хода и более резкий отклик в середине
+  (удобно для точки схватывания сцепления или плавного газа).'
+'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Экспоненциальная:
+  мягкий отклик в начале хода для точного дозирования и быстрый рост ближе к концу.'
+'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Параболическая:
+  быстрый и сильный отклик в начале хода, который сглаживается ближе к полному нажатию.'

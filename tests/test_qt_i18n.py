@@ -85,7 +85,7 @@ class TestQtI18n(unittest.TestCase):
                 continue
             with self.subTest(lang=lang):
                 loaded = load_translations(lang, DATA_PATH)
-                self.assertEqual(len(loaded), 721)
+                self.assertEqual(len(loaded), 734)
                 self.assertTrue(all(value.strip() for value in loaded.values()))
                 self.assertTrue(translation_available(lang, DATA_PATH))
         self.assertEqual(normalize_language_code("zh_CN.UTF-8"), "zh")
@@ -302,6 +302,27 @@ class TestQtI18n(unittest.TestCase):
                 self.assertEqual(get_active_language(), "swg")
             finally:
                 relaunched._shutdown()
+
+    def test_curve_preset_buttons_have_distinct_localized_tooltips(self):
+        from PyQt6.QtWidgets import QApplication
+        from boxflat.ui_qt.widgets import BoxflatPreferencesGroup, BoxflatToggleButtonRow
+
+        _app = QApplication.instance() or QApplication([])
+        set_active_language("ru", DATA_PATH)
+        try:
+            row = BoxflatToggleButtonRow("Curve")
+            row.add_buttons("Linear", "S Curve", "Exponential", "Parabolic")
+            tooltips = [btn.toolTip() for btn in row._buttons]
+            self.assertEqual(len(set(tooltips)), 4)
+            self.assertTrue(all(t.strip() for t in tooltips))
+            self.assertIn("S-кривая", tooltips[1])
+
+            group = BoxflatPreferencesGroup("Clutch Curve", level_bar=1)
+            self.assertEqual(group._title_label.text(), "Кривая сцепления")
+            labels = [lbl.text() for lbl in group.findChildren(type(group._title_label))]
+            self.assertIn("Вход", labels)
+        finally:
+            set_active_language("en", DATA_PATH)
 
 
 if __name__ == "__main__":

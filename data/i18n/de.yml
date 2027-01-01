@@ -945,3 +945,23 @@ Updates are managed by Snap Store (snap refresh qboxflat): Aktualisierungen werd
   über den Snap Store verwaltet (snap refresh qboxflat)
 Updates are managed by Flatpak (flatpak update {app_id}): Aktualisierungen werden
   über Flatpak verwaltet (flatpak update {app_id})
+Throttle Curve: Gaskurve
+Brake Curve: Bremskurve
+Clutch Curve: Kupplungskurve
+Throttle Range: Gasbereich
+Brake Range: Bremsbereich
+Clutch Range: Kupplungsbereich
+Throttle response curve from raw input to game output.: Gas-Ansprechkurve vom Rohsignal
+  zur Spielausgabe.
+Brake response curve from raw input to game output.: Brems-Ansprechkurve vom Rohsignal
+  zur Spielausgabe.
+Clutch response curve from raw input to game output.: Kupplungs-Ansprechkurve vom
+  Rohsignal zur Spielausgabe.
+'Linear (1:1): output matches physical pedal or lever travel directly.': 'Linear (1:1):
+  Die Ausgabe entspricht direkt dem physischen Pedal- oder Hebelweg.'
+'S Curve: softer sensitivity near the start and end, sharper response in the middle.': 'S-Kurve:
+  Sanftere Empfindlichkeit am Anfang und Ende, direktere Reaktion in der Mitte.'
+'Exponential: gentle response at the beginning for fine control, ramping up rapidly later.': 'Exponentiell:
+  Sanfte Reaktion am Anfang für feine Kontrolle, später schneller Anstieg.'
+'Parabolic: strong, immediate response early in the travel that tapers off toward full press.': 'Parabolisch:
+  Starke, sofortige Reaktion zu Beginn, die zum Ende hin abflacht.'

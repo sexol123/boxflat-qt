@@ -875,21 +875,29 @@ class MyApp:
             return
 
         presets_path = os.path.join(self._settings.get_path(), "presets")
-        names = list_preset_names(presets_path)
+        all_names = list_preset_names(presets_path)
+        presets_panel = self._panels.get("Presets")
 
         if self._active_preset is None:
-            presets_panel = self._panels.get("Presets")
             candidate = getattr(presets_panel, "_active_preset_name", None)
             if not candidate:
                 candidate = str(self._settings.read_setting("last-preset") or "").removesuffix(".yml")
-            if candidate and candidate in names:
+            if candidate and candidate in all_names:
                 self._active_preset = candidate
             else:
                 default_name = getattr(presets_panel, "_default_preset", None)
-                if default_name and default_name in names:
+                if default_name and default_name in all_names:
                     self._active_preset = default_name
-        elif self._active_preset not in names:
+        elif self._active_preset not in all_names:
             self._active_preset = None
+
+        filter_base = getattr(presets_panel, "_filter_base", "All") if presets_panel is not None else "All"
+        filter_game = getattr(presets_panel, "_filter_game", "All") if presets_panel is not None else "All"
+        if (filter_base != "All" or filter_game != "All") and hasattr(presets_panel, "get_filtered_preset_names"):
+            allowed = set(presets_panel.get_filtered_preset_names())
+            names = [name for name in all_names if name in allowed]
+        else:
+            names = all_names
 
         self._tray_presets_menu.clear()
         self._tray_preset_group = QActionGroup(self._tray_presets_menu)

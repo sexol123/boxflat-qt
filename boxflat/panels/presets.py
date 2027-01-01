@@ -37,6 +37,7 @@ class PresetSettings(SettingsPanel):
         self._filter_base = str(self._settings.read_setting("presets-filter-base") or "All")
         self._filter_game = str(self._settings.read_setting("presets-filter-game") or "All")
         self._preset_filter_rows = []
+        self._preset_filter_names = []
         self._empty_filter_row = None
         self._base_filter_options = ["All"]
         self._game_filter_options = ["All"]
@@ -284,6 +285,7 @@ class PresetSettings(SettingsPanel):
         base_filter_row = None
         game_filter_row = None
         self._preset_filter_rows = []
+        self._preset_filter_names = []
         self._preset_load_buttons = []
         self._empty_filter_row = None
 
@@ -375,6 +377,7 @@ class PresetSettings(SettingsPanel):
                 base_tags.add(base_tag)
                 game_tags.add(game_tag)
                 self._preset_filter_rows.append((row, base_tag, game_tag))
+                self._preset_filter_names.append((preset_name, base_tag, game_tag))
 
             if pm.is_default():
                 if self._last_logged_default != preset_name:
@@ -429,6 +432,8 @@ class PresetSettings(SettingsPanel):
             self._filter_base = "All"
         self._settings.write_setting(self._filter_base, "presets-filter-base")
         self._apply_preset_filter()
+        if self._application is not None and hasattr(self._application, "refresh_tray_presets"):
+            self._application.refresh_tray_presets()
 
     def _on_game_filter_changed(self, index: int):
         if 0 <= index < len(self._game_filter_options):
@@ -437,6 +442,17 @@ class PresetSettings(SettingsPanel):
             self._filter_game = "All"
         self._settings.write_setting(self._filter_game, "presets-filter-game")
         self._apply_preset_filter()
+        if self._application is not None and hasattr(self._application, "refresh_tray_presets"):
+            self._application.refresh_tray_presets()
+
+    def get_filtered_preset_names(self) -> list[str]:
+        """Return preset names matching the active Base and Game filters."""
+        return [
+            name
+            for name, base_tag, game_tag in self._preset_filter_names
+            if (self._filter_base == "All" or base_tag == self._filter_base)
+            and (self._filter_game == "All" or game_tag == self._filter_game)
+        ]
 
     def _apply_preset_filter(self):
         visible = 0

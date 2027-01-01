@@ -156,6 +156,42 @@ class TestPresetPersistence(unittest.TestCase):
                 self.assertEqual(load_mock.call_count, 1)
                 self.assertEqual(panel._active_preset_name, "R3-ETS2+ATS")
 
+    def test_tray_presets_respect_active_base_and_game_filters(self) -> None:
+        from PyQt6.QtWidgets import QMenu
+        from boxflat.ui_qt.app import MyApp
+
+        with tempfile.TemporaryDirectory() as tmp:
+            config_dir = Path(tmp)
+            presets_dir = config_dir / "presets"
+            presets_dir.mkdir(parents=True, exist_ok=True)
+            _write_preset(presets_dir, "R3-ACC")
+            _write_preset(presets_dir, "R3-ETS2+ATS")
+            _write_preset(presets_dir, "R5-ETS2+ATS-2026")
+
+            panel, _settings = self._make_panel(config_dir)
+            self.assertEqual(
+                panel.get_filtered_preset_names(),
+                ["R3-ACC", "R3-ETS2+ATS", "R5-ETS2+ATS-2026"],
+            )
+
+            panel._on_base_filter_changed(panel._base_filter_options.index("R3"))
+            self.assertEqual(panel.get_filtered_preset_names(), ["R3-ACC", "R3-ETS2+ATS"])
+
+            panel._on_game_filter_changed(panel._game_filter_options.index("ETS2 / ATS"))
+            self.assertEqual(panel.get_filtered_preset_names(), ["R3-ETS2+ATS"])
+
+            # Verify MyApp.refresh_tray_presets populates tray menu with filtered names only
+            fake_app = mock.MagicMock(spec=MyApp)
+            fake_app._settings = _settings
+            fake_app._panels = {"Presets": panel}
+            fake_app._active_preset = None
+            fake_app._tray_presets_menu = QMenu()
+            fake_app._tray_presets_action = mock.MagicMock()
+            fake_app._tray_presets_sep = mock.MagicMock()
+            MyApp.refresh_tray_presets(fake_app)
+            tray_items = [act.text() for act in fake_app._tray_presets_menu.actions()]
+            self.assertEqual(tray_items, ["R3-ETS2+ATS"])
+
 
 if __name__ == "__main__":
     unittest.main()

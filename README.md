@@ -74,6 +74,14 @@ The interface is fully translated into English, German, French, Spanish, Italian
 GitHub Releases include an architecture-independent `.deb` package for Debian-based distributions, including Debian Sid, PikaOS, and Ubuntu. Download the package, then install it with Discover or run:
 
 ```bash
+curl -fsSL https://sexol123.github.io/qBoxflat/apt/qboxflat-archive-keyring.gpg | sudo tee /usr/share/keyrings/qboxflat-archive-keyring.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/qboxflat-archive-keyring.gpg] https://sexol123.github.io/qBoxflat/apt stable main" | sudo tee /etc/apt/sources.list.d/qboxflat.list >/dev/null
+sudo apt update && sudo apt install qboxflat
+```
+
+Or download `qboxflat_*_all.deb` from [GitHub Releases](https://github.com/sexol123/qBoxflat/releases) and install it manually:
+
+```bash
 sudo apt install ./qboxflat_*_all.deb
 ```
 
